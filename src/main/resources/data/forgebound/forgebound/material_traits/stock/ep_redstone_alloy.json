@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/ep_redstone_alloy",
+  "bindings": [
+    {
+      "trait": "forgebound:redstone_link",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

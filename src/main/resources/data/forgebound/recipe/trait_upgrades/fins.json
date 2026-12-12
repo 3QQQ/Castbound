@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:fins",
+  "ingredients": [
+    {
+      "item": "minecraft:tropical_fish"
+    },
+    {
+      "item": "minecraft:prismarine_crystals"
+    }
+  ]
+}

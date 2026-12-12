@@ -1,0 +1,18 @@
+{
+  "condition_list": "modifiers",
+  "machines": {
+    "anvilcraft:two_to_one_smithing": {"minimum_tier": 3},
+    "anvilcraft:four_to_one_smithing": {"minimum_tier": 3},
+    "anvilcraft:eight_to_one_smithing": {"minimum_tier": 3}
+  },
+  "format": {
+    "live_recipes": true,
+    "result": "result",
+    "process": 0,
+    "inputs": [
+      {"field": "inputs", "list": true, "holder_field": "items", "count": "consume"},
+      {"field": "material", "holder_field": "items", "count": "consume"},
+      {"field": "template", "holder_field": "items", "count": "consume", "retained": true}
+    ]
+  }
+}

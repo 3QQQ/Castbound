@@ -1,0 +1,9 @@
+{
+  "values": [
+    "forgebound:slime_crystal",
+    {
+      "id": "tconstruct:earth_slime_crystal_cluster",
+      "required": false
+    }
+  ]
+}

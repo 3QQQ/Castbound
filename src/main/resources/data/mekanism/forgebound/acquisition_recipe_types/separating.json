@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "result": "left_chemical_output",
+      "result_kind": "chemical",
+      "process": 0,
+      "minimum_tier": 2,
+      "inputs": [
+        {
+          "field": "input",
+          "kind": "fluid"
+        }
+      ]
+    },
+    {
+      "result": "right_chemical_output",
+      "result_kind": "chemical",
+      "process": 0,
+      "minimum_tier": 2,
+      "inputs": [
+        {
+          "field": "input",
+          "kind": "fluid"
+        }
+      ]
+    }
+  ]
+}

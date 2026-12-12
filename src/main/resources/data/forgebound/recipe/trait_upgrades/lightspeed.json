@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:lightspeed",
+  "ingredients": [
+    {
+      "item": "minecraft:daylight_detector"
+    },
+    {
+      "item": "minecraft:gold_nugget"
+    }
+  ]
+}

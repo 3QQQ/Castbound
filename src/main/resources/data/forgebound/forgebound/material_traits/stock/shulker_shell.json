@@ -1,0 +1,22 @@
+{
+  "material": "forgebound:stock/shulker_shell",
+  "bindings": [
+    {
+      "trait": "forgebound:shulker_box",
+      "models": [
+        "forgebound:armor_maille"
+      ]
+    },
+    {
+      "trait": "forgebound:shulker_crouch",
+      "models": [
+        "forgebound:armor_maille"
+      ]
+    },
+    {
+      "trait": "forgebound:reclaim",
+      "roles": ["head"],
+      "models": ["forgebound:common_tool_head"]
+    }
+  ]
+}

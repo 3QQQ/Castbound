@@ -1,0 +1,15 @@
+{
+  "material": "forgebound:stock/tfmg_cast_iron",
+  "items": [
+    "tfmg:cast_iron_ingot",
+    "ftbstuff:cast_iron_ingot",
+    "tfmg:cast_iron_sheet"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "properties": {}
+  }
+}

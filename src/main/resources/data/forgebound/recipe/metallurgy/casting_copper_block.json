@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:casting",
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 1296
+  },
+  "result": {
+    "id": "minecraft:copper_block"
+  },
+  "basin": true,
+  "cooling_ticks": 100
+}

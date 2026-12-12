@@ -1,0 +1,13 @@
+{
+  "result": "result",
+  "live_recipes": true,
+  "process": 1,
+  "minimum_tier": 4,
+  "inputs": [
+    {"field": "waste"},
+    {"field": "fluid", "kind": "fluid"},
+    {"field": "", "fixed_resource": "bigreactors:reprocessorcontroller", "fixed_count": 1, "retained": true},
+    {"field": "", "fixed_resource": "bigreactors:reprocessorfluidinjector", "fixed_count": 1, "retained": true},
+    {"field": "", "fixed_resource": "bigreactors:reprocessorwasteinjector", "fixed_count": 1, "retained": true}
+  ]
+}

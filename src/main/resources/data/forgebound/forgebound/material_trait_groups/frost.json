@@ -1,0 +1,13 @@
+{
+  "materials": [
+    "forgebound:stock/nerospace_glacite"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:frost",
+      "roles": [
+        "head"
+      ]
+    }
+  ]
+}

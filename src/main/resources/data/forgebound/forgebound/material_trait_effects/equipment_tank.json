@@ -1,0 +1,8 @@
+{
+  "action": "fluid_capacity",
+  "level_cap": 5,
+  "reserve": {
+    "capacity": 1000,
+    "capacity_stat": {"model": "forgebound:stock_actions", "stat": "equipment_tank_capacity_mb"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/nickel",
+  "tags": [
+    "c:ingots/nickel"
+  ],
+  "model": "forgebound:common_metal_head",
+  "items": [
+    "modern_industrialization:nickel_plate",
+    "tfmg:nickel_sheet",
+    "immersiveengineering:plate_nickel"
+  ]
+}

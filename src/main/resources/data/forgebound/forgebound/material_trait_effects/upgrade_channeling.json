@@ -1,0 +1,10 @@
+{
+  "action": "hit_variant",
+  "when": "thunder_open_sky",
+  "variants": [
+    {
+      "impact": "lightning",
+      "amount": 2
+    }
+  ]
+}

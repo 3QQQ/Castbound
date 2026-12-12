@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:ore_crystal/aluminum",
+  "items": [
+    "alltheores:aluminum_crystal"
+  ],
+  "tags": [
+    "c:crystals/aluminum"
+  ],
+  "definition": {
+    "category": "crystal",
+    "state": "ore_refining_intermediate"
+  }
+}

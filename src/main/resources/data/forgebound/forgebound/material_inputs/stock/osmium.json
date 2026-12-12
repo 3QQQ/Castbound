@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/osmium",
+  "items": [
+    "mekanism:ingot_osmium"
+  ],
+  "tags": [
+    "c:ingots/osmium"
+  ],
+  "model": "forgebound:common_metal_head"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:forecast",
+  "ingredients": [
+    [
+      {
+        "tag": "c:ores/diamond"
+      },
+      {
+        "tag": "c:ores/emerald"
+      },
+      {
+        "tag": "c:ores/cobalt"
+      }
+    ]
+  ]
+}

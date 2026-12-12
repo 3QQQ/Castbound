@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/foundry_soulsteel",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:soulbound",
+      "merge": "max"
+    }
+  ]
+}

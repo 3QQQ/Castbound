@@ -1,0 +1,5 @@
+{
+  "action": "hit_variant",
+  "level_cap": 7,
+  "variants": [{"impact": "fire", "amount": 1, "duration_ticks": 60}]
+}

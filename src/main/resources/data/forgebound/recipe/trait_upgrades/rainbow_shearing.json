@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:rainbow_shearing",
+  "ingredients": [
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "tag": "c:dyes"
+    }
+  ]
+}

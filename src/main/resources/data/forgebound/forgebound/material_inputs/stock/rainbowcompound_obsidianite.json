@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/rainbowcompound_obsidianite",
+  "items": [
+    "rainbowcompound:obsidianite_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/enchanted_alloy",
+    "properties": {}
+  }
+}

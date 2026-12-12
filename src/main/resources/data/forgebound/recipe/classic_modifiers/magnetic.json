@@ -1,0 +1,7 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "magnetic",
+  "materials": [
+    {"ingredient": {"tag": "forgebound:modifiers/magnetic"}, "units": 1}
+  ]
+}

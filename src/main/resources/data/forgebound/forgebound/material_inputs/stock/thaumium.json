@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/thaumium",
+  "items": [
+    "thaumcraft:thaumium_ingot",
+    "thaumaturge:ingot_thaumium"
+  ],
+  "model": "forgebound:common_metal_head"
+}

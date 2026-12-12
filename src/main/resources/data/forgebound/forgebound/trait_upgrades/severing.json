@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_severing": 1
+  },
+  "targets": [
+    "handheld",
+    "launcher"
+  ],
+  "max_level": 3
+}

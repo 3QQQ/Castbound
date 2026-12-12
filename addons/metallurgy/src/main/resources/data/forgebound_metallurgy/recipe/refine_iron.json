@@ -1,0 +1,12 @@
+{
+  "type": "forgebound_metallurgy:heating",
+  "ingredient": {
+    "item": "minecraft:raw_iron"
+  },
+  "result": {
+    "id": "forgebound_metallurgy:refined_iron"
+  },
+  "temperature": 850,
+  "ticks": 100,
+  "refining": true
+}

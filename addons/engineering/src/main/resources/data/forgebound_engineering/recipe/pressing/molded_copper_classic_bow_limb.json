@@ -1,0 +1,18 @@
+{
+  "type": "forgebound_engineering:pressing",
+  "input": {
+    "item": "minecraft:copper_ingot"
+  },
+  "count": 3,
+  "die": {
+    "item": "forgebound:classic_bow_limb_cast"
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_classic_bow_limb"
+    },
+    "count": 2
+  },
+  "ticks": 60
+}

@@ -1,0 +1,70 @@
+{
+  "materials": [
+    "forgebound_metallurgy:tempered_steel",
+    "forgebound_metallurgy:annealed_steel",
+    "forgebound_metallurgy:copper_clad_steel"
+  ],
+  "model": "forgebound:common_metal_head",
+  "templates": [
+    {
+      "pattern": "pickaxe",
+      "chassis": [
+        "forgebound:iron_pickaxe"
+      ]
+    },
+    {
+      "pattern": "shovel",
+      "chassis": [
+        "forgebound:iron_shovel"
+      ]
+    },
+    {
+      "pattern": "hatchet",
+      "chassis": [
+        "forgebound:iron_hatchet",
+        "forgebound:mattock"
+      ]
+    },
+    {
+      "pattern": "sword_blade",
+      "chassis": [
+        "forgebound:iron_broadsword",
+        "forgebound:iron_longsword",
+        "forgebound:iron_rapier",
+        "forgebound:cutlass"
+      ]
+    },
+    {
+      "pattern": "helmet_plating",
+      "model": "forgebound:workshop_plating/helmet",
+      "chassis": [
+        "forgebound:plate_helmet"
+      ]
+    },
+    {
+      "pattern": "chestplate_plating",
+      "model": "forgebound:workshop_plating/chestplate",
+      "chassis": [
+        "forgebound:plate_chestplate"
+      ]
+    },
+    {
+      "pattern": "leggings_plating",
+      "model": "forgebound:workshop_plating/leggings",
+      "chassis": [
+        "forgebound:plate_leggings"
+      ]
+    },
+    {
+      "pattern": "boots_plating",
+      "model": "forgebound:workshop_plating/boots",
+      "chassis": [
+        "forgebound:plate_boots"
+      ]
+    },
+    {
+      "pattern": "maille",
+      "model": "forgebound:armor_maille"
+    }
+  ]
+}

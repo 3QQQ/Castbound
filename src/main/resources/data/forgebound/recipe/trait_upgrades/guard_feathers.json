@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:guard_feathers",
+  "ingredients": [
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "minecraft:string"
+    }
+  ]
+}

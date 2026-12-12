@@ -1,0 +1,49 @@
+{
+  "stats": {
+    "durability": {
+      "base": 12,
+      "min": 12,
+      "max": 10000,
+      "terms": [
+        {
+          "property": "forgebound:classic_durability",
+          "weight": 0.4,
+          "reference": 1,
+          "missing_ratio": 250,
+          "transform": {
+            "type": "piecewise",
+            "points": [
+              {
+                "input": 0,
+                "output": 0
+              },
+              {
+                "input": 10000,
+                "output": 10000
+              }
+            ]
+          }
+        },
+        {
+          "property": "forgebound:tensile_strength",
+          "weight": 24,
+          "reference": 235,
+          "missing_ratio": 1,
+          "transform": {
+            "type": "piecewise",
+            "points": [
+              {
+                "input": 0,
+                "output": 0
+              },
+              {
+                "input": 3,
+                "output": 3
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

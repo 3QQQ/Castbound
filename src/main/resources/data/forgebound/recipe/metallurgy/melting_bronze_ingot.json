@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "tag": "c:ingots/bronze"
+  },
+  "fluid": {
+    "id": "forgebound:molten_bronze",
+    "amount": 144
+  },
+  "temperature": 450
+}

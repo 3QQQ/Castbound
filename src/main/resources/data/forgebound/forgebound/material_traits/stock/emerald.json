@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/emerald",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal"
+    }
+  ]
+}

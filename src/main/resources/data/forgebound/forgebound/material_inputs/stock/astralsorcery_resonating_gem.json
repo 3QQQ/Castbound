@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/astralsorcery_resonating_gem",
+  "items": [
+    "astralsorcery:resonating_gem"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  }
+}

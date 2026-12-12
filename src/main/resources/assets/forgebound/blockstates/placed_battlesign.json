@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "forgebound:block/placed_battlesign"
+    },
+    "facing=west": {
+      "model": "forgebound:block/placed_battlesign",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "forgebound:block/placed_battlesign",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "forgebound:block/placed_battlesign",
+      "y": 270
+    }
+  }
+}

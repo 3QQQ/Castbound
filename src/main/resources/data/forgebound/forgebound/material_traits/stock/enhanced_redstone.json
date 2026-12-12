@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/enhanced_redstone",
+  "bindings": [
+    {
+      "trait": "forgebound:redstone_link",
+      "level": 2,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

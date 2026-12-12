@@ -1,0 +1,10 @@
+{
+  "materials": [
+    "forgebound:stock/treated_wood"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:preserved"
+    }
+  ]
+}

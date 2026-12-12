@@ -1,0 +1,12 @@
+{
+  "traits": {
+    "forgebound:upgrade_tool_belt_slots": 1
+  },
+  "targets": [
+    "leggings"
+  ],
+  "slot_cost": 0,
+  "requires": {
+    "forgebound:tool_belt_5": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "result": "output",
+  "result_kind": "chemical",
+  "process": 0,
+  "inputs": [
+    {
+      "field": "input"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "material": "forgebound:stock/exposed_copper",
+  "items": [
+    "caverns_and_chasms:exposed_copper_ingot",
+    "caverns_and_chasms:waxed_exposed_copper_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "metal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/soft_metal",
+    "properties": {}
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "result": "output",
+  "result_kind": "fluid",
+  "process": 0,
+  "minimum_tier": 2,
+  "inputs": [
+    {
+      "field": "input"
+    }
+  ]
+}

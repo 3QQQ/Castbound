@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:item_exists", "item": "tconstruct:ender_slime_crystal"},
+    {"type": "neoforge:not", "value": {"type": "neoforge:tag_empty", "tag": "forgebound:modifiers/crystalshot_ender"}}
+  ],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:crystalshot_ender",
+  "ingredients": [
+    {
+      "tag": "forgebound:modifiers/crystalshot_ender"
+    },
+    {
+      "item": "minecraft:blaze_rod"
+    },
+    {
+      "tag": "forgebound:modifiers/crystalshot_ender"
+    },
+    {
+      "tag": "c:ingots/manyullyn"
+    },
+    {
+      "tag": "c:ingots/manyullyn"
+    }
+  ]
+}

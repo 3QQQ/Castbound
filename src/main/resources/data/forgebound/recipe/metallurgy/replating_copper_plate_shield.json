@@ -1,0 +1,22 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:data_plate_shield"
+  },
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 432
+  },
+  "result": {
+    "id": "forgebound:data_plate_shield",
+    "components": {
+      "forgebound:tool_definition": "forgebound:plate_shield",
+      "forgebound:two_part_tool_parts": {
+        "head": "forgebound:oak_shield_core",
+        "handle": "forgebound:copper_shield_plate"
+      }
+    }
+  },
+  "consume_mold": true,
+  "cooling_ticks": 100
+}

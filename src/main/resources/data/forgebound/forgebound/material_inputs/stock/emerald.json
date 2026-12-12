@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/emerald",
+  "items": [
+    "minecraft:emerald",
+    "modern_industrialization:emerald_plate"
+  ],
+  "tags": [
+    "c:gems/emerald"
+  ],
+  "model": "forgebound:common_tool_head"
+}

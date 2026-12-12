@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/rn",
+  "items": [
+    "chemlib:radon"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "Rn": 1
+    }
+  }
+}

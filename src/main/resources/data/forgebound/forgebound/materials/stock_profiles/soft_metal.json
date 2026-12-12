@@ -1,0 +1,56 @@
+{
+  "category": "metal",
+  "state": "compatibility_gameplay_profile",
+  "properties": {
+    "forgebound:classic_durability": {
+      "value": 110,
+      "unit": "1",
+      "source": "Forgebound stock profile",
+      "conditions": "Normalized gameplay value for this stock family",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_mining_speed": {
+      "value": 3.4,
+      "unit": "1",
+      "source": "Forgebound stock profile",
+      "conditions": "Normalized gameplay value for this stock family",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_attack": {
+      "value": 0.65,
+      "unit": "1",
+      "source": "Forgebound stock profile",
+      "conditions": "Normalized gameplay value for this stock family",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:armor_rating": {
+      "value": 0.7,
+      "unit": "1",
+      "source": "Forgebound stock equipment profile",
+      "conditions": "Gameplay fallback for this stock family",
+      "provenance": {"evidence": "game"}
+    },
+    "forgebound:projectile_rating": {
+      "value": 0.75,
+      "unit": "1",
+      "source": "Forgebound stock equipment profile",
+      "conditions": "Gameplay fallback for this stock family",
+      "provenance": {"evidence": "game"}
+    },
+    "forgebound:harvest_level": {
+      "value": 1,
+      "unit": "1",
+      "source": "Forgebound stock gameplay profile",
+      "conditions": "Fallback mining capability for this compatible stock group",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

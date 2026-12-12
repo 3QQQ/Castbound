@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/ae2lt_overload_crystal",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:charged",
+      "merge": "max"
+    }
+  ]
+}

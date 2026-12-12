@@ -1,0 +1,14 @@
+{
+  "material": "forgebound:stock/embers_dawnstone",
+  "items": [
+    "embers:dawnstone_ingot",
+    "embers:dawnstone_plate"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "properties": {}
+  }
+}

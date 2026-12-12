@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "forgebound:ardite_block"
+    }
+  ],
+  "result": {
+    "id": "forgebound:ardite_ingot",
+    "count": 9
+  }
+}

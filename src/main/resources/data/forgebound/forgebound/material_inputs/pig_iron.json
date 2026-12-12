@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:pig_iron",
+  "items": [
+    "forgebound:pig_iron_ingot",
+    "tconstruct:pig_iron_ingot"
+  ],
+  "model": "forgebound:common_tool_head"
+}

@@ -1,0 +1,10 @@
+{
+  "materials": [
+    "forgebound:stock/betterend_thallasium",
+    "forgebound:stock/betterend_terminite",
+    "forgebound:stock/betterend_aeternium"
+  ],
+  "bindings": [
+    { "trait": "forgebound:chrysophilite", "roles": ["head"], "models": ["forgebound:common_metal_head"] }
+  ]
+}

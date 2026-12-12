@@ -1,0 +1,10 @@
+{
+  "materials": ["forgebound:sample_resin", "forgebound:stock/powah_dielectric_rod"],
+  "model": "forgebound:binding",
+  "templates": [
+    {"pattern": "binding"},
+    {"pattern": "tough_binding", "model": "forgebound:wood_tough_multiplier"},
+    {"pattern": "tough_rod", "model": "forgebound:wood_tough_multiplier"},
+    {"pattern": "maille", "model": "forgebound:armor_maille"}
+  ]
+}

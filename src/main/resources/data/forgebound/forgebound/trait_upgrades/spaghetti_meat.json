@@ -1,0 +1,5 @@
+{
+  "traits": {"forgebound:equipment_food_nutrition": 1},
+  "targets": ["coatable"],
+  "requires": {"forgebound:spaghetti_sauce": 1}
+}

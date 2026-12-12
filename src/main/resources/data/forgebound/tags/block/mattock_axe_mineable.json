@@ -1,0 +1,15 @@
+{
+  "values": [
+    "#minecraft:mineable/axe",
+    "minecraft:cactus",
+    "minecraft:vine",
+    "#minecraft:saplings",
+    "#minecraft:flowers",
+    "minecraft:short_grass",
+    "minecraft:tall_grass",
+    "minecraft:wheat",
+    "minecraft:carrots",
+    "minecraft:potatoes",
+    "minecraft:beetroots"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "action": "ignite",
+  "duration_ticks": 40,
+  "scope": {"chance_stat": {"model": "forgebound:stock_actions", "stat": "ignite_hit_chance"}},
+  "combat": {
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "molten_core_ignite_ticks"},
+      "duration_stat_base_only": true
+    }
+  }
+}

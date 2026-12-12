@@ -1,0 +1,16 @@
+{
+  "materials": [
+    "forgebound:manyullyn"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:warded",
+      "models": [
+        "forgebound:workshop_plating/helmet",
+        "forgebound:workshop_plating/chestplate",
+        "forgebound:workshop_plating/leggings",
+        "forgebound:workshop_plating/boots"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "result": "results",
+  "process": 0,
+  "minimum_tier": 3,
+  "result_list": true,
+  "coproducts": true,
+  "tagged_result": true,
+  "tag_result_selection": "immersive_engineering",
+  "inputs": [
+    {
+      "field": "input",
+      "optional": true
+    },
+    {
+      "field": "inputs",
+      "list": true,
+      "optional": true
+    },
+    {
+      "field": "fluid",
+      "kind": "fluid"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "action": "pickup_reach",
+  "amount": 5,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "magnetize_range"}}
+}

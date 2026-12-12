@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "LSL",
+    "LAL",
+    "LSL"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "S": {
+      "item": "minecraft:string"
+    },
+    "A": {
+      "item": "forgebound:aluminum_ingot"
+    }
+  },
+  "result": {
+    "id": "forgebound:travel_boots"
+  }
+}

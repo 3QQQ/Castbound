@@ -1,0 +1,21 @@
+{
+  "machines": {
+    "energizedpower:alloy_furnace": {
+      "minimum_tier": 3
+    },
+    "energizedpower:assembling_machine": {
+      "minimum_tier": 3
+    }
+  },
+  "format": {
+    "result": "output",
+    "live_recipes": true,
+    "inputs": [
+      {
+        "field": "inputs",
+        "list": true,
+        "entry_ingredient": "input"
+      }
+    ]
+  }
+}

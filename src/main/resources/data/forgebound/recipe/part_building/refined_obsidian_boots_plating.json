@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "mekanism:ingot_refined_obsidian"
+    }
+  ],
+  "type": "forgebound:part_building",
+  "pattern": "boots_plating",
+  "material": {
+    "item": "mekanism:ingot_refined_obsidian"
+  },
+  "input_units": 2,
+  "required_material": "forgebound:stock/refined_obsidian",
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:refined_obsidian_boots_plating"
+    }
+  }
+}

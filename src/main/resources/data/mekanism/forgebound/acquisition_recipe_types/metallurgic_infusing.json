@@ -1,0 +1,18 @@
+{
+  "result": "output",
+  "inputs": [
+    {
+      "field": "item_input"
+    },
+    {
+      "field": "chemical_input",
+      "kind": "chemical",
+      "per_tick": true
+    }
+  ],
+  "tick_usage": {
+    "base_ticks": 200
+  },
+  "process": 0,
+  "minimum_tier": 2
+}

@@ -1,0 +1,42 @@
+{
+  "category": "alloy",
+  "state": "annealed_unwelded_sheet",
+  "properties": {
+    "forgebound:tensile_strength": {
+      "value": 660,
+      "unit": "MPa",
+      "source": "NASA NTRS 19810016583 / Eberhardt, Cunnington and Johns",
+      "conditions": "Typical annealed 304L parent sheet ultimate tensile strength. Excludes welds.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://ntrs.nasa.gov/citations/19810016583",
+        "locator": "Table II-9, 304L annealed sheet",
+        "temperature_k": 293
+      }
+    },
+    "forgebound:yield_strength": {
+      "value": 295,
+      "unit": "MPa",
+      "source": "NASA NTRS 19810016583 / Eberhardt, Cunnington and Johns",
+      "conditions": "Typical tensile yield strength of unwelded annealed sheet.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://ntrs.nasa.gov/citations/19810016583",
+        "locator": "Table II-9, 304L annealed sheet",
+        "temperature_k": 293
+      }
+    },
+    "forgebound:elongation": {
+      "value": 0.56,
+      "unit": "1",
+      "source": "NASA NTRS 19810016583 / Eberhardt, Cunnington and Johns",
+      "conditions": "Typical elongation of unwelded annealed sheet. Converted from percent.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://ntrs.nasa.gov/citations/19810016583",
+        "locator": "Table II-9, 304L annealed sheet",
+        "temperature_k": 293
+      }
+    }
+  }
+}

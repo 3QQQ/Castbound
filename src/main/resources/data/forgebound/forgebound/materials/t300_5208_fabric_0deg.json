@@ -1,0 +1,42 @@
+{
+  "category": "composite",
+  "state": "cured_woven_unnotched_dry_0deg",
+  "properties": {
+    "forgebound:tensile_strength": {
+      "value": 591,
+      "unit": "MPa",
+      "source": "NASA NTRS 19840019767 / L-1011 composite aileron characterization",
+      "conditions": "0° dry unnotched fabric coupons. Normalized to 0.36 mm cured ply thickness and 61% fiber volume.",
+      "provenance": {
+        "evidence": "measured",
+        "source_url": "https://ntrs.nasa.gov/api/citations/19840019767/downloads/19840019767.pdf",
+        "locator": "Table 2, 0° tensile, 297 K dry unnotched",
+        "temperature_k": 297
+      }
+    },
+    "forgebound:elastic_modulus": {
+      "value": 71,
+      "unit": "GPa",
+      "source": "NASA NTRS 19840019767 / L-1011 composite aileron characterization",
+      "conditions": "0° tensile modulus of dry unnotched coupons. Normalized to 0.36 mm cured ply thickness and 61% fiber volume.",
+      "provenance": {
+        "evidence": "measured",
+        "source_url": "https://ntrs.nasa.gov/api/citations/19840019767/downloads/19840019767.pdf",
+        "locator": "Table 2, 0° tensile, 297 K dry unnotched",
+        "temperature_k": 297
+      }
+    },
+    "forgebound:compressive_strength": {
+      "value": 583,
+      "unit": "MPa",
+      "source": "NASA NTRS 19840019767 / L-1011 composite aileron characterization",
+      "conditions": "0° dry unnotched fabric coupons. Normalized to 0.36 mm cured ply thickness and 61% fiber volume.",
+      "provenance": {
+        "evidence": "measured",
+        "source_url": "https://ntrs.nasa.gov/api/citations/19840019767/downloads/19840019767.pdf",
+        "locator": "Table 2, 0° compression, 297 K dry unnotched",
+        "temperature_k": 297
+      }
+    }
+  }
+}

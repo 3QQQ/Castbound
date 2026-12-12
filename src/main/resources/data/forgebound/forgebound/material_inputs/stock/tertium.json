@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/tertium",
+  "items": [
+    "mysticalagriculture:tertium_essence"
+  ],
+  "model": "forgebound:essence_focus"
+}

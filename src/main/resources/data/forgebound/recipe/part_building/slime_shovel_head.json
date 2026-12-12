@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "shovel",
+  "material": {
+    "item": "forgebound:slime_crystal"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:slime_shovel_head"
+    }
+  }
+}

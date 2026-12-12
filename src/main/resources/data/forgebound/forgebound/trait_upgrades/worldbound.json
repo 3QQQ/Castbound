@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_worldbound": 1
+  },
+  "targets": [
+    "any"
+  ],
+  "max_level": 1,
+  "slot_cost": 0
+}

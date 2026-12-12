@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": "aquaculture"}],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:aquaculture_siren",
+  "ingredients": [
+    {"item": "aquaculture:neptunium_ingot"},
+    {"item": "aquaculture:neptunium_ingot"},
+    {"item": "aquaculture:neptunium_ingot"},
+    {"item": "aquaculture:fish_fillet_raw"},
+    {"item": "aquaculture:iron_hook"}
+  ]
+}

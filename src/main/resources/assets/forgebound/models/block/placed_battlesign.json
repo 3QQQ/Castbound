@@ -1,0 +1,84 @@
+{
+  "textures": {
+    "particle": "minecraft:block/iron_block",
+    "iron": "minecraft:block/iron_block"
+  },
+  "elements": [
+    {
+      "from": [
+        7.2,
+        0,
+        7.2
+      ],
+      "to": [
+        8.8,
+        18,
+        8.8
+      ],
+      "faces": {
+        "up": {
+          "texture": "#iron",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#iron",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#iron",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#iron",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#iron",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#iron",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        8,
+        8
+      ],
+      "to": [
+        16,
+        17.6,
+        9.28
+      ],
+      "faces": {
+        "up": {
+          "texture": "#iron",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#iron",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#iron",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#iron",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#iron",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#iron",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

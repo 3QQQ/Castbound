@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:void_step",
+  "ingredients": [
+    {
+      "item": "minecraft:ender_eye"
+    },
+    {
+      "item": "minecraft:leather"
+    }
+  ]
+}

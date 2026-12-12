@@ -1,0 +1,30 @@
+{
+  "stats": {
+    "root_ticks": {"base": 30, "min": 0, "max": 12000, "terms": []},
+    "ignite_ticks": {"base": 60, "min": 0, "max": 12000, "terms": []},
+    "corrosion_ticks": {"base": 80, "min": 0, "max": 12000, "terms": []},
+    "wither_ticks": {"base": 60, "min": 0, "max": 12000, "terms": []},
+    "dragon_burn_ticks": {"base": 80, "min": 0, "max": 12000, "terms": []},
+    "fire_ticks": {"base": 20, "min": 0, "max": 12000, "terms": []},
+    "freeze_ticks": {"base": 40, "min": 0, "max": 12000, "terms": []},
+    "glow_ticks": {"base": 600, "min": 0, "max": 12000, "terms": []},
+    "poison_ticks": {"base": 60, "min": 0, "max": 12000, "terms": []},
+    "radiation_hit_ticks": {"base": 60, "min": 0, "max": 12000, "terms": []},
+    "radiation_mining_ticks": {"base": 40, "min": 0, "max": 12000, "terms": []},
+    "resistance_hit_ticks": {"base": 200, "min": 0, "max": 12000, "terms": []},
+    "freeze_counter_ticks": {"base": 40, "min": 0, "max": 12000, "terms": []},
+    "frostbite_ticks": {"base": 60, "min": 0, "max": 12000, "terms": []},
+    "deep_freeze_ticks": {"base": 60, "min": 0, "max": 12000, "terms": []},
+    "hissers_slow_ticks": {"base": 24, "min": 0, "max": 12000, "terms": []},
+    "molten_core_ignite_ticks": {"base": 40, "min": 0, "max": 12000, "terms": []},
+    "shulking_ticks": {"base": 20, "min": 0, "max": 12000, "terms": []},
+    "webbed_ticks": {"base": 20, "min": 0, "max": 12000, "terms": []},
+    "void_sapping_ticks": {"base": 80, "min": 0, "max": 12000, "terms": []},
+    "hardened_ticks": {"base": 80, "min": 0, "max": 12000, "terms": []},
+    "sticky_ticks": {"base": 60, "min": 0, "max": 12000, "terms": []},
+    "legend_buff_ticks": {"base": 200, "min": 0, "max": 12000, "terms": []},
+    "guard_light_ticks": {"base": 40, "min": 0, "max": 12000, "terms": []},
+    "revenge_ticks": {"base": 120, "min": 0, "max": 12000, "terms": []},
+    "undergarden_chilly_ticks": {"base": 600, "min": 0, "max": 12000, "terms": []}
+  }
+}

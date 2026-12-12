@@ -1,0 +1,18 @@
+{
+  "material": "forgebound:stock/klaxium",
+  "items": [
+    "let_it_walk:klaxium_ingot",
+    "let_it_walk:klaxium_sheet"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "properties": {}
+  },
+  "tags": [
+    "c:ingots/klaxium",
+    "c:plates/klaxium"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/arcane_crystal",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

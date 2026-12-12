@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_speedy": 1
+  },
+  "targets": [
+    "boots"
+  ],
+  "max_level": 3
+}

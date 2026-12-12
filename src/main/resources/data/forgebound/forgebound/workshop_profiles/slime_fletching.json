@@ -1,0 +1,14 @@
+{
+  "materials": [
+    "forgebound:slime_crystal",
+    "forgebound:blue_slime_crystal",
+    "forgebound:stock/magma_cream",
+    "forgebound:stock/slime_ball"
+  ],
+  "model": "forgebound:ranged_slime_fletching",
+  "templates": [
+    {
+      "pattern": "fletching"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "action": "pierce",
+  "amount": 0.25,
+  "scope": {"amount_stat": {"model": "forgebound:combat_actions", "stat": "cosmic_armor_bypass"}}
+}

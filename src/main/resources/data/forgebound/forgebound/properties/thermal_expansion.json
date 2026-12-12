@@ -1,0 +1,6 @@
+{
+  "unit": "1/K",
+  "min": -0.1,
+  "max": 0.1,
+  "group": "physical"
+}

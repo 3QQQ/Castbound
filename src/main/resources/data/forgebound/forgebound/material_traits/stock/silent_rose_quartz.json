@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/silent_rose_quartz",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "result": "output",
+  "inputs": [
+    {"field": "inputs", "list": true}
+  ]
+}

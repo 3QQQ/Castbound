@@ -1,0 +1,12 @@
+{
+  "result": "minecraft:flint",
+  "consumed": {
+    "minecraft:gravel": 1
+  },
+  "harvest": {
+    "block": "minecraft:gravel",
+    "tool": "minecraft:wooden_shovel"
+  },
+  "tier": 1,
+  "condition": "mine_gravel_without_fortune_or_silk_touch"
+}

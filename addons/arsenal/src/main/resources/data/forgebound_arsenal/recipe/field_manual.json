@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "minecraft:iron_sword"
+    },
+    {
+      "item": "forgebound:blank_pattern"
+    }
+  ],
+  "result": {
+    "id": "forgebound_arsenal:field_manual",
+    "count": 1
+  }
+}

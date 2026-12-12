@@ -1,0 +1,5 @@
+{
+  "action": "mining",
+  "when": "night",
+  "amount": 0.15
+}

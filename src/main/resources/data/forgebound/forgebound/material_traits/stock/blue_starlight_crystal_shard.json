@@ -1,0 +1,25 @@
+{
+  "material": "forgebound:stock/blue_starlight_crystal_shard",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:luminous",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:starlight",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

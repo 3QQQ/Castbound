@@ -1,0 +1,5 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "extra_apple",
+  "ingredients": [{ "item": "minecraft:diamond_block" }, { "item": "minecraft:enchanted_golden_apple" }]
+}

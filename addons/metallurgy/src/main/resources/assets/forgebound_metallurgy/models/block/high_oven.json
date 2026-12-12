@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "forgebound_metallurgy:block/high_oven/highoven_inactive",
+    "side": "forgebound_metallurgy:block/high_oven/highoven_side",
+    "top": "forgebound_metallurgy:block/high_oven/scorchedbrick",
+    "particle": "forgebound_metallurgy:block/high_oven/highoven_side"
+  }
+}

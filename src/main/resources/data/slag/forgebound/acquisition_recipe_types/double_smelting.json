@@ -1,0 +1,16 @@
+{
+  "result": "result",
+  "live_recipes": true,
+  "minimum_tier": 2,
+  "process": 1,
+  "tick_usage": {
+    "flag": "",
+    "duration_field": "cookingTime",
+    "fuel_map": "neoforge:furnace_fuels"
+  },
+  "inputs": [
+    { "field": "ingredientA" },
+    { "field": "ingredientB" },
+    { "field": "", "fixed_resource": "slag:brick_forge", "fixed_count": 1, "retained": true }
+  ]
+}

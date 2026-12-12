@@ -1,0 +1,9 @@
+{
+  "action": "target_damage",
+  "amount": 0.15,
+  "level_cap": 3,
+  "combat": {
+    "target_tag": "minecraft:sensitive_to_smite",
+    "target_filter": {"damage_adjustment": {"amount_stat": {"model": "forgebound:target_actions", "stat": "holy"}}}
+  }
+}

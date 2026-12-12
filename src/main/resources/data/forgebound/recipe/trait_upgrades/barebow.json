@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:barebow",
+  "ingredients": [
+    {
+      "item": "minecraft:string"
+    },
+    {
+      "item": "minecraft:stick"
+    },
+    {
+      "item": "minecraft:string"
+    }
+  ]
+}

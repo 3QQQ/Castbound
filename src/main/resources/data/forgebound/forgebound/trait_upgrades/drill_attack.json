@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:equipment_drill_attack": 1
+  },
+  "targets": [
+    "melee"
+  ]
+}

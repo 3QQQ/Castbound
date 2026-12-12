@@ -1,0 +1,98 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "textures": {
+    "particle": "forgebound:item/axe/_axe_head"
+  },
+  "head": {
+    "fallback": "forgebound:item/axe/_axe_head",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/axe/wood_axe_head",
+      "forgebound:c11000_annealed": "forgebound:item/axe/copper_axe_head",
+      "forgebound:c11000_half_hard": "forgebound:item/axe/copper_axe_head",
+      "forgebound:stone": "forgebound:item/axe/stone_axe_head",
+      "forgebound:flint": "forgebound:item/axe/flint_axe_head",
+      "forgebound:bone": "forgebound:item/axe/bone_axe_head",
+      "forgebound:cactus": "forgebound:item/axe/cactus_axe_head",
+      "forgebound:netherrack": "forgebound:item/axe/netherrack_axe_head",
+      "forgebound:paper": "forgebound:item/axe/paper_axe_head",
+      "forgebound:slime_crystal": "forgebound:item/axe/slime_axe_head",
+      "forgebound:obsidian_chaiten": "forgebound:item/axe/obsidian_axe_head",
+      "forgebound:iron_element_reference": "forgebound:item/axe/iron_axe_head",
+      "forgebound:bronze": "forgebound:item/axe/bronze_axe_head",
+      "forgebound:cobalt_element_reference": "forgebound:item/axe/cobalt_axe_head",
+      "forgebound:ardite": "forgebound:item/axe/ardite_axe_head",
+      "forgebound:manyullyn": "forgebound:item/axe/manyullyn_axe_head",
+      "forgebound:alumite": "forgebound:item/axe/alumite_axe_head",
+      "forgebound:pig_iron": "forgebound:item/axe/pigiron_axe_head",
+      "forgebound:steel": "forgebound:item/axe/steel_axe_head",
+      "forgebound:blue_slime_crystal": "forgebound:item/axe/blueslime_axe_head"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/axe/_axe_handle",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/axe/wood_axe_handle",
+      "forgebound:c11000_annealed": "forgebound:item/axe/copper_axe_handle",
+      "forgebound:c11000_half_hard": "forgebound:item/axe/copper_axe_handle",
+      "forgebound:iron_element_reference": "forgebound:item/axe/iron_axe_handle",
+      "forgebound:cobalt_element_reference": "forgebound:item/axe/cobalt_axe_handle",
+      "forgebound:obsidian_chaiten": "forgebound:item/axe/obsidian_axe_handle",
+      "forgebound:bronze": "forgebound:item/axe/bronze_axe_handle",
+      "forgebound:bone": "forgebound:item/axe/bone_axe_handle",
+      "forgebound:cactus": "forgebound:item/axe/cactus_axe_handle",
+      "forgebound:flint": "forgebound:item/axe/flint_axe_handle",
+      "forgebound:paper": "forgebound:item/axe/paper_axe_handle",
+      "forgebound:stone": "forgebound:item/axe/stone_axe_handle",
+      "forgebound:manyullyn": "forgebound:item/axe/manyullyn_axe_handle",
+      "forgebound:ardite": "forgebound:item/axe/ardite_axe_handle",
+      "forgebound:alumite": "forgebound:item/axe/alumite_axe_handle",
+      "forgebound:steel": "forgebound:item/axe/steel_axe_handle",
+      "forgebound:netherrack": "forgebound:item/axe/netherrack_axe_handle",
+      "forgebound:pig_iron": "forgebound:item/axe/pigiron_axe_handle",
+      "forgebound:slime_crystal": "forgebound:item/axe/slime_axe_handle",
+      "forgebound:blue_slime_crystal": "forgebound:item/axe/blueslime_axe_handle"
+    }
+  },
+  "broken_head": {
+    "fallback": "forgebound:item/axe/_axe_head_broken",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/axe/wood_axe_head_broken",
+      "forgebound:c11000_annealed": "forgebound:item/axe/copper_axe_head_broken",
+      "forgebound:c11000_half_hard": "forgebound:item/axe/copper_axe_head_broken",
+      "forgebound:stone": "forgebound:item/axe/stone_axe_head_broken",
+      "forgebound:flint": "forgebound:item/axe/flint_axe_head_broken",
+      "forgebound:bone": "forgebound:item/axe/bone_axe_head_broken",
+      "forgebound:cactus": "forgebound:item/axe/cactus_axe_head_broken",
+      "forgebound:netherrack": "forgebound:item/axe/netherrack_axe_head_broken",
+      "forgebound:paper": "forgebound:item/axe/paper_axe_head_broken",
+      "forgebound:slime_crystal": "forgebound:item/axe/slime_axe_head_broken",
+      "forgebound:obsidian_chaiten": "forgebound:item/axe/obsidian_axe_head_broken",
+      "forgebound:iron_element_reference": "forgebound:item/axe/iron_axe_head_broken",
+      "forgebound:bronze": "forgebound:item/axe/bronze_axe_head_broken",
+      "forgebound:cobalt_element_reference": "forgebound:item/axe/cobalt_axe_head_broken",
+      "forgebound:ardite": "forgebound:item/axe/ardite_axe_head_broken",
+      "forgebound:manyullyn": "forgebound:item/axe/manyullyn_axe_head_broken",
+      "forgebound:alumite": "forgebound:item/axe/alumite_axe_head_broken",
+      "forgebound:pig_iron": "forgebound:item/axe/pigiron_axe_head_broken",
+      "forgebound:steel": "forgebound:item/axe/steel_axe_head_broken",
+      "forgebound:blue_slime_crystal": "forgebound:item/axe/blueslime_axe_head_broken"
+    }
+  },
+  "modifier_textures": {
+    "necrotic": "forgebound:item/axe/necrotic_axe_effect",
+    "beheading": "forgebound:item/axe/beheading_axe_effect",
+    "smite": "forgebound:item/axe/smite_axe_effect",
+    "arthropods": "forgebound:item/axe/spider_axe_effect",
+    "emerald": "forgebound:item/axe/emerald_axe_effect",
+    "reinforced": "forgebound:item/axe/reinforced_axe_effect",
+    "silky": "forgebound:item/axe/silk_axe_effect",
+    "diamond": "forgebound:item/axe/diamond_axe_effect",
+    "redstone": "forgebound:item/axe/redstone_axe_effect",
+    "quartz": "forgebound:item/axe/quartz_axe_effect",
+    "moss": "forgebound:item/axe/moss_axe_effect",
+    "luck": "forgebound:item/axe/lapis_axe_effect",
+    "autosmelt": "forgebound:item/axe/lava_axe_effect",
+    "flux": "forgebound:item/axe/flux_axe_effect"
+  }
+}

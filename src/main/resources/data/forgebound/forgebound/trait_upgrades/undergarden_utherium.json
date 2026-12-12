@@ -1,0 +1,10 @@
+{
+  "targets": [
+    "melee",
+    "small_axe"
+  ],
+  "traits": {
+    "forgebound:undergarden_utherium": 1
+  },
+  "max_level": 1
+}

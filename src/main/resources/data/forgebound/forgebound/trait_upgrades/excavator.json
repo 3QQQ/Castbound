@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_excavator": 1
+  },
+  "targets": [
+    "harvest"
+  ],
+  "max_level": 1
+}

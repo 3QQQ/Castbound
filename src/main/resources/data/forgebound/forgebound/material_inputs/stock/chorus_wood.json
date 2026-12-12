@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/chorus_wood",
+  "items": [
+    "minecraft:popped_chorus_fruit"
+  ],
+  "model": "forgebound:wooden_tool_head"
+}

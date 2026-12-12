@@ -1,0 +1,10 @@
+{
+  "materials": [
+    "forgebound:slime_crystal"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:overgrowth"
+    }
+  ]
+}

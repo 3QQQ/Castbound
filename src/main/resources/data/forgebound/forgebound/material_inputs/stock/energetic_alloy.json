@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/energetic_alloy",
+  "items": [
+    "enderio:energetic_alloy_ingot"
+  ],
+  "model": "forgebound:common_metal_head"
+}

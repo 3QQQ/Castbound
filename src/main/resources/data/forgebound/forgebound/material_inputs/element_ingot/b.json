@@ -1,0 +1,29 @@
+{
+  "material": "forgebound:element_ingot/b",
+  "items": [
+    "chemicalscience:ingot_boron",
+    "nuclearcraft:boron_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "element",
+    "state": "game_element_ingot",
+    "parent": "forgebound:stock_profiles/structural_metal",
+    "properties": {
+      "forgebound:density": {
+        "value": 2370,
+        "unit": "kg/m3",
+        "source": "NIST X-Ray Mass Attenuation Coefficients",
+        "conditions": "Nominal density for the elemental attenuation model, converted from g/cm3. The table does not specify ingot processing or specimen temperature.",
+        "provenance": {
+          "evidence": "reference",
+          "source_url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html",
+          "locator": "Table 1, B (Z = 5)"
+        }
+      }
+    },
+    "nominal_mass_fractions": {
+      "B": 1
+    }
+  }
+}

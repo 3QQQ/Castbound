@@ -1,0 +1,4 @@
+{
+  "material": "forgebound:stock/magma_cream",
+  "bindings": [{"trait": "forgebound:fuse", "models": ["forgebound:ranged_slime_fletching"]}]
+}

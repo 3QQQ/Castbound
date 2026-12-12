@@ -1,0 +1,5 @@
+{
+  "action": "damage",
+  "when": "airborne",
+  "amount": 0.15
+}

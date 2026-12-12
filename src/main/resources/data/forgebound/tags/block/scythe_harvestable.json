@@ -1,0 +1,24 @@
+{
+  "values": [
+    "#minecraft:leaves",
+    "#minecraft:crops",
+    "#minecraft:flowers",
+    "#minecraft:saplings",
+    "minecraft:short_grass",
+    "minecraft:tall_grass",
+    "minecraft:fern",
+    "minecraft:large_fern",
+    "minecraft:vine",
+    "minecraft:cobweb",
+    "minecraft:cactus",
+    "minecraft:dead_bush",
+    "minecraft:sugar_cane",
+    "minecraft:lily_pad",
+    "minecraft:pumpkin",
+    "minecraft:melon",
+    "minecraft:pumpkin_stem",
+    "minecraft:attached_pumpkin_stem",
+    "minecraft:melon_stem",
+    "minecraft:attached_melon_stem"
+  ]
+}

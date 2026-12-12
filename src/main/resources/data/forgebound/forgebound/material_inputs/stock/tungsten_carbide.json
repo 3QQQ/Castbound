@@ -1,0 +1,14 @@
+{
+  "material": "forgebound:stock/tungsten_carbide",
+  "items": [
+    "nuclearcraft:tungsten_carbide_ingot",
+    "ancient_gems_reforged:wolfram_carbide_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/refractory_metal",
+    "properties": {}
+  }
+}

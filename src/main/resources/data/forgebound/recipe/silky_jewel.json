@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" C ", "CEC", " C "],
+  "key": {
+    "C": { "item": "forgebound:silky_cloth" },
+    "E": { "tag": "c:gems/emerald" }
+  },
+  "result": { "id": "forgebound:silky_jewel" }
+}

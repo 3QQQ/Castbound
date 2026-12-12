@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/the_nether/molten_breach",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

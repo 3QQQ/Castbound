@@ -1,0 +1,5 @@
+{
+  "action": "shorten_harmful",
+  "amount": 0.3,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "clarity_duration"}}
+}

@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/runefused",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

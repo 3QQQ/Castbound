@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/modularium",
+  "items": [
+    "modular_machinery_reborn:modularium"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "properties": {}
+  }
+}

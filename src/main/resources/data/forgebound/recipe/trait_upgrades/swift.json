@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:swift",
+  "ingredients": [
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ]
+}

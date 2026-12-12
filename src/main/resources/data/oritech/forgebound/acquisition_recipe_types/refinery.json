@@ -1,0 +1,61 @@
+{
+  "routes": [
+    {
+      "result": "results",
+      "result_kind": "item",
+      "result_list": true,
+      "coproducts": true,
+      "process": 0,
+      "inputs": [
+        {
+          "field": "ingredients",
+          "kind": "item",
+          "list": true,
+          "optional": true
+        },
+        {
+          "field": "fluidInput",
+          "kind": "fluid",
+          "default_count": 1000,
+          "optional": true
+        },
+        {
+          "field": "_forgebound_refinery_modules",
+          "optional": true,
+          "retained": true
+        }
+      ],
+      "minimum_tier": 4,
+      "result_policy": "oritech_refinery"
+    },
+    {
+      "result": "fluidOutputs",
+      "result_kind": "fluid",
+      "result_list": true,
+      "coproducts": true,
+      "process": 0,
+      "inputs": [
+        {
+          "field": "ingredients",
+          "kind": "item",
+          "list": true,
+          "optional": true
+        },
+        {
+          "field": "fluidInput",
+          "kind": "fluid",
+          "default_count": 1000,
+          "optional": true
+        },
+        {
+          "field": "_forgebound_refinery_modules",
+          "optional": true,
+          "retained": true
+        }
+      ],
+      "result_default_count": 1000,
+      "minimum_tier": 4,
+      "result_policy": "oritech_refinery"
+    }
+  ]
+}

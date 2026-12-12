@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_traveler_dodge": 1
+  },
+  "targets": [
+    "chestplate"
+  ]
+}

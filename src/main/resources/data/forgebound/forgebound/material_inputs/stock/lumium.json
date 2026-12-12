@@ -1,0 +1,18 @@
+{
+  "material": "forgebound:stock/lumium",
+  "items": [
+    "alltheores:lumium_ingot",
+    "ftbmaterials:lumium_ingot",
+    "chicken_roost:ingot_lumium"
+  ],
+  "tags": [
+    "c:ingots/lumium"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "properties": {}
+  }
+}

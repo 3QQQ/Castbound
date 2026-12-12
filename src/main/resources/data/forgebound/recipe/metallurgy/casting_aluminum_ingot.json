@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:ingot_cast"
+  },
+  "fluid": {
+    "id": "forgebound:molten_aluminum",
+    "amount": 144
+  },
+  "result": {
+    "id": "forgebound:aluminum_ingot"
+  },
+  "cooling_ticks": 80
+}

@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_offhanded": 1
+  },
+  "targets": [
+    "handheld",
+    "shield"
+  ],
+  "max_level": 2
+}

@@ -1,0 +1,17 @@
+{
+  "type": "forgebound_engineering:pressing",
+  "input": {
+    "item": "minecraft:copper_ingot"
+  },
+  "count": 8,
+  "die": {
+    "item": "forgebound:large_plate_cast"
+  },
+  "result": {
+    "id": "forgebound:data_plate",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_large_plate"
+    }
+  },
+  "ticks": 160
+}

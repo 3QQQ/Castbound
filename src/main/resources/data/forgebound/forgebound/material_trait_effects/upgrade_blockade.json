@@ -1,0 +1,6 @@
+{
+  "action": "block_capacity_scale",
+  "amount": 0.55,
+  "level_cap": 3,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_blockade"}}
+}

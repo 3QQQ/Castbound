@@ -1,0 +1,6 @@
+{
+  "materials": ["forgebound:stock/betternether_nether_ruby"],
+  "bindings": [
+    { "trait": "forgebound:sharp", "roles": ["head"], "models": ["forgebound:common_tool_head"] }
+  ]
+}

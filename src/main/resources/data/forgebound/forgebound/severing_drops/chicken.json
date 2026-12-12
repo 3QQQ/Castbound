@@ -1,0 +1,12 @@
+{
+  "entity": "minecraft:chicken",
+  "drops": [
+    {
+      "item": "minecraft:feather",
+      "count": 2,
+      "chance_per_level": 0.06,
+      "looting_bonus": 0.01,
+      "adults_only": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/certus_quartz",
+  "items": [
+    "ae2:certus_quartz_crystal"
+  ],
+  "model": "forgebound:common_tool_head"
+}

@@ -1,0 +1,10 @@
+{
+  "targets": [
+    "armor"
+  ],
+  "traits": {
+    "forgebound_integration:runic_shielding": 1
+  },
+  "max_level": 64,
+  "repeat_slot_cost": 0
+}

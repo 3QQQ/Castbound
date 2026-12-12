@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/nautilus_shell",
+  "items": [
+    "minecraft:nautilus_shell"
+  ],
+  "model": "forgebound:armor_maille",
+  "definition": {
+    "category": "organic",
+    "state": "confirmed_game_stock",
+    "properties": {}
+  }
+}

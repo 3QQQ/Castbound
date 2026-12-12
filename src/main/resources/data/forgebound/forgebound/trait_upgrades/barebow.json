@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_barebow": 1
+  },
+  "targets": [
+    "bow"
+  ],
+  "max_level": 1,
+  "slot_cost": 0
+}

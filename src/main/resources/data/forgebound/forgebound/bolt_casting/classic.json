@@ -1,0 +1,98 @@
+{
+  "shells": [
+    {
+      "fluid": "forgebound:molten_copper",
+      "head": "forgebound:copper_pickaxe_head"
+    },
+    {
+      "fluid": "forgebound:molten_bronze",
+      "head": "forgebound:bronze_pickaxe_head"
+    },
+    {
+      "fluid": "forgebound:molten_iron",
+      "head": "forgebound:iron_pickaxe_head"
+    },
+    {
+      "fluid": "forgebound:molten_cobalt",
+      "head": "forgebound:cobalt_pickaxe_head"
+    },
+    {
+      "fluid": "forgebound:molten_ardite",
+      "head": "forgebound:ardite_pickaxe_head"
+    },
+    {
+      "fluid": "forgebound:molten_alumite",
+      "head": "forgebound:alumite_pickaxe_head"
+    },
+    {
+      "fluid": "forgebound:molten_manyullyn",
+      "head": "forgebound:manyullyn_pickaxe_head"
+    },
+    {
+      "fluid": "forgebound:molten_pig_iron",
+      "head": "forgebound:pigiron_pickaxe_head"
+    },
+    {
+      "fluid": "forgebound:molten_obsidian",
+      "head": "forgebound:obsidian_pickaxe_head"
+    }
+  ],
+  "rods": [
+    {
+      "rod": "forgebound:oak_pickaxe_handle",
+      "model": "forgebound:oak_bolt_insert"
+    },
+    {
+      "rod": "forgebound:resin_pickaxe_handle",
+      "model": "forgebound:workshop_bolt_insert"
+    },
+    {
+      "rod": "forgebound:workshop/rod/forgebound/bone",
+      "model": "forgebound:workshop_bolt_insert"
+    },
+    {
+      "rod": "forgebound:workshop/rod/forgebound/cactus",
+      "model": "forgebound:workshop_bolt_insert"
+    },
+    {
+      "rod": "forgebound:workshop/rod/forgebound/paper",
+      "model": "forgebound:workshop_bolt_insert"
+    },
+    {
+      "rod": "forgebound:workshop/rod/forgebound/slime_crystal",
+      "model": "forgebound:workshop_bolt_insert"
+    },
+    {
+      "rod": "forgebound:workshop/rod/forgebound/iron_element_reference",
+      "model": "forgebound:workshop_bolt_insert"
+    },
+    {
+      "rod": "forgebound:workshop/rod/forgebound/bronze",
+      "model": "forgebound:workshop_bolt_insert"
+    },
+    {
+      "rod": "forgebound:workshop/rod/forgebound/steel",
+      "model": "forgebound:workshop_bolt_insert"
+    },
+    {
+      "rod": "forgebound:workshop/rod/forgebound/manyullyn",
+      "model": "forgebound:workshop_bolt_insert"
+    },
+    {
+      "rod": "forgebound:workshop/rod/forgebound/stock/timber",
+      "model": "forgebound:workshop_bolt_insert"
+    },
+    {
+      "rod": "forgebound:workshop/rod/forgebound/stock/chorus_wood",
+      "model": "forgebound:workshop_bolt_insert"
+    },
+    {
+      "rod": "forgebound:workshop/rod/forgebound/stock/treated_wood",
+      "model": "forgebound:workshop_bolt_insert"
+    },
+    {
+      "rod": "forgebound:workshop/rod/forgebound/stock/bamboo",
+      "model": "forgebound:workshop_bolt_insert"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/fluorite",
+  "items": [
+    "mekanism:fluorite_gem"
+  ],
+  "tags": [
+    "c:gems/fluorite"
+  ],
+  "model": "forgebound:common_tool_head"
+}

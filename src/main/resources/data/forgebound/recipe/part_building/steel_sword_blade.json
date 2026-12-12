@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "sword_blade",
+  "material": {
+    "tag": "c:ingots/steel"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:steel_sword_blade"
+    }
+  }
+}

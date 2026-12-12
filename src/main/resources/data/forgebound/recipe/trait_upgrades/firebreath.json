@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:firebreath",
+  "ingredients": [
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "minecraft:fire_charge"
+    },
+    {
+      "item": "forgebound:seared_faucet"
+    }
+  ]
+}

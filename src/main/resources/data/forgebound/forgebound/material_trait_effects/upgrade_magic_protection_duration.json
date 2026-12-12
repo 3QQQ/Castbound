@@ -1,0 +1,6 @@
+{
+  "action": "shorten_harmful",
+  "amount": 0.07,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "magic_protection_duration"}},
+  "level_cap": 3
+}

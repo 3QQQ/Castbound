@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/treated_wood",
+  "items": [
+    "immersiveengineering:treated_wood_horizontal",
+    "immersiveengineering:treated_wood_vertical",
+    "immersiveengineering:treated_wood_packaged"
+  ],
+  "tags": [
+    "c:treated_wood",
+    "immersiveengineering:treated_wood"
+  ],
+  "model": "forgebound:wooden_tool_head"
+}

@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "shovel",
+  "material": {
+    "item": "minecraft:terracotta"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound_sdk_data:ceramic_shovel_head"
+    }
+  }
+}

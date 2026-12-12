@@ -1,0 +1,40 @@
+{
+  "category": "alloy",
+  "state": "continuous_cast_astm_b505",
+  "properties": {
+    "forgebound:density": {
+      "value": 8800,
+      "unit": "kg/m3",
+      "source": "Wieland Concast / Copper Development Association",
+      "conditions": "Published density at 20 C; product is C90300 continuous-cast tin bronze.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.concast.com/c90300.php",
+        "locator": "Physical properties, C90300 density",
+        "temperature_k": 293.15
+      }
+    },
+    "forgebound:tensile_strength": {
+      "value": 303,
+      "unit": "MPa",
+      "source": "Wieland Concast, ASTM B505/B505M-23",
+      "conditions": "Specified minimum for continuous-cast stock, not an individual measured specimen.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.concast.com/c90300.php",
+        "locator": "Mechanical properties, C90300 tensile minimum"
+      }
+    },
+    "forgebound:elongation": {
+      "value": 0.18,
+      "unit": "1",
+      "source": "Wieland Concast, ASTM B505/B505M-23",
+      "conditions": "Minimum in 2 in or 50 mm gauge length.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.concast.com/c90300.php",
+        "locator": "Mechanical properties, minimum elongation"
+      }
+    }
+  }
+}

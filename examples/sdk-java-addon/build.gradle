@@ -1,0 +1,44 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.146'
+}
+
+group = 'example.forgebound'
+version = addon_version
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+def sdkRepository = providers.gradleProperty('forgeboundSdkRepo').orElse(
+    providers.provider { file('../../repository').isDirectory() ? '../../repository' : '../../build/sdk-repository' })
+
+repositories {
+    maven { url = uri(sdkRepository.get()) }
+    mavenCentral()
+}
+
+dependencies {
+    compileOnly "dev.forgebound:forgebound-api:${forgebound_api_version}"
+}
+
+neoForge {
+    version = neo_version
+    mods {
+        forgebound_sdk_sample { sourceSet sourceSets.main }
+    }
+    runs {
+        server {
+            server()
+            gameDirectory = file('run/server')
+            programArgument '--nogui'
+        }
+        client {
+            client()
+            gameDirectory = file('run/client')
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+processResources {
+    inputs.property 'addonVersion', project.version
+    filesMatching('META-INF/neoforge.mods.toml') { expand(addonVersion: project.version) }
+}

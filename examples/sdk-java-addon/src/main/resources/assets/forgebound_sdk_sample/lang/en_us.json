@@ -1,0 +1,7 @@
+{
+  "forgebound_sdk_sample.traits": "Survey level on the pickaxe head is %s",
+  "material.forgebound_sdk_sample.survey_copper": "Survey Copper",
+  "part.forgebound_sdk_sample.survey_pickaxe_head": "Survey Pickaxe Head",
+  "tool.forgebound_sdk_sample.survey_pickaxe": "Survey Pickaxe",
+  "forgebound_sdk_sample.report": "Castbound API %s · preset %s · head durability %s"
+}

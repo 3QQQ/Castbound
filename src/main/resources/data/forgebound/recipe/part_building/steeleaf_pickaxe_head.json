@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "twilightforest:steeleaf_ingot"
+    }
+  ],
+  "type": "forgebound:part_building",
+  "pattern": "pickaxe",
+  "material": {
+    "item": "twilightforest:steeleaf_ingot"
+  },
+  "input_units": 2,
+  "required_material": "forgebound:stock/steeleaf",
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:steeleaf_pickaxe_head"
+    }
+  }
+}

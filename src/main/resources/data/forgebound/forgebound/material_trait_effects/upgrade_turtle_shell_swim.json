@@ -1,0 +1,6 @@
+{
+  "action": "swim_speed",
+  "amount": 0.12,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "turtle_shell_swim"}},
+  "level_cap": 2
+}

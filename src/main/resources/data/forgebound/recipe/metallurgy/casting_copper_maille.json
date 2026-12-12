@@ -1,0 +1,18 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:maille_cast"
+  },
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 288
+  },
+  "result": {
+    "id": "forgebound:data_handle",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_maille"
+    }
+  },
+  "consume_mold": false,
+  "cooling_ticks": 50
+}

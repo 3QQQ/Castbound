@@ -1,0 +1,6 @@
+{
+  "variant_group": "forgebound:rebalanced",
+  "rebalance_slots": true,
+  "slot_cost": 1,
+  "grants_focused_slot": "ability"
+}

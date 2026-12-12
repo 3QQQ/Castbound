@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/vibrant_crystal",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "uses_focused_slot": "ability",
+  "traits": {
+    "forgebound:soulbound": 1
+  },
+  "targets": [
+    "any"
+  ],
+  "max_level": 1
+}

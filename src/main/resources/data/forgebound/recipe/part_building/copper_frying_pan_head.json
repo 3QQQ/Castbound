@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "frying_pan",
+  "material": {
+    "item": "minecraft:copper_ingot"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_frying_pan_head"
+    }
+  }
+}

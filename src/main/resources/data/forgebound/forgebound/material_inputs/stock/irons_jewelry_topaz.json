@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/irons_jewelry_topaz",
+  "items": [
+    "irons_jewelry:topaz"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/crystal",
+    "properties": {}
+  }
+}

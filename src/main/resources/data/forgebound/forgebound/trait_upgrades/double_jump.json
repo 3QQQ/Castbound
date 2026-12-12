@@ -1,0 +1,11 @@
+{
+  "uses_focused_slot": "ability",
+  "traits": {
+    "forgebound:upgrade_double_jump": 1
+  },
+  "targets": [
+    "leggings",
+    "boots"
+  ],
+  "max_level": 3
+}

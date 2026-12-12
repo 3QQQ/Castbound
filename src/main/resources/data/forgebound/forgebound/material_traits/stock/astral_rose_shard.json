@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/astral_rose_shard",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "material": "forgebound:sample_resin",
+  "tags": ["forgebound:cured_resin_stock"],
+  "model": "forgebound:handle",
+  "fallback": true
+}

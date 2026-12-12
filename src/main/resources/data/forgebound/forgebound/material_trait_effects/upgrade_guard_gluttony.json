@@ -1,0 +1,6 @@
+{
+  "action": "block_arrow_repair",
+  "when": "block",
+  "amount": 2,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_guard_gluttony"}}
+}

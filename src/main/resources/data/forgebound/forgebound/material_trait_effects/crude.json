@@ -1,0 +1,7 @@
+{
+  "action": "target_damage",
+  "when": "unarmored_target",
+  "amount": 0.04,
+  "level_cap": 3,
+  "scope": {"amount_stat": {"model": "forgebound:target_actions", "stat": "crude"}, "target": "handheld"}
+}

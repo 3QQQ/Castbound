@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "forgebound_arcana:item/molten_astral_gold_bucket"
+  }
+}

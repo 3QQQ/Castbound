@@ -1,0 +1,10 @@
+{
+  "action": "drain_health",
+  "amount": 0.05,
+  "level_cap": 5,
+  "scope": {"amount_stat": {"model": "forgebound:combat_actions", "stat": "lifesteal_health_fraction"}},
+  "combat": {
+    "health": 2,
+    "drain": {"wear_per_level": 1, "melee_critical": true, "excluded_targets": "forgebound:necrotic_blacklist"}
+  }
+}

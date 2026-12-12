@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "tag": "c:ingots/tin"
+  },
+  "fluid": {
+    "id": "forgebound:molten_tin",
+    "amount": 144
+  },
+  "temperature": 350
+}

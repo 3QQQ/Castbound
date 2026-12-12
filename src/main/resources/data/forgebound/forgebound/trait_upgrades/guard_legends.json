@@ -1,0 +1,12 @@
+{
+  "uses_focused_slot": "defense",
+  "traits": {
+    "forgebound:upgrade_guard_legends": 1,
+    "forgebound:upgrade_guard_legend_speed": 1,
+    "forgebound:upgrade_guard_legend_fire": 1
+  },
+  "targets": [
+    "shield"
+  ],
+  "max_level": 1
+}

@@ -1,0 +1,7 @@
+{
+  "action": "war_charge",
+  "amount": 0.01,
+  "reserve": {
+    "capacity": 25
+  }
+}

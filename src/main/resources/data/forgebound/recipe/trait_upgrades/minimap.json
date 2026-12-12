@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:minimap",
+  "ingredients": [
+    {
+      "item": "minecraft:map"
+    },
+    {
+      "item": "minecraft:compass"
+    },
+    {
+      "item": "minecraft:paper"
+    }
+  ]
+}

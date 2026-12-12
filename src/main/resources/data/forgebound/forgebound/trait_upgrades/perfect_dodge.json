@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_perfect_dodge": 1
+  },
+  "targets": [
+    "boots"
+  ]
+}

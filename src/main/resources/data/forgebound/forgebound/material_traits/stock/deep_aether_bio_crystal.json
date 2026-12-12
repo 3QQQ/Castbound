@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/deep_aether_bio_crystal",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "materials": [
+    "forgebound:stock/fiery"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:tempered_protection",
+      "models": [
+        "forgebound:workshop_plating/helmet",
+        "forgebound:workshop_plating/chestplate",
+        "forgebound:workshop_plating/leggings",
+        "forgebound:workshop_plating/boots"
+      ]
+    }
+  ]
+}

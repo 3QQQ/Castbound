@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:amethyst_shard",
+    {
+      "id": "astralsorcery:resonating_gem",
+      "required": false
+    }
+  ]
+}

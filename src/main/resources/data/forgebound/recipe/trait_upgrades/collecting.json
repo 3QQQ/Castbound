@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:collecting",
+  "ingredients": [
+    {
+      "item": "minecraft:lead"
+    },
+    {
+      "item": "minecraft:chain"
+    },
+    {
+      "item": "minecraft:tripwire_hook"
+    }
+  ]
+}

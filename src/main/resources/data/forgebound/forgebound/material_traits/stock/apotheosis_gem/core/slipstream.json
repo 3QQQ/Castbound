@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/core/slipstream",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

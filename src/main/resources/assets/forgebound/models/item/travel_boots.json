@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "forgebound:equipment_icon",
+  "textures": {
+    "layer0": "forgebound:item/travelgear/travel_boots"
+  },
+  "overlays": [
+    {"trait": "forgebound:upgrade_double_jump", "texture": "forgebound:item/travelgear/boots_doublejump"},
+    {"trait": "forgebound:upgrade_waterwalk", "texture": "forgebound:item/travelgear/boots_waterwalk"},
+    {"trait": "forgebound:upgrade_lead_boots", "texture": "forgebound:item/travelgear/boots_leadweight"},
+    {"trait": "forgebound:upgrade_slimy_soles", "texture": "forgebound:item/travelgear/boots_slimysole"},
+    {"modifier": "moss", "texture": "forgebound:item/travelgear/boots_moss"}
+  ]
+}

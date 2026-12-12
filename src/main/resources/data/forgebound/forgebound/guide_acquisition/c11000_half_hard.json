@@ -1,0 +1,12 @@
+{
+  "items": [
+    "forgebound:copper_pickaxe_head",
+    "forgebound:pickaxe_head_cast",
+    "forgebound:hardened_copper_pickaxe_head"
+  ],
+  "fluids": [],
+  "description": "guide.forgebound.acquire.c11000_half_hard",
+  "related": [
+    "forgebound:c11000_annealed"
+  ]
+}

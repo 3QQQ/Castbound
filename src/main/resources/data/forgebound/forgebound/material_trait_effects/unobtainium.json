@@ -1,0 +1,7 @@
+{
+  "action": "copy_drops",
+  "when": "block",
+  "amount": 1,
+  "scope": {"amount_stat": {"model": "forgebound:reward_actions", "stat": "unobtainium_copies"}},
+  "chance": 0.1
+}

@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_trueshot": 1
+  },
+  "targets": [
+    "bow"
+  ],
+  "max_level": 3
+}

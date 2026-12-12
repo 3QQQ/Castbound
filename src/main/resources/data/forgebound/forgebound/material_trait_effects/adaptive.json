@@ -1,0 +1,6 @@
+{
+  "action": "guard",
+  "when": "repeated_damage",
+  "amount": 0.2,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "adaptive"}}
+}

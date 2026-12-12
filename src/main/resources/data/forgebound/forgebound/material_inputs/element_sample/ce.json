@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/ce",
+  "items": [
+    "chemlib:cerium"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "Ce": 1
+    }
+  }
+}

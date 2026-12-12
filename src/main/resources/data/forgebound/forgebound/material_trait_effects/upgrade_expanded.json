@@ -1,0 +1,5 @@
+{
+  "action": "area_expand",
+  "amount": 1,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "mining_area_expansion"}}
+}

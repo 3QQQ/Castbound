@@ -1,0 +1,13 @@
+{
+  "materials": [
+    "forgebound:stock/slime_ball"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:erratic",
+      "models": [
+        "forgebound:ranged_slime_fletching"
+      ]
+    }
+  ]
+}

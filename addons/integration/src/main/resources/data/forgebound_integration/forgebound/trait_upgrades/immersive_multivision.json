@@ -1,0 +1,5 @@
+{
+  "targets":["helmet"],
+  "traits":{"forgebound_integration:immersive_multivision":1},
+  "slot_cost":0
+}

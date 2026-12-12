@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/magma_cream",
+  "items": [
+    "minecraft:magma_cream"
+  ],
+  "model": "forgebound:ranged_slime_fletching"
+}

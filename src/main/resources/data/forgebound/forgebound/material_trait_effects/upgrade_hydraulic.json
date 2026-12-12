@@ -1,0 +1,6 @@
+{
+  "action": "mining",
+  "when": "eyes_in_water",
+  "amount": 0.36,
+  "level_cap": 3
+}

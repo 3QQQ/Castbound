@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/deorum",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

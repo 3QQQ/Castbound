@@ -1,0 +1,24 @@
+{
+  "type": "forgebound:shears",
+  "assembly_heads": [
+    "forgebound:iron_shear_blade"
+  ],
+  "head_models": [
+    "forgebound:iron_shear_blade"
+  ],
+  "mineable": "minecraft:leaves",
+  "incorrect_for_drops": "minecraft:incorrect_for_iron_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 1,
+  "attack_damage_modifier": 0,
+  "attack_speed_modifier": 0,
+  "classic_modifiers": {
+    "slots": 3,
+    "allowed": ["luck"]
+  },
+  "secondary_head": {
+    "parts": [
+      "forgebound:iron_shear_blade"
+    ]
+  }
+}

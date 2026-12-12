@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_dragonborn_protection": 1,
+    "forgebound:upgrade_dragonborn_critical": 1
+  },
+  "targets": [
+    "armor"
+  ],
+  "max_level": 2
+}

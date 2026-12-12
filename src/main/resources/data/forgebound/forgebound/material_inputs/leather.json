@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:leather",
+  "items": [
+    "minecraft:leather"
+  ],
+  "model": "forgebound:armor_maille"
+}

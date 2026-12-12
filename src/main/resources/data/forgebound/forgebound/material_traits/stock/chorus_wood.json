@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/chorus_wood",
+  "bindings": [
+    {
+      "trait": "forgebound:enderference",
+      "models": ["forgebound:wooden_tool_head", "forgebound:workshop_bow_limb", "forgebound:workshop_crossbow_body", "forgebound:binding", "forgebound:classic_handle", "forgebound:ranged_stock_shaft"]
+    },
+    {
+      "trait": "forgebound:enderclearance",
+      "models": ["forgebound:workshop_shield_core"]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/lightweight_tough_alloy",
+  "bindings": [
+    {
+      "trait": "forgebound:luminous",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

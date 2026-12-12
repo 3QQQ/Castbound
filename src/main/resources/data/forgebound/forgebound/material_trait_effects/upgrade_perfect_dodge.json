@@ -1,0 +1,6 @@
+{
+  "action": "evade",
+  "when": "attack",
+  "chance": 0.1,
+  "scope": {"chance_stat": {"model": "forgebound:stock_actions", "stat": "evasion_chance"}}
+}

@@ -1,0 +1,12 @@
+{
+  "action": "spread_effects",
+  "scope": {
+    "area_radius_stat": {"model": "forgebound:area_actions", "stat": "plague_radius"},
+    "area_targets_stat": {"model": "forgebound:area_actions", "stat": "plague_targets"}
+  },
+  "duration_ticks": 80,
+  "combat": {
+    "radius": 4,
+    "targets": 3
+  }
+}

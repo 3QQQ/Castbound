@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_night_vision": 1
+  },
+  "targets": [
+    "handheld"
+  ]
+}

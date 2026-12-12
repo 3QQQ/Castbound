@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/reed_shaft",
+  "items": [
+    "minecraft:sugar_cane"
+  ],
+  "model": "forgebound:ranged_stock_shaft"
+}

@@ -1,0 +1,16 @@
+{
+  "result": "outputs",
+  "result_list": true,
+  "result_entry": "item",
+  "coproducts": true,
+  "result_policy": "independent_rolls",
+  "tagged_result": true,
+  "tag_result_selection": "ender_io",
+  "process": 0,
+  "minimum_tier": 2,
+  "inputs": [
+    {
+      "field": "input"
+    }
+  ]
+}

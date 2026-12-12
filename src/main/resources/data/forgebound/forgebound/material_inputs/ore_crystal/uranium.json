@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:ore_crystal/uranium",
+  "items": [
+    "alltheores:uranium_crystal"
+  ],
+  "tags": [
+    "c:crystals/uranium"
+  ],
+  "definition": {
+    "category": "crystal",
+    "state": "ore_refining_intermediate"
+  }
+}

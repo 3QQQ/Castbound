@@ -1,0 +1,13 @@
+{
+  "result": "results",
+  "result_list": true,
+  "coproducts": true,
+  "result_kind": "auto",
+  "live_recipes": true,
+  "minimum_tier": 2,
+  "process": 1,
+  "inputs": [
+    {"field": "ingredients", "list": true},
+    {"field": "", "fixed_resource": "tfmg:coke_oven", "fixed_count": 1, "retained": true}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "action": "kill_heal",
+  "when": "kill",
+  "amount": 2,
+  "scope": {
+    "chance_stat": {"model": "forgebound:stock_actions", "stat": "kill_heal_chance"},
+    "amount_stat": {"model": "forgebound:combat_actions", "stat": "kill_heal_points"}
+  }
+}

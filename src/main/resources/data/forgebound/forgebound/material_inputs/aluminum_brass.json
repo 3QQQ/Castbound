@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:aluminum_brass",
+  "items": [
+    "forgebound:aluminum_brass_ingot"
+  ],
+  "tags": [
+    "c:ingots/aluminum_brass"
+  ],
+  "model": "forgebound:stock_mold"
+}

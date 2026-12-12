@@ -1,0 +1,6 @@
+{
+  "action": "mining_streak",
+  "amount": 0.02,
+  "equipped": {"mining_steps": 16},
+  "scope": {"target": "harvest", "count_mined_blocks": true}
+}

@@ -1,0 +1,19 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:oak_sign_head"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_aluminum_brass",
+    "amount": 144
+  },
+  "result": {
+    "id": "forgebound:sign_head_cast"
+  },
+  "consume_mold": false,
+  "cooling_ticks": 50
+}

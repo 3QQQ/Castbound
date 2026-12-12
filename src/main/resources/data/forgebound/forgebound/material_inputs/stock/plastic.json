@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/plastic",
+  "items": [
+    "tfmg:plastic_block"
+  ],
+  "definition": {
+    "category": "polymer",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

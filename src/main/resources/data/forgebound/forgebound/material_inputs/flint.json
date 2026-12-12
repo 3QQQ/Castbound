@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:flint",
+  "items": [
+    "minecraft:flint"
+  ],
+  "model": "forgebound:common_tool_head"
+}

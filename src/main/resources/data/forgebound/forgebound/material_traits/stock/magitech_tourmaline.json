@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/magitech_tourmaline",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "block.forgebound_engineering.redstone_shutter": "Redstone Shutter",
+  "block.forgebound_engineering.metering_pump": "Metering Pump",
+  "block.forgebound_engineering.casting_collector": "Casting Collector",
+  "block.forgebound_engineering.mechanical_press": "Mechanical Press",
+  "forgebound_engineering.buffer": "Pump buffer: %s mB",
+  "forgebound_engineering.press_details": "%s × %s · %s ticks of redstone power",
+  "forgebound_engineering.press_die": "Reusable die %s",
+  "block.forgebound_engineering.continuous_casting": "Continuous Casting Controller"
+}

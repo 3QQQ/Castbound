@@ -1,0 +1,118 @@
+{
+  "stats": {
+    "durability": {
+      "base": 0,
+      "min": 1,
+      "max": 10000,
+      "terms": [
+        {
+          "property": "forgebound:classic_durability",
+          "weight": 1,
+          "reference": 1
+        }
+      ]
+    },
+    "handle_multiplier": {
+      "base": 0,
+      "min": 0.01,
+      "max": 64,
+      "terms": [
+        {
+          "property": "forgebound:classic_handle_multiplier",
+          "weight": 1,
+          "reference": 1,
+          "missing_ratio": 1
+        }
+      ]
+    },
+    "durability_multiplier": {
+      "base": 0,
+      "min": 0.01,
+      "max": 64,
+      "terms": [
+        {
+          "property": "forgebound:classic_handle_multiplier",
+          "weight": 1,
+          "reference": 1,
+          "missing_ratio": 1
+        }
+      ]
+    },
+    "ammo_mass": {
+      "base": 0.35,
+      "min": 0.35,
+      "max": 2.15,
+      "terms": [
+        {
+          "property": "forgebound:classic_durability",
+          "weight": 0.6,
+          "reference": 120,
+          "transform": {
+            "type": "piecewise",
+            "points": [
+              {
+                "input": 0,
+                "output": 0
+              },
+              {
+                "input": 3,
+                "output": 3
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "fragility": {
+      "base": 0.65,
+      "min": 0,
+      "max": 1,
+      "terms": [
+        {
+          "property": "forgebound:classic_durability",
+          "weight": -0.34,
+          "reference": 120,
+          "transform": {
+            "type": "piecewise",
+            "points": [
+              {
+                "input": 0,
+                "output": 0
+              },
+              {
+                "input": 1.8,
+                "output": 1.8
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "attack_speed_multiplier": {
+      "base": 1.008,
+      "min": 0.85,
+      "max": 1.05,
+      "terms": [
+        {
+          "property": "forgebound:density",
+          "reference": 7000,
+          "weight": -0.08,
+          "missing_ratio": 0.1,
+          "transform": {
+            "type": "piecewise",
+            "points": [
+              {
+                "input": 0,
+                "output": 0
+              },
+              {
+                "input": 1.975,
+                "output": 1.975
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

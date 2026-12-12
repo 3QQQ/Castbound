@@ -1,0 +1,10 @@
+{
+  "stats": {
+    "durability": -0.1,
+    "repair_yield": 0.2
+  },
+  "level_cap": 3,
+  "excluded_presets": [
+    "forgebound:classic"
+  ]
+}

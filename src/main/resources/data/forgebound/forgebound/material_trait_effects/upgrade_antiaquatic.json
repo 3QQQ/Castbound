@@ -1,0 +1,9 @@
+{
+  "action": "target_damage",
+  "amount": 0.18,
+  "scope": {"amount_stat": {"model": "forgebound:target_actions", "stat": "upgrade_antiaquatic"}},
+  "level_cap": 3,
+  "combat": {
+    "target_tag": "minecraft:aquatic"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:ore_crystal/osmium",
+  "items": [
+    "alltheores:osmium_crystal"
+  ],
+  "tags": [
+    "c:crystals/osmium"
+  ],
+  "definition": {
+    "category": "crystal",
+    "state": "ore_refining_intermediate"
+  }
+}

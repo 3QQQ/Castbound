@@ -1,0 +1,8 @@
+{
+  "action": "dodge_once",
+  "scope": {
+    "interval_stat": {"model": "forgebound:timed_actions", "stat": "prescient_interval"}
+  },
+  "when": "attack",
+  "interval_ticks": 200
+}

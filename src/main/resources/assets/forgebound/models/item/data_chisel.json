@@ -1,0 +1,82 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "textures": {
+    "particle": "forgebound:item/chisel/_chisel_head"
+  },
+  "head": {
+    "fallback": "forgebound:item/chisel/_chisel_head",
+    "materials": {
+      "forgebound:c11000_annealed": "forgebound:item/chisel/copper_chisel_head",
+      "forgebound:c11000_half_hard": "forgebound:item/chisel/copper_chisel_head",
+      "forgebound:bronze": "forgebound:item/chisel/bronze_chisel_head",
+      "forgebound:iron_element_reference": "forgebound:item/chisel/iron_chisel_head",
+      "forgebound:flint": "forgebound:item/chisel/flint_chisel_head",
+      "forgebound:oak_white_12pct": "forgebound:item/chisel/wood_chisel_head",
+      "forgebound:cobalt_element_reference": "forgebound:item/chisel/cobalt_chisel_head",
+      "forgebound:obsidian_chaiten": "forgebound:item/chisel/obsidian_chisel_head",
+      "forgebound:bone": "forgebound:item/chisel/bone_chisel_head",
+      "forgebound:cactus": "forgebound:item/chisel/cactus_chisel_head",
+      "forgebound:paper": "forgebound:item/chisel/paper_chisel_head",
+      "forgebound:stone": "forgebound:item/chisel/stone_chisel_head",
+      "forgebound:manyullyn": "forgebound:item/chisel/manyullyn_chisel_head",
+      "forgebound:ardite": "forgebound:item/chisel/ardite_chisel_head",
+      "forgebound:alumite": "forgebound:item/chisel/alumite_chisel_head",
+      "forgebound:steel": "forgebound:item/chisel/steel_chisel_head",
+      "forgebound:netherrack": "forgebound:item/chisel/netherrack_chisel_head",
+      "forgebound:pig_iron": "forgebound:item/chisel/pigiron_chisel_head",
+      "forgebound:slime_crystal": "forgebound:item/chisel/slime_chisel_head",
+      "forgebound:blue_slime_crystal": "forgebound:item/chisel/blueslime_chisel_head"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/chisel/_chisel_handle",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/chisel/wood_chisel_handle",
+      "forgebound:c11000_annealed": "forgebound:item/chisel/copper_chisel_handle",
+      "forgebound:c11000_half_hard": "forgebound:item/chisel/copper_chisel_handle",
+      "forgebound:iron_element_reference": "forgebound:item/chisel/iron_chisel_handle",
+      "forgebound:cobalt_element_reference": "forgebound:item/chisel/cobalt_chisel_handle",
+      "forgebound:obsidian_chaiten": "forgebound:item/chisel/obsidian_chisel_handle",
+      "forgebound:bronze": "forgebound:item/chisel/bronze_chisel_handle",
+      "forgebound:bone": "forgebound:item/chisel/bone_chisel_handle",
+      "forgebound:cactus": "forgebound:item/chisel/cactus_chisel_handle",
+      "forgebound:flint": "forgebound:item/chisel/flint_chisel_handle",
+      "forgebound:paper": "forgebound:item/chisel/paper_chisel_handle",
+      "forgebound:stone": "forgebound:item/chisel/stone_chisel_handle",
+      "forgebound:manyullyn": "forgebound:item/chisel/manyullyn_chisel_handle",
+      "forgebound:ardite": "forgebound:item/chisel/ardite_chisel_handle",
+      "forgebound:alumite": "forgebound:item/chisel/alumite_chisel_handle",
+      "forgebound:steel": "forgebound:item/chisel/steel_chisel_handle",
+      "forgebound:netherrack": "forgebound:item/chisel/netherrack_chisel_handle",
+      "forgebound:pig_iron": "forgebound:item/chisel/pigiron_chisel_handle",
+      "forgebound:slime_crystal": "forgebound:item/chisel/slime_chisel_handle",
+      "forgebound:blue_slime_crystal": "forgebound:item/chisel/blueslime_chisel_handle"
+    }
+  },
+  "broken_head": {
+    "fallback": "forgebound:item/chisel/_chisel_head_broken",
+    "materials": {
+      "forgebound:c11000_annealed": "forgebound:item/chisel/copper_chisel_head_broken",
+      "forgebound:c11000_half_hard": "forgebound:item/chisel/copper_chisel_head_broken",
+      "forgebound:bronze": "forgebound:item/chisel/bronze_chisel_head_broken",
+      "forgebound:iron_element_reference": "forgebound:item/chisel/iron_chisel_head_broken",
+      "forgebound:flint": "forgebound:item/chisel/flint_chisel_head_broken",
+      "forgebound:oak_white_12pct": "forgebound:item/chisel/wood_chisel_head_broken",
+      "forgebound:cobalt_element_reference": "forgebound:item/chisel/cobalt_chisel_head_broken",
+      "forgebound:obsidian_chaiten": "forgebound:item/chisel/obsidian_chisel_head_broken",
+      "forgebound:bone": "forgebound:item/chisel/bone_chisel_head_broken",
+      "forgebound:cactus": "forgebound:item/chisel/cactus_chisel_head_broken",
+      "forgebound:paper": "forgebound:item/chisel/paper_chisel_head_broken",
+      "forgebound:stone": "forgebound:item/chisel/stone_chisel_head_broken",
+      "forgebound:manyullyn": "forgebound:item/chisel/manyullyn_chisel_head_broken",
+      "forgebound:ardite": "forgebound:item/chisel/ardite_chisel_head_broken",
+      "forgebound:alumite": "forgebound:item/chisel/alumite_chisel_head_broken",
+      "forgebound:steel": "forgebound:item/chisel/steel_chisel_head_broken",
+      "forgebound:netherrack": "forgebound:item/chisel/netherrack_chisel_head_broken",
+      "forgebound:pig_iron": "forgebound:item/chisel/pigiron_chisel_head_broken",
+      "forgebound:slime_crystal": "forgebound:item/chisel/slime_chisel_head_broken",
+      "forgebound:blue_slime_crystal": "forgebound:item/chisel/blueslime_chisel_head_broken"
+    }
+  }
+}

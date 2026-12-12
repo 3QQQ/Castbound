@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "flux_radius": {"base": 4, "min": 1, "max": 12, "terms": []},
+    "flux_targets": {"base": 3, "min": 1, "max": 12, "terms": []},
+    "impact_radius": {"base": 3, "min": 1, "max": 12, "terms": []},
+    "impact_targets": {"base": 4, "min": 1, "max": 12, "terms": []},
+    "lightning_radius": {"base": 4, "min": 1, "max": 12, "terms": []},
+    "lightning_targets": {"base": 3, "min": 1, "max": 12, "terms": []},
+    "meteor_radius": {"base": 3, "min": 1, "max": 12, "terms": []},
+    "meteor_targets": {"base": 3, "min": 1, "max": 12, "terms": []},
+    "plague_radius": {"base": 4, "min": 1, "max": 12, "terms": []},
+    "plague_targets": {"base": 3, "min": 1, "max": 12, "terms": []},
+    "piezoelectric_radius": {"base": 4, "min": 1, "max": 12, "terms": []},
+    "piezoelectric_targets": {"base": 3, "min": 1, "max": 12, "terms": []},
+    "pulsating_radius": {"base": 4, "min": 1, "max": 12, "terms": []},
+    "pulsating_targets": {"base": 3, "min": 1, "max": 12, "terms": []},
+    "reactor_radius": {"base": 3, "min": 1, "max": 12, "terms": []},
+    "reactor_targets": {"base": 4, "min": 1, "max": 12, "terms": []},
+    "sonic_radius": {"base": 4, "min": 1, "max": 12, "terms": []},
+    "sonic_targets": {"base": 4, "min": 1, "max": 12, "terms": []},
+    "upgrade_dragon_breath_radius": {"base": 3, "min": 1, "max": 12, "terms": []},
+    "upgrade_dragon_breath_targets": {"base": 3, "min": 1, "max": 12, "terms": []},
+    "vibration_radius": {"base": 3, "min": 1, "max": 12, "terms": []},
+    "vibration_targets": {"base": 3, "min": 1, "max": 12, "terms": []}
+  }
+}

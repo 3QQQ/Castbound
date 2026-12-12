@@ -1,0 +1,9 @@
+{
+  "minimum_tier": 4,
+  "result": "output",
+  "process": 0,
+  "inputs": [
+    {"field": "input_items", "list": true, "optional": true, "count": "amount"},
+    {"field": "input_fluid", "kind": "fluid", "optional": true}
+  ]
+}

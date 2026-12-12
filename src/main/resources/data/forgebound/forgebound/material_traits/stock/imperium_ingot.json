@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/imperium_ingot",
+  "bindings": [
+    {
+      "trait": "forgebound:essence",
+      "merge": "max"
+    }
+  ]
+}

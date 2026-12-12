@@ -1,0 +1,8 @@
+{
+  "minimum_tier": 2,
+  "result": "result",
+  "process": 0,
+  "result_policy": "native_process",
+  "inputs": [],
+  "skip_when": "resume_only"
+}

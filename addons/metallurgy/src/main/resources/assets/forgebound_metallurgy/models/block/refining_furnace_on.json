@@ -1,0 +1,6 @@
+{
+  "parent": "forgebound_metallurgy:block/refining_furnace",
+  "textures": {
+    "front": "minecraft:block/blast_furnace_front_on"
+  }
+}

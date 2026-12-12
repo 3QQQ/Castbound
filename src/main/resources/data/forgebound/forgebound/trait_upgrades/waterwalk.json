@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_waterwalk": 1
+  },
+  "targets": [
+    "boots"
+  ]
+}

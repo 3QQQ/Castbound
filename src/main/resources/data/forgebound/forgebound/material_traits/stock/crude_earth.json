@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/crude_earth",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

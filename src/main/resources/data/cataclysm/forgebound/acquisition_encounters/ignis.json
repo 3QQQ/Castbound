@@ -1,0 +1,14 @@
+{
+  "site": {
+    "structure": "cataclysm:burning_arena",
+    "template": "cataclysm:burning_arena2",
+    "block": "cataclysm:altar_of_fire"
+  },
+  "drops": [
+    "cataclysm:ignitium_ingot"
+  ],
+  "consumed": {
+    "cataclysm:burning_ashes": 1
+  },
+  "tier": 5
+}

@@ -1,0 +1,12 @@
+{
+  "action": "projectile_stats",
+  "level_cap": 2,
+  "equipped": {
+    "projectile": {
+      "damage": 0.75,
+      "spread": -0.18,
+      "damage_stat": {"model": "forgebound:ranged_actions", "stat": "crystalbound_damage"},
+      "spread_stat": {"model": "forgebound:ranged_actions", "stat": "crystalbound_spread"}
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/fine_water",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

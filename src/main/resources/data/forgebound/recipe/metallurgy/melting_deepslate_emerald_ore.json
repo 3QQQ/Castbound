@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "item": "minecraft:deepslate_emerald_ore"
+  },
+  "fluid": {
+    "id": "forgebound:molten_emerald",
+    "amount": 1280
+  },
+  "temperature": 800
+}

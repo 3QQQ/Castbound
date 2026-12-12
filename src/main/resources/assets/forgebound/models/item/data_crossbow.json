@@ -1,0 +1,150 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "modifier_textures": {
+    "knockback": "forgebound:item/crossbow/piston_crossbow_effect"
+  },
+  "textures": {
+    "particle": "forgebound:item/crossbow/wood_crossbow_bow"
+  },
+  "head": {
+    "fallback": "forgebound:item/crossbow/wood_crossbow_bow",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/crossbow/wood_crossbow_bow",
+      "forgebound:c11000_annealed": "forgebound:item/crossbow/copper_crossbow_bow",
+      "forgebound:cactus": "forgebound:item/crossbow/cactus_crossbow_bow",
+      "forgebound:paper": "forgebound:item/crossbow/paper_crossbow_bow",
+      "forgebound:netherrack": "forgebound:item/crossbow/netherrack_crossbow_bow"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/crossbow/wood_crossbow_body",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/crossbow/wood_crossbow_body",
+      "forgebound:c11000_annealed": "forgebound:item/crossbow/copper_crossbow_body",
+      "forgebound:cactus": "forgebound:item/crossbow/cactus_crossbow_body",
+      "forgebound:paper": "forgebound:item/crossbow/paper_crossbow_body",
+      "forgebound:netherrack": "forgebound:item/crossbow/netherrack_crossbow_body"
+    }
+  },
+  "accessory": {
+    "fallback": "forgebound:item/crossbow/_crossbow_string"
+  },
+  "extra": {
+    "fallback": "forgebound:item/crossbow/wood_crossbow_binding",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/crossbow/wood_crossbow_binding",
+      "forgebound:c11000_annealed": "forgebound:item/crossbow/copper_crossbow_binding",
+      "forgebound:cactus": "forgebound:item/crossbow/cactus_crossbow_binding",
+      "forgebound:paper": "forgebound:item/crossbow/paper_crossbow_binding",
+      "forgebound:netherrack": "forgebound:item/crossbow/netherrack_crossbow_binding"
+    }
+  },
+  "ranged_frames": [
+    {
+      "head": {
+        "fallback": "forgebound:item/crossbow/wood_crossbow_bow_1",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/crossbow/wood_crossbow_bow_1",
+          "forgebound:c11000_annealed": "forgebound:item/crossbow/copper_crossbow_bow_1",
+          "forgebound:cactus": "forgebound:item/crossbow/cactus_crossbow_bow_1",
+          "forgebound:paper": "forgebound:item/crossbow/paper_crossbow_bow_1",
+          "forgebound:netherrack": "forgebound:item/crossbow/netherrack_crossbow_bow_1"
+        }
+      },
+      "handle": {
+        "fallback": "forgebound:item/crossbow/wood_crossbow_body",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/crossbow/wood_crossbow_body",
+          "forgebound:c11000_annealed": "forgebound:item/crossbow/copper_crossbow_body",
+          "forgebound:cactus": "forgebound:item/crossbow/cactus_crossbow_body",
+          "forgebound:paper": "forgebound:item/crossbow/paper_crossbow_body",
+          "forgebound:netherrack": "forgebound:item/crossbow/netherrack_crossbow_body"
+        }
+      },
+      "accessory": {
+        "fallback": "forgebound:item/crossbow/_crossbow_string_1"
+      },
+      "extra": {
+        "fallback": "forgebound:item/crossbow/wood_crossbow_binding",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/crossbow/wood_crossbow_binding",
+          "forgebound:c11000_annealed": "forgebound:item/crossbow/copper_crossbow_binding",
+          "forgebound:cactus": "forgebound:item/crossbow/cactus_crossbow_binding",
+          "forgebound:paper": "forgebound:item/crossbow/paper_crossbow_binding",
+          "forgebound:netherrack": "forgebound:item/crossbow/netherrack_crossbow_binding"
+        }
+      }
+    },
+    {
+      "head": {
+        "fallback": "forgebound:item/crossbow/wood_crossbow_bow_2",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/crossbow/wood_crossbow_bow_2",
+          "forgebound:c11000_annealed": "forgebound:item/crossbow/copper_crossbow_bow_2",
+          "forgebound:cactus": "forgebound:item/crossbow/cactus_crossbow_bow_2",
+          "forgebound:paper": "forgebound:item/crossbow/paper_crossbow_bow_2",
+          "forgebound:netherrack": "forgebound:item/crossbow/netherrack_crossbow_bow_2"
+        }
+      },
+      "handle": {
+        "fallback": "forgebound:item/crossbow/wood_crossbow_body",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/crossbow/wood_crossbow_body",
+          "forgebound:c11000_annealed": "forgebound:item/crossbow/copper_crossbow_body",
+          "forgebound:cactus": "forgebound:item/crossbow/cactus_crossbow_body",
+          "forgebound:paper": "forgebound:item/crossbow/paper_crossbow_body",
+          "forgebound:netherrack": "forgebound:item/crossbow/netherrack_crossbow_body"
+        }
+      },
+      "accessory": {
+        "fallback": "forgebound:item/crossbow/_crossbow_string_2"
+      },
+      "extra": {
+        "fallback": "forgebound:item/crossbow/wood_crossbow_binding",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/crossbow/wood_crossbow_binding",
+          "forgebound:c11000_annealed": "forgebound:item/crossbow/copper_crossbow_binding",
+          "forgebound:cactus": "forgebound:item/crossbow/cactus_crossbow_binding",
+          "forgebound:paper": "forgebound:item/crossbow/paper_crossbow_binding",
+          "forgebound:netherrack": "forgebound:item/crossbow/netherrack_crossbow_binding"
+        }
+      }
+    },
+    {
+      "head": {
+        "fallback": "forgebound:item/crossbow/wood_crossbow_bow_3",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/crossbow/wood_crossbow_bow_3",
+          "forgebound:c11000_annealed": "forgebound:item/crossbow/copper_crossbow_bow_3",
+          "forgebound:cactus": "forgebound:item/crossbow/cactus_crossbow_bow_3",
+          "forgebound:paper": "forgebound:item/crossbow/paper_crossbow_bow_3",
+          "forgebound:netherrack": "forgebound:item/crossbow/netherrack_crossbow_bow_3"
+        }
+      },
+      "handle": {
+        "fallback": "forgebound:item/crossbow/wood_crossbow_body",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/crossbow/wood_crossbow_body",
+          "forgebound:c11000_annealed": "forgebound:item/crossbow/copper_crossbow_body",
+          "forgebound:cactus": "forgebound:item/crossbow/cactus_crossbow_body",
+          "forgebound:paper": "forgebound:item/crossbow/paper_crossbow_body",
+          "forgebound:netherrack": "forgebound:item/crossbow/netherrack_crossbow_body"
+        }
+      },
+      "accessory": {
+        "fallback": "forgebound:item/crossbow/_crossbow_string_3"
+      },
+      "extra": {
+        "fallback": "forgebound:item/crossbow/wood_crossbow_binding",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/crossbow/wood_crossbow_binding",
+          "forgebound:c11000_annealed": "forgebound:item/crossbow/copper_crossbow_binding",
+          "forgebound:cactus": "forgebound:item/crossbow/cactus_crossbow_binding",
+          "forgebound:paper": "forgebound:item/crossbow/paper_crossbow_binding",
+          "forgebound:netherrack": "forgebound:item/crossbow/netherrack_crossbow_binding"
+        }
+      }
+    }
+  ]
+}

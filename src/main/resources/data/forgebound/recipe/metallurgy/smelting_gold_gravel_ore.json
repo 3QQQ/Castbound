@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "forgebound:gold_gravel_ore"
+  },
+  "result": {
+    "id": "minecraft:gold_ingot"
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

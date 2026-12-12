@@ -1,0 +1,28 @@
+{
+  "action": "context_stats",
+  "amount": 0.12,
+  "equipped": {
+    "stat_conditions": [
+      {
+        "when": "low_durability",
+        "channels": [
+          "attack",
+          "attack_speed",
+          "mining",
+          "armor",
+          "ranged",
+          "guard"
+        ],
+        "amount_stats": {
+          "attack": {"model": "forgebound:context_actions", "stat": "awakened_attack"},
+          "attack_speed": {"model": "forgebound:context_actions", "stat": "awakened_attack_speed"},
+          "mining": {"model": "forgebound:context_actions", "stat": "awakened_mining"},
+          "armor": {"model": "forgebound:context_actions", "stat": "awakened_armor"},
+          "ranged": {"model": "forgebound:context_actions", "stat": "awakened_ranged"},
+          "guard": {"model": "forgebound:context_actions", "stat": "awakened_guard"}
+        }
+      }
+    ]
+  },
+  "remaining_below": 0.5
+}

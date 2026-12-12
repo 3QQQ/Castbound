@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:casting",
+  "mold": { "tag": "forgebound:ingot_cast_samples" },
+  "fluid": {
+    "id": "forgebound:molten_aluminum_brass",
+    "amount": 144
+  },
+  "result": {
+    "id": "forgebound:ingot_cast"
+  },
+  "cooling_ticks": 50
+}

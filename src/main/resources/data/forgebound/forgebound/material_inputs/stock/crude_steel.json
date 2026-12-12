@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/crude_steel",
+  "items": [
+    "enderio_evolution:crude_steel_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "properties": {}
+  }
+}

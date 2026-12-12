@@ -1,0 +1,11 @@
+{
+  "type": "forgebound_metallurgy:heating",
+  "ingredient": {
+    "item": "forgebound_metallurgy:case_charge"
+  },
+  "result": {
+    "id": "forgebound_metallurgy:case_hardened_steel"
+  },
+  "temperature": 1050,
+  "ticks": 140
+}

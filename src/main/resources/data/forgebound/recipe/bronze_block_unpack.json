@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "forgebound:bronze_block"
+    }
+  ],
+  "result": {
+    "id": "forgebound:bronze_ingot",
+    "count": 9
+  }
+}

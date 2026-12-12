@@ -1,0 +1,21 @@
+{
+  "material": "forgebound:stock/avaritia_infinity",
+  "bindings": [
+    {
+      "trait": "forgebound:reinforced",
+      "level": 10,
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:infinity_slots",
+      "merge": "sum"
+    },
+    {
+      "trait": "forgebound:infinity_yield",
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

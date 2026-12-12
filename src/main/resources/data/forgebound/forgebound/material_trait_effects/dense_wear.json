@@ -1,0 +1,6 @@
+{
+  "action": "reduce_wear",
+  "when": "worn_durability",
+  "amount": 0.50,
+  "scope": {"target": "handheld", "chance_stat": {"model": "forgebound:stock_actions", "stat": "dense_wear_chance"}}
+}

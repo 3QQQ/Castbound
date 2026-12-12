@@ -1,0 +1,158 @@
+{
+  "forms_from": "forgebound:classic",
+  "metals": [
+    {
+      "material": "forgebound:c11000_annealed",
+      "fluid": "createmetallurgy:molten_copper",
+      "temperature": 500,
+      "ingot_amount": 90,
+      "parts": {
+        "arrowhead": "forgebound:copper_arrowhead",
+        "boots_plating": "forgebound:copper_boots_plating",
+        "broad_axe": "forgebound:copper_broad_axe_head",
+        "chestplate_plating": "forgebound:copper_chestplate_plating",
+        "classic_bow_limb": "forgebound:copper_classic_bow_limb",
+        "crossbar": "forgebound:copper_crossbar",
+        "crossbow_body": "forgebound:copper_crossbow_body",
+        "crossbow_limb": "forgebound:copper_crossbow_limb",
+        "excavator": "forgebound:copper_excavator_head",
+        "hammer": "forgebound:copper_hammer_head",
+        "hand_guard": "forgebound:copper_hand_guard",
+        "hatchet": "forgebound:copper_hatchet_head",
+        "helmet_plating": "forgebound:copper_helmet_plating",
+        "knife_blade": "forgebound:copper_knife_blade",
+        "large_blade": "forgebound:copper_large_blade",
+        "large_plate": "forgebound:copper_large_plate",
+        "leggings_plating": "forgebound:copper_leggings_plating",
+        "maille": "forgebound:copper_maille",
+        "pickaxe": "forgebound:copper_pickaxe_head",
+        "scythe": "forgebound:copper_scythe_blade",
+        "shovel": "forgebound:copper_shovel_head",
+        "shuriken": "forgebound:copper_shuriken",
+        "sign_head": "forgebound:copper_sign_head",
+        "small_blade": "forgebound:copper_small_blade",
+        "sword_blade": "forgebound:copper_sword_blade",
+        "tough_binding": "forgebound:copper_tough_binding",
+        "tough_rod": "forgebound:copper_tough_rod",
+        "wide_guard": "forgebound:copper_wide_guard",
+        "rod": "forgebound:copper_tool_rod",
+        "full_guard": "forgebound:copper_full_guard",
+        "frying_pan": "forgebound:copper_frying_pan_head",
+        "chisel": "forgebound:copper_chisel_head"
+      }
+    },
+    {
+      "material": "forgebound:iron_element_reference",
+      "fluid": "createmetallurgy:molten_iron",
+      "temperature": 550,
+      "ingot_amount": 90,
+      "parts": {
+        "boots_plating": "forgebound:iron_boots_plating",
+        "chestplate_plating": "forgebound:iron_chestplate_plating",
+        "hatchet": "forgebound:iron_hatchet_head",
+        "helmet_plating": "forgebound:iron_helmet_plating",
+        "leggings_plating": "forgebound:iron_leggings_plating",
+        "maille": "forgebound:iron_maille",
+        "pickaxe": "forgebound:iron_pickaxe_head",
+        "shovel": "forgebound:iron_shovel_head",
+        "sword_blade": "forgebound:iron_sword_blade"
+      }
+    },
+    {
+      "material": "forgebound:bronze",
+      "fluid": "createmetallurgy:molten_bronze",
+      "temperature": 450,
+      "ingot_amount": 90
+    },
+    {
+      "material": "forgebound:steel",
+      "fluid": "createmetallurgy:molten_steel",
+      "temperature": 850,
+      "ingot_amount": 90
+    },
+    {
+      "material": "forgebound:stock/brass",
+      "fluid": "createmetallurgy:molten_brass",
+      "temperature": 500,
+      "ingot_amount": 90
+    },
+    {
+      "material": "forgebound:stock/nickel",
+      "fluid": "createmetallurgy:molten_nickel",
+      "temperature": 775,
+      "ingot_amount": 90
+    },
+    {
+      "material": "forgebound:stock/silver",
+      "fluid": "createmetallurgy:molten_silver",
+      "temperature": 475,
+      "ingot_amount": 90
+    },
+    {
+      "material": "forgebound:stock/osmium",
+      "fluid": "createmetallurgy:molten_osmium",
+      "temperature": 1100,
+      "ingot_amount": 90
+    },
+    {
+      "material": "forgebound:stock/invar",
+      "fluid": "createmetallurgy:molten_invar",
+      "temperature": 780,
+      "ingot_amount": 90
+    },
+    {
+      "material": "forgebound:stock/electrum",
+      "fluid": "createmetallurgy:molten_electrum",
+      "temperature": 500,
+      "ingot_amount": 90
+    },
+    {
+      "material": "forgebound:stock/constantan",
+      "fluid": "createmetallurgy:molten_constantan",
+      "temperature": 600,
+      "ingot_amount": 90
+    },
+    {
+      "material": "forgebound:stock/netherite",
+      "fluid": "createmetallurgy:molten_netherite",
+      "temperature": 1250,
+      "ingot_amount": 90
+    },
+    {
+      "material": "forgebound:stock/tungsten",
+      "fluid": "createmetallurgy:molten_tungsten",
+      "temperature": 1250,
+      "ingot_amount": 90
+    },
+    {
+      "material": "forgebound:stock/necromium",
+      "fluid": "createmetallurgy:molten_necromium",
+      "temperature": 1150,
+      "ingot_amount": 90
+    },
+    {
+      "material": "forgebound:stock/obdurium",
+      "fluid": "createmetallurgy:molten_obdurium",
+      "temperature": 1250,
+      "ingot_amount": 90
+    },
+    {
+      "material": "forgebound:stock/lead",
+      "fluid": "createmetallurgy:molten_lead",
+      "temperature": 375,
+      "ingot_amount": 90
+    },
+    {
+      "material": "forgebound:aluminum_element_reference",
+      "fluid": "createmetallurgy:molten_aluminum",
+      "temperature": 700,
+      "ingot_amount": 90
+    },
+    {
+      "material": "forgebound:gold_element_reference",
+      "fluid": "createmetallurgy:molten_gold",
+      "temperature": 1100,
+      "ingot_amount": 90
+    }
+  ]
+}

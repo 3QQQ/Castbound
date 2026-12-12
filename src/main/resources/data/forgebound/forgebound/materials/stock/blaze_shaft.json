@@ -1,0 +1,33 @@
+{
+  "category": "fictional",
+  "state": "shaft_game_stock",
+  "properties": {
+    "forgebound:classic_durability": {
+      "value": 160,
+      "unit": "1",
+      "source": "Forgebound gameplay profile",
+      "conditions": "Normalized rod durability input for the shaft model",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_handle_multiplier": {
+      "value": 1.15,
+      "unit": "1",
+      "source": "Forgebound gameplay profile",
+      "conditions": "Equipment and arrow durability multiplier",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:fire_affinity": {
+      "value": 1,
+      "unit": "1",
+      "source": "Forgebound gameplay profile",
+      "conditions": "A blazing rod adds fire to an effective ammunition hit",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

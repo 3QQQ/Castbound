@@ -1,0 +1,10 @@
+{
+  "materials": ["forgebound:stock/malignant_pewter"],
+  "bindings": [
+    {
+      "trait": "forgebound_integration:malignant_conversion",
+      "patterns": ["helmet_plating", "chestplate_plating", "leggings_plating", "boots_plating"],
+      "merge": "max"
+    }
+  ]
+}

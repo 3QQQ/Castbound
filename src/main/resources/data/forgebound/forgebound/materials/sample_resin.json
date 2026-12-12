@@ -1,0 +1,34 @@
+{
+  "category": "fictional",
+  "state": "cured",
+  "properties": {
+    "forgebound:density": {
+      "value": 1200,
+      "unit": "kg/m3",
+      "source": "Forgebound fictional example",
+      "conditions": "Authored gameplay value for the cured sample",
+      "provenance": {"evidence": "game"}
+    },
+    "forgebound:tensile_strength": {
+      "value": 55,
+      "unit": "MPa",
+      "source": "Forgebound fictional example",
+      "conditions": "Authored gameplay value for the cured sample",
+      "provenance": {"evidence": "game"}
+    },
+    "forgebound:castability": {
+      "value": 0.8,
+      "unit": "1",
+      "source": "Forgebound fictional example",
+      "conditions": "Authored processing score for the cured sample",
+      "provenance": {"evidence": "game"}
+    },
+    "forgebound:machining_difficulty": {
+      "value": 0.3,
+      "unit": "1",
+      "source": "Forgebound fictional example",
+      "conditions": "Authored processing score for the cured sample",
+      "provenance": {"evidence": "game"}
+    }
+  }
+}

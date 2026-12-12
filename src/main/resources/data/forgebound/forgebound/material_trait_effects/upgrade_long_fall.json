@@ -1,0 +1,6 @@
+{
+  "action": "guard",
+  "when": "fall",
+  "amount": 1,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_long_fall"}}
+}

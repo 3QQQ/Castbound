@@ -1,0 +1,43 @@
+{
+  "category": "element",
+  "state": "elemental_reference",
+  "nominal_mass_fractions": {
+    "Cu": 1
+  },
+  "properties": {
+    "forgebound:electrical_resistivity": {
+      "value": 1.678e-8,
+      "unit": "ohm*m",
+      "source": "Matula, evaluated electrical resistivity of copper, gold, palladium and silver",
+      "conditions": "Reference for annealed high-purity bulk copper with the source's thermal expansion correction.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://doi.org/10.1063/1.555614",
+        "locator": "Table 2, Cu, total solid resistivity at 293 K",
+        "temperature_k": 293
+      }
+    },
+    "forgebound:melting_point": {
+      "value": 1357.77,
+      "unit": "K",
+      "source": "NIST TN 2278 / ITS-90",
+      "conditions": "ITS-90 copper freezing point for solid–liquid equilibrium. Reference value.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.nist.gov/publications/binary-metal-carbon-phase-transition-temperatures",
+        "locator": "Introduction, copper fixed point"
+      }
+    },
+    "forgebound:density": {
+      "value": 8960,
+      "unit": "kg/m3",
+      "source": "NIST X-Ray Mass Attenuation Coefficients",
+      "conditions": "Reference elemental density, converted from g/cm3. No specimen temperature stated in the table.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html",
+        "locator": "Table 1, Cu (Z=29)"
+      }
+    }
+  }
+}

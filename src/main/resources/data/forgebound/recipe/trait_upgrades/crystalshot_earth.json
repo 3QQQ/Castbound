@@ -1,0 +1,21 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:crystalshot_earth",
+  "ingredients": [
+    {
+      "tag": "forgebound:modifiers/crystalshot_earth"
+    },
+    {
+      "item": "minecraft:blaze_rod"
+    },
+    {
+      "tag": "forgebound:modifiers/crystalshot_earth"
+    },
+    {
+      "tag": "c:ingots/manyullyn"
+    },
+    {
+      "tag": "c:ingots/manyullyn"
+    }
+  ]
+}

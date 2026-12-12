@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/ornium",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

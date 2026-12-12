@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/titanium",
+  "tags": [
+    "c:ingots/titanium"
+  ],
+  "model": "forgebound:common_metal_head",
+  "items": [
+    "modern_industrialization:titanium_plate",
+    "chemica:titanium_sheet"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:equipment_tank": 1,
+    "forgebound:equipment_smashing": 1
+  },
+  "targets": [
+    "projectile"
+  ]
+}

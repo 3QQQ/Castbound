@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/zinc",
+  "tags": [
+    "c:ingots/zinc"
+  ],
+  "model": "forgebound:common_metal_head",
+  "items": [
+    "chicken_roost:ingot_zinc"
+  ]
+}

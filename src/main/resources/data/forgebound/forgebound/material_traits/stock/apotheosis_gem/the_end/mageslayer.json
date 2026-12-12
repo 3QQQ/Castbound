@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/the_end/mageslayer",
+  "bindings": [
+    {
+      "trait": "forgebound:starlight",
+      "merge": "max",
+      "roles": [
+        "head"
+      ]
+    },
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

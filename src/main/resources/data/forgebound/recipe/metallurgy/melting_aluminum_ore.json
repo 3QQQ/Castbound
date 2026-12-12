@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "tag": "c:ores/aluminum"
+  },
+  "fluid": {
+    "id": "forgebound:molten_aluminum",
+    "amount": 288
+  },
+  "temperature": 350
+}

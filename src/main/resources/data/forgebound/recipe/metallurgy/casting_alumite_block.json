@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:casting",
+  "fluid": {
+    "id": "forgebound:molten_alumite",
+    "amount": 1296
+  },
+  "result": {
+    "id": "forgebound:alumite_block"
+  },
+  "basin": true,
+  "cooling_ticks": 100
+}

@@ -1,0 +1,14 @@
+{
+  "action": "status",
+  "effect": "undergarden:chilly",
+  "duration_ticks": 600,
+  "combat": {
+    "hit_status": {
+      "amplifier": 1,
+      "melee_only": true,
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "undergarden_chilly_ticks"},
+      "duration_stat_base_only": true,
+      "weapon_amplifier_bonus": 1
+    }
+  }
+}

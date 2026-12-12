@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:ore_crystal/iron",
+  "items": [
+    "alltheores:iron_crystal"
+  ],
+  "tags": [
+    "c:crystals/iron"
+  ],
+  "definition": {
+    "category": "crystal",
+    "state": "ore_refining_intermediate"
+  }
+}

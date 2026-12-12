@@ -1,0 +1,21 @@
+{
+  "material": "forgebound:stock/stellar_alloy",
+  "bindings": [
+    {
+      "trait": "forgebound:starlight",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:chrysophilite",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

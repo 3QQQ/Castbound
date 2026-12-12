@@ -1,0 +1,69 @@
+{
+  "stats": {
+    "handle_multiplier": {
+      "base": 0,
+      "min": 0.01,
+      "max": 64,
+      "terms": [
+        {
+          "property": "forgebound:classic_handle_multiplier",
+          "weight": 1,
+          "reference": 1,
+          "missing_ratio": 1
+        }
+      ]
+    },
+    "ammo_mass": {
+      "base": 0.4,
+      "min": 0.4,
+      "max": 3.2,
+      "terms": [
+        {
+          "property": "forgebound:density",
+          "weight": 0.9,
+          "reference": 2400,
+          "missing_ratio": 0.7,
+          "transform": {
+            "type": "piecewise",
+            "points": [
+              {
+                "input": 0,
+                "output": 0
+              },
+              {
+                "input": 3,
+                "output": 3
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ammo_break_factor": {
+      "base": 0.35,
+      "min": 0.35,
+      "max": 1.1,
+      "terms": [
+        {
+          "property": "forgebound:elongation",
+          "weight": 0.75,
+          "reference": 0.2,
+          "missing_ratio": 0.7,
+          "transform": {
+            "type": "piecewise",
+            "points": [
+              {
+                "input": 0,
+                "output": 1
+              },
+              {
+                "input": 1.5,
+                "output": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

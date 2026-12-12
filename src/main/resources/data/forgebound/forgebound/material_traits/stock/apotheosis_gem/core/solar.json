@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/core/solar",
+  "bindings": [
+    {
+      "trait": "forgebound:fire",
+      "merge": "max",
+      "roles": [
+        "head"
+      ]
+    },
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

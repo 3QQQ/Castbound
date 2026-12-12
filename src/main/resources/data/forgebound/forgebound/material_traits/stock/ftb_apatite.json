@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/ftb_apatite",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

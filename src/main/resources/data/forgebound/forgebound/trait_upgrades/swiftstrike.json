@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_swiftstrike": 1
+  },
+  "targets": [
+    "melee"
+  ],
+  "max_level": 3
+}

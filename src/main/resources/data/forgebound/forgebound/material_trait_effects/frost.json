@@ -1,0 +1,15 @@
+{
+  "action": "status",
+  "effect": "minecraft:slowness",
+  "duration_ticks": 40,
+  "level_cap": 3,
+  "scope": {"chance_stat": {"model": "forgebound:stock_actions", "stat": "slowing_hit_chance"}},
+  "combat": {
+    "hit_status": {
+      "amplifier": 0,
+      "extra_ticks_per_level": 40,
+      "freezable_target": true,
+      "duration_stat": {"model": "forgebound:stock_actions", "stat": "frost_hit_ticks"}
+    }
+  }
+}

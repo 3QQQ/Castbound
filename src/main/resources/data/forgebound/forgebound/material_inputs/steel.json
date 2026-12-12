@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:steel",
+  "tags": [
+    "c:ingots/steel"
+  ],
+  "model": "forgebound:common_metal_head",
+  "items": [
+    "modern_industrialization:steel_plate",
+    "immersiveengineering:plate_steel"
+  ]
+}

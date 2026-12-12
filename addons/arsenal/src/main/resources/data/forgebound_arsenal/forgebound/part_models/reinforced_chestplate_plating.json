@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "durability": {
+      "base": 320,
+      "min": 0,
+      "max": 10000,
+      "terms": []
+    },
+    "mining_speed": {
+      "base": 1,
+      "min": 0,
+      "max": 10000,
+      "terms": []
+    },
+    "armor": {
+      "base": 6,
+      "min": 0,
+      "max": 10000,
+      "terms": []
+    },
+    "armor_toughness": {
+      "base": 1,
+      "min": 0,
+      "max": 10000,
+      "terms": []
+    }
+  }
+}

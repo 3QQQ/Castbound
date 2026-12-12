@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "wide_guard",
+  "material": {
+    "item": "minecraft:oak_planks"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:data_binding",
+    "components": {
+      "forgebound:part_definition": "forgebound:oak_wide_guard"
+    }
+  },
+  "byproduct": {
+    "id": "minecraft:stick"
+  }
+}

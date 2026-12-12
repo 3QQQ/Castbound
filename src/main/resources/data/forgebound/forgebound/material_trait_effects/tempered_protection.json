@@ -1,0 +1,6 @@
+{
+  "action": "guard",
+  "when": "burning_attacker",
+  "amount": 0.12,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "tempered_protection"}}
+}

@@ -1,0 +1,7 @@
+{
+  "action": "guard",
+  "when": "burning_non_fire",
+  "amount": 0.2,
+  "level_cap": 2,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_flame_barrier"}}
+}

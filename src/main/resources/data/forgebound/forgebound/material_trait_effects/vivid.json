@@ -1,0 +1,5 @@
+{
+  "action": "damage",
+  "when": "current_health",
+  "amount": 0.25
+}

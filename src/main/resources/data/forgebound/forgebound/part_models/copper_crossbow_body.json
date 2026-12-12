@@ -1,0 +1,34 @@
+{
+  "stats": {
+    "durability": {
+      "base": 15,
+      "min": 1,
+      "max": 10000,
+      "terms": [
+        {
+          "property": "forgebound:tensile_strength",
+          "weight": 60,
+          "reference": 235
+        },
+        {
+          "property": "forgebound:elongation",
+          "weight": 80,
+          "reference": 0.45,
+          "missing_ratio": 0.6
+        }
+      ]
+    },
+    "weight": {
+      "base": 0,
+      "min": 0.01,
+      "max": 100,
+      "terms": [
+        {
+          "property": "forgebound:density",
+          "weight": 0.42,
+          "reference": 8910
+        }
+      ]
+    }
+  }
+}

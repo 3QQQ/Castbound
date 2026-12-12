@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:spaghetti_meat",
+  "ingredients": [
+    {"item": "minecraft:cooked_beef"},
+    {"item": "minecraft:cooked_chicken"},
+    {"item": "minecraft:cooked_porkchop"}
+  ]
+}

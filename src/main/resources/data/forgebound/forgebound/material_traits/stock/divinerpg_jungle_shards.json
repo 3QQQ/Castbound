@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/divinerpg_jungle_shards",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

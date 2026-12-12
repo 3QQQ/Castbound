@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/northstar_lunar_sapphire",
+  "items": [
+    "northstar:lunar_sapphire_shard"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  }
+}

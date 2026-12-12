@@ -1,0 +1,15 @@
+{
+  "stats": {
+    "durability": 0.2,
+    "attack_damage": 0.2,
+    "mining_speed": 0.25,
+    "equipment": {
+      "minimum_harvest_level": 4,
+      "protected_drop": true,
+      "armor_toughness": 1,
+      "knockback_resistance": 0.05,
+      "projectile_velocity": 0.1
+    }
+  },
+  "level_cap": 1
+}

@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:ingot_cast"
+  },
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 144
+  },
+  "result": {
+    "id": "minecraft:copper_ingot"
+  },
+  "cooling_ticks": 80
+}

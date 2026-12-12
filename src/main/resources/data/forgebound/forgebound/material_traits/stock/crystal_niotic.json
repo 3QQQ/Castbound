@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/crystal_niotic",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:charged",
+      "merge": "max"
+    }
+  ]
+}

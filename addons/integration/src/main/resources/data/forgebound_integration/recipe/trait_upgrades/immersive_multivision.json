@@ -1,0 +1,6 @@
+{
+  "neoforge:conditions":[{"type":"forgebound_integration:immersive_voltmeter"}],
+  "type":"forgebound:classic_modifier",
+  "modifier":"forgebound_integration:immersive_multivision",
+  "ingredients":[{"item":"immersiveengineering:voltmeter"}]
+}

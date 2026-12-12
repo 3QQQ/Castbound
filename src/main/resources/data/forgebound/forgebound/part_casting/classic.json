@@ -1,0 +1,249 @@
+{
+  "casting_only": true,
+  "forms": {
+    "binding": {
+      "cast": "forgebound:binding_cast",
+      "sample": "forgebound:wooden_tool_binding"
+    },
+    "rod": {
+      "cast": "forgebound:rod_cast",
+      "sample": "forgebound:oak_pickaxe_handle"
+    },
+    "pickaxe": {
+      "cast": "forgebound:pickaxe_head_cast"
+    },
+    "shovel": {
+      "cast": "forgebound:shovel_head_cast"
+    },
+    "hatchet": {
+      "cast": "forgebound:hatchet_head_cast"
+    },
+    "hammer": {
+      "cast": "forgebound:hammer_head_cast"
+    },
+    "excavator": {
+      "cast": "forgebound:excavator_head_cast"
+    },
+    "broad_axe": {
+      "cast": "forgebound:broad_axe_head_cast"
+    },
+    "scythe": {
+      "cast": "forgebound:scythe_blade_cast"
+    },
+    "knife_blade": {
+      "cast": "forgebound:knife_blade_cast"
+    },
+    "sword_blade": {
+      "cast": "forgebound:sword_blade_cast"
+    },
+    "wide_guard": {
+      "cast": "forgebound:wide_guard_cast"
+    },
+    "hand_guard": {
+      "cast": "forgebound:hand_guard_cast"
+    },
+    "crossbar": {
+      "cast": "forgebound:crossbar_cast"
+    },
+    "full_guard": {
+      "cast": "forgebound:full_guard_cast",
+      "sample": "forgebound:workshop/full_guard/forgebound/oak_white_12pct"
+    },
+    "frying_pan": {
+      "cast": "forgebound:frying_pan_head_cast",
+      "sample": "forgebound:workshop/frying_pan/forgebound/oak_white_12pct"
+    },
+    "chisel": {
+      "cast": "forgebound:chisel_head_cast",
+      "sample": "forgebound:workshop/chisel/forgebound/oak_white_12pct"
+    },
+    "sign_head": {
+      "cast": "forgebound:sign_head_cast"
+    },
+    "large_blade": {
+      "cast": "forgebound:large_blade_cast"
+    },
+    "large_plate": {
+      "cast": "forgebound:large_plate_cast"
+    },
+    "tough_rod": {
+      "cast": "forgebound:tough_rod_cast"
+    },
+    "tough_binding": {
+      "cast": "forgebound:tough_binding_cast"
+    },
+    "small_blade": {
+      "cast": "forgebound:small_blade_cast"
+    },
+    "arrowhead": {
+      "cast": "forgebound:arrowhead_cast"
+    },
+    "classic_bow_limb": {
+      "cast": "forgebound:classic_bow_limb_cast"
+    },
+    "crossbow_limb": {
+      "cast": "forgebound:crossbow_limb_cast"
+    },
+    "crossbow_body": {
+      "cast": "forgebound:crossbow_body_cast"
+    },
+    "shuriken": {
+      "cast": "forgebound:shuriken_cast"
+    },
+    "helmet_plating": {
+      "cast": "forgebound:helmet_plating_cast"
+    },
+    "chestplate_plating": {
+      "cast": "forgebound:chestplate_plating_cast"
+    },
+    "leggings_plating": {
+      "cast": "forgebound:leggings_plating_cast"
+    },
+    "boots_plating": {
+      "cast": "forgebound:boots_plating_cast"
+    },
+    "maille": {
+      "cast": "forgebound:maille_cast"
+    }
+  },
+  "metals": [
+    {
+      "material": "forgebound:bronze",
+      "fluid": "forgebound:molten_bronze",
+      "temperature": 450,
+      "parts": {
+        "hatchet": "forgebound:bronze_hatchet_head",
+        "pickaxe": "forgebound:bronze_pickaxe_head",
+        "shovel": "forgebound:bronze_shovel_head",
+        "sword_blade": "forgebound:bronze_sword_blade"
+      }
+    },
+    {
+      "material": "forgebound:iron_element_reference",
+      "fluid": "forgebound:molten_iron",
+      "temperature": 550,
+      "parts": {
+        "boots_plating": "forgebound:iron_boots_plating",
+        "chestplate_plating": "forgebound:iron_chestplate_plating",
+        "hatchet": "forgebound:iron_hatchet_head",
+        "helmet_plating": "forgebound:iron_helmet_plating",
+        "leggings_plating": "forgebound:iron_leggings_plating",
+        "maille": "forgebound:iron_maille",
+        "pickaxe": "forgebound:iron_pickaxe_head",
+        "shovel": "forgebound:iron_shovel_head",
+        "sword_blade": "forgebound:iron_sword_blade"
+      }
+    },
+    {
+      "material": "forgebound:cobalt_element_reference",
+      "fluid": "forgebound:molten_cobalt",
+      "temperature": 600,
+      "parts": {
+        "hatchet": "forgebound:cobalt_hatchet_head",
+        "pickaxe": "forgebound:cobalt_pickaxe_head",
+        "shovel": "forgebound:cobalt_shovel_head",
+        "sword_blade": "forgebound:cobalt_sword_blade"
+      }
+    },
+    {
+      "material": "forgebound:ardite",
+      "fluid": "forgebound:molten_ardite",
+      "temperature": 600,
+      "parts": {
+        "hatchet": "forgebound:ardite_hatchet_head",
+        "pickaxe": "forgebound:ardite_pickaxe_head",
+        "shovel": "forgebound:ardite_shovel_head",
+        "sword_blade": "forgebound:ardite_sword_blade"
+      }
+    },
+    {
+      "material": "forgebound:alumite",
+      "fluid": "forgebound:molten_alumite",
+      "temperature": 750,
+      "parts": {
+        "hatchet": "forgebound:alumite_hatchet_head",
+        "pickaxe": "forgebound:alumite_pickaxe_head",
+        "shovel": "forgebound:alumite_shovel_head",
+        "sword_blade": "forgebound:alumite_sword_blade"
+      }
+    },
+    {
+      "material": "forgebound:manyullyn",
+      "fluid": "forgebound:molten_manyullyn",
+      "temperature": 700,
+      "parts": {
+        "hatchet": "forgebound:manyullyn_hatchet_head",
+        "pickaxe": "forgebound:manyullyn_pickaxe_head",
+        "shovel": "forgebound:manyullyn_shovel_head",
+        "sword_blade": "forgebound:manyullyn_sword_blade"
+      }
+    },
+    {
+      "material": "forgebound:pig_iron",
+      "fluid": "forgebound:molten_pig_iron",
+      "temperature": 560,
+      "parts": {
+        "hatchet": "forgebound:pigiron_hatchet_head",
+        "pickaxe": "forgebound:pigiron_pickaxe_head",
+        "shovel": "forgebound:pigiron_shovel_head",
+        "sword_blade": "forgebound:pigiron_sword_blade"
+      }
+    },
+    {
+      "material": "forgebound:c11000_annealed",
+      "fluid": "forgebound:molten_copper",
+      "temperature": 500,
+      "parts": {
+        "arrowhead": "forgebound:copper_arrowhead",
+        "boots_plating": "forgebound:copper_boots_plating",
+        "broad_axe": "forgebound:copper_broad_axe_head",
+        "chestplate_plating": "forgebound:copper_chestplate_plating",
+        "chisel": "forgebound:copper_chisel_head",
+        "classic_bow_limb": "forgebound:copper_classic_bow_limb",
+        "crossbar": "forgebound:copper_crossbar",
+        "crossbow_body": "forgebound:copper_crossbow_body",
+        "crossbow_limb": "forgebound:copper_crossbow_limb",
+        "excavator": "forgebound:copper_excavator_head",
+        "frying_pan": "forgebound:copper_frying_pan_head",
+        "full_guard": "forgebound:copper_full_guard",
+        "hammer": "forgebound:copper_hammer_head",
+        "hand_guard": "forgebound:copper_hand_guard",
+        "hatchet": "forgebound:copper_hatchet_head",
+        "helmet_plating": "forgebound:copper_helmet_plating",
+        "knife_blade": "forgebound:copper_knife_blade",
+        "large_blade": "forgebound:copper_large_blade",
+        "large_plate": "forgebound:copper_large_plate",
+        "leggings_plating": "forgebound:copper_leggings_plating",
+        "maille": "forgebound:copper_maille",
+        "pickaxe": "forgebound:copper_pickaxe_head",
+        "rod": "forgebound:copper_tool_rod",
+        "scythe": "forgebound:copper_scythe_blade",
+        "shovel": "forgebound:copper_shovel_head",
+        "shuriken": "forgebound:copper_shuriken",
+        "sign_head": "forgebound:copper_sign_head",
+        "small_blade": "forgebound:copper_small_blade",
+        "sword_blade": "forgebound:copper_sword_blade",
+        "tough_binding": "forgebound:copper_tough_binding",
+        "tough_rod": "forgebound:copper_tough_rod",
+        "wide_guard": "forgebound:copper_wide_guard"
+      }
+    },
+    {
+      "material": "forgebound:steel",
+      "fluid": "forgebound:molten_steel",
+      "temperature": 700,
+      "parts": {
+        "pickaxe": "forgebound:steel_pickaxe_head",
+        "hatchet": "forgebound:steel_hatchet_head",
+        "shovel": "forgebound:steel_shovel_head",
+        "sword_blade": "forgebound:steel_sword_blade"
+      }
+    },
+    {
+      "material": "forgebound:gold_element_reference",
+      "fluid": "forgebound:molten_gold",
+      "temperature": 1100,
+      "ingot_amount": 144
+    }
+  ]
+}

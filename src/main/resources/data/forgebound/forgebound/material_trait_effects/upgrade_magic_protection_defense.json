@@ -1,0 +1,8 @@
+{
+  "action": "protection",
+  "when": "magic_damage",
+  "amount": 0.09,
+  "level_cap": 3,
+  "held_or_worn": true,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_magic_protection_defense"}}
+}

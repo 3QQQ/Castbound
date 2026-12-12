@@ -1,0 +1,5 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "silky",
+  "ingredients": [{ "item": "forgebound:silky_jewel" }]
+}

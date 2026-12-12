@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:lead_boots",
+  "ingredients": [
+    {
+      "item": "minecraft:iron_block"
+    }
+  ]
+}

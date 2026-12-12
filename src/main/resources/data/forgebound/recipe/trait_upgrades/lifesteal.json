@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:lifesteal",
+  "ingredients": [
+    {"item": "forgebound:necrotic_bone"},
+    {"tag": "forgebound:modifiers/lifesteal_slime"},
+    {"tag": "forgebound:modifiers/lifesteal_catalysts"}
+  ]
+}

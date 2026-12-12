@@ -1,0 +1,13 @@
+{
+  "materials": [
+    "forgebound:bone"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:spike",
+      "models": [
+        "forgebound:ranged_stock_shaft"
+      ]
+    }
+  ]
+}

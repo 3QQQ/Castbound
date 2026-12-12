@@ -1,0 +1,19 @@
+{
+  "action": "worn_reduction",
+  "level_cap": 3,
+  "scope": {
+    "worn_reductions": [
+      {
+        "channel": "knockback",
+        "amount": 0.1,
+        "amount_stat": {"model": "forgebound:stock_actions", "stat": "slime_knockback_reduction"},
+        "max_ranks": 3
+      },
+      {
+        "channel": "fall",
+        "amount_stat": {"model": "forgebound:stock_actions", "stat": "slime_fall_reduction"},
+        "max_ranks": 1
+      }
+    ]
+  }
+}

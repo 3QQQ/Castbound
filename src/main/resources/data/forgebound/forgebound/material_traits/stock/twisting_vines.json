@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/twisting_vines",
+  "bindings": [
+    {"trait": "forgebound:entangled", "models": ["forgebound:binding"]},
+    {"trait": "forgebound:entangled_bowstring", "models": ["forgebound:ranged_bowstring"]},
+    {"trait": "forgebound:entwined", "models": ["forgebound:armor_maille"]}
+  ]
+}

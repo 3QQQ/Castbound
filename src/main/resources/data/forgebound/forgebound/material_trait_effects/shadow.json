@@ -1,0 +1,5 @@
+{
+  "action": "damage",
+  "when": "sneaking",
+  "amount": 1
+}

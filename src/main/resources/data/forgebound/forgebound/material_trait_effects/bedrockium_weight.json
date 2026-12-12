@@ -1,0 +1,8 @@
+{
+  "action": "held_status",
+  "when": "main_hand",
+  "effect": "minecraft:slowness",
+  "duration_ticks": 40,
+  "interval_ticks": 20,
+  "level_cap": 2
+}

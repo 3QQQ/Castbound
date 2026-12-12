@@ -1,0 +1,8 @@
+{
+  "action": "reflect_damage",
+  "when": "attack",
+  "amount": 1,
+  "held_or_worn": true,
+  "combat": {"flat_reflection": {"constant_stat": {"model": "forgebound:retaliation_actions", "stat": "spiky_constant"}, "random_stat": {"model": "forgebound:retaliation_actions", "stat": "spiky_random"}, "wear_stat": {"model": "forgebound:retaliation_actions", "stat": "spiky_wear"}, "constant": 1.25}},
+  "scope": {"chance_stat": {"model": "forgebound:retaliation_actions", "stat": "spiky_chance"}, "target": "handheld"}
+}

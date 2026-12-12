@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/zirconia",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

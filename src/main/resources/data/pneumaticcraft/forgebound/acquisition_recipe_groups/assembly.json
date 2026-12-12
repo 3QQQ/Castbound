@@ -1,0 +1,19 @@
+{
+  "machines": {
+    "pneumaticcraft:assembly_drill": {
+      "minimum_tier": 4
+    },
+    "pneumaticcraft:assembly_laser": {
+      "minimum_tier": 4
+    }
+  },
+  "format": {
+    "result": "result",
+    "process": 0,
+    "inputs": [
+      {
+        "field": "input"
+      }
+    ]
+  }
+}

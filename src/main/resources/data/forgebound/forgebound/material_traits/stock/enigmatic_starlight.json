@@ -1,0 +1,21 @@
+{
+  "material": "forgebound:stock/enigmatic_starlight",
+  "bindings": [
+    {
+      "trait": "forgebound:luminous",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:starlight",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

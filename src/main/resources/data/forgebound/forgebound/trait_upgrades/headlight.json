@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_headlight": 1
+  },
+  "targets": [
+    "helmet"
+  ],
+  "max_level": 1
+}

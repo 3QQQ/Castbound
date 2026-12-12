@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "forgebound:equipment_icon",
+  "textures": {
+    "layer0": "forgebound:item/travelgear/travel_wings"
+  },
+  "overlays": [
+    {"trait": "forgebound:upgrade_double_jump", "texture": "forgebound:item/travelgear/wings_doublejump"},
+    {"trait": "forgebound:upgrade_feather_fall", "texture": "forgebound:item/travelgear/wings_featherfall"},
+    {"modifier": "moss", "texture": "forgebound:item/travelgear/wings_moss"}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "material": "forgebound:stock/awakened_supremium_essence",
+  "items": [
+    "mysticalagriculture:awakened_supremium_essence"
+  ],
+  "model": "forgebound:essence_focus",
+  "definition": {
+    "category": "magic",
+    "state": "confirmed_game_stock",
+    "properties": {
+      "forgebound:magic_power": {
+        "value": 6,
+        "unit": "1",
+        "source": "Forgebound essence focus profile",
+        "conditions": "Awakened essence game rank",
+        "provenance": {
+          "evidence": "game"
+        }
+      }
+    }
+  }
+}

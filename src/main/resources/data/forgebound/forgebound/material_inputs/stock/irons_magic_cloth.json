@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/irons_magic_cloth",
+  "items": [
+    "irons_spellbooks:magic_cloth"
+  ],
+  "model": "forgebound:armor_maille",
+  "definition": {
+    "category": "organic",
+    "state": "compatibility_gameplay_profile",
+    "properties": {}
+  }
+}

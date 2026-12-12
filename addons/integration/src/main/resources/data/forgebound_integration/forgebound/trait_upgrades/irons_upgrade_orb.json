@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound_integration:irons_upgrade_orb": 1
+  },
+  "targets": [
+    "any"
+  ],
+  "max_level": 64
+}

@@ -1,0 +1,13 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "forgebound:equipment_icon",
+  "textures": {
+    "layer0": "forgebound:item/travelgear/travel_goggles"
+  },
+  "overlays": [
+    {"trait": "forgebound:upgrade_traveler_night_vision", "texture": "forgebound:item/travelgear/goggles_nightvision"},
+    {"trait": "forgebound_integration:thaumic_senses", "texture": "forgebound:item/travelgear/goggles_thaumic1"},
+    {"trait": "forgebound_integration:thaumic_vision", "texture": "forgebound:item/travelgear/goggles_thaumic2"},
+    {"modifier": "moss", "texture": "forgebound:item/travelgear/goggles_moss"}
+  ]
+}

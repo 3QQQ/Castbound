@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/ruby",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal"
+    }
+  ]
+}

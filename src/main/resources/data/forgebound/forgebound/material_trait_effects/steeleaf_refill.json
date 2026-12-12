@@ -1,0 +1,16 @@
+{
+  "action": "supplied_repair",
+  "level_cap": 64,
+  "equipped": {
+    "maintenance": {
+      "repair_supply": {
+        "item_tag": "forgebound:steeleaf_repair_sources",
+        "block_tag": "forgebound:steeleaf_repair_blocks",
+        "equipment_material": "forgebound:stock/steeleaf",
+        "rate_stat": {"model": "forgebound:stock_actions", "stat": "steeleaf_ticks_per_point"},
+        "block_units_stat": {"model": "forgebound:stock_actions", "stat": "steeleaf_block_units"},
+        "minimum_wear_stat": {"model": "forgebound:stock_actions", "stat": "steeleaf_repair_threshold"}
+      }
+    }
+  }
+}

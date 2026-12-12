@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BGB",
+    "GTG",
+    "BDB"
+  ],
+  "key": {
+    "B": {
+      "item": "forgebound:seared_bricks"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "T": {
+      "item": "forgebound:seared_tank"
+    },
+    "D": {
+      "item": "forgebound:smeltery_drain"
+    }
+  },
+  "result": {
+    "id": "forgebound_metallurgy:deep_tank_controller"
+  }
+}

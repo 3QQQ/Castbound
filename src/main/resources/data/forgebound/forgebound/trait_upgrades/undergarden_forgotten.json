@@ -1,0 +1,12 @@
+{
+  "targets": [
+    "harvest",
+    "melee",
+    "small_axe"
+  ],
+  "traits": {
+    "forgebound:undergarden_forgotten_mining": 1,
+    "forgebound:undergarden_forgotten_edge": 1
+  },
+  "max_level": 1
+}

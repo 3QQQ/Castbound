@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/forbidden_stellarite",
+  "items": [
+    "forbidden_arcanus:stellarite_piece"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  }
+}

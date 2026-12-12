@@ -1,0 +1,112 @@
+def apiVersion = providers.gradleProperty('forgebound_api_version')
+def apiSource = sourceSets.create('forgeboundApi') {
+    java.setSrcDirs(['src/api/java'])
+}
+
+neoForge.addModdingDependenciesTo apiSource
+neoForge.mods.named('forgebound') { sourceSet apiSource }
+sourceSets.main.compileClasspath += apiSource.output
+sourceSets.test.compileClasspath += apiSource.output
+sourceSets.test.runtimeClasspath += apiSource.output
+sourceSets.findAll { it.name in forgeboundAddonSourceSets }.each {
+    it.compileClasspath += apiSource.output
+}
+
+tasks.named('jar', Jar) { from apiSource.output }
+
+def apiJar = tasks.register('sdkApiJar', Jar) {
+    group = 'build'
+    archiveBaseName = 'forgebound-api'
+    archiveVersion = apiVersion
+    from apiSource.output
+    from('LICENSE') { into 'META-INF' }
+    manifest {
+        attributes('Specification-Title': 'Castbound Java API', 'Specification-Version': apiVersion.get())
+    }
+}
+def apiSources = tasks.register('sdkApiSourcesJar', Jar) {
+    group = 'build'
+    archiveBaseName = 'forgebound-api'
+    archiveVersion = apiVersion
+    archiveClassifier = 'sources'
+    from apiSource.allSource
+    from('LICENSE') { into 'META-INF' }
+}
+def apiDocs = tasks.register('sdkApiJavadoc', Javadoc) {
+    source = apiSource.allJava
+    classpath = apiSource.compileClasspath
+    destinationDir = layout.buildDirectory.dir('docs/api').get().asFile
+    options.encoding = 'UTF-8'
+    options.charSet = 'UTF-8'
+    options.addBooleanOption('notimestamp', true)
+    options.addStringOption('Xdoclint:none', '-quiet')
+}
+
+publishing {
+    publications {
+        forgeboundSdk(MavenPublication) {
+            groupId = 'dev.forgebound'
+            artifactId = 'forgebound-api'
+            version = apiVersion.get()
+            artifact apiJar
+            artifact apiSources
+            pom {
+                name = 'Castbound Java API'
+                description = 'Public compile-only Java API for Castbound on NeoForge 1.21.1'
+                licenses {
+                    license {
+                        name = 'MIT'
+                        url = 'https://opensource.org/license/mit'
+                    }
+                }
+            }
+        }
+    }
+    repositories {
+        maven {
+            name = 'sdk'
+            url = layout.buildDirectory.dir('sdk-repository')
+        }
+    }
+}
+
+def dataExample = tasks.register('sdkDataExample', Zip) {
+    archiveBaseName = 'forgebound-data-example'
+    archiveVersion = apiVersion
+    destinationDirectory = layout.buildDirectory.dir('distributions')
+    from 'examples/sdk-data-pack'
+    from 'LICENSE'
+}
+
+tasks.register('sdkBundle', Zip) {
+    group = 'build'
+    dependsOn 'publishForgeboundSdkPublicationToSdkRepository', apiDocs, dataExample
+    archiveBaseName = 'castbound-sdk'
+    archiveVersion = apiVersion
+    destinationDirectory = layout.buildDirectory.dir('distributions')
+    from(layout.buildDirectory.dir('sdk-repository')) {
+        include "dev/forgebound/forgebound-api/${apiVersion.get()}/**"
+        into 'repository'
+    }
+    from(layout.buildDirectory.dir('docs/api')) { into 'javadoc' }
+    from('docs/sdk') { into 'docs' }
+    from 'LICENSE'
+    from('sdk') {
+        include 'settings.gradle', 'build.gradle', 'schemas/**', 'kubejs/**', 'tests/**'
+        into 'tools'
+    }
+    from('examples/sdk-java-addon') {
+        include 'src/**', 'build.gradle', 'settings.gradle', 'gradle.properties', 'README.md'
+        into 'examples/java-addon'
+    }
+    from(files('gradlew', 'gradlew.bat')) { into 'examples/java-addon' }
+    from('TEMPLATE_LICENSE.txt') { into 'examples/java-addon' }
+    from('LICENSE') { into 'examples/java-addon' }
+    from('gradle/wrapper') { into 'examples/java-addon/gradle/wrapper' }
+    from(dataExample.flatMap { it.archiveFile }) { into 'examples' }
+    filesMatching('examples/java-addon/gradlew') { permissions { unix('rwxr-xr-x') } }
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+tasks.named('assemble') { dependsOn apiJar, apiSources }

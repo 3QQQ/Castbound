@@ -1,0 +1,12 @@
+{
+  "action": "status",
+  "effect": "forgebound:corroded",
+  "duration_ticks": 80,
+  "level_cap": 3,
+  "combat": {
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "corrosion_ticks"},
+      "duration_stat_base_only": true
+    }
+  }
+}

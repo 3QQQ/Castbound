@@ -1,0 +1,17 @@
+{
+  "material": "forgebound:stock/astral_frost_shard",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:frost",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_binding",
+    "components": {
+      "forgebound:part_definition": "forgebound:oak_crossbar"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_aluminum_brass",
+    "amount": 144
+  },
+  "result": {
+    "id": "forgebound:crossbar_cast"
+  },
+  "cooling_ticks": 50
+}

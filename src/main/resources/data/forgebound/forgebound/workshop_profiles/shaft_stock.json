@@ -1,0 +1,18 @@
+{
+  "materials": [
+    "forgebound:bone",
+    "forgebound:stock/reed_shaft",
+    "forgebound:stock/blaze_shaft",
+    "forgebound:cactus",
+    "forgebound:stock/timber",
+    "forgebound:stock/chorus_wood",
+    "forgebound:stock/treated_wood",
+    "forgebound:stock/bamboo"
+  ],
+  "model": "forgebound:ranged_stock_shaft",
+  "templates": [
+    {
+      "pattern": "rod"
+    }
+  ]
+}

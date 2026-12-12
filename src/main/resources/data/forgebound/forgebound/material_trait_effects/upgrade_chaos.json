@@ -1,0 +1,19 @@
+{
+  "action": "hit_variant",
+  "variants": [
+    {
+      "impact": "fire",
+      "amount": 2,
+      "duration_ticks": 40
+    },
+    {
+      "impact": "frost",
+      "amount": 2,
+      "duration_ticks": 40
+    },
+    {
+      "impact": "electric",
+      "amount": 2
+    }
+  ]
+}

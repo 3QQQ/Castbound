@@ -1,0 +1,6 @@
+{
+  "action": "target_damage",
+  "when": "projectile_submerged",
+  "amount": 0.15,
+  "scope": {"amount_stat": {"model": "forgebound:target_actions", "stat": "upgrade_fins_power"}}
+}

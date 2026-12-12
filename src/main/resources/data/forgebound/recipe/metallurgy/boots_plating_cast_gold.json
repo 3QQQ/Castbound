@@ -1,0 +1,19 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:stone_boots_plating"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_gold",
+    "amount": 288
+  },
+  "result": {
+    "id": "forgebound:boots_plating_cast"
+  },
+  "consume_mold": false,
+  "cooling_ticks": 50
+}

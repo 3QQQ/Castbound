@@ -1,0 +1,9 @@
+{
+  "items": {
+    "tool": "minecraft:netherite_pickaxe",
+    "helmet": "minecraft:netherite_helmet",
+    "chestplate": "minecraft:netherite_chestplate",
+    "leggings": "minecraft:netherite_leggings",
+    "boots": "minecraft:netherite_boots"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/sn",
+  "items": [
+    "chemlib:tin"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "Sn": 1
+    }
+  }
+}

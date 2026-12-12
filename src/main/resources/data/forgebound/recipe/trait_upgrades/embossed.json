@@ -1,0 +1,15 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": { "type": "neoforge:tag_empty", "tag": "forgebound:boss_trophies" }
+    }
+  ],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:embossed",
+  "ingredients": [
+    {
+      "tag": "forgebound:boss_trophies"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "forgebound:data_plate_helmet",
+    "forgebound:data_plate_chestplate",
+    "forgebound:data_plate_leggings",
+    "forgebound:data_plate_boots",
+    "forgebound:travel_goggles",
+    "forgebound:travel_vest",
+    "forgebound:travel_wings",
+    "forgebound:travel_boots"
+  ]
+}

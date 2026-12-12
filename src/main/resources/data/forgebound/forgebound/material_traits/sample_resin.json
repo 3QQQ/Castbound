@@ -1,0 +1,6 @@
+{
+  "material": "forgebound:sample_resin",
+  "bindings": [
+    {"trait": "forgebound:resin_insulation", "roles": ["handle", "binding"], "merge": "max"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/br",
+  "items": [
+    "chemlib:bromine"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "Br": 1
+    }
+  }
+}

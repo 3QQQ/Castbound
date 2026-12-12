@@ -1,0 +1,5 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:draconic",
+  "ingredients": [{"item": "minecraft:dragon_head"}]
+}

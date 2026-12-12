@@ -1,0 +1,17 @@
+{
+  "type": "forgebound_engineering:pressing",
+  "input": {
+    "item": "minecraft:iron_ingot"
+  },
+  "count": 5,
+  "die": {
+    "item": "forgebound:leggings_plating_cast"
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:iron_leggings_plating"
+    }
+  },
+  "ticks": 150
+}

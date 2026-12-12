@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/bi",
+  "items": [
+    "chemlib:bismuth"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "Bi": 1
+    }
+  }
+}

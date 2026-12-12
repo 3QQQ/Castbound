@@ -1,0 +1,17 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/core/breach",
+  "items": [
+    "apotheosis:gem"
+  ],
+  "component_values": {
+    "apotheosis:gem": "apotheosis:core/breach"
+  },
+  "texture_source": "apotheosis:textures/items/gems/breach.png",
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  }
+}

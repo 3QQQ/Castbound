@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:item_frame",
+  "ingredients": [
+    {
+      "item": "minecraft:item_frame"
+    },
+    {
+      "item": "minecraft:clock"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    }
+  ]
+}

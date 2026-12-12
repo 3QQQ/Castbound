@@ -1,0 +1,161 @@
+{
+  "category": "ceramic",
+  "state": "sintered_995pct_grain_5um",
+  "properties": {
+    "forgebound:density": {
+      "value": 3984,
+      "unit": "kg/m3",
+      "source": "NIST SRD 150 / Munro, evaluated sintered alpha-alumina",
+      "conditions": "At least 99.5% purity and at least 98% theoretical density. Converted from g/cm3.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://srdata.nist.gov/CeramicDataPortal/Pds/Scdaos",
+        "locator": "20 °C property table, mass density",
+        "temperature_k": 293.15,
+        "standard_uncertainty": 2
+      }
+    },
+    "forgebound:melting_point": {
+      "value": 2323.15,
+      "unit": "K",
+      "source": "NIST SRD 150 / Munro, evaluated sintered alpha-alumina",
+      "conditions": "Compiled melting point in the property summary. Converted from 2050 °C.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://srdata.nist.gov/CeramicDataPortal/Pds/Scdaos",
+        "locator": "Material summary, melting point",
+        "standard_uncertainty": 4
+      }
+    },
+    "forgebound:specific_heat": {
+      "value": 755,
+      "unit": "J/(kg*K)",
+      "source": "NIST SRD 150 / Munro, evaluated sintered alpha-alumina",
+      "conditions": "Validated estimate for the sintered grade.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://srdata.nist.gov/CeramicDataPortal/Pds/Scdaos",
+        "locator": "20 °C property table, specific heat",
+        "temperature_k": 293.15,
+        "standard_uncertainty": 15
+      }
+    },
+    "forgebound:thermal_expansion": {
+      "value": 0.0000046,
+      "unit": "1/K",
+      "source": "NIST SRD 150 / Munro, evaluated sintered alpha-alumina",
+      "conditions": "Reported expansion coefficient referenced to 0 °C.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://srdata.nist.gov/CeramicDataPortal/Pds/Scdaos",
+        "locator": "20 °C property table, expansion from 0 °C",
+        "temperature_k": 293.15,
+        "standard_uncertainty": 2e-7
+      }
+    },
+    "forgebound:thermal_conductivity": {
+      "value": 33,
+      "unit": "W/(m*K)",
+      "source": "NIST SRD 150 / Munro, evaluated sintered alpha-alumina",
+      "conditions": "Validated estimate for the sintered grade.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://srdata.nist.gov/CeramicDataPortal/Pds/Scdaos",
+        "locator": "20 °C property table, thermal conductivity",
+        "temperature_k": 293.15,
+        "standard_uncertainty": 2
+      }
+    },
+    "forgebound:hardness_vickers": {
+      "value": 15,
+      "unit": "GPa",
+      "source": "NIST SRD 150 / Munro, evaluated sintered alpha-alumina",
+      "conditions": "Vickers indentation with 1 kg nominal test load.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://srdata.nist.gov/CeramicDataPortal/Pds/Scdaos",
+        "locator": "20 °C property table, Vickers hardness",
+        "temperature_k": 293.15,
+        "standard_uncertainty": 2
+      }
+    },
+    "forgebound:tensile_strength": {
+      "value": 267,
+      "unit": "MPa",
+      "source": "NIST SRD 150 / Munro, evaluated sintered alpha-alumina",
+      "conditions": "Validated strength estimate for the sintered grade.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://srdata.nist.gov/CeramicDataPortal/Pds/Scdaos",
+        "locator": "20 °C property table, tensile strength",
+        "temperature_k": 293.15,
+        "standard_uncertainty": 30
+      }
+    },
+    "forgebound:elastic_modulus": {
+      "value": 416,
+      "unit": "GPa",
+      "source": "NIST SRD 150 / Munro, evaluated sintered alpha-alumina",
+      "conditions": "Validated elastic modulus for the sintered grade.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://srdata.nist.gov/CeramicDataPortal/Pds/Scdaos",
+        "locator": "20 °C property table, elastic modulus",
+        "temperature_k": 293.15,
+        "standard_uncertainty": 30
+      }
+    },
+    "forgebound:fracture_toughness": {
+      "value": 3.5,
+      "unit": "MPa*sqrt(m)",
+      "source": "NIST SRD 150 / Munro, evaluated sintered alpha-alumina",
+      "conditions": "Reference crack length 300 micrometres.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://srdata.nist.gov/CeramicDataPortal/Pds/Scdaos",
+        "locator": "20 °C property table, fracture toughness",
+        "temperature_k": 293.15,
+        "standard_uncertainty": 0.5
+      }
+    },
+    "forgebound:compressive_strength": {
+      "value": 3000,
+      "unit": "MPa",
+      "source": "NIST SRD 150 / Munro, evaluated sintered alpha-alumina",
+      "conditions": "Validated estimate. Converted from GPa.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://srdata.nist.gov/CeramicDataPortal/Pds/Scdaos",
+        "locator": "20 °C property table, compressive strength",
+        "temperature_k": 293.15,
+        "standard_uncertainty": 500
+      }
+    },
+    "forgebound:flexural_strength": {
+      "value": 380,
+      "unit": "MPa",
+      "source": "NIST SRD 150 / Munro, evaluated sintered alpha-alumina",
+      "conditions": "Validated estimate for the sintered grade.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://srdata.nist.gov/CeramicDataPortal/Pds/Scdaos",
+        "locator": "20 °C property table, flexural strength",
+        "temperature_k": 293.15,
+        "standard_uncertainty": 50
+      }
+    },
+    "forgebound:log_wear_coefficient": {
+      "value": -6,
+      "unit": "1",
+      "source": "NIST SRD 150 / Munro, evaluated sintered alpha-alumina",
+      "conditions": "Dry alumina on alumina at 2 GPa contact stress. Value and uncertainty are in log10 units.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://srdata.nist.gov/CeramicDataPortal/Pds/Scdaos",
+        "locator": "20 °C property table, log10 wear coefficient",
+        "temperature_k": 293.15,
+        "standard_uncertainty": 1
+      }
+    }
+  }
+}

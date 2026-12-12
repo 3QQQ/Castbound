@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:netherite_ingot",
+    {
+      "id": "#c:ingots/hepatizon",
+      "required": false
+    }
+  ]
+}

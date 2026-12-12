@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_lead_boots": 1,
+    "forgebound:upgrade_lead_boots_weight": 1
+  },
+  "targets": [
+    "boots"
+  ],
+  "max_level": 1
+}

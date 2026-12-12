@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "side": "forgebound:block/metallurgy/smeltery_side",
+    "top": "forgebound:block/metallurgy/smeltery_side",
+    "front": "forgebound:block/metallurgy/smeltery_active",
+    "particle": "forgebound:block/metallurgy/smeltery_side"
+  }
+}

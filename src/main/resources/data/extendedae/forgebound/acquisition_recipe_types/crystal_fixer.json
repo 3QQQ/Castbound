@@ -1,0 +1,7 @@
+{
+  "minimum_tier": 4,
+  "result": "output",
+  "process": 0,
+  "result_policy": "native_process",
+  "inputs": []
+}

@@ -1,0 +1,6 @@
+{
+  "drops": ["chemica:raw_molybdenum"],
+  "silk_touch_drops": ["chemica:deepslate_molybdenum_ore"],
+  "tool": "minecraft:diamond_pickaxe",
+  "tier": 4
+}

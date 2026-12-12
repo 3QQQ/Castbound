@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:ore_crystal/tin",
+  "items": [
+    "alltheores:tin_crystal"
+  ],
+  "tags": [
+    "c:crystals/tin"
+  ],
+  "definition": {
+    "category": "crystal",
+    "state": "ore_refining_intermediate"
+  }
+}

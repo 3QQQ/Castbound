@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/hazen_solar_core",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

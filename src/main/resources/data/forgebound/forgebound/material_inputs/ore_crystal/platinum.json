@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:ore_crystal/platinum",
+  "items": [
+    "alltheores:platinum_crystal"
+  ],
+  "tags": [
+    "c:crystals/platinum"
+  ],
+  "definition": {
+    "category": "crystal",
+    "state": "ore_refining_intermediate"
+  }
+}

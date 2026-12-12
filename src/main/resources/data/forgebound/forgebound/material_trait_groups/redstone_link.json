@@ -1,0 +1,12 @@
+{
+  "materials": [
+    "forgebound:stock/excessive_resonating_redstone_crystal",
+    "forgebound:stock/appflux_redstone_crystal",
+    "forgebound:stock/mr_red_alloy"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:redstone_link"
+    }
+  ]
+}

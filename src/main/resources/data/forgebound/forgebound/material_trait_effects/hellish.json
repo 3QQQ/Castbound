@@ -1,0 +1,6 @@
+{
+  "action": "target_damage",
+  "when": "fire_vulnerable_target",
+  "amount": 2,
+  "scope": {"amount_stat": {"model": "forgebound:target_actions", "stat": "hellish"}, "target": "handheld"}
+}

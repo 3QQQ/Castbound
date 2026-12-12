@@ -1,0 +1,19 @@
+{
+  "materials": [
+    "forgebound:c11000_annealed"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:conductive",
+      "roles": [
+        "head",
+        "handle",
+        "tough_handle",
+        "plate"
+      ]
+    }
+  ],
+  "excluded_presets": [
+    "forgebound:classic"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "forgebound:part_icon",
+  "textures": {
+    "particle": "forgebound:item/parts/copper_largeplate"
+  },
+  "parts": {
+    "forgebound:oak_large_plate": "forgebound:item/parts/wood_largeplate",
+    "forgebound:copper_large_plate": "forgebound:item/parts/copper_largeplate",
+    "forgebound:obsidian_large_plate": "forgebound:item/parts/obsidian_largeplate",
+    "forgebound_large_demo:copper_plate": "forgebound:item/parts/copper_largeplate",
+    "forgebound_large_demo:half_hard_plate": "forgebound:item/parts/copper_largeplate"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "routes": [
+    {
+      "result": "item_output",
+      "process": 0,
+      "minimum_tier": 3,
+      "inputs": [
+        {
+          "field": "item_input"
+        },
+        {
+          "field": "fluid_input",
+          "kind": "fluid"
+        },
+        {
+          "field": "chemical_input",
+          "kind": "chemical"
+        }
+      ]
+    },
+    {
+      "result": "chemical_output",
+      "result_kind": "chemical",
+      "process": 0,
+      "minimum_tier": 3,
+      "inputs": [
+        {
+          "field": "item_input"
+        },
+        {
+          "field": "fluid_input",
+          "kind": "fluid"
+        },
+        {
+          "field": "chemical_input",
+          "kind": "chemical"
+        }
+      ]
+    }
+  ]
+}

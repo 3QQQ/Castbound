@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:sleeves",
+  "ingredients": [
+    {
+      "item": "forgebound:silky_cloth"
+    },
+    {
+      "tag": "forgebound:sleeve_fasteners"
+    },
+    {
+      "item": "forgebound:silky_cloth"
+    }
+  ]
+}

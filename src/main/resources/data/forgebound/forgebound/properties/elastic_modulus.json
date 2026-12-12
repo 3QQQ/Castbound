@@ -1,0 +1,6 @@
+{
+  "unit": "GPa",
+  "min": 0,
+  "max": 10000,
+  "group": "mechanical"
+}

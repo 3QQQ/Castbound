@@ -1,0 +1,16 @@
+{
+  "routes": [
+    {
+      "result": "baseRecipe.result",
+      "process": 0,
+      "when": {"field": "baseRecipe.type", "equals": "minecraft:crafting_shaped"},
+      "inputs": [{"field": "baseRecipe.key", "pattern": "baseRecipe.pattern"}]
+    },
+    {
+      "result": "baseRecipe.result",
+      "process": 0,
+      "when": {"field": "baseRecipe.type", "equals": "minecraft:crafting_shapeless"},
+      "inputs": [{"field": "baseRecipe.ingredients", "list": true}]
+    }
+  ]
+}

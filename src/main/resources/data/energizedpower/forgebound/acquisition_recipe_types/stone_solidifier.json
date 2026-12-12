@@ -1,0 +1,19 @@
+{
+  "result": "output",
+  "minimum_tier": 3,
+  "live_recipes": true,
+  "inputs": [
+    {
+      "field": "waterAmount",
+      "kind": "fluid",
+      "fixed_resource": "minecraft:water",
+      "optional": true
+    },
+    {
+      "field": "lavaAmount",
+      "kind": "fluid",
+      "fixed_resource": "minecraft:lava",
+      "optional": true
+    }
+  ]
+}

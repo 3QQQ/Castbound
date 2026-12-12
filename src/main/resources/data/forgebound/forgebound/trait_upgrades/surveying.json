@@ -1,0 +1,4 @@
+{
+  "traits": {"forgebound:block_inspection": 1},
+  "targets": ["handheld", "launcher", "helmet"]
+}

@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/bloodgem",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

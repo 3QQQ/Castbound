@@ -1,0 +1,9 @@
+{
+  "action": "crystalshot",
+  "amount": 4,
+  "equipped": {
+    "crystal_items": [
+      "forgebound:slime_crystal"
+    ]
+  }
+}

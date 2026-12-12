@@ -1,0 +1,5 @@
+{
+  "action": "energy_capacity",
+  "amount": 0.25,
+  "scope": {"amount_stat": {"model": "forgebound:stock_actions", "stat": "energize_capacity_rate"}}
+}

@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:cobalt_element_reference",
+  "bindings": [
+    {
+      "trait": "forgebound:reinforced",
+      "level": 2,
+      "merge": "max"
+    }
+  ]
+}

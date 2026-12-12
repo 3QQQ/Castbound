@@ -1,0 +1,5 @@
+{
+  "materials": ["forgebound:c11000_annealed","forgebound:c11000_half_hard"],
+  "excluded_presets": ["forgebound:classic"],
+  "bindings": [{"trait": "forgebound:established", "roles": ["head","handle","binding","plate","tough_handle","tough_binding"]}]
+}

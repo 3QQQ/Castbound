@@ -1,0 +1,32 @@
+{
+  "action": "spitting",
+  "level_cap": 3,
+  "equipped": {
+    "use_charge": {
+      "ticks": 16,
+      "forward": 1.2,
+      "travel_ticks": 25,
+      "draw_time_stat": {"model": "forgebound:equipped_actions", "stat": "charge_draw_time"},
+      "force_stat": {"model": "forgebound:equipped_actions", "stat": "charge_force"},
+      "travel_time_stat": {"model": "forgebound:equipped_actions", "stat": "charge_travel_time"}
+    }
+  },
+  "reserve": {
+    "fluid_use": {
+      "dose": 250,
+      "dose_stat": {"model": "forgebound:fluid_actions", "stat": "equipment_fluid_dose_mb"},
+      "effects": [
+        { "tag": "c:potion", "outcome": "potion" },
+        {
+          "tag": "minecraft:water",
+          "outcome": "extinguish"
+        },
+        {
+          "tag": "minecraft:lava",
+          "outcome": "ignite",
+          "duration_ticks": 80
+        }
+      ]
+    }
+  }
+}

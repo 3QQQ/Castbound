@@ -1,0 +1,5 @@
+{
+  "action": "immunity",
+  "effect": "minecraft:darkness",
+  "scope": {"clear_active_effects":true}
+}

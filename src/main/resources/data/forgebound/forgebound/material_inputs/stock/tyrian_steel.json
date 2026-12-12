@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/tyrian_steel",
+  "items": [
+    "silentgear:tyrian_steel_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "metal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/refractory_metal",
+    "properties": {}
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "item.forgebound_progression.training_manual": "Artisan Training Manual",
+  "forgebound_progression.training": "Level %s · XP %s · Practice %s · %s",
+  "forgebound_progression.level_up": "%s reached level %s",
+  "forgebound_progression.focus.none": "General",
+  "forgebound_progression.focus.miner": "Mining",
+  "forgebound_progression.focus.combat": "Combat",
+  "forgebound_progression.focus.defense": "Defense",
+  "forgebound_progression.manual_use": "Hold level-one gear in the opposite hand and use the manual to select a focus.",
+  "forgebound_progression.next_level": "Next level at %s total XP"
+}

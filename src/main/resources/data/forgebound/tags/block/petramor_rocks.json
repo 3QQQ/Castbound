@@ -1,0 +1,10 @@
+{
+  "values": [
+    "#minecraft:base_stone_overworld",
+    "#minecraft:base_stone_nether",
+    "minecraft:end_stone",
+    {"id": "#c:stones", "required": false},
+    {"id": "#c:cobblestones", "required": false},
+    {"id": "#c:ores", "required": false}
+  ]
+}

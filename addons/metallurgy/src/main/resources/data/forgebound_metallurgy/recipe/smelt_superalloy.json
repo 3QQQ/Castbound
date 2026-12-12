@@ -1,0 +1,11 @@
+{
+  "type": "forgebound_metallurgy:heating",
+  "ingredient": {
+    "item": "forgebound_metallurgy:superalloy_charge"
+  },
+  "result": {
+    "id": "forgebound_metallurgy:cobalt_superalloy"
+  },
+  "temperature": 1450,
+  "ticks": 240
+}

@@ -1,0 +1,30 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:bucketing",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/steel"
+      }
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "forgebound:seared_faucet"
+    },
+    {
+      "item": "minecraft:bucket"
+    },
+    {
+      "item": "forgebound:seared_faucet"
+    },
+    {
+      "tag": "c:ingots/steel"
+    },
+    {
+      "tag": "c:ingots/steel"
+    }
+  ]
+}

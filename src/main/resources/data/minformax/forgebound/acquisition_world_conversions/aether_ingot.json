@@ -1,0 +1,8 @@
+{
+  "consumed": {
+    "minformax:quantum_foam": 1
+  },
+  "dimension": "minecraft:overworld",
+  "tier": 4,
+  "condition": "overworld/dropped_foam_above_y_1000"
+}

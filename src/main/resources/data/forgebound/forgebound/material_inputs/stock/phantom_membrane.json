@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/phantom_membrane",
+  "items": [
+    "minecraft:phantom_membrane"
+  ],
+  "model": "forgebound:armor_maille",
+  "definition": {
+    "category": "organic",
+    "state": "confirmed_game_stock",
+    "properties": {}
+  }
+}

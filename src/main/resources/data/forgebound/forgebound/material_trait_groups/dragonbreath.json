@@ -1,0 +1,17 @@
+{
+  "materials": [
+    "forgebound:stock/draconium",
+    "forgebound:stock/draconium_awakened",
+    "forgebound:stock/fire_dragonsteel",
+    "forgebound:stock/ice_dragonsteel",
+    "forgebound:stock/lightning_dragonsteel"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:dragonbreath",
+      "roles": [
+        "head"
+      ]
+    }
+  ]
+}

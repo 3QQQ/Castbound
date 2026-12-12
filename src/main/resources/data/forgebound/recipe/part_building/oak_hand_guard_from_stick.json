@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "hand_guard",
+  "material": {
+    "item": "minecraft:stick"
+  },
+  "input_units": 1,
+  "result": {
+    "id": "forgebound:data_binding",
+    "components": {
+      "forgebound:part_definition": "forgebound:oak_hand_guard"
+    }
+  }
+}

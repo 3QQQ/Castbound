@@ -1,0 +1,64 @@
+{
+  "preset": "forgebound:hybrid",
+  "part_models": {
+    "example:curve_head": {
+      "stats": {
+        "durability": {
+          "base": 40,
+          "min": 1,
+          "max": 10000,
+          "terms": [
+            {
+              "property": "forgebound:tensile_strength",
+              "weight": 100,
+              "reference": 280,
+              "transform": {"type": "power", "exponent": 2}
+            }
+          ]
+        },
+        "mining_speed": {
+          "base": 2,
+          "min": 0.1,
+          "max": 100,
+          "terms": [
+            {
+              "property": "forgebound:density",
+              "weight": 4,
+              "reference": 8530,
+              "transform": {
+                "type": "piecewise",
+                "points": [
+                  {"input": 0, "output": 0},
+                  {"input": 1, "output": 1.5},
+                  {"input": 2, "output": 2}
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "global_overrides": {
+    "example:brass": {
+      "material": "forgebound:c26000_annealed",
+      "properties": {
+        "forgebound:tensile_strength": {
+          "value": 420,
+          "unit": "MPa",
+          "source": "Example server configuration",
+          "conditions": "Game tuning for the curve example",
+          "provenance": {"evidence": "game"}
+        }
+      }
+    }
+  },
+  "overrides": {
+    "example:curve_brass": {
+      "material": "forgebound:c26000_annealed",
+      "part": "example:curve_head",
+      "multipliers": {"durability": 1.2},
+      "fixed": {"mining_speed": 9}
+    }
+  }
+}

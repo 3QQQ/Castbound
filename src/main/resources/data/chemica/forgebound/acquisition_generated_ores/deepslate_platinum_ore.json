@@ -1,0 +1,7 @@
+{
+  "drops": ["chemica:raw_platinum"],
+  "silk_touch_drops": ["chemica:deepslate_platinum_ore"],
+  "tool": "minecraft:iron_pickaxe",
+  "fallback_tools": ["minecraft:diamond_pickaxe"],
+  "tier": 3
+}

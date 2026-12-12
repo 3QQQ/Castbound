@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/ed_crystal_molybdenum",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

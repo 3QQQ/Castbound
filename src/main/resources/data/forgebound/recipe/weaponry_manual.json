@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [{"item": "forgebound:smelting_manual"}],
+  "result": {"id": "forgebound:weaponry_manual"}
+}

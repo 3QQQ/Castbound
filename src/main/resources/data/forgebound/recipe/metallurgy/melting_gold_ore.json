@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": [
+    { "item": "minecraft:gold_ore" },
+    { "item": "forgebound:gold_gravel_ore" }
+  ],
+  "fluid": {
+    "id": "forgebound:molten_gold",
+    "amount": 288
+  },
+  "temperature": 400
+}

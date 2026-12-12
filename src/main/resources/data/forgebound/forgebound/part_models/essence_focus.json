@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "magic_power": {
+      "base": 0,
+      "min": 0,
+      "max": 10000,
+      "terms": [
+        {
+          "property": "forgebound:magic_power",
+          "weight": 1,
+          "reference": 1
+        }
+      ]
+    }
+  }
+}

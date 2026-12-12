@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:equipment_shell_storage": 1
+  },
+  "targets": [
+    "leggings"
+  ]
+}

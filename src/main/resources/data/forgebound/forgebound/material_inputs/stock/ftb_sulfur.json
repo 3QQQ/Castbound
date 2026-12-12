@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/ftb_sulfur",
+  "items": [
+    "ftbmaterials:sulfur_gem"
+  ],
+  "definition": {
+    "category": "mineral",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

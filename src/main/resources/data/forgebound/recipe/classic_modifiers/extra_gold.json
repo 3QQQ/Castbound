@@ -1,0 +1,5 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "extra_gold",
+  "ingredients": [{ "item": "minecraft:diamond" }, { "item": "minecraft:gold_block" }]
+}

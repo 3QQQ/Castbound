@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "boots_plating",
+  "material": {
+    "item": "minecraft:cobblestone"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:stone_boots_plating"
+    }
+  }
+}

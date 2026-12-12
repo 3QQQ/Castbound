@@ -1,0 +1,11 @@
+{
+  "traits": {
+    "forgebound:upgrade_springy": 1,
+    "forgebound:upgrade_springy_cushion": 1,
+    "forgebound:upgrade_guard_springy": 1
+  },
+  "targets": [
+    "defense"
+  ],
+  "max_level": 2
+}

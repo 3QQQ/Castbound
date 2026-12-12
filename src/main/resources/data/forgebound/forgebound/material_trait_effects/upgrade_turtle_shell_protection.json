@@ -1,0 +1,7 @@
+{
+  "action": "protection",
+  "when": "immersed",
+  "amount": 0.07,
+  "level_cap": 2,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_turtle_shell_protection"}}
+}

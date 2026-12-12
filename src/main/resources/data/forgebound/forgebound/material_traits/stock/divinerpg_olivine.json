@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/divinerpg_olivine",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

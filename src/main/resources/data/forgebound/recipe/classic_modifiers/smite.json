@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "smite",
+  "materials": [
+    {
+      "ingredient": {
+        "item": "forgebound:consecrated_soil"
+      },
+      "units": 1
+    }
+  ]
+}

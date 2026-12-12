@@ -1,0 +1,24 @@
+{
+  "category": "alloy",
+  "state": "authored_sdk_example",
+  "properties": {
+    "forgebound:classic_durability": {
+      "value": 180,
+      "unit": "1",
+      "source": "Castbound SDK example",
+      "conditions": "Authored sample tool durability.",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_mining_speed": {
+      "value": 4.7,
+      "unit": "1",
+      "source": "Castbound SDK example",
+      "conditions": "Authored sample tool speed.",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

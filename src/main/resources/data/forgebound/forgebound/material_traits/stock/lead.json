@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/lead",
+  "bindings": [
+    {
+      "trait": "forgebound:toxic",
+      "roles": ["head"],
+      "merge": "max"
+    }
+  ]
+}

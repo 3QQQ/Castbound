@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumcraft:goggles_of_revealing",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:goggles_revealing",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:ore_crystal/silver",
+  "items": [
+    "alltheores:silver_crystal"
+  ],
+  "tags": [
+    "c:crystals/silver"
+  ],
+  "definition": {
+    "category": "crystal",
+    "state": "ore_refining_intermediate"
+  }
+}

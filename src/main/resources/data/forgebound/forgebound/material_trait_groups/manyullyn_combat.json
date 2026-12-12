@@ -1,0 +1,8 @@
+{
+  "materials": ["forgebound:manyullyn"],
+  "excluded_presets": ["forgebound:classic"],
+  "bindings": [
+    {"trait": "forgebound:insatiable", "roles": ["head"]},
+    {"trait": "forgebound:coldblooded", "roles": ["handle", "binding", "plate", "tough_handle", "tough_binding"]}
+  ]
+}

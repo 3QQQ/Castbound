@@ -1,0 +1,11 @@
+{
+  "source_block": "ae2:damaged_budding_quartz",
+  "budding_block": "neoecoae:chipped_budding_energized_crystal",
+  "harvest_block": "neoecoae:chipped_budding_energized_crystal",
+  "result": "neoecoae:damaged_budding_energized_crystal",
+  "lightning_rod": "minecraft:lightning_rod",
+  "tool": "minecraft:stone_pickaxe",
+  "strikes_per_conversion": 3,
+  "growth_checks": 0,
+  "tier": 3
+}

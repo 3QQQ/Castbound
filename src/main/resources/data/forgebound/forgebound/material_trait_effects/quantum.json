@@ -1,0 +1,8 @@
+{
+  "action": "shield_pierce",
+  "chance": 0,
+  "level_cap": 3,
+  "scope": {
+    "chance_stat": {"model": "forgebound:stock_actions", "stat": "shield_pierce_chance"}
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "action": "worn_status",
+  "when": "sneaking",
+  "effect": "minecraft:invisibility",
+  "duration_ticks": 12,
+  "interval_ticks": 5
+}

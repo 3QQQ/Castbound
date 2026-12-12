@@ -1,0 +1,16 @@
+{
+  "machines": {
+    "exdeorum:sieve": {"minimum_tier": 2},
+    "exdeorum:compressed_sieve": {"minimum_tier": 2}
+  },
+  "format": {
+    "result": "result",
+    "result_roll": "result_amount",
+    "expected_roll": true,
+    "process": 0,
+    "inputs": [
+      {"field": "ingredient"},
+      {"field": "mesh", "retained": true}
+    ]
+  }
+}

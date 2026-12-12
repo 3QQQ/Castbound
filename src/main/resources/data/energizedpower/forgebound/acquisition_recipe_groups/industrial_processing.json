@@ -1,0 +1,57 @@
+{
+  "machines": {
+    "energizedpower:charger": {
+      "minimum_tier": 3,
+      "tier_requirements": [
+        {
+          "field": "energy",
+          "at_least": 524288,
+          "tier": 4
+        },
+        {
+          "field": "energy",
+          "at_least": 8388608,
+          "tier": 5
+        }
+      ]
+    },
+    "energizedpower:energizer": {
+      "minimum_tier": 3,
+      "tier_requirements": [
+        {
+          "field": "energy",
+          "at_least": 524288,
+          "tier": 4
+        },
+        {
+          "field": "energy",
+          "at_least": 8388608,
+          "tier": 5
+        }
+      ]
+    },
+    "energizedpower:compressor": {
+      "minimum_tier": 2
+    },
+    "energizedpower:crusher": {
+      "minimum_tier": 2
+    },
+    "energizedpower:metal_press": {
+      "minimum_tier": 3
+    }
+  },
+  "format": {
+    "result": "output",
+    "live_recipes": true,
+    "inputs": [
+      {
+        "field": "ingredient"
+      },
+      {
+        "field": "pressMold",
+        "optional": true,
+        "retained": true
+      }
+    ]
+  }
+}

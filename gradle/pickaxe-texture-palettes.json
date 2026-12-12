@@ -1,0 +1,10 @@
+{
+  "forgebound:c11000_annealed": "copper",
+  "forgebound:c11000_half_hard": "copper",
+  "forgebound:oak_white_12pct": "wood",
+  "forgebound:paper": "paper",
+  "forgebound:sample_resin": {
+    "000": "FF000000",
+    "255": "FFFFFFFF"
+  }
+}

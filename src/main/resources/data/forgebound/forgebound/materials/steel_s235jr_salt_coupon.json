@@ -1,0 +1,17 @@
+{
+  "category": "alloy",
+  "state": "s235jr_plate_336h_salt_coupons",
+  "properties": {
+    "forgebound:corrosion_rate": {
+      "value": 0.036518,
+      "unit": "mm/year",
+      "source": "Buruiană et al., Materials 17(23), 5979 (2024)",
+      "conditions": "Gravimetric rate after 336 h in 3.5% NaCl. Ground S235JR plate coupons. Annualized value for the reported exposure only.",
+      "provenance": {
+        "evidence": "measured",
+        "source_url": "https://www.mdpi.com/1996-1944/17/23/5979",
+        "locator": "Section 3.4 and Figure 8(a), 336 h"
+      }
+    }
+  }
+}

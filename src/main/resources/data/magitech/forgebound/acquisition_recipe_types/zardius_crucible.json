@@ -1,0 +1,79 @@
+{
+  "routes": [
+    {
+      "result": "result",
+      "skip_present": [
+        "fluid_result.id"
+      ],
+      "live_recipes": true,
+      "process": 1,
+      "minimum_tier": 3,
+      "inputs": [
+        {
+          "field": "ingredients",
+          "list": true
+        },
+        {
+          "field": "fluid_ingredient",
+          "kind": "fluid",
+          "count": "amount"
+        },
+        {
+          "field": "mana",
+          "fixed_resource": "magitech:mana_vessel",
+          "fixed_state": "machine_mana"
+        },
+        {
+          "field": "",
+          "fixed_resource": "magitech:zardius_crucible",
+          "fixed_count": 1,
+          "retained": true
+        },
+        {
+          "field": "",
+          "fixed_resource": "minecraft:campfire",
+          "fixed_count": 1,
+          "retained": true
+        }
+      ]
+    },
+    {
+      "result": "fluid_result",
+      "result_kind": "fluid",
+      "skip_present": [
+        "result.id"
+      ],
+      "live_recipes": true,
+      "process": 1,
+      "minimum_tier": 3,
+      "inputs": [
+        {
+          "field": "ingredients",
+          "list": true
+        },
+        {
+          "field": "fluid_ingredient",
+          "kind": "fluid",
+          "count": "amount"
+        },
+        {
+          "field": "mana",
+          "fixed_resource": "magitech:mana_vessel",
+          "fixed_state": "machine_mana"
+        },
+        {
+          "field": "",
+          "fixed_resource": "magitech:zardius_crucible",
+          "fixed_count": 1,
+          "retained": true
+        },
+        {
+          "field": "",
+          "fixed_resource": "minecraft:campfire",
+          "fixed_count": 1,
+          "retained": true
+        }
+      ]
+    }
+  ]
+}

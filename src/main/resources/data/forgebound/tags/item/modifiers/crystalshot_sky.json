@@ -1,0 +1,9 @@
+{
+  "values": [
+    "forgebound:blue_slime_crystal",
+    {
+      "id": "tconstruct:sky_slime_crystal_cluster",
+      "required": false
+    }
+  ]
+}

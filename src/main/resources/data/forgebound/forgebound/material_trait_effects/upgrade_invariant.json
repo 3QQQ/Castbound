@@ -1,0 +1,6 @@
+{
+  "action": "damage",
+  "when": "mild",
+  "amount": 0.12,
+  "level_cap": 3
+}

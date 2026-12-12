@@ -1,0 +1,6 @@
+{
+  "drops": ["minecraft:quartz"],
+  "silk_touch_drops": ["minecraft:nether_quartz_ore"],
+  "tool": "minecraft:stone_pickaxe",
+  "tier": 2
+}

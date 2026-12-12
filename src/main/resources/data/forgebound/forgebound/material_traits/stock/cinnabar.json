@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/cinnabar",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

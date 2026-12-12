@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/regalium",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

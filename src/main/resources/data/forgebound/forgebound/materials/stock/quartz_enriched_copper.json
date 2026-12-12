@@ -1,0 +1,6 @@
+{
+  "category": "alloy",
+  "state": "mod_identity_game_stock",
+  "parent": "forgebound:stock_profiles/worked_alloy",
+  "properties": {}
+}

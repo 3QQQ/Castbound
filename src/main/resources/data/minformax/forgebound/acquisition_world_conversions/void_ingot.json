@@ -1,0 +1,8 @@
+{
+  "consumed": {
+    "minformax:quantum_foam": 1
+  },
+  "dimension": "minecraft:the_end",
+  "tier": 4,
+  "condition": "end/dropped_foam_below_y_0"
+}

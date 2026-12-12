@@ -1,0 +1,7 @@
+{
+  "action": "guard",
+  "when": "radiation",
+  "amount": 0.5,
+  "held_or_worn": true,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "radioactive_shield"}}
+}

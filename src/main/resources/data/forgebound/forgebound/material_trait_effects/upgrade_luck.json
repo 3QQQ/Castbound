@@ -1,0 +1,6 @@
+{
+  "action": "loot_luck",
+  "amount": 1,
+  "level_cap": 3,
+  "scope": {"amount_stat": {"model": "forgebound:reward_actions", "stat": "loot_luck"}}
+}

@@ -1,0 +1,30 @@
+{
+  "category": "metal",
+  "state": "generic_game_stock",
+  "parent": "forgebound:stock_profiles/refractory_metal",
+  "properties": {
+    "forgebound:electrical_resistivity": {
+      "value": 5.28e-8,
+      "unit": "ohm*m",
+      "source": "Desai, Chu, James and Ho, evaluated electrical resistivity of selected elements",
+      "conditions": "Reference for high-purity bulk tungsten. Used as the nominal gameplay reference for this ingot.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://doi.org/10.1063/1.555723",
+        "locator": "Table 5, W, corrected solid resistivity at 293 K",
+        "temperature_k": 293
+      }
+    },
+    "forgebound:density": {
+      "value": 19300,
+      "unit": "kg/m3",
+      "source": "NIST X-Ray Mass Attenuation Coefficients",
+      "conditions": "Nominal elemental media density for the NIST attenuation evaluation, converted from g/cm3. No specimen state or temperature is specified.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html",
+        "locator": "Table 1, W (Z = 74)"
+      }
+    }
+  }
+}

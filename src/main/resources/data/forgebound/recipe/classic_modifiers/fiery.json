@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "fiery",
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:blaze_powder"
+      },
+      "units": 1
+    }
+  ]
+}

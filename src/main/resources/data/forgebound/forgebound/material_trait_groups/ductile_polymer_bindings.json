@@ -1,0 +1,13 @@
+{
+  "materials": [
+    "forgebound:stock/plastic_sheet",
+    "forgebound:stock/rubber",
+    "forgebound:stock/nylon"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:ductile",
+      "roles": ["binding"]
+    }
+  ]
+}

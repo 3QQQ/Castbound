@@ -1,0 +1,7 @@
+{
+  "materials": ["forgebound:ardite"],
+  "excluded_presets": ["forgebound:classic"],
+  "bindings": [
+    {"trait": "forgebound:petramor", "roles": ["handle","binding","tough_handle","tough_binding"]}
+  ]
+}

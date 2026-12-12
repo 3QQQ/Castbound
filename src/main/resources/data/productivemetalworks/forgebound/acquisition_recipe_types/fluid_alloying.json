@@ -1,0 +1,13 @@
+{
+  "result": "result",
+  "result_kind": "fluid",
+  "process": 0,
+  "minimum_tier": 3,
+  "inputs": [
+    {
+      "field": "fluids",
+      "list": true,
+      "kind": "fluid"
+    }
+  ]
+}

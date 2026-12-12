@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:tool_belt_3",
+  "ingredients": [
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "tag": "forgebound:tool_belt_rose_stock"
+    },
+    {
+      "item": "minecraft:leather"
+    }
+  ]
+}

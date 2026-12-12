@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/excessive_sun_crystal",
+  "items": [
+    "excessive_utilities:sun_crystal"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "compatibility_gameplay_material",
+    "parent": "forgebound:stock_profiles/hard_crystal"
+  }
+}

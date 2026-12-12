@@ -1,0 +1,5 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:banner",
+  "ingredients": [{ "tag": "minecraft:banners" }]
+}

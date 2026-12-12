@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/lead_platinum",
+  "items": [
+    "nuclearcraft:lead_platinum_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/soft_metal",
+    "properties": {}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "action": "springing",
+  "equipped": {
+    "use_charge": {
+      "ticks": 14,
+      "forward": 0.32,
+      "lift": 1.25,
+      "draw_time_stat": {"model": "forgebound:equipped_actions", "stat": "charge_draw_time"},
+      "force_stat": {"model": "forgebound:equipped_actions", "stat": "charge_force"}
+    }
+  }
+}

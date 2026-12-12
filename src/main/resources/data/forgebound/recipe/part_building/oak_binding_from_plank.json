@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "binding",
+  "material": {
+    "item": "minecraft:oak_planks"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:wooden_tool_binding"
+  },
+  "byproduct": {
+    "id": "minecraft:stick"
+  }
+}

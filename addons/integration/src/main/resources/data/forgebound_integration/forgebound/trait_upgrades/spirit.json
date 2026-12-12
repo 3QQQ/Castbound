@@ -1,0 +1,5 @@
+{
+  "targets": ["melee"],
+  "traits": {"forgebound_integration:spirit": 1},
+  "slot_cost": 1
+}

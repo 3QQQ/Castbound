@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/xychorium_gem_blue",
+  "items": [
+    "xycraft_world:xychorium_gem_blue"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/crystal",
+    "properties": {}
+  }
+}

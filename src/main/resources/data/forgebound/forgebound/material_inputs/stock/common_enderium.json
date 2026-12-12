@@ -1,0 +1,15 @@
+{
+  "material": "forgebound:stock/common_enderium",
+  "items": [
+    "alltheores:enderium_ingot",
+    "chicken_roost:ingot_enderium"
+  ],
+  "tags": ["c:ingots/enderium"],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/enchanted_alloy",
+    "properties": {}
+  }
+}

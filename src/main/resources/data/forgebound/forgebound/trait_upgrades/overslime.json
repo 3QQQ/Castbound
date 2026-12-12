@@ -1,0 +1,13 @@
+{
+  "traits": {
+    "forgebound:overslime": 1
+  },
+  "max_level": 1,
+  "targets": [
+    "coatable"
+  ],
+  "refill": {
+    "coating": "overslime",
+    "amount": 32
+  }
+}

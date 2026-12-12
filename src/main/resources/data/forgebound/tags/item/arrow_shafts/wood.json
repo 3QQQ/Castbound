@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:stick",
+    "forgebound:oak_pickaxe_handle"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "tag": "c:storage_blocks/aluminum_brass"
+  },
+  "fluid": {
+    "id": "forgebound:molten_aluminum_brass",
+    "amount": 1296
+  },
+  "temperature": 450
+}

@@ -1,0 +1,5 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:spaghetti_sauce",
+  "ingredients": [{"item": "minecraft:beetroot_soup"}]
+}

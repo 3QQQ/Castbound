@@ -1,0 +1,10 @@
+{
+  "items": [
+    "forgebound:alumite_ingot"
+  ],
+  "fluids": [
+    "forgebound:molten_alumite"
+  ],
+  "description": "guide.forgebound.acquire.alumite",
+  "related": []
+}

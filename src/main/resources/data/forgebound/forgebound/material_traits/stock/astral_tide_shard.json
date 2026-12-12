@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/astral_tide_shard",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

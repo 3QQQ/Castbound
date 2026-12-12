@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "tag": "c:ingots/ardite"
+  },
+  "fluid": {
+    "id": "forgebound:molten_ardite",
+    "amount": 144
+  },
+  "temperature": 600
+}

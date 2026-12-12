@@ -1,0 +1,25 @@
+{
+  "routes": [
+    {
+      "result": "results",
+      "result_list": true,
+      "coproducts": true,
+      "side_rolls": {"field": "secondaries", "entry": "output"},
+      "tagged_result": true,
+      "tag_result_selection": "immersive_engineering",
+      "inputs": [
+        { "field": "input" },
+        { "field": "additives", "list": true, "optional": true }
+      ]
+    },
+    {
+      "result": "slag",
+      "tagged_result": true,
+      "tag_result_selection": "immersive_engineering",
+      "inputs": [
+        { "field": "input" },
+        { "field": "additives", "list": true, "optional": true }
+      ]
+    }
+  ]
+}

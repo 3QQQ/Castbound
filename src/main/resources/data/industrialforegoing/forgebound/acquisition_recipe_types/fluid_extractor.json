@@ -1,0 +1,8 @@
+{
+  "result": "output",
+  "result_kind": "fluid",
+  "result_factor": 8,
+  "minimum_tier": 2,
+  "process": 0,
+  "inputs": [{"field": "input"}]
+}

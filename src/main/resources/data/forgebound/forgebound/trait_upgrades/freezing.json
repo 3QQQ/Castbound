@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_freezing": 1,
+    "forgebound:upgrade_freezing_counter": 1,
+    "forgebound:upgrade_freezing_guard": 1
+  },
+  "targets": ["melee", "launcher", "defense"],
+  "max_level": 5
+}

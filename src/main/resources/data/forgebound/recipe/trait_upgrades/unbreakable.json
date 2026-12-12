@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:unbreakable",
+  "ingredients": [
+    {"item": "minecraft:shulker_shell"},
+    {"tag": "forgebound:modifiers/unbreakable_catalyst"},
+    {"item": "minecraft:shulker_shell"},
+    {"tag": "c:ingots/netherite"},
+    {"tag": "c:ingots/netherite"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/ifmup_star_ether_alloy",
+  "items": [
+    "ifmup:star_ether_alloy_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/enchanted_alloy",
+    "properties": {}
+  }
+}

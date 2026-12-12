@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:ardite",
+  "items": [
+    "forgebound:ardite_ingot"
+  ],
+  "tags": [
+    "c:ingots/ardite"
+  ],
+  "model": "forgebound:common_tool_head"
+}

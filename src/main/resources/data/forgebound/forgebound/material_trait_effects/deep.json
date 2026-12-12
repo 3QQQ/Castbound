@@ -1,0 +1,5 @@
+{
+  "action": "mining",
+  "when": "below_zero",
+  "amount": 0.2
+}

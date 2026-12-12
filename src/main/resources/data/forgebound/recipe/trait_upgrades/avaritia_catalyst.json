@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "forgebound:modifiers/avaritia_catalysts"
+      }
+    }
+  ],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:avaritia_catalyst",
+  "ingredients": [
+    {
+      "tag": "forgebound:modifiers/avaritia_catalysts"
+    }
+  ]
+}

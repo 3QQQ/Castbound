@@ -1,0 +1,11 @@
+{
+  "action": "freeze",
+  "duration_ticks": 40,
+  "chance": 0.2,
+  "combat": {
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "freeze_ticks"},
+      "duration_stat_base_only": true
+    }
+  }
+}

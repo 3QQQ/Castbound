@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_sweeping_edge": 1
+  },
+  "targets": [
+    "sweeping_blade"
+  ],
+  "max_level": 3
+}

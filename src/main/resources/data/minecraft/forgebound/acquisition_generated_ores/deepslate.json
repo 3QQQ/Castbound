@@ -1,0 +1,6 @@
+{
+  "drops": ["minecraft:cobbled_deepslate"],
+  "silk_touch_drops": ["minecraft:deepslate"],
+  "tool": "minecraft:stone_pickaxe",
+  "tier": 1
+}

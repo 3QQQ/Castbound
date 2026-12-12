@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/tropicraft_azurite",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "action": "critical_damage",
+  "amount": 0.07,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "dragonborn_critical"}},
+  "level_cap": 2
+}

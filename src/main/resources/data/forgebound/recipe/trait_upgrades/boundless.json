@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:boundless",
+  "ingredients": [
+    {"item": "minecraft:obsidian"},
+    {"item": "minecraft:writable_book"},
+    {"item": "minecraft:magma_cream"}
+  ]
+}

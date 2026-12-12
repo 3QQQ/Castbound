@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/prismalite",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

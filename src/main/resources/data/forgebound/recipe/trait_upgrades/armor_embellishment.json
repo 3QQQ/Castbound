@@ -1,0 +1,6 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:armor_embellishment",
+  "donor_part": true,
+  "ingredients": [{"item": "forgebound:blank_pattern"}]
+}

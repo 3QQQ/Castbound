@@ -1,0 +1,6 @@
+{
+  "action": "armor_power",
+  "amount": 0.05,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "armor_power"}},
+  "level_cap": 3
+}

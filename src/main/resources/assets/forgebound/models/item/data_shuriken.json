@@ -1,0 +1,40 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "modifier_textures": {
+    "knockback": "forgebound:item/shuriken/piston_shuriken_effect",
+    "fiery": "forgebound:item/shuriken/blaze_shuriken_effect",
+    "necrotic": "forgebound:item/shuriken/necrotic_shuriken_effect"
+  },
+  "textures": {
+    "particle": "forgebound:item/shuriken/wood_shuriken"
+  },
+  "head": {
+    "fallback": "forgebound:item/shuriken/wood_shuriken",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/shuriken/wood_shuriken",
+      "forgebound:c11000_annealed": "forgebound:item/shuriken/copper_shuriken"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/shuriken/wood_shuriken_flip_x",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/shuriken/wood_shuriken_flip_x",
+      "forgebound:c11000_annealed": "forgebound:item/shuriken/copper_shuriken_flip_x"
+    }
+  },
+  "accessory": {
+    "fallback": "forgebound:item/shuriken/wood_shuriken_flip_y",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/shuriken/wood_shuriken_flip_y",
+      "forgebound:c11000_annealed": "forgebound:item/shuriken/copper_shuriken_flip_y"
+    }
+  },
+  "extra": {
+    "fallback": "forgebound:item/shuriken/wood_shuriken_flip_xy",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/shuriken/wood_shuriken_flip_xy",
+      "forgebound:c11000_annealed": "forgebound:item/shuriken/copper_shuriken_flip_xy"
+    }
+  }
+}

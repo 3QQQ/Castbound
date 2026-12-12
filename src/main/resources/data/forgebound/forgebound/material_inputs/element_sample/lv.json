@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/lv",
+  "items": [
+    "chemlib:livermorium"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "Lv": 1
+    }
+  }
+}

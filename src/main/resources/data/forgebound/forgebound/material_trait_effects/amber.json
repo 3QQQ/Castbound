@@ -1,0 +1,12 @@
+{
+  "action": "status",
+  "effect": "forgebound:rooted",
+  "duration_ticks": 30,
+  "chance": 0.2,
+  "combat": {
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "root_ticks"},
+      "duration_stat_base_only": true
+    }
+  }
+}

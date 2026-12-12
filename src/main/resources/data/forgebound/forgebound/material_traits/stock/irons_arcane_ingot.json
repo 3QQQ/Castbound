@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/irons_arcane_ingot",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

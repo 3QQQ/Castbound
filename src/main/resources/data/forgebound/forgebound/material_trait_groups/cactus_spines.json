@@ -1,0 +1,8 @@
+{
+  "materials": ["forgebound:cactus"],
+  "excluded_presets": ["forgebound:classic"],
+  "bindings": [
+    {"trait": "forgebound:prickly", "roles": ["head"]},
+    {"trait": "forgebound:spiky", "roles": ["handle", "binding", "plate", "tough_handle", "tough_binding"]}
+  ]
+}

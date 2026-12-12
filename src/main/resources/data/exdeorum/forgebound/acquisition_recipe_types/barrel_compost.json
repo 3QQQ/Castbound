@@ -1,0 +1,7 @@
+{
+  "result": "result",
+  "result_id": "minecraft:dirt",
+  "result_default_count": 1,
+  "process": 0,
+  "inputs": [{"field": "ingredient", "count": "$.volume", "fill_to": 1000}]
+}

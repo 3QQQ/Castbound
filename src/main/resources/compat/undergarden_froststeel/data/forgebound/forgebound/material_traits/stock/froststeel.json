@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/froststeel",
+  "bindings": [
+    {
+      "trait": "forgebound:undergarden_froststeel",
+      "level": 1,
+      "roles": ["head"],
+      "merge": "max"
+    }
+  ]
+}

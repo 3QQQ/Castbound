@@ -1,0 +1,9 @@
+{
+  "pack": {"pack_format": 48, "description": "Silent Gear optional woodcutting recipe guard"},
+  "filter": {
+    "block": [{
+      "namespace": "silentgear",
+      "path": "recipe/woodcutting/(netherwood_(door|fence|fence_gate|planks|slab|stairs|trapdoor)|stripped_netherwood_log|template_board)\\.json"
+    }]
+  }
+}

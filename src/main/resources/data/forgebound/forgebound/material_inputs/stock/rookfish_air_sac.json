@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/rookfish_air_sac",
+  "items": [
+    "eternal_starlight:rookfish_air_sac"
+  ],
+  "model": "forgebound:ranged_leaf_fletching",
+  "definition": {
+    "category": "organic",
+    "state": "compatibility_gameplay_profile",
+    "properties": {}
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "forgebound:data_broadsword",
+    "forgebound:data_longsword",
+    "forgebound:data_rapier",
+    "forgebound:data_cleaver",
+    "forgebound:data_dagger",
+    "forgebound:data_cutlass",
+    "forgebound:data_plate_chestplate",
+    "forgebound:travel_vest"
+  ]
+}

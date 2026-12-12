@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_nether_star_wither": 1,
+    "forgebound:upgrade_nether_star_fragment": 1
+  },
+  "targets": [
+    "handheld",
+    "launcher"
+  ]
+}

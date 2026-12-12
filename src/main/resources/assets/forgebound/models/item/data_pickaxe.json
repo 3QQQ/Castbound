@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:shared_pickaxe"
+}

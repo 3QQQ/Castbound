@@ -1,0 +1,77 @@
+{
+  "routes": [
+    {
+      "result": "itemOutput",
+      "process": 0,
+      "inputs": [
+        {
+          "field": "inputItems",
+          "list": true,
+          "optional": true
+        },
+        {
+          "field": "inputFluid",
+          "kind": "fluid",
+          "count": "amount",
+          "optional": true
+        },
+        {
+          "field": "energy",
+          "fixed_resource": "neoecoae:integrated_working_station",
+          "fixed_count": 1,
+          "retained": true
+        }
+      ],
+      "minimum_tier": 3,
+      "tier_requirements": [
+        {
+          "field": "energy",
+          "at_least": 62500,
+          "tier": 4
+        },
+        {
+          "field": "energy",
+          "at_least": 200000,
+          "tier": 5
+        }
+      ]
+    },
+    {
+      "result": "fluidOutput",
+      "result_kind": "fluid",
+      "process": 0,
+      "inputs": [
+        {
+          "field": "inputItems",
+          "list": true,
+          "optional": true
+        },
+        {
+          "field": "inputFluid",
+          "kind": "fluid",
+          "count": "amount",
+          "optional": true
+        },
+        {
+          "field": "energy",
+          "fixed_resource": "neoecoae:integrated_working_station",
+          "fixed_count": 1,
+          "retained": true
+        }
+      ],
+      "minimum_tier": 3,
+      "tier_requirements": [
+        {
+          "field": "energy",
+          "at_least": 62500,
+          "tier": 4
+        },
+        {
+          "field": "energy",
+          "at_least": 200000,
+          "tier": 5
+        }
+      ]
+    }
+  ]
+}

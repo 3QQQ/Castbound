@@ -1,0 +1,6 @@
+{
+  "action": "quick_charge",
+  "amount": 0.08,
+  "scope": {"amount_stat": {"model": "forgebound:ranged_actions", "stat": "entangled_bowstring"}},
+  "equipped": {"unequip_damage": 1}
+}

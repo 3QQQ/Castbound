@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/psi_antinite_crystal",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

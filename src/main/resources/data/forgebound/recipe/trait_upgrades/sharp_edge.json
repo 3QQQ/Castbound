@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:sharp_edge",
+  "ingredients": [
+    {
+      "tag": "forgebound:modifiers/sharp_edge_reagents"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    }
+  ]
+}

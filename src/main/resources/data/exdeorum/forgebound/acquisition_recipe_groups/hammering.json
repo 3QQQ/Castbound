@@ -1,0 +1,12 @@
+{
+  "machines": {
+    "exdeorum:hammer": {"minimum_tier": 1},
+    "exdeorum:compressed_hammer": {"minimum_tier": 2}
+  },
+  "format": {
+    "result": "result",
+    "result_roll": "result_amount",
+    "process": 0,
+    "inputs": [{"field": "ingredient"}]
+  }
+}

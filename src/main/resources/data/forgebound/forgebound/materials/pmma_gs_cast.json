@@ -1,0 +1,122 @@
+{
+  "category": "polymer",
+  "state": "cast_gs_0f00_0z09",
+  "properties": {
+    "forgebound:density": {
+      "value": 1190,
+      "unit": "kg/m3",
+      "source": "Röhm PLEXIGLAS technical information 211-1",
+      "conditions": "Typical GS 0F00/0Z09 at 50% relative humidity. ISO 1183. Converted from g/cm3.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.plexiglas.de/files/plexiglas-content/pdf/technische-informationen/211-1-PLEXIGLAS-GS-XT-DE.pdf",
+        "locator": "p. 4, GS column, density",
+        "temperature_k": 296.15
+      }
+    },
+    "forgebound:tensile_strength": {
+      "value": 80,
+      "unit": "MPa",
+      "source": "Röhm PLEXIGLAS technical information 211-1",
+      "conditions": "Typical GS at 50% relative humidity. ISO 527-2/1B/5.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.plexiglas.de/files/plexiglas-content/pdf/technische-informationen/211-1-PLEXIGLAS-GS-XT-DE.pdf",
+        "locator": "p. 4, GS column, strength at 23 °C",
+        "temperature_k": 296.15
+      }
+    },
+    "forgebound:elongation": {
+      "value": 0.055,
+      "unit": "1",
+      "source": "Röhm PLEXIGLAS technical information 211-1",
+      "conditions": "Elongation at break at 50% relative humidity. ISO 527-2/1B/5. Converted from percent.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.plexiglas.de/files/plexiglas-content/pdf/technische-informationen/211-1-PLEXIGLAS-GS-XT-DE.pdf",
+        "locator": "p. 4, GS column, elongation at break",
+        "temperature_k": 296.15
+      }
+    },
+    "forgebound:elastic_modulus": {
+      "value": 3.3,
+      "unit": "GPa",
+      "source": "Röhm PLEXIGLAS technical information 211-1",
+      "conditions": "Short-term tensile modulus at 50% relative humidity. ISO 527-2/1B/1. Converted from MPa.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.plexiglas.de/files/plexiglas-content/pdf/technische-informationen/211-1-PLEXIGLAS-GS-XT-DE.pdf",
+        "locator": "p. 4, GS column, tensile modulus",
+        "temperature_k": 296.15
+      }
+    },
+    "forgebound:flexural_strength": {
+      "value": 115,
+      "unit": "MPa",
+      "source": "Röhm PLEXIGLAS technical information 211-1",
+      "conditions": "80 × 10 × 4 mm test bar at 50% relative humidity. ISO 178.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.plexiglas.de/files/plexiglas-content/pdf/technische-informationen/211-1-PLEXIGLAS-GS-XT-DE.pdf",
+        "locator": "p. 4, GS column, flexural strength",
+        "temperature_k": 296.15
+      }
+    },
+    "forgebound:hardness_ball_indentation": {
+      "value": 175,
+      "unit": "MPa",
+      "source": "Röhm PLEXIGLAS technical information 211-1",
+      "conditions": "ISO 2039-1, H961/30. Reference at 50% relative humidity.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.plexiglas.de/files/plexiglas-content/pdf/technische-informationen/211-1-PLEXIGLAS-GS-XT-DE.pdf",
+        "locator": "p. 4, GS column, ball indentation",
+        "temperature_k": 296.15
+      }
+    },
+    "forgebound:thermal_conductivity": {
+      "value": 0.19,
+      "unit": "W/(m*K)",
+      "source": "Röhm PLEXIGLAS technical information 211-1",
+      "conditions": "Typical GS reference. DIN 52612.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.plexiglas.de/files/plexiglas-content/pdf/technische-informationen/211-1-PLEXIGLAS-GS-XT-DE.pdf",
+        "locator": "p. 5, GS column, thermal conductivity"
+      }
+    },
+    "forgebound:specific_heat": {
+      "value": 1470,
+      "unit": "J/(kg*K)",
+      "source": "Röhm PLEXIGLAS technical information 211-1",
+      "conditions": "Typical GS reference. Converted from J/(g*K).",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.plexiglas.de/files/plexiglas-content/pdf/technische-informationen/211-1-PLEXIGLAS-GS-XT-DE.pdf",
+        "locator": "p. 5, GS column, specific heat"
+      }
+    },
+    "forgebound:dielectric_strength": {
+      "value": 30,
+      "unit": "kV/mm",
+      "source": "Röhm PLEXIGLAS technical information 211-1",
+      "conditions": "Approximate dielectric breakdown strength for 1 mm specimen. DIN VDE 0303-2.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.plexiglas.de/files/plexiglas-content/pdf/technische-informationen/211-1-PLEXIGLAS-GS-XT-DE.pdf",
+        "locator": "p. 6, GS column, breakdown strength"
+      }
+    },
+    "forgebound:relative_permittivity": {
+      "value": 3.6,
+      "unit": "1",
+      "source": "Röhm PLEXIGLAS technical information 211-1",
+      "conditions": "Typical dielectric constant at 50 Hz. DIN VDE 0303-4.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.plexiglas.de/files/plexiglas-content/pdf/technische-informationen/211-1-PLEXIGLAS-GS-XT-DE.pdf",
+        "locator": "p. 6, GS column, dielectric constant at 50 Hz"
+      }
+    }
+  }
+}

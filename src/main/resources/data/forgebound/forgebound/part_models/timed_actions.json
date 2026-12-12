@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "calm_radius": {"base": 4, "min": 1, "max": 6, "terms": []},
+    "catalyst_radius": {"base": 3, "min": 1, "max": 6, "terms": []},
+    "catalyst_targets": {"base": 2, "min": 1, "max": 8, "terms": []},
+    "catalyst_amount": {"base": 4, "min": 0, "max": 20, "terms": []},
+    "catalyst_interval": {"base": 20, "min": 1, "max": 72000, "terms": []},
+    "enticing_radius": {"base": 6, "min": 1, "max": 6, "terms": []},
+    "enticing_targets": {"base": 3, "min": 1, "max": 8, "terms": []},
+    "enticing_interval": {"base": 40, "min": 1, "max": 72000, "terms": []},
+    "growth_radius": {"base": 3, "min": 1, "max": 6, "terms": []},
+    "growth_targets": {"base": 1, "min": 1, "max": 8, "terms": []},
+    "growth_interval": {"base": 100, "min": 1, "max": 72000, "terms": []},
+    "love_radius": {"base": 4, "min": 1, "max": 6, "terms": []},
+    "love_targets": {"base": 3, "min": 1, "max": 8, "terms": []},
+    "love_amount": {"base": 2, "min": 0, "max": 20, "terms": []},
+    "love_interval": {"base": 60, "min": 1, "max": 72000, "terms": []},
+    "prescient_interval": {"base": 200, "min": 1, "max": 72000, "terms": []},
+    "purify_amount": {"base": 1, "min": 0, "max": 64, "terms": []},
+    "purify_interval": {"base": 200, "min": 1, "max": 72000, "terms": []},
+    "pulsating_interval": {"base": 80, "min": 1, "max": 72000, "terms": []},
+    "upgrade_undying_amount": {"base": 0.5, "min": 0, "max": 1, "terms": []},
+    "upgrade_undying_interval": {"base": 6000, "min": 1, "max": 72000, "terms": []}
+  }
+}

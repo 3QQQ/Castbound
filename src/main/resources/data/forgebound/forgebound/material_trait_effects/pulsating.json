@@ -1,0 +1,18 @@
+{
+  "action": "momentum",
+  "scope": {
+    "area_radius_stat": {"model": "forgebound:area_actions", "stat": "pulsating_radius"},
+    "area_targets_stat": {"model": "forgebound:area_actions", "stat": "pulsating_targets"},
+    "interval_stat": {"model": "forgebound:timed_actions", "stat": "pulsating_interval"}
+  },
+  "amount": 2,
+  "interval_ticks": 80,
+  "combat": {
+    "radius": 4,
+    "targets": 3
+  },
+  "movement": {
+    "distance": 4,
+    "settle_ticks": 4
+  }
+}

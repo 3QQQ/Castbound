@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumcraft:iron_wand_cap",
+      "required": false
+    },
+    {
+      "id": "thaumcraft:copper_wand_cap",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_cap_iron",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_cap_copper",
+      "required": false
+    }
+  ]
+}

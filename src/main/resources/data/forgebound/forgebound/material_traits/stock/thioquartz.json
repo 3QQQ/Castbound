@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/thioquartz",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

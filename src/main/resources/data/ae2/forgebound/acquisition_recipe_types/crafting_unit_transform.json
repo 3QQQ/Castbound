@@ -1,0 +1,7 @@
+{
+  "minimum_tier": 3,
+  "result": "upgraded_block",
+  "process": 0,
+  "result_policy": "native_process",
+  "inputs": []
+}

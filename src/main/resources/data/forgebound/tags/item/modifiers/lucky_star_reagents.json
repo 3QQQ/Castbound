@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#forgebound:modifiers/luck",
+    {
+      "id": "minformax:extra_drop_upgrade_tier1",
+      "required": false
+    }
+  ]
+}

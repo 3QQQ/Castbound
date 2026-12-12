@@ -1,0 +1,5 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "emerald",
+  "ingredients": [{ "tag": "c:gems/emerald" }]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "maille",
+  "material": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_handle",
+    "components": {
+      "forgebound:part_definition": "forgebound:leather_maille"
+    }
+  },
+  "input_units": 4,
+  "result": {
+    "id": "forgebound:data_handle",
+    "components": {
+      "forgebound:part_definition": "forgebound:leather_shield_face"
+    }
+  }
+}

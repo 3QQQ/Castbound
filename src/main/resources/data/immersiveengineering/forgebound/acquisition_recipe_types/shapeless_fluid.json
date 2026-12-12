@@ -1,0 +1,5 @@
+{
+  "result": "result",
+  "process": 0,
+  "inputs": [{"field": "ingredients", "list": true, "kind": "auto"}]
+}

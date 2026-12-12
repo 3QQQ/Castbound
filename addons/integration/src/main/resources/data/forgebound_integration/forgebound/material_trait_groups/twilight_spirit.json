@@ -1,0 +1,5 @@
+{
+  "materials": ["forgebound:stock/knightmetal"],
+  "bindings": [{"trait":"forgebound_integration:spirit", "roles":["head"],
+    "patterns":["sword_blade", "knife_blade", "large_blade"], "merge":"max"}]
+}

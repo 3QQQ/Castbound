@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/timber",
+  "tags": [
+    "minecraft:planks",
+    "minecraft:logs"
+  ],
+  "model": "forgebound:wooden_tool_head",
+  "fallback": true
+}

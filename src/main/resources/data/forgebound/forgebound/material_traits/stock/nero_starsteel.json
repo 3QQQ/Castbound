@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/nero_starsteel",
+  "bindings": [
+    {
+      "trait": "forgebound:starlight",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

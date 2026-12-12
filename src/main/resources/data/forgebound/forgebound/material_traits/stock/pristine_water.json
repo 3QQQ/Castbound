@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/pristine_water",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

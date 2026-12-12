@@ -1,0 +1,33 @@
+{
+  "category": "magic",
+  "state": "soulforged",
+  "properties": {
+    "forgebound:classic_durability": {
+      "value": 311,
+      "unit": "1",
+      "source": "Forgebound Arcana Phase 9 gameplay design",
+      "conditions": "Authored gameplay value for a fictional material",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_mining_speed": {
+      "value": 6.8,
+      "unit": "1",
+      "source": "Forgebound Arcana Phase 9 gameplay design",
+      "conditions": "Authored gameplay value for a fictional material",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_attack": {
+      "value": 3,
+      "unit": "1",
+      "source": "Forgebound Arcana Phase 9 gameplay design",
+      "conditions": "Authored gameplay value for a fictional material",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "forgebound:equipment_icon",
+  "textures": {
+    "layer0": "forgebound:item/travelgear/travel_vest"
+  },
+  "overlays": [
+    {"trait": "forgebound:upgrade_traveler_dodge", "texture": "forgebound:item/travelgear/vest_dodge"},
+    {"trait": "forgebound:upgrade_traveler_stealth", "texture": "forgebound:item/travelgear/vest_stealth"},
+    {"modifier": "moss", "texture": "forgebound:item/travelgear/vest_moss"}
+  ]
+}

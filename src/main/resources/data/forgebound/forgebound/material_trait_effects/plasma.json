@@ -1,0 +1,5 @@
+{
+  "action": "direct_damage",
+  "amount": 1.5,
+  "scope": {"amount_stat": {"model": "forgebound:combat_actions", "stat": "plasma_damage"}}
+}

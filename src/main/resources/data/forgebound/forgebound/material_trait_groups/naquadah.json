@@ -1,0 +1,20 @@
+{
+  "materials": [
+    "forgebound:stock/sgj_pure_naquadah",
+    "forgebound:stock/naquadah_copper_alloy",
+    "forgebound:stock/naquadah_ingot",
+    "forgebound:stock/naquadah_iron_alloy",
+    "forgebound:stock/refined_naquadah",
+    "forgebound:stock/sgj_weapons_grade_naquadah"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:naquadah",
+      "roles": [
+        "head",
+        "limb",
+        "plate"
+      ]
+    }
+  ]
+}

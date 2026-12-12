@@ -1,0 +1,15 @@
+{
+  "action": "context_stats",
+  "amount": 1,
+  "equipped": {
+    "stat_conditions": [
+      {"when":"missing_health", "channels":["mining", "attack", "attack_speed", "projectile_velocity"],
+      "amount_stats": {
+        "mining": {"model": "forgebound:context_actions", "stat": "upgrade_twilight_precipitate_mining"},
+        "attack": {"model": "forgebound:context_actions", "stat": "upgrade_twilight_precipitate_attack"},
+        "attack_speed": {"model": "forgebound:context_actions", "stat": "upgrade_twilight_precipitate_attack_speed"},
+        "projectile_velocity": {"model": "forgebound:context_actions", "stat": "upgrade_twilight_precipitate_projectile_velocity"}
+      }}
+    ]
+  }
+}

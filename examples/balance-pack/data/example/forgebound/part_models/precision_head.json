@@ -1,0 +1,25 @@
+{
+  "rules": {
+    "material_whitelist": [
+      "forgebound:c11000_annealed",
+      "forgebound:c11000_half_hard",
+      "forgebound:c26000_annealed"
+    ],
+    "material_blacklist": ["forgebound:c11000_half_hard"],
+    "allowed_categories": ["metal", "alloy"],
+    "required_properties": {
+      "forgebound:tensile_strength": {"min": 380}
+    },
+    "required_advancements": ["minecraft:story/smelt_iron"]
+  },
+  "stats": {
+    "durability": {
+      "base": 40,
+      "min": 1,
+      "max": 10000,
+      "terms": [
+        {"property": "forgebound:tensile_strength", "weight": 200, "reference": 390}
+      ]
+    }
+  }
+}

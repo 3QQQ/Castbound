@@ -1,0 +1,6 @@
+{
+  "material": "forgebound:stock/sift_charoite",
+  "bindings": [
+    {"trait": "forgebound:enchantment_bonus", "roles": ["head"], "merge": "max"}
+  ]
+}

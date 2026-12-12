@@ -1,0 +1,9 @@
+{
+  "items": [
+    "minecraft:emerald"
+  ],
+  "fluids": [
+    "forgebound:molten_emerald"
+  ],
+  "description": "guide.forgebound.acquire.emerald_ethiopia_reference"
+}

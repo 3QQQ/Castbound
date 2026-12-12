@@ -1,0 +1,14 @@
+{
+  "action": "worn_reduction",
+  "level_cap": 4,
+  "scope": {
+    "worn_reductions": [
+      {
+        "channel": "explosion",
+        "amount": 0.1,
+        "amount_stat": {"model": "forgebound:stock_actions", "stat": "blast_damage_reduction"},
+        "max_ranks": 4
+      }
+    ]
+  }
+}

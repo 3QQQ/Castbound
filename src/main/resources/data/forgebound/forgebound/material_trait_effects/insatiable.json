@@ -1,0 +1,9 @@
+{
+  "action": "combo_damage",
+  "amount": 0.08,
+  "scope": {"wear_every_hits": 3},
+  "combat": {
+    "hits": 4,
+    "window_ticks": 60
+  }
+}

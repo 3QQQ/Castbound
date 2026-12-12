@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/ftb_silicon_ingot",
+  "items": [
+    "ftbmaterials:silicon_ingot",
+    "tfmg:silicon_ingot"
+  ],
+  "definition": {
+    "parent": "forgebound:stock_profiles/crystal",
+    "category": "mineral",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

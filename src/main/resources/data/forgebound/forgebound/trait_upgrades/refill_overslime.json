@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "coatable"
+  ],
+  "refill": {
+    "coating": "overslime",
+    "amount": 16
+  }
+}

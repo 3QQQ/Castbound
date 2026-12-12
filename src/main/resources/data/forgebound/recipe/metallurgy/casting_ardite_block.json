@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:casting",
+  "fluid": {
+    "id": "forgebound:molten_ardite",
+    "amount": 1296
+  },
+  "result": {
+    "id": "forgebound:ardite_block"
+  },
+  "basin": true,
+  "cooling_ticks": 100
+}

@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "item": "minecraft:emerald_block"
+  },
+  "fluid": {
+    "id": "forgebound:molten_emerald",
+    "amount": 5760
+  },
+  "temperature": 800
+}

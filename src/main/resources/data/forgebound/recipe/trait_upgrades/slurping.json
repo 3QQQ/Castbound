@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:slurping",
+  "ingredients": [
+    { "item": "minecraft:glass_bottle" },
+    { "item": "forgebound:seared_faucet" },
+    { "item": "minecraft:glass_bottle" }
+  ]
+}

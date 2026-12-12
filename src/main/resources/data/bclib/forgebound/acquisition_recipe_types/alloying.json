@@ -1,0 +1,18 @@
+{
+  "result": "result",
+  "live_recipes": true,
+  "process": 1,
+  "minimum_tier": 3,
+  "inputs": [
+    {
+      "field": "ingredients",
+      "list": true
+    },
+    {
+      "field": "",
+      "fixed_resource": "betterend:end_stone_smelter",
+      "fixed_count": 1,
+      "retained": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/leaf_fletching",
+  "tags": [
+    "minecraft:leaves"
+  ],
+  "model": "forgebound:ranged_leaf_fletching"
+}

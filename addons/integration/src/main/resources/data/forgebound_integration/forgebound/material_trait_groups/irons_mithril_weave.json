@@ -1,0 +1,14 @@
+{
+  "materials": [
+    "forgebound:stock/irons_mithril_weave"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound_integration:irons_mithril_weave_mana",
+      "patterns": [
+        "maille"
+      ],
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/cr",
+  "items": [
+    "chemlib:chromium"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "Cr": 1
+    }
+  }
+}

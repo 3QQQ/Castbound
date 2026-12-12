@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/amaramber",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "result": "results",
+  "result_list": true,
+  "coproducts": true,
+  "result_kind": "fluid",
+  "process": 0,
+  "minimum_tier": 2,
+  "inputs": [
+    {
+      "field": "ingredients",
+      "list": true,
+      "kind": "auto"
+    }
+  ],
+  "tier_requirements": [
+    {
+      "field": "heat_requirement",
+      "equals": "heated",
+      "tier": 3
+    },
+    {
+      "field": "heat_requirement",
+      "equals": "superheated",
+      "tier": 4
+    }
+  ]
+}

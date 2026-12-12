@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/cc_soul_infused",
+  "bindings": [
+    {
+      "trait": "forgebound:soulbound",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:cactus",
+  "items": [
+    "minecraft:cactus"
+  ],
+  "model": "forgebound:common_tool_head"
+}

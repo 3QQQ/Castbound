@@ -1,0 +1,8 @@
+{
+  "action": "mining_streak",
+  "amount": 0.05,
+  "interval_ticks": 100,
+  "equipped": {
+    "mining_steps": 6
+  }
+}

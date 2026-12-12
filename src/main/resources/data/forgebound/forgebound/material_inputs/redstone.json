@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:redstone",
+  "items": [
+    "minecraft:redstone"
+  ],
+  "model": "forgebound:stock_redstone"
+}

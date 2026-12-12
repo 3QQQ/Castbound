@@ -1,0 +1,5 @@
+{
+  "materials": ["forgebound:stock/prismarine_shard"],
+  "presets": ["forgebound:classic"],
+  "bindings": [{"trait": "forgebound:aqua", "roles": ["head"], "merge": "max"}]
+}

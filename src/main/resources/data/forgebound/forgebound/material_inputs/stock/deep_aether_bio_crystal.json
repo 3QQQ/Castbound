@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/deep_aether_bio_crystal",
+  "items": [
+    "deep_aether:bio_crystal"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/crystal",
+    "properties": {}
+  }
+}

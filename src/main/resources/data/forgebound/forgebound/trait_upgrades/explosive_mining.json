@@ -1,0 +1,11 @@
+{
+  "traits": {"forgebound:upgrade_explosive_mining": 1},
+  "targets": ["harvest"],
+  "max_level": 3,
+  "conflicts": [
+    "forgebound:classic_modifiers/silky",
+    "forgebound:classic_modifiers/luck",
+    "forgebound:classic_modifiers/autosmelt",
+    "forgebound:blasting"
+  ]
+}

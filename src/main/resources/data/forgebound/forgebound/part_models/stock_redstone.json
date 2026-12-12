@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "modifier_units": {
+      "base": 0,
+      "min": 0,
+      "max": 1,
+      "terms": [
+        {
+          "property": "forgebound:modifier_units",
+          "weight": 1,
+          "reference": 1
+        }
+      ]
+    }
+  }
+}

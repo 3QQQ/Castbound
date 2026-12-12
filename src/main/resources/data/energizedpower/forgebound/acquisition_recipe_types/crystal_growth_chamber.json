@@ -1,0 +1,13 @@
+{
+  "minimum_tier": 3,
+  "result": "output",
+  "tier_requirements": [
+    {
+      "field": "ticks",
+      "at_least": 64000,
+      "tier": 4
+    }
+  ],
+  "result_policy": "native_process",
+  "inputs": []
+}

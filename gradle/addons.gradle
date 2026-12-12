@@ -1,0 +1,92 @@
+def officialAddons = [
+    progression: '成长 / Progression',
+    metallurgy: '冶金 / Metallurgy',
+    arsenal: '兵装 / Arsenal',
+    integration: '联结 / Integration',
+    engineering: '机械 / Engineering',
+    arcana: '奥术 / Arcana',
+    expedition: '远行 / Expedition',
+    agriculture: '农艺 / Agriculture'
+]
+
+ext.forgeboundAddonSourceSets = officialAddons.keySet()
+
+officialAddons.each { name, displayName ->
+    def addon = sourceSets.create(name) {
+        java.setSrcDirs(["addons/${name}/src/main/java"])
+        resources.setSrcDirs(["addons/${name}/src/main/resources"])
+        compileClasspath += sourceSets.main.output
+    }
+    configurations[addon.implementationConfigurationName].extendsFrom(configurations.implementation)
+    neoForge.addModdingDependenciesTo addon
+
+    tasks.named(addon.processResourcesTaskName, ProcessResources) {
+        inputs.property 'modVersion', providers.gradleProperty('mod_version')
+        inputs.property 'addonId', "forgebound_${name}"
+        inputs.property 'addonName', displayName
+        filesMatching('META-INF/neoforge.mods.toml') {
+            expand(modVersion: providers.gradleProperty('mod_version').get(),
+                addonId: "forgebound_${name}", addonName: displayName)
+        }
+    }
+
+    def artifact = tasks.register("${name}Jar", Jar) {
+        group = 'build'
+        description = "Packages the independent Castbound ${name} add-on."
+        archiveBaseName = "castbound-${name}"
+        archiveVersion = providers.gradleProperty('mod_version')
+        from addon.output
+        from(files('LICENSE', 'THIRD_PARTY_NOTICES.md')) { into 'META-INF' }
+        from('src/main/resources/META-INF/licenses') { into 'META-INF/licenses' }
+    }
+    tasks.named('assemble') { dependsOn artifact }
+}
+
+def addonJars = officialAddons.keySet().collect { name -> tasks.named("${name}Jar", Jar) }
+def installClientAddons = tasks.register('installClientAddons', Copy) {
+    group = 'forgebound'
+    description = 'Installs the official addons into the IDEA and Gradle development client.'
+    into layout.projectDirectory.dir('run/client/mods')
+    addonJars.each { addon ->
+        from(addon.flatMap { it.archiveFile }) {
+            // Keep the development paths stable when upgrading an existing IDEA instance.
+            rename { addon.get().archiveBaseName.get().replaceFirst('^castbound-', 'forgebound-') + '.jar' }
+        }
+    }
+}
+tasks.named('runClient') { dependsOn installClientAddons }
+
+def runtimeJars = ([tasks.named('jar', Jar)] + addonJars).collect { task -> task.flatMap { jar -> jar.archiveFile } }
+def runtimeChecksumsFile = layout.buildDirectory.file('generated/runtime-distribution/SHA256SUMS')
+def runtimeChecksums = tasks.register('runtimeChecksums') {
+    inputs.files(runtimeJars)
+    outputs.file(runtimeChecksumsFile)
+    doLast {
+        def target = runtimeChecksumsFile.get().asFile
+        target.parentFile.mkdirs()
+        target.withWriter('UTF-8') { writer ->
+            runtimeJars.collect { it.get().asFile }.sort { it.name }.each { file ->
+                def digest = java.security.MessageDigest.getInstance('SHA-256')
+                file.withInputStream { source ->
+                    source.transferTo(new java.security.DigestOutputStream(java.io.OutputStream.nullOutputStream(), digest))
+                }
+                writer.write("${java.util.HexFormat.of().formatHex(digest.digest())}  mods/${file.name}\n")
+            }
+        }
+    }
+}
+
+tasks.register('runtimeBundle', Zip) {
+    group = 'distribution'
+    description = 'Packages the matching Castbound core and eight independent add-ons.'
+    dependsOn runtimeChecksums
+    archiveBaseName = 'castbound-1.21.1'
+    destinationDirectory = layout.buildDirectory.dir('distributions')
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+    from(runtimeJars) { into 'mods' }
+    from(runtimeChecksumsFile)
+    from 'LICENSE', 'THIRD_PARTY_NOTICES.md', 'CHANGELOG.md'
+    from 'docs/INSTALL.md'
+}

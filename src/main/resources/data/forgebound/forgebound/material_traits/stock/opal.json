@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/opal",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "materials": [
+    "forgebound:stock/vine"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:solar_powered",
+      "models": [
+        "forgebound:binding",
+        "forgebound:ranged_bowstring",
+        "forgebound:armor_maille"
+      ]
+    }
+  ]
+}

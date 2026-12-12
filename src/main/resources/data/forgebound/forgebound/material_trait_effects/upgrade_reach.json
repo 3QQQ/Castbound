@@ -1,0 +1,6 @@
+{
+  "action": "interaction_reach",
+  "amount": 1,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "interaction_reach"}},
+  "level_cap": 2
+}

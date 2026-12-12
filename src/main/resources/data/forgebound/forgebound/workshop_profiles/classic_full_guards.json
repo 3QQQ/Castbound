@@ -1,0 +1,9 @@
+{
+  "materials": [
+    "forgebound:oak_white_12pct", "forgebound:stone", "forgebound:flint", "forgebound:bone",
+    "forgebound:cactus", "forgebound:obsidian_chaiten", "forgebound:netherrack",
+    "forgebound:paper", "forgebound:slime_crystal", "forgebound:blue_slime_crystal"
+  ],
+  "model": "forgebound:full_guard",
+  "templates": [{ "pattern": "full_guard" }]
+}

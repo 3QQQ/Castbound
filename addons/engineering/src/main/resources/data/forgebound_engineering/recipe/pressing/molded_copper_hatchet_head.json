@@ -1,0 +1,17 @@
+{
+  "type": "forgebound_engineering:pressing",
+  "input": {
+    "item": "minecraft:copper_ingot"
+  },
+  "count": 1,
+  "die": {
+    "item": "forgebound:hatchet_head_cast"
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_hatchet_head"
+    }
+  },
+  "ticks": 40
+}

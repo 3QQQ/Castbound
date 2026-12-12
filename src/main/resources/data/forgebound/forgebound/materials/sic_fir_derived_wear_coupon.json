@@ -1,0 +1,17 @@
+{
+  "category": "composite",
+  "state": "fir_derived_sic_tribology_coupon",
+  "properties": {
+    "forgebound:specific_wear_rate": {
+      "value": 0.000464,
+      "unit": "mm3/(N*m)",
+      "source": "Liu et al., Materials 16(12), 4487 (2023)",
+      "conditions": "Measured at room temperature in a sliding wear test under 5 N normal load with a silicon nitride ball.",
+      "provenance": {
+        "evidence": "measured",
+        "source_url": "https://www.mdpi.com/1996-1944/16/12/4487",
+        "locator": "Section 3 and Figure 5(b), 5 N condition"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "items": {
+    "tool": "minecraft:diamond_pickaxe",
+    "helmet": "minecraft:diamond_helmet",
+    "chestplate": "minecraft:diamond_chestplate",
+    "leggings": "minecraft:diamond_leggings",
+    "boots": "minecraft:diamond_boots"
+  }
+}

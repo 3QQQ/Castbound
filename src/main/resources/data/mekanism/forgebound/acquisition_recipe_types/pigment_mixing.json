@@ -1,0 +1,16 @@
+{
+  "result": "output",
+  "result_kind": "chemical",
+  "process": 0,
+  "minimum_tier": 2,
+  "inputs": [
+    {
+      "field": "left_input",
+      "kind": "chemical"
+    },
+    {
+      "field": "right_input",
+      "kind": "chemical"
+    }
+  ]
+}

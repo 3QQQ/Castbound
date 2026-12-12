@@ -1,0 +1,28 @@
+{
+  "result": "result",
+  "live_recipes": true,
+  "process": 1,
+  "minimum_tier": 2,
+  "when": {
+    "field": "spell",
+    "equals": "magitech:enercrux"
+  },
+  "inputs": [
+    {
+      "field": "ingredient"
+    },
+    {
+      "field": "",
+      "fixed_resource": "magitech:wand",
+      "fixed_count": 1,
+      "retained": true
+    },
+    {
+      "field": "",
+      "fixed_resource": "magitech:glistening_lexicon",
+      "fixed_state": "starter_enercrux",
+      "fixed_count": 1,
+      "retained": true
+    }
+  ]
+}

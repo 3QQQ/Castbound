@@ -1,0 +1,13 @@
+{
+  "site": {
+    "structure": "cataclysm:frosted_prison",
+    "template": "cataclysm:frosted_prison_bottom_7",
+    "root_pool": "cataclysm:frosted_prison/start_pool",
+    "pool": "cataclysm:frosted_prison/bottom_7",
+    "block": "cataclysm:cursed_tombstone"
+  },
+  "drops": [
+    "cataclysm:cursium_ingot"
+  ],
+  "tier": 5
+}

@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/cs_germanium",
+  "items": [
+    "chemicalscience:ingot_germanium"
+  ],
+  "definition": {
+    "category": "mineral",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

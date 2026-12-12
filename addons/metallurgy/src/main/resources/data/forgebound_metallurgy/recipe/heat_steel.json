@@ -1,0 +1,11 @@
+{
+  "type": "forgebound_metallurgy:heating",
+  "ingredient": {
+    "item": "forgebound_metallurgy:steel_ingot"
+  },
+  "result": {
+    "id": "forgebound_metallurgy:quench_charge"
+  },
+  "temperature": 820,
+  "ticks": 100
+}

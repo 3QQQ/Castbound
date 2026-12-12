@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/lignite_coal",
+  "items": [
+    "modern_industrialization:lignite_coal"
+  ],
+  "definition": {
+    "category": "metal",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

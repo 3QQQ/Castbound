@@ -1,0 +1,5 @@
+{
+  "materials": ["forgebound:cobalt_element_reference"],
+  "excluded_presets": ["forgebound:classic"],
+  "bindings": [{"trait": "forgebound:cobalt_momentum", "roles": ["head"]}]
+}

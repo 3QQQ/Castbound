@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["P", "C"],
+  "key": {
+    "P": {"item": "forgebound:blank_pattern"},
+    "C": {"item": "forgebound:crafting_station"}
+  },
+  "result": {"id": "forgebound:assembly_bench"}
+}

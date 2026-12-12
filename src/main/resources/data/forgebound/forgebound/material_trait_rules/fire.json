@@ -1,0 +1,15 @@
+{
+  "binding": {
+    "trait": "forgebound:fire",
+    "level": 1,
+    "roles": [
+      "head",
+      "handle",
+      "bolt_core"
+    ],
+    "merge": "max"
+  },
+  "property": "forgebound:fire_affinity",
+  "minimum": 0.5,
+  "ability": true
+}

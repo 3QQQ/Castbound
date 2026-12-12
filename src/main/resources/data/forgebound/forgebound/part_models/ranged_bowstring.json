@@ -1,0 +1,22 @@
+{
+  "stats": {
+    "draw_multiplier": {
+      "base": 1,
+      "min": 0.01,
+      "max": 16,
+      "terms": []
+    },
+    "velocity_multiplier": {
+      "base": 1,
+      "min": 0.01,
+      "max": 16,
+      "terms": []
+    },
+    "durability_multiplier": {
+      "base": 1,
+      "min": 0.01,
+      "max": 16,
+      "terms": []
+    }
+  }
+}

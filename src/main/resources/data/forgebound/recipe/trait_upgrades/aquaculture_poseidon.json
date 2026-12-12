@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": "aquaculture"}],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:aquaculture_poseidon",
+  "ingredients": [
+    {"item": "aquaculture:neptunium_ingot"},
+    {"item": "aquaculture:neptunium_ingot"},
+    {"item": "aquaculture:neptunium_ingot"},
+    {"item": "aquaculture:tin_can"},
+    {"item": "aquaculture:redstone_hook"}
+  ]
+}

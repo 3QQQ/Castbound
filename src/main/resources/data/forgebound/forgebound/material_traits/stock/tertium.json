@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/tertium",
+  "bindings": [
+    {
+      "trait": "forgebound:essence"
+    }
+  ]
+}

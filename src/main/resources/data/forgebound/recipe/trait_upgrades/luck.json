@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:luck",
+  "ingredients": [
+    {"tag": "c:ingots/copper"},
+    {"tag": "forgebound:modifiers/luck_flowers"},
+    {"tag": "c:ingots/copper"},
+    {"tag": "forgebound:modifiers/fortune_reagents"},
+    {"item": "minecraft:lapis_block"}
+  ]
+}

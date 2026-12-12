@@ -1,0 +1,26 @@
+{
+  "materials": [
+    "forgebound:paper",
+    "forgebound:slime_crystal",
+    "forgebound:iron_element_reference",
+    "forgebound:bronze",
+    "forgebound:steel",
+    "forgebound:manyullyn",
+    "forgebound:stock/silver",
+    "forgebound:stock/powah_dielectric_rod",
+    "forgebound:stock/excessive_magical_wood"
+  ],
+  "model": "forgebound:classic_handle",
+  "templates": [
+    {
+      "pattern": "rod"
+    },
+    {
+      "pattern": "bow_limb"
+    },
+    {
+      "pattern": "bow_grip"
+    }
+  ],
+  "materials_from": "forgebound:metal_stock"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "ISI",
+    "I I"
+  ],
+  "key": {
+    "B": {
+      "item": "forgebound:seared_bricks"
+    },
+    "S": {
+      "item": "forgebound:assembly_bench"
+    },
+    "I": {
+      "item": "minecraft:iron_block"
+    }
+  },
+  "result": {
+    "id": "forgebound:tool_forge"
+  }
+}

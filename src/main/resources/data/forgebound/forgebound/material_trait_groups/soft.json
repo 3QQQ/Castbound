@@ -1,0 +1,40 @@
+{
+  "materials": [
+    "forgebound:element_ingot/ac",
+    "forgebound:element_ingot/pa",
+    "forgebound:stock/antinite",
+    "forgebound:stock/crystaltine",
+    "forgebound:stock/electrotine_alloy",
+    "forgebound:stock/ftb_resonating_ore",
+    "forgebound:stock/lead_platinum",
+    "forgebound:stock/niobium_tin",
+    "forgebound:stock/platinum",
+    "forgebound:stock/pristine_air",
+    "forgebound:stock/pristine_earth",
+    "forgebound:stock/pristine_fire",
+    "forgebound:stock/pristine_water",
+    "forgebound:stock/pulsating_alloy",
+    "forgebound:stock/pulsating_crystal",
+    "forgebound:stock/tempestine",
+    "forgebound:stock/thermoconducting",
+    "forgebound:stock/tin_silver",
+    "forgebound:stock/vmr_amethystine",
+    "forgebound:stock/vmr_citrinetine",
+    "forgebound:stock/vmr_rubetine",
+    "forgebound:stock/vmr_solar_amethystine",
+    "forgebound:stock/vmr_solar_citrinetine",
+    "forgebound:stock/vmr_solar_rubetine"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:soft",
+      "roles": [
+        "head",
+        "handle",
+        "plate",
+        "tough_handle",
+        "bolt_core"
+      ]
+    }
+  ]
+}

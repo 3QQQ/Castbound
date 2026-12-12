@@ -1,0 +1,16 @@
+{
+  "routes": [
+    {
+      "result": "result_cell",
+      "process": 0,
+      "minimum_tier": 2,
+      "inputs": [{"field": "input_cell"}, {"field": "input_component"}]
+    },
+    {
+      "result": "result_component",
+      "process": 0,
+      "minimum_tier": 2,
+      "inputs": [{"field": "input_cell"}, {"field": "input_component"}]
+    }
+  ]
+}

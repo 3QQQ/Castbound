@@ -1,0 +1,12 @@
+{
+  "ingredient": {
+    "tag": "forgebound:slime_ammunition/sky"
+  },
+  "projectile": {
+    "damage": 2,
+    "impact": {
+      "action": "freeze",
+      "duration_ticks": 40
+    }
+  }
+}

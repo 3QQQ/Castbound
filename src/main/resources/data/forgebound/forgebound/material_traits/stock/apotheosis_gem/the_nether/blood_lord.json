@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/the_nether/blood_lord",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

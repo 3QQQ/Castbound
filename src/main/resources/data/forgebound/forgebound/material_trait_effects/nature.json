@@ -1,0 +1,5 @@
+{
+  "action": "mining",
+  "when": "woodland",
+  "amount": 0.15
+}

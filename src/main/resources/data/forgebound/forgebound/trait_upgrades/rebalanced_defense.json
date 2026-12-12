@@ -1,0 +1,9 @@
+{
+  "variant_group": "forgebound:rebalanced",
+  "rebalance_slots": true,
+  "targets": [
+    "defense"
+  ],
+  "slot_cost": 0,
+  "grants_focused_slot": "defense"
+}

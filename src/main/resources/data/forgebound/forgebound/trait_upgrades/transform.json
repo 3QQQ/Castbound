@@ -1,0 +1,5 @@
+{
+  "targets": ["area_tool"],
+  "traits": {"forgebound:transform": 1},
+  "slot_cost": 1
+}

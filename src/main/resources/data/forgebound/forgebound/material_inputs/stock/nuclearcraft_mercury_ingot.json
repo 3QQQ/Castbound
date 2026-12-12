@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/nuclearcraft_mercury_ingot",
+  "items": [
+    "nuclearcraft:mercury_ingot"
+  ],
+  "definition": {
+    "parent": "forgebound:stock_profiles/soft_metal",
+    "category": "mineral",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

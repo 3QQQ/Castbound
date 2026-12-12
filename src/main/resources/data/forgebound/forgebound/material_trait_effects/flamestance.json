@@ -1,0 +1,16 @@
+{
+  "action": "context_stats",
+  "amount": 0.12,
+  "equipped": {
+    "stat_conditions": [{
+      "when": "always",
+      "channels": ["attack", "ranged", "armor"],
+      "amount_stats": {
+        "attack": {"model": "forgebound:context_actions", "stat": "flamestance_attack"},
+        "ranged": {"model": "forgebound:context_actions", "stat": "flamestance_ranged"},
+        "armor": {"model": "forgebound:context_actions", "stat": "flamestance_armor"}
+      },
+      "temperature_neutral": 0.75
+    }]
+  }
+}

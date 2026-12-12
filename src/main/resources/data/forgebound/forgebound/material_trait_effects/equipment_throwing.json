@@ -1,0 +1,5 @@
+{
+  "action": "throwing",
+  "amount": 1.45,
+  "equipped": {"throw_harvest_ticks": 20}
+}

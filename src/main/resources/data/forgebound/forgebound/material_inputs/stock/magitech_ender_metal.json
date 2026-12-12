@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/magitech_ender_metal",
+  "items": [
+    "magitech:ender_metal_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/refractory_metal",
+    "properties": {}
+  }
+}

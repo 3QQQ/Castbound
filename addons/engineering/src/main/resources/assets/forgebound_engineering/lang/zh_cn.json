@@ -1,0 +1,10 @@
+{
+  "block.forgebound_engineering.redstone_shutter": "红石闸门",
+  "block.forgebound_engineering.metering_pump": "定量流体泵",
+  "block.forgebound_engineering.casting_collector": "浇铸收集器",
+  "block.forgebound_engineering.mechanical_press": "机械锻压机",
+  "forgebound_engineering.buffer": "泵内缓冲 %s mB",
+  "forgebound_engineering.press_details": "%s × %s · 持续供红石信号 %s 刻",
+  "forgebound_engineering.press_die": "可重复使用的模具 %s",
+  "block.forgebound_engineering.continuous_casting": "连续铸造控制器"
+}

@@ -1,0 +1,11 @@
+{
+  "result": "result_fluid",
+  "result_kind": "fluid",
+  "result_default_count": 1000,
+  "minimum_tier": 2,
+  "process": 0,
+  "inputs": [
+    {"field": "base_fluid", "kind": "fluid", "default_count": 1000},
+    {"field": "catalyst", "retained": true}
+  ]
+}

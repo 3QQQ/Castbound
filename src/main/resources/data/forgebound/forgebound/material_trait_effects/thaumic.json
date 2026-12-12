@@ -1,0 +1,10 @@
+{
+  "action": "part_slots",
+  "amount": 1,
+  "equipped": {
+    "maintenance": {
+      "parts_per_slot": 2,
+      "two_part_equipment": 1
+    }
+  }
+}

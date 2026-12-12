@@ -1,0 +1,6 @@
+{
+  "traits": {"forgebound:upgrade_necrotic": 1},
+  "targets": ["handheld","launcher","projectile"],
+  "max_level": 10,
+  "conflicts": ["forgebound:classic_modifiers/necrotic","forgebound:lifesteal"]
+}

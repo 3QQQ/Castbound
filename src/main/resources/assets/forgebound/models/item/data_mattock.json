@@ -1,0 +1,123 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "textures": {
+    "particle": "forgebound:item/mattock/_mattock_head"
+  },
+  "head": {
+    "fallback": "forgebound:item/mattock/_mattock_head",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/mattock/wood_mattock_head",
+      "forgebound:c11000_annealed": "forgebound:item/mattock/copper_mattock_head",
+      "forgebound:c11000_half_hard": "forgebound:item/mattock/copper_mattock_head",
+      "forgebound:iron_element_reference": "forgebound:item/mattock/iron_mattock_head",
+      "forgebound:cobalt_element_reference": "forgebound:item/mattock/cobalt_mattock_head",
+      "forgebound:obsidian_chaiten": "forgebound:item/mattock/obsidian_mattock_head",
+      "forgebound:bronze": "forgebound:item/mattock/bronze_mattock_head",
+      "forgebound:bone": "forgebound:item/mattock/bone_mattock_head",
+      "forgebound:cactus": "forgebound:item/mattock/cactus_mattock_head",
+      "forgebound:flint": "forgebound:item/mattock/flint_mattock_head",
+      "forgebound:paper": "forgebound:item/mattock/paper_mattock_head",
+      "forgebound:stone": "forgebound:item/mattock/stone_mattock_head",
+      "forgebound:manyullyn": "forgebound:item/mattock/manyullyn_mattock_head",
+      "forgebound:ardite": "forgebound:item/mattock/ardite_mattock_head",
+      "forgebound:alumite": "forgebound:item/mattock/alumite_mattock_head",
+      "forgebound:steel": "forgebound:item/mattock/steel_mattock_head",
+      "forgebound:netherrack": "forgebound:item/mattock/netherrack_mattock_head",
+      "forgebound:pig_iron": "forgebound:item/mattock/pigiron_mattock_head",
+      "forgebound:slime_crystal": "forgebound:item/mattock/slime_mattock_head",
+      "forgebound:blue_slime_crystal": "forgebound:item/mattock/blueslime_mattock_head"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/mattock/_mattock_handle",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/mattock/wood_mattock_handle",
+      "forgebound:c11000_annealed": "forgebound:item/mattock/copper_mattock_handle",
+      "forgebound:c11000_half_hard": "forgebound:item/mattock/copper_mattock_handle",
+      "forgebound:iron_element_reference": "forgebound:item/mattock/iron_mattock_handle",
+      "forgebound:cobalt_element_reference": "forgebound:item/mattock/cobalt_mattock_handle",
+      "forgebound:obsidian_chaiten": "forgebound:item/mattock/obsidian_mattock_handle",
+      "forgebound:bronze": "forgebound:item/mattock/bronze_mattock_handle",
+      "forgebound:bone": "forgebound:item/mattock/bone_mattock_handle",
+      "forgebound:cactus": "forgebound:item/mattock/cactus_mattock_handle",
+      "forgebound:flint": "forgebound:item/mattock/flint_mattock_handle",
+      "forgebound:paper": "forgebound:item/mattock/paper_mattock_handle",
+      "forgebound:stone": "forgebound:item/mattock/stone_mattock_handle",
+      "forgebound:manyullyn": "forgebound:item/mattock/manyullyn_mattock_handle",
+      "forgebound:ardite": "forgebound:item/mattock/ardite_mattock_handle",
+      "forgebound:alumite": "forgebound:item/mattock/alumite_mattock_handle",
+      "forgebound:steel": "forgebound:item/mattock/steel_mattock_handle",
+      "forgebound:netherrack": "forgebound:item/mattock/netherrack_mattock_handle",
+      "forgebound:pig_iron": "forgebound:item/mattock/pigiron_mattock_handle",
+      "forgebound:slime_crystal": "forgebound:item/mattock/slime_mattock_handle",
+      "forgebound:blue_slime_crystal": "forgebound:item/mattock/blueslime_mattock_handle"
+    }
+  },
+  "broken_head": {
+    "fallback": "forgebound:item/mattock/_mattock_head_broken",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/mattock/wood_mattock_head_broken",
+      "forgebound:c11000_annealed": "forgebound:item/mattock/copper_mattock_head_broken",
+      "forgebound:c11000_half_hard": "forgebound:item/mattock/copper_mattock_head_broken",
+      "forgebound:iron_element_reference": "forgebound:item/mattock/iron_mattock_head_broken",
+      "forgebound:cobalt_element_reference": "forgebound:item/mattock/cobalt_mattock_head_broken",
+      "forgebound:obsidian_chaiten": "forgebound:item/mattock/obsidian_mattock_head_broken",
+      "forgebound:bronze": "forgebound:item/mattock/bronze_mattock_head_broken",
+      "forgebound:bone": "forgebound:item/mattock/bone_mattock_head_broken",
+      "forgebound:cactus": "forgebound:item/mattock/cactus_mattock_head_broken",
+      "forgebound:flint": "forgebound:item/mattock/flint_mattock_head_broken",
+      "forgebound:paper": "forgebound:item/mattock/paper_mattock_head_broken",
+      "forgebound:stone": "forgebound:item/mattock/stone_mattock_head_broken",
+      "forgebound:manyullyn": "forgebound:item/mattock/manyullyn_mattock_head_broken",
+      "forgebound:ardite": "forgebound:item/mattock/ardite_mattock_head_broken",
+      "forgebound:alumite": "forgebound:item/mattock/alumite_mattock_head_broken",
+      "forgebound:steel": "forgebound:item/mattock/steel_mattock_head_broken",
+      "forgebound:netherrack": "forgebound:item/mattock/netherrack_mattock_head_broken",
+      "forgebound:pig_iron": "forgebound:item/mattock/pigiron_mattock_head_broken",
+      "forgebound:slime_crystal": "forgebound:item/mattock/slime_mattock_head_broken",
+      "forgebound:blue_slime_crystal": "forgebound:item/mattock/blueslime_mattock_head_broken"
+    }
+  },
+  "binding": {
+    "fallback": "forgebound:item/mattock/_mattock_back",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/mattock/wood_mattock_back",
+      "forgebound:c11000_annealed": "forgebound:item/mattock/copper_mattock_back",
+      "forgebound:c11000_half_hard": "forgebound:item/mattock/copper_mattock_back",
+      "forgebound:iron_element_reference": "forgebound:item/mattock/iron_mattock_back",
+      "forgebound:cobalt_element_reference": "forgebound:item/mattock/cobalt_mattock_back",
+      "forgebound:obsidian_chaiten": "forgebound:item/mattock/obsidian_mattock_back",
+      "forgebound:bronze": "forgebound:item/mattock/bronze_mattock_back",
+      "forgebound:bone": "forgebound:item/mattock/bone_mattock_back",
+      "forgebound:cactus": "forgebound:item/mattock/cactus_mattock_back",
+      "forgebound:flint": "forgebound:item/mattock/flint_mattock_back",
+      "forgebound:paper": "forgebound:item/mattock/paper_mattock_back",
+      "forgebound:stone": "forgebound:item/mattock/stone_mattock_back",
+      "forgebound:manyullyn": "forgebound:item/mattock/manyullyn_mattock_back",
+      "forgebound:ardite": "forgebound:item/mattock/ardite_mattock_back",
+      "forgebound:alumite": "forgebound:item/mattock/alumite_mattock_back",
+      "forgebound:steel": "forgebound:item/mattock/steel_mattock_back",
+      "forgebound:netherrack": "forgebound:item/mattock/netherrack_mattock_back",
+      "forgebound:pig_iron": "forgebound:item/mattock/pigiron_mattock_back",
+      "forgebound:slime_crystal": "forgebound:item/mattock/slime_mattock_back",
+      "forgebound:blue_slime_crystal": "forgebound:item/mattock/blueslime_mattock_back"
+    }
+  },
+  "modifier_textures": {
+    "necrotic": "forgebound:item/mattock/necrotic_mattock_effect",
+    "beheading": "forgebound:item/mattock/beheading_mattock_effect",
+    "smite": "forgebound:item/mattock/smite_mattock_effect",
+    "arthropods": "forgebound:item/mattock/spider_mattock_effect",
+    "emerald": "forgebound:item/mattock/emerald_mattock_effect",
+    "reinforced": "forgebound:item/mattock/reinforced_mattock_effect",
+    "silky": "forgebound:item/mattock/silk_mattock_effect",
+    "diamond": "forgebound:item/mattock/diamond_mattock_effect",
+    "redstone": "forgebound:item/mattock/redstone_mattock_effect",
+    "quartz": "forgebound:item/mattock/quartz_mattock_effect",
+    "moss": "forgebound:item/mattock/moss_mattock_effect",
+    "luck": "forgebound:item/mattock/lapis_mattock_effect",
+    "autosmelt": "forgebound:item/mattock/lava_mattock_effect",
+    "flux": "forgebound:item/mattock/flux_mattock_effect"
+  }
+}

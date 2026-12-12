@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "IFI",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "forgebound:seared_brick"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "F": {
+      "item": "minecraft:blast_furnace"
+    }
+  },
+  "result": {
+    "id": "forgebound_metallurgy:refining_furnace",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/neptunium",
+  "bindings": [
+    {
+      "trait": "forgebound:neptunium_water_powered",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:aqua",
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

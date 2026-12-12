@@ -1,0 +1,17 @@
+{
+  "type": "forgebound_engineering:pressing",
+  "input": {
+    "item": "minecraft:copper_ingot"
+  },
+  "count": 2,
+  "die": {
+    "item": "forgebound:maille_cast"
+  },
+  "result": {
+    "id": "forgebound:data_handle",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_maille"
+    }
+  },
+  "ticks": 40
+}

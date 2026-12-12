@@ -1,0 +1,12 @@
+{
+  "action": "area_push",
+  "scope": {
+    "area_radius_stat": {"model": "forgebound:area_actions", "stat": "impact_radius"},
+    "area_targets_stat": {"model": "forgebound:area_actions", "stat": "impact_targets"}
+  },
+  "amount": 0.65,
+  "combat": {
+    "radius": 3,
+    "targets": 4
+  }
+}

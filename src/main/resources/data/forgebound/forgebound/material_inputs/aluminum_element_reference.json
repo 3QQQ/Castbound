@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:aluminum_element_reference",
+  "items": [
+    "forgebound:aluminum_ingot",
+    "tfmg:aluminum_sheet",
+    "modern_industrialization:aluminum_plate",
+    "immersiveengineering:plate_aluminum"
+  ],
+  "tags": [
+    "c:ingots/aluminum"
+  ],
+  "model": "forgebound:stock_mass"
+}

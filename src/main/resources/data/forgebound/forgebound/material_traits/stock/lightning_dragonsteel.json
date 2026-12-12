@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/lightning_dragonsteel",
+  "bindings": [
+    {
+      "trait": "forgebound:luminous",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

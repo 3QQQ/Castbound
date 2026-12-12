@@ -1,0 +1,20 @@
+{
+  "classic_modifiers": {
+    "slots": 3,
+    "allowed": [
+      "moss"
+    ],
+    "trait_upgrades": [
+      "forgebound:double_jump",
+      "forgebound:feather_fall",
+      "forgebound_integration:runic_shielding",
+      "forgebound_integration:ars_mana_boost",
+      "forgebound_integration:ars_mana_regen",
+      "forgebound_integration:irons_upgrade_orb"
+    ]
+  },
+  "repair_stock": [
+    {"item": "forgebound:bronze_ingot"},
+    {"tag": "c:ingots/bronze"}
+  ]
+}

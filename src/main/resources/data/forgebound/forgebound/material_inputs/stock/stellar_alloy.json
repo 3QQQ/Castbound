@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/stellar_alloy",
+  "items": [
+    "enderio_evolution:stellar_alloy_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/enchanted_alloy",
+    "properties": {}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/crystallized_alloy",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

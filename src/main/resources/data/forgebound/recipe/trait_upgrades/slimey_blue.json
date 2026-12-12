@@ -1,0 +1,5 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:slimey_blue",
+  "ingredients": [{"item": "forgebound:blue_slime_crystal"}, {"item": "minecraft:slime_ball"}]
+}

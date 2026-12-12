@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/naquadah_iron_alloy",
+  "items": [
+    "sgjourney:naquadah_iron_alloy"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "properties": {}
+  }
+}

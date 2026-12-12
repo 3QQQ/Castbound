@@ -1,0 +1,20 @@
+{
+  "action": "status",
+  "effect": "minecraft:weakness",
+  "duration_ticks": 40,
+  "level_cap": 3,
+  "combat": {
+    "hit_status": {
+      "amplifier": 0,
+      "extra_ticks_per_level": 40,
+      "duration_stat": {"model": "forgebound:stock_actions", "stat": "dark_hit_ticks"}
+    },
+    "target_filter": {
+      "max_target_light": 7,
+      "damage_adjustment": {
+        "flat": true,
+        "amount_stat": {"model": "forgebound:stock_actions", "stat": "dark_damage"}
+      }
+    }
+  }
+}

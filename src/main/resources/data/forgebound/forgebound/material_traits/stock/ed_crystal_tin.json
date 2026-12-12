@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/ed_crystal_tin",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

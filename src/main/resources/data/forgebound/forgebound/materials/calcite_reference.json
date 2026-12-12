@@ -1,0 +1,28 @@
+{
+  "category": "mineral",
+  "state": "mineral_reference",
+  "properties": {
+    "forgebound:density": {
+      "value": 2710,
+      "unit": "kg/m3",
+      "source": "USGS Open-File Report 94-260-P",
+      "conditions": "Reference mineral density. Converted from g/cm3. Source table does not state a specific specimen temperature.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://pubs.usgs.gov/of/1994/0260p/report.pdf",
+        "locator": "Table 1, Calcite"
+      }
+    },
+    "forgebound:hardness_mohs": {
+      "value": 3,
+      "unit": "Mohs",
+      "source": "USGS Natural Gemstones, Mineral Gemstones",
+      "conditions": "Scratch hardness defining the calcite point of the Mohs scale.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://pubs.usgs.gov/gip/gemstones/mineral.html",
+        "locator": "Mohs scale, Calcite"
+      }
+    }
+  }
+}

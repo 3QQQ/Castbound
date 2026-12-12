@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/void_metal",
+  "items": [
+    "thaumcraft:void_ingot",
+    "thaumaturge:ingot_void"
+  ],
+  "model": "forgebound:common_metal_head"
+}

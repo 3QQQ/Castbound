@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stone",
+  "items": [
+    "minecraft:cobblestone"
+  ],
+  "model": "forgebound:common_tool_head"
+}

@@ -1,0 +1,5 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:trim",
+  "ingredients": [{ "tag": "minecraft:trim_templates" }, { "tag": "minecraft:trim_materials" }]
+}

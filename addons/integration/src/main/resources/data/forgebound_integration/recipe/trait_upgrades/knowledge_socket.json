@@ -1,0 +1,8 @@
+{
+  "neoforge:conditions": [{"type":"forgebound_integration:spectrum_knowledge_socket_available"}],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound_integration:knowledge_socket",
+  "required_upgrade": "forgebound:mending_moss",
+  "store_ingredient": true,
+  "ingredients": [{"item":"spectrum:knowledge_gem"}]
+}

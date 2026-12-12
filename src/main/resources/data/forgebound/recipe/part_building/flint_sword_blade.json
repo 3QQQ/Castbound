@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "sword_blade",
+  "material": {
+    "item": "minecraft:flint"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:flint_sword_blade"
+    }
+  }
+}

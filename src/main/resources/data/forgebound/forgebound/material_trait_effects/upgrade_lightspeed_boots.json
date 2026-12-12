@@ -1,0 +1,7 @@
+{
+  "action": "worn_speed",
+  "when": "bright_light",
+  "amount": 0.15,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "lightspeed"}},
+  "level_cap": 3
+}

@@ -1,0 +1,15 @@
+{
+  "result": "results",
+  "result_list": true,
+  "coproducts": true,
+  "result_kind": "fluid",
+  "process": 0,
+  "minimum_tier": 4,
+  "inputs": [
+    {
+      "field": "ingredients",
+      "list": true,
+      "kind": "auto"
+    }
+  ]
+}

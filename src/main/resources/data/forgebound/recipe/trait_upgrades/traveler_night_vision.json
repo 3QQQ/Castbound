@@ -1,0 +1,21 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:traveler_night_vision",
+  "ingredients": [
+    {
+      "item": "minecraft:flint_and_steel"
+    },
+    {
+      "type": "neoforge:components",
+      "items": "minecraft:potion",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:night_vision"
+        }
+      }
+    },
+    {
+      "item": "minecraft:golden_carrot"
+    }
+  ]
+}

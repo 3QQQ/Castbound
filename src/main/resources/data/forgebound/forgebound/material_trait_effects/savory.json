@@ -1,0 +1,12 @@
+{
+  "action": "edible_stock",
+  "equipped": {
+    "meal": {
+      "nutrition": 1,
+      "saturation": 0.4,
+      "wear": 8,
+      "counter_chance": 0.15,
+      "cure_harmful": true
+    }
+  }
+}

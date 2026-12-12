@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/dark_steel",
+  "items": [
+    "enderio:dark_steel_ingot"
+  ],
+  "model": "forgebound:common_metal_head"
+}

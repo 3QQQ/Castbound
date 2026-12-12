@@ -1,0 +1,8 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "redstone",
+  "materials": [
+    {"ingredient": {"tag": "forgebound:modifiers/redstone_blocks"}, "units": 9},
+    {"ingredient": {"tag": "forgebound:modifiers/redstone"}, "units": 1}
+  ]
+}

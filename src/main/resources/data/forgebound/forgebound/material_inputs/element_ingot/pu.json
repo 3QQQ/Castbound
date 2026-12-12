@@ -1,0 +1,18 @@
+{
+  "material": "forgebound:element_ingot/pu",
+  "items": [
+    "anvilcraft:plutonium_ingot",
+    "createatomic:plutonium_ingot",
+    "stellaris:plutonium_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "element",
+    "state": "game_element_ingot",
+    "parent": "forgebound:stock_profiles/structural_metal",
+    "properties": {},
+    "nominal_mass_fractions": {
+      "Pu": 1
+    }
+  }
+}

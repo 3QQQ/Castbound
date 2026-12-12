@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/ice_dragonsteel",
+  "bindings": [
+    {
+      "trait": "forgebound:frost",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

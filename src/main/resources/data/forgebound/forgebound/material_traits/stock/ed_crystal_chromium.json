@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/ed_crystal_chromium",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

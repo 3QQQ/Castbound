@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/be",
+  "items": [
+    "chemlib:beryllium"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "Be": 1
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_void_step": 1
+  },
+  "targets": [
+    "boots"
+  ],
+  "max_level": 1
+}

@@ -1,0 +1,36 @@
+{
+  "variants": {
+    "facing=north,formed=false": {
+      "model": "forgebound:block/smeltery_controller",
+      "y": 0
+    },
+    "facing=north,formed=true": {
+      "model": "forgebound:block/smeltery_controller_formed",
+      "y": 0
+    },
+    "facing=east,formed=false": {
+      "model": "forgebound:block/smeltery_controller",
+      "y": 90
+    },
+    "facing=east,formed=true": {
+      "model": "forgebound:block/smeltery_controller_formed",
+      "y": 90
+    },
+    "facing=south,formed=false": {
+      "model": "forgebound:block/smeltery_controller",
+      "y": 180
+    },
+    "facing=south,formed=true": {
+      "model": "forgebound:block/smeltery_controller_formed",
+      "y": 180
+    },
+    "facing=west,formed=false": {
+      "model": "forgebound:block/smeltery_controller",
+      "y": 270
+    },
+    "facing=west,formed=true": {
+      "model": "forgebound:block/smeltery_controller_formed",
+      "y": 270
+    }
+  }
+}

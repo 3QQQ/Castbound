@@ -1,0 +1,10 @@
+{
+  "items": [
+    "forgebound:tin_ingot"
+  ],
+  "fluids": [
+    "forgebound:molten_tin"
+  ],
+  "description": "guide.forgebound.acquire.tin_element_reference",
+  "related": []
+}

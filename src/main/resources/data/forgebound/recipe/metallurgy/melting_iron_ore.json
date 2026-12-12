@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": [
+    { "item": "minecraft:iron_ore" },
+    { "item": "forgebound:iron_gravel_ore" }
+  ],
+  "fluid": {
+    "id": "forgebound:molten_iron",
+    "amount": 288
+  },
+  "temperature": 600
+}

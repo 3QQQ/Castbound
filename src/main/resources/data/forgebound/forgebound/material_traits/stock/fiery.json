@@ -1,0 +1,20 @@
+{
+  "material": "forgebound:stock/fiery",
+  "bindings": [
+    {
+      "trait": "forgebound:fire",
+      "roles": [
+        "head"
+      ]
+    },
+    {
+      "trait": "forgebound:fiery_smelting",
+      "roles": [
+        "head",
+        "limb",
+        "plate"
+      ],
+      "merge": "sum"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/quartz",
+  "items": [
+    "minecraft:quartz"
+  ],
+  "tags": [
+    "c:gems/quartz"
+  ],
+  "model": "forgebound:common_tool_head"
+}

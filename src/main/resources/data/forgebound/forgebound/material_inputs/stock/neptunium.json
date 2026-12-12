@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/neptunium",
+  "items": [
+    "aquaculture:neptunium_ingot"
+  ],
+  "model": "forgebound:common_metal_head"
+}

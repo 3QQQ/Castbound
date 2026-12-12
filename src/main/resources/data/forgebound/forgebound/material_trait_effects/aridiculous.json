@@ -1,0 +1,18 @@
+{
+  "action": "context_stats",
+  "amount": 0.12,
+  "equipped": {
+    "stat_conditions": [{
+      "when": "always",
+      "channels": ["mining", "attack"],
+      "amount_stats": {
+        "mining": {"model": "forgebound:context_actions", "stat": "aridiculous_mining"},
+        "attack": {"model": "forgebound:context_actions", "stat": "aridiculous_attack"}
+      },
+      "temperature_neutral": 0.95,
+      "climate": {"dryness_weight": 0.25, "rain_penalty": 0.45},
+      "flat_values": {"attack": 12.5}
+    }]
+  },
+  "scope": {"target": "handheld"}
+}

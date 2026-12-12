@@ -1,0 +1,17 @@
+{
+  "category": "crystal",
+  "state": "mohs_reference",
+  "properties": {
+    "forgebound:hardness_mohs": {
+      "value": 10,
+      "unit": "Mohs",
+      "source": "USGS Natural Gemstones",
+      "conditions": "The index mineral for position 10 on the ordinal Mohs scratch-hardness scale.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://pubs.usgs.gov/gip/gemstones/mineral.html",
+        "locator": "Mineral Gemstones, Mohs scale and Diamond"
+      }
+    }
+  }
+}

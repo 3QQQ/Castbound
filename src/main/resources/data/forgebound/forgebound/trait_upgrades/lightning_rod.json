@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_lightning_rod": 1,
+    "forgebound:upgrade_lightning_rod_strike": 1
+  },
+  "targets": [
+    "melee"
+  ],
+  "max_level": 1
+}

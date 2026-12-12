@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/ae2lt_electro_chime_crystal",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:charged",
+      "merge": "max"
+    }
+  ]
+}

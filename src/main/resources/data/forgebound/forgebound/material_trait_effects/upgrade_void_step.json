@@ -1,0 +1,7 @@
+{
+  "action": "dodge_step",
+  "when": "attack",
+  "amount": 0.65,
+  "chance": 0.1,
+  "scope": {"chance_stat": {"model": "forgebound:stock_actions", "stat": "evasion_chance"}}
+}

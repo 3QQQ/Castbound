@@ -1,0 +1,52 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "modifier_textures": {
+    "knockback": "forgebound:item/arrow/piston_arrow_effect",
+    "fiery": "forgebound:item/arrow/blaze_arrow_effect",
+    "necrotic": "forgebound:item/arrow/necrotic_arrow_effect"
+  },
+  "textures": {
+    "particle": "forgebound:item/arrow/wood_arrow_head"
+  },
+  "head": {
+    "fallback": "forgebound:item/arrow/wood_arrow_head",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/arrow/wood_arrow_head",
+      "forgebound:c11000_annealed": "forgebound:item/arrow/copper_arrow_head",
+      "forgebound:flint": "forgebound:item/arrow/flint_arrow_head",
+      "forgebound:c11000_half_hard": "forgebound:item/arrow/copper_arrow_head",
+      "forgebound:iron_element_reference": "forgebound:item/arrow/iron_arrow_head",
+      "forgebound:cobalt_element_reference": "forgebound:item/arrow/cobalt_arrow_head",
+      "forgebound:obsidian_chaiten": "forgebound:item/arrow/obsidian_arrow_head",
+      "forgebound:bronze": "forgebound:item/arrow/bronze_arrow_head",
+      "forgebound:bone": "forgebound:item/arrow/bone_arrow_head",
+      "forgebound:cactus": "forgebound:item/arrow/cactus_arrow_head",
+      "forgebound:paper": "forgebound:item/arrow/paper_arrow_head",
+      "forgebound:stone": "forgebound:item/arrow/stone_arrow_head",
+      "forgebound:manyullyn": "forgebound:item/arrow/manyullyn_arrow_head",
+      "forgebound:ardite": "forgebound:item/arrow/ardite_arrow_head",
+      "forgebound:alumite": "forgebound:item/arrow/alumite_arrow_head",
+      "forgebound:steel": "forgebound:item/arrow/steel_arrow_head",
+      "forgebound:netherrack": "forgebound:item/arrow/netherrack_arrow_head",
+      "forgebound:pig_iron": "forgebound:item/arrow/pigiron_arrow_head",
+      "forgebound:slime_crystal": "forgebound:item/arrow/slime_arrow_head",
+      "forgebound:blue_slime_crystal": "forgebound:item/arrow/blueslime_arrow_head"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/arrow/wood_arrow_shaft",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/arrow/wood_arrow_shaft",
+      "forgebound:bone": "forgebound:item/arrow/bone_arrow_shaft"
+    }
+  },
+  "binding": {
+    "fallback": "forgebound:item/arrow/feather_arrow_fletching",
+    "materials": {
+      "forgebound:slime_crystal": "forgebound:item/arrow/slime_arrow_fletching",
+      "forgebound:blue_slime_crystal": "forgebound:item/arrow/blueslime_arrow_fletching",
+      "forgebound:feather": "forgebound:item/arrow/feather_arrow_fletching"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "forgebound:blue_slime_ball",
+    {
+      "id": "tconstruct:sky_slime_ball",
+      "required": false
+    }
+  ]
+}

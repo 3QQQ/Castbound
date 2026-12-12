@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/refined_radiance",
+  "bindings": [
+    {
+      "trait": "forgebound:luminous",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

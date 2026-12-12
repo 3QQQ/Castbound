@@ -1,0 +1,7 @@
+{
+  "action": "spawn_slime",
+  "when": "block_kill_or_worn_damage",
+  "chance": 0.01,
+  "combat": {"reward_entity": "forgebound:blue_slime"},
+  "scope": {"chance_stat": {"model": "forgebound:stock_actions", "stat": "slime_spawn_chance"}}
+}

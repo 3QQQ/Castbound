@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/redstone_alloy",
+  "items": [
+    "enderio:redstone_alloy_ingot"
+  ],
+  "model": "forgebound:common_metal_head"
+}

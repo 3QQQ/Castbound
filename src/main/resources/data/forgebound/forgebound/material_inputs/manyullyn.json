@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:manyullyn",
+  "items": [
+    "forgebound:manyullyn_ingot"
+  ],
+  "tags": [
+    "c:ingots/manyullyn"
+  ],
+  "model": "forgebound:common_tool_head"
+}

@@ -1,0 +1,10 @@
+{
+  "items": [
+    "forgebound:pig_iron_ingot"
+  ],
+  "fluids": [
+    "forgebound:molten_pig_iron"
+  ],
+  "description": "guide.forgebound.acquire.pig_iron",
+  "related": []
+}

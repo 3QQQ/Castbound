@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:bronze",
+  "bindings": [
+    {
+      "trait": "forgebound:reinforced",
+      "level": 1,
+      "merge": "max"
+    }
+  ]
+}

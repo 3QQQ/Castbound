@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "undergarden"}
+  ],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:undergarden_froststeel",
+  "ingredients": [
+    {
+      "item": "undergarden:froststeel_ingot"
+    },
+    {
+      "item": "undergarden:froststeel_ingot"
+    },
+    {
+      "item": "undergarden:froststeel_ingot"
+    },
+    {
+      "item": "undergarden:froststeel_ingot"
+    },
+    {
+      "item": "undergarden:froststeel_ingot"
+    }
+  ]
+}

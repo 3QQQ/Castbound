@@ -1,0 +1,6 @@
+{
+  "category": "mineral",
+  "state": "generic_game_stock",
+  "parent": "forgebound:stock_profiles/hard_crystal",
+  "properties": {}
+}

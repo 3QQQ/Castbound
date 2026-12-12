@@ -1,0 +1,34 @@
+{
+  "materials": [
+    "forgebound:stock/ironwood",
+    "forgebound:stock/silver",
+    "forgebound:aluminum_element_reference",
+    "forgebound:cactus",
+    "forgebound:stock/timber",
+    "forgebound:stock/chorus_wood",
+    "forgebound:stock/treated_wood",
+    "forgebound:stock/excessive_magical_wood",
+    "forgebound:stock/bamboo"
+  ],
+  "materials_from": "forgebound:metal_stock",
+  "model": "forgebound:workshop_bow_limb",
+  "templates": [
+    {
+      "pattern": "classic_bow_limb",
+      "chassis": [
+        "forgebound:shortbow",
+        "forgebound:longbow"
+      ]
+    },
+    {
+      "pattern": "crossbow_limb",
+      "chassis": [
+        "forgebound:crossbow"
+      ]
+    },
+    {
+      "pattern": "crossbow_body",
+      "model": "forgebound:workshop_crossbow_body"
+    }
+  ]
+}

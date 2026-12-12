@@ -1,0 +1,17 @@
+{
+  "stats": {
+    "handle_multiplier": {
+      "base": 0,
+      "min": 0.01,
+      "max": 64,
+      "terms": [
+        {
+          "property": "forgebound:classic_handle_multiplier",
+          "weight": 1,
+          "reference": 1,
+          "missing_ratio": 1
+        }
+      ]
+    }
+  }
+}

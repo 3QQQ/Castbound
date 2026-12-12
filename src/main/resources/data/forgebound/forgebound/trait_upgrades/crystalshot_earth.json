@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_crystalshot_earth": 1
+  },
+  "targets": [
+    "bow"
+  ],
+  "max_level": 1,
+  "variant_group": "forgebound:crystalshot"
+}

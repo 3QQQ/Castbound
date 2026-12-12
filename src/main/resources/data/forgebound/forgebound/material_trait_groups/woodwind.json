@@ -1,0 +1,13 @@
+{
+  "materials": [
+    "forgebound:stock/bamboo"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:woodwind",
+      "models": [
+        "forgebound:ranged_stock_shaft"
+      ]
+    }
+  ]
+}

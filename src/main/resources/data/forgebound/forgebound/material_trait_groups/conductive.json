@@ -1,0 +1,27 @@
+{
+  "materials": [
+    "forgebound:bronze",
+    "forgebound:stock/annealed_copper",
+    "forgebound:stock/brass",
+    "forgebound:stock/cc_waxed_copper",
+    "forgebound:stock/constantan",
+    "forgebound:stock/energized_copper",
+    "forgebound:stock/exposed_copper",
+    "forgebound:stock/naquadah_copper_alloy",
+    "forgebound:stock/oxidized_copper",
+    "forgebound:stock/quartz_enriched_copper",
+    "forgebound:stock/sourcebound_copper_alloy",
+    "forgebound:stock/weathered_copper"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:conductive",
+      "roles": [
+        "head",
+        "handle",
+        "tough_handle",
+        "plate"
+      ]
+    }
+  ]
+}

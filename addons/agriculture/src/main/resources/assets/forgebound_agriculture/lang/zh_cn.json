@@ -1,0 +1,8 @@
+{
+  "part.forgebound_agriculture.field_hoe_head": "田锄锄头",
+  "part.forgebound_agriculture.harvest_sickle_head": "收割镰刃",
+  "tool.forgebound_agriculture.field_hoe": "田锄",
+  "tool.forgebound_agriculture.harvest_sickle": "收割镰",
+  "forgebound_agriculture.harvest": "对成熟作物使用，收获并消耗一份种苗补种。",
+  "forgebound_agriculture.practice": "收割熟练度 %s / %s · 满熟练度后潜行收割 3×3 范围"
+}

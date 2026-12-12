@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:silky",
+  "ingredients": [
+    {"item": "forgebound:silky_cloth"},
+    {"item": "forgebound:silky_cloth"},
+    {"item": "forgebound:silky_cloth"},
+    {"item": "forgebound:silky_cloth"},
+    {"item": "forgebound:silky_cloth"}
+  ]
+}

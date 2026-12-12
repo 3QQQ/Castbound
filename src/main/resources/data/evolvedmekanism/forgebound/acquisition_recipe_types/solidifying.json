@@ -1,0 +1,21 @@
+{
+  "result": "output",
+  "process": 0,
+  "minimum_tier": 3,
+  "tagged_result": true,
+  "tag_result_selection": "first",
+  "inputs": [
+    {
+      "field": "item_input",
+      "retain_unless_false": "keep_item"
+    },
+    {
+      "field": "fluid_input",
+      "kind": "fluid"
+    },
+    {
+      "field": "extra_input",
+      "kind": "fluid"
+    }
+  ]
+}

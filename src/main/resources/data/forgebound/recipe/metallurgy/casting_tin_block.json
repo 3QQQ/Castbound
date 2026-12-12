@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:casting",
+  "fluid": {
+    "id": "forgebound:molten_tin",
+    "amount": 1296
+  },
+  "result": {
+    "id": "forgebound:tin_block"
+  },
+  "basin": true,
+  "cooling_ticks": 100
+}

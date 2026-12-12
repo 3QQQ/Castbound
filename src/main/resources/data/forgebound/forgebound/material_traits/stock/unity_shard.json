@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/unity_shard",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "action": "mining_status",
+  "when": "block",
+  "effect": "forgebound:radiation",
+  "duration_ticks": 40,
+  "level_cap": 1,
+  "scope": {"chance_stat": {"model": "forgebound:stock_actions", "stat": "mining_radiation_chance"}},
+  "combat": {
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "radiation_mining_ticks"},
+      "duration_stat_base_only": true
+    }
+  }
+}

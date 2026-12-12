@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "binding",
+  "material": {
+    "item": "minecraft:stick"
+  },
+  "input_units": 1,
+  "result": {
+    "id": "forgebound:wooden_tool_binding"
+  }
+}

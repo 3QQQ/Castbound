@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/u",
+  "items": [
+    "chemlib:uranium"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "U": 1
+    }
+  }
+}

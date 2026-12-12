@@ -1,0 +1,22 @@
+{
+  "stats": {
+    "durability": {
+      "base": 171,
+      "min": 1,
+      "max": 10000,
+      "terms": []
+    },
+    "mining_speed": {
+      "base": 5.25,
+      "min": 0.1,
+      "max": 10000,
+      "terms": []
+    },
+    "projectile_damage": {
+      "base": 2,
+      "min": 0,
+      "max": 10000,
+      "terms": []
+    }
+  }
+}

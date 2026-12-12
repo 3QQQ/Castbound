@@ -1,0 +1,12 @@
+{
+  "traits": {
+    "forgebound:upgrade_mending": 1
+  },
+  "targets": [
+    "handheld",
+    "launcher",
+    "armor",
+    "defense"
+  ],
+  "max_level": 1
+}

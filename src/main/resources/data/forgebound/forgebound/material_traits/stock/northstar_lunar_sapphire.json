@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/northstar_lunar_sapphire",
+  "bindings": [
+    {
+      "trait": "forgebound:sharp",
+      "merge": "max"
+    }
+  ]
+}

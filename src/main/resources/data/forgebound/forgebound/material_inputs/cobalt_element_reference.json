@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:cobalt_element_reference",
+  "items": [
+    "forgebound:cobalt_ingot"
+  ],
+  "tags": [
+    "c:ingots/cobalt"
+  ],
+  "model": "forgebound:common_metal_head"
+}

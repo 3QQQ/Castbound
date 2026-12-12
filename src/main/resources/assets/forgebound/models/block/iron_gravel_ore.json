@@ -1,0 +1,6 @@
+{
+  "parent": "forgebound:block/gravel_ore",
+  "textures": {
+    "metal": "minecraft:block/iron_block"
+  }
+}

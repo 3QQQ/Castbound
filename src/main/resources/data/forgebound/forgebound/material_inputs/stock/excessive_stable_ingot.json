@@ -1,0 +1,15 @@
+{
+  "material": "forgebound:stock/excessive_stable_ingot",
+  "items": [
+    "excessive_utilities:unstable_ingot"
+  ],
+  "absent_components": [
+    "excessive_utilities:countdown"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "stable_game_alloy",
+    "parent": "forgebound:stock_profiles/enchanted_alloy"
+  }
+}

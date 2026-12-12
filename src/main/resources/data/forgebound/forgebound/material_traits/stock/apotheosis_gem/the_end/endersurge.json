@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/the_end/endersurge",
+  "bindings": [
+    {
+      "trait": "forgebound:dark",
+      "merge": "max",
+      "roles": [
+        "head"
+      ]
+    },
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

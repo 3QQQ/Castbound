@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "forgebound:data_plate_helmet",
+    "forgebound:data_plate_chestplate",
+    "forgebound:data_plate_leggings",
+    "forgebound:data_plate_boots"
+  ]
+}

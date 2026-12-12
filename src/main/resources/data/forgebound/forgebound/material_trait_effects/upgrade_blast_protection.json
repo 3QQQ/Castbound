@@ -1,0 +1,8 @@
+{
+  "action": "protection",
+  "when": "explosion",
+  "amount": 0.15,
+  "level_cap": 3,
+  "held_or_worn": true,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_blast_protection"}}
+}

@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/ferramic",
+  "items": ["prodigy_tech:ferramic_ingot"],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "properties": {}
+  }
+}

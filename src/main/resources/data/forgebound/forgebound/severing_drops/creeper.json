@@ -1,0 +1,16 @@
+{
+  "entity": "minecraft:creeper",
+  "drops": [
+    {
+      "item": "minecraft:creeper_head",
+      "chance_per_level": 0.05,
+      "looting_bonus": 0.01,
+      "unique": true
+    },
+    {
+      "item": "minecraft:tnt",
+      "chance_per_level": 0.07,
+      "looting_bonus": 0.01
+    }
+  ]
+}

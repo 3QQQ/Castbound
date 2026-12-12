@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "attack_speed_multiplier": {
+      "base": 1.008,
+      "min": 0.85,
+      "max": 1.05,
+      "terms": [
+        {
+          "property": "forgebound:density",
+          "reference": 7000,
+          "weight": -0.08,
+          "missing_ratio": 0.1,
+          "transform": {
+            "type": "piecewise",
+            "points": [
+              { "input": 0, "output": 0 },
+              { "input": 1.975, "output": 1.975 }
+            ]
+          }
+        }
+      ]
+    },
+    "durability": { "base": 1, "min": 1, "max": 1, "terms": [] }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:aqua_affinity",
+  "ingredients": [
+    {
+      "tag": "forgebound:modifiers/aqua_affinity_reagents"
+    },
+    {
+      "item": "minecraft:brewing_stand"
+    }
+  ]
+}

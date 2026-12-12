@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/possible_useful_ingot",
+  "items": [
+    "useless_mod:possible_useful_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "properties": {}
+  }
+}

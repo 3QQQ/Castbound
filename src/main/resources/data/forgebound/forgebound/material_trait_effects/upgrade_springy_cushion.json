@@ -1,0 +1,5 @@
+{
+  "action": "knockback",
+  "amount": 0.15,
+  "level_cap": 2
+}

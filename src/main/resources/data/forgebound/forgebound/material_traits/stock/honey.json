@@ -1,0 +1,6 @@
+{
+  "material": "forgebound:stock/honey",
+  "bindings": [
+    {"trait": "forgebound:scrumptious", "models": ["forgebound:armor_maille"]}
+  ]
+}

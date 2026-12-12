@@ -1,0 +1,8 @@
+{
+  "parent": "forgebound:block/workshop_table",
+  "textures": {
+    "top": "forgebound:block/toolforge_top",
+    "side": "forgebound:block/toolforge_iron",
+    "bottom": "minecraft:block/iron_block"
+  }
+}

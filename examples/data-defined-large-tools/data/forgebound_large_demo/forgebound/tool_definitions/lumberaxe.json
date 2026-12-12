@@ -1,0 +1,26 @@
+{
+  "type": "forgebound:lumberaxe",
+  "assembly_heads": [
+    "forgebound_large_demo:copper_broad_axe_head"
+  ],
+  "head_models": [
+    "forgebound:pickaxe_head"
+  ],
+  "handle_models": [
+    "forgebound:wood_tough_multiplier",
+    "forgebound_large_demo:wood_multiplier"
+  ],
+  "plate_models": [
+    "forgebound:pickaxe_head"
+  ],
+  "tough_binding_models": [
+    "forgebound:wood_tough_multiplier",
+    "forgebound_large_demo:wood_multiplier"
+  ],
+  "mineable": "minecraft:mineable/axe",
+  "incorrect_for_drops": "minecraft:incorrect_for_stone_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 1,
+  "attack_damage_modifier": 2,
+  "attack_speed_modifier": -2.8
+}

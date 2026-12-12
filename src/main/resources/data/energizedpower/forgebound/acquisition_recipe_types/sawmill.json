@@ -1,0 +1,17 @@
+{
+  "routes": [
+    {
+      "result": "output",
+      "minimum_tier": 2,
+      "live_recipes": true,
+      "inputs": [{"field": "ingredient"}]
+    },
+    {
+      "result": "sawdustAmount",
+      "result_id": "energizedpower:sawdust",
+      "minimum_tier": 2,
+      "live_recipes": true,
+      "inputs": [{"field": "ingredient"}]
+    }
+  ]
+}

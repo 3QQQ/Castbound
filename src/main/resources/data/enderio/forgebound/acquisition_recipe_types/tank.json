@@ -1,0 +1,52 @@
+{
+  "routes": [
+    {
+      "result": "output",
+      "process": 0,
+      "minimum_tier": 2,
+      "when": {
+        "field": "mode",
+        "equals": "fill"
+      },
+      "inputs": [
+        {
+          "field": "input"
+        },
+        {
+          "field": "fluid",
+          "kind": "fluid"
+        }
+      ]
+    },
+    {
+      "result": "output",
+      "process": 0,
+      "minimum_tier": 2,
+      "when": {
+        "field": "mode",
+        "equals": "empty"
+      },
+      "inputs": [
+        {
+          "field": "input"
+        }
+      ]
+    },
+    {
+      "result": "fluid",
+      "result_kind": "fluid",
+      "tagged_result": true,
+      "process": 0,
+      "minimum_tier": 2,
+      "when": {
+        "field": "mode",
+        "equals": "empty"
+      },
+      "inputs": [
+        {
+          "field": "input"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_trick_quiver": 1
+  },
+  "targets": [
+    "bow"
+  ]
+}

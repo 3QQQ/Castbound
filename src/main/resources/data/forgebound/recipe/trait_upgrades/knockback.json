@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:knockback",
+  "ingredients": [
+    {"item": "minecraft:piston"},
+    {"item": "minecraft:slime_block"},
+    {"item": "minecraft:copper_ingot"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "stats": {
+    "durability": 0.04,
+    "mining_speed": 0.03,
+    "attack_damage": 0.03
+  },
+  "level_cap": 4,
+  "assembly_mode": "matching_material"
+}

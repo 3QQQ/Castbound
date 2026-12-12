@@ -1,0 +1,6 @@
+{
+  "values": [
+    "minecraft:ghast_tear",
+    { "id": "divinerpg:healing_stone", "required": false }
+  ]
+}

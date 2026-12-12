@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "durability": {
+      "base": 59,
+      "min": 59,
+      "max": 59,
+      "terms": []
+    },
+    "mining_speed": {
+      "base": 2,
+      "min": 2,
+      "max": 2,
+      "terms": []
+    }
+  }
+}

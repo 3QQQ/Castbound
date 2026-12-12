@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/brick",
+  "items": [
+    "minecraft:brick"
+  ],
+  "definition": {
+    "category": "ceramic",
+    "state": "confirmed_game_stock",
+    "properties": {}
+  }
+}

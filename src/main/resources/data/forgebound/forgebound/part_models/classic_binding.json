@@ -1,0 +1,19 @@
+{
+  "trait_only": true,
+  "stats": {},
+  "rules": {
+    "material_whitelist": [
+      "forgebound:stone",
+      "forgebound:flint",
+      "forgebound:obsidian_chaiten",
+      "forgebound:slime_crystal",
+      "forgebound:blue_slime_crystal",
+      "forgebound:iron_element_reference",
+      "forgebound:c11000_annealed",
+      "forgebound:bronze",
+      "forgebound:stock/prismarine_shard",
+      "forgebound:stock/excessive_stable_ingot",
+      "forgebound:stock/avaritia_infinity"
+    ]
+  }
+}

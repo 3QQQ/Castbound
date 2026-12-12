@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/charged_neutronium",
+  "bindings": [
+    {
+      "trait": "forgebound:charged",
+      "merge": "max"
+    }
+  ]
+}

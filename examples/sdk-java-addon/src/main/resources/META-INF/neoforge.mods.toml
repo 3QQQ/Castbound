@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+[[mods]]
+modId="forgebound_sdk_sample"
+version="${addonVersion}"
+displayName="Castbound SDK Example"
+description="Independent SDK consumer with a Java material trait."
+
+[[dependencies.forgebound_sdk_sample]]
+modId="forgebound"
+type="required"
+versionRange="[0.1.0,0.2.0)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.forgebound_sdk_sample]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.264,21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.forgebound_sdk_sample]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

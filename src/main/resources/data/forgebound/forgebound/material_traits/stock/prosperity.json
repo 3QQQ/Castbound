@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/prosperity",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal"
+    }
+  ]
+}

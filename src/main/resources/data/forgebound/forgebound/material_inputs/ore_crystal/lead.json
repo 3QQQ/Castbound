@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:ore_crystal/lead",
+  "items": [
+    "alltheores:lead_crystal"
+  ],
+  "tags": [
+    "c:crystals/lead"
+  ],
+  "definition": {
+    "category": "crystal",
+    "state": "ore_refining_intermediate"
+  }
+}

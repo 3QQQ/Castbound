@@ -1,0 +1,24 @@
+{
+  "category": "organic",
+  "state": "shaft_game_stock",
+  "properties": {
+    "forgebound:classic_durability": {
+      "value": 60,
+      "unit": "1",
+      "source": "Forgebound gameplay profile",
+      "conditions": "Normalized rod durability input for the shaft model",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_handle_multiplier": {
+      "value": 0.9,
+      "unit": "1",
+      "source": "Forgebound gameplay profile",
+      "conditions": "Equipment and arrow durability multiplier",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

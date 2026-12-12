@@ -1,0 +1,7 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "autosmelt",
+  "materials": [
+    {"ingredient": {"tag": "forgebound:modifiers/autosmelt"}, "units": 1}
+  ]
+}

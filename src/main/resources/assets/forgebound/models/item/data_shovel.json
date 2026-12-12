@@ -1,0 +1,99 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "modifier_textures": {
+    "necrotic": "forgebound:item/shovel/necrotic_shovel_effect",
+    "beheading": "forgebound:item/shovel/beheading_shovel_effect",
+    "smite": "forgebound:item/shovel/smite_shovel_effect",
+    "arthropods": "forgebound:item/shovel/spider_shovel_effect",
+    "emerald": "forgebound:item/shovel/emerald_shovel_effect",
+    "reinforced": "forgebound:item/shovel/reinforced_shovel_effect",
+    "silky": "forgebound:item/shovel/silk_shovel_effect",
+    "diamond": "forgebound:item/shovel/diamond_shovel_effect",
+    "redstone": "forgebound:item/shovel/redstone_shovel_effect",
+    "quartz": "forgebound:item/shovel/quartz_shovel_effect",
+    "moss": "forgebound:item/shovel/moss_shovel_effect",
+    "luck": "forgebound:item/shovel/lapis_shovel_effect",
+    "autosmelt": "forgebound:item/shovel/lava_shovel_effect",
+    "flux": "forgebound:item/shovel/flux_shovel_effect"
+  },
+  "textures": {
+    "particle": "forgebound:item/shovel/_shovel_head"
+  },
+  "head": {
+    "fallback": "forgebound:item/shovel/_shovel_head",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/shovel/wood_shovel_head",
+      "forgebound:c11000_annealed": "forgebound:item/shovel/copper_shovel_head",
+      "forgebound:c11000_half_hard": "forgebound:item/shovel/copper_shovel_head",
+      "forgebound:stone": "forgebound:item/shovel/stone_shovel_head",
+      "forgebound:flint": "forgebound:item/shovel/flint_shovel_head",
+      "forgebound:bone": "forgebound:item/shovel/bone_shovel_head",
+      "forgebound:cactus": "forgebound:item/shovel/cactus_shovel_head",
+      "forgebound:netherrack": "forgebound:item/shovel/netherrack_shovel_head",
+      "forgebound:paper": "forgebound:item/shovel/paper_shovel_head",
+      "forgebound:slime_crystal": "forgebound:item/shovel/slime_shovel_head",
+      "forgebound:obsidian_chaiten": "forgebound:item/shovel/obsidian_shovel_head",
+      "forgebound:iron_element_reference": "forgebound:item/shovel/iron_shovel_head",
+      "forgebound:bronze": "forgebound:item/shovel/bronze_shovel_head",
+      "forgebound:cobalt_element_reference": "forgebound:item/shovel/cobalt_shovel_head",
+      "forgebound:ardite": "forgebound:item/shovel/ardite_shovel_head",
+      "forgebound:manyullyn": "forgebound:item/shovel/manyullyn_shovel_head",
+      "forgebound:alumite": "forgebound:item/shovel/alumite_shovel_head",
+      "forgebound:pig_iron": "forgebound:item/shovel/pigiron_shovel_head",
+      "forgebound:steel": "forgebound:item/shovel/steel_shovel_head",
+      "forgebound:blue_slime_crystal": "forgebound:item/shovel/blueslime_shovel_head"
+    }
+  },
+  "broken_head": {
+    "fallback": "forgebound:item/shovel/_shovel_head_broken",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/shovel/wood_shovel_head_broken",
+      "forgebound:c11000_annealed": "forgebound:item/shovel/copper_shovel_head_broken",
+      "forgebound:c11000_half_hard": "forgebound:item/shovel/copper_shovel_head_broken",
+      "forgebound:stone": "forgebound:item/shovel/stone_shovel_head_broken",
+      "forgebound:flint": "forgebound:item/shovel/flint_shovel_head_broken",
+      "forgebound:bone": "forgebound:item/shovel/bone_shovel_head_broken",
+      "forgebound:cactus": "forgebound:item/shovel/cactus_shovel_head_broken",
+      "forgebound:netherrack": "forgebound:item/shovel/netherrack_shovel_head_broken",
+      "forgebound:paper": "forgebound:item/shovel/paper_shovel_head_broken",
+      "forgebound:slime_crystal": "forgebound:item/shovel/slime_shovel_head_broken",
+      "forgebound:obsidian_chaiten": "forgebound:item/shovel/obsidian_shovel_head_broken",
+      "forgebound:iron_element_reference": "forgebound:item/shovel/iron_shovel_head_broken",
+      "forgebound:bronze": "forgebound:item/shovel/bronze_shovel_head_broken",
+      "forgebound:cobalt_element_reference": "forgebound:item/shovel/cobalt_shovel_head_broken",
+      "forgebound:ardite": "forgebound:item/shovel/ardite_shovel_head_broken",
+      "forgebound:manyullyn": "forgebound:item/shovel/manyullyn_shovel_head_broken",
+      "forgebound:alumite": "forgebound:item/shovel/alumite_shovel_head_broken",
+      "forgebound:pig_iron": "forgebound:item/shovel/pigiron_shovel_head_broken",
+      "forgebound:steel": "forgebound:item/shovel/steel_shovel_head_broken",
+      "forgebound:blue_slime_crystal": "forgebound:item/shovel/blueslime_shovel_head_broken"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/shovel/_shovel_handle",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/shovel/wood_shovel_handle",
+      "forgebound:sample_resin": "forgebound:item/shovel/_shovel_handle",
+      "forgebound:c11000_annealed": "forgebound:item/shovel/copper_shovel_handle",
+      "forgebound:c11000_half_hard": "forgebound:item/shovel/copper_shovel_handle",
+      "forgebound:iron_element_reference": "forgebound:item/shovel/iron_shovel_handle",
+      "forgebound:cobalt_element_reference": "forgebound:item/shovel/cobalt_shovel_handle",
+      "forgebound:obsidian_chaiten": "forgebound:item/shovel/obsidian_shovel_handle",
+      "forgebound:bronze": "forgebound:item/shovel/bronze_shovel_handle",
+      "forgebound:bone": "forgebound:item/shovel/bone_shovel_handle",
+      "forgebound:cactus": "forgebound:item/shovel/cactus_shovel_handle",
+      "forgebound:flint": "forgebound:item/shovel/flint_shovel_handle",
+      "forgebound:paper": "forgebound:item/shovel/paper_shovel_handle",
+      "forgebound:stone": "forgebound:item/shovel/stone_shovel_handle",
+      "forgebound:manyullyn": "forgebound:item/shovel/manyullyn_shovel_handle",
+      "forgebound:ardite": "forgebound:item/shovel/ardite_shovel_handle",
+      "forgebound:alumite": "forgebound:item/shovel/alumite_shovel_handle",
+      "forgebound:steel": "forgebound:item/shovel/steel_shovel_handle",
+      "forgebound:netherrack": "forgebound:item/shovel/netherrack_shovel_handle",
+      "forgebound:pig_iron": "forgebound:item/shovel/pigiron_shovel_handle",
+      "forgebound:slime_crystal": "forgebound:item/shovel/slime_shovel_handle",
+      "forgebound:blue_slime_crystal": "forgebound:item/shovel/blueslime_shovel_handle"
+    }
+  }
+}

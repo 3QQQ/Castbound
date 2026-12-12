@@ -1,0 +1,33 @@
+{
+  "category": "element",
+  "state": "elemental_reference",
+  "properties": {
+    "forgebound:electrical_resistivity": {
+      "value": 2.65e-8,
+      "unit": "ohm*m",
+      "source": "Desai, James and Ho, evaluated electrical resistivity of aluminum and manganese",
+      "conditions": "Reference for annealed high-purity bulk aluminum.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://doi.org/10.1063/1.555725",
+        "locator": "Table 1, Al, corrected solid resistivity at 293 K",
+        "temperature_k": 293
+      }
+    },
+    "forgebound:density": {
+      "value": 2699,
+      "unit": "kg/m3",
+      "source": "NIST X-Ray Mass Attenuation Coefficients",
+      "conditions": "Reference elemental density converted from g/cm3. Temperature and specimen state are not specified in this table.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html",
+        "locator": "Table 1, Al (Z=13)"
+      }
+    }
+  },
+  "nominal_mass_fractions": {
+    "Al": 1
+  },
+  "parent": "forgebound:stock_profiles/light_metal"
+}

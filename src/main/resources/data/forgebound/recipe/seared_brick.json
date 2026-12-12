@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "forgebound:grout"
+  },
+  "result": {
+    "id": "forgebound:seared_brick"
+  },
+  "experience": 0.5,
+  "cookingtime": 200
+}

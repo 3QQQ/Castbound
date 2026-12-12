@@ -1,0 +1,5 @@
+{
+  "action": "fishing",
+  "amount": 2,
+  "scope": {"amount_stat": {"model": "forgebound:reward_actions", "stat": "fishing_hook_damage"}}
+}

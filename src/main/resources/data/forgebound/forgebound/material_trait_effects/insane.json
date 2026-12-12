@@ -1,0 +1,5 @@
+{
+  "action": "stat_shift",
+  "amount": 0.15,
+  "interval_ticks": 160
+}

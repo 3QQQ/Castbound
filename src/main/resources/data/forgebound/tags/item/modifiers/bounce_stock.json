@@ -1,0 +1,6 @@
+{
+  "values": [
+    "minecraft:magma_cream",
+    {"id": "#forgebound:slime_ammunition/ichor", "required": false}
+  ]
+}

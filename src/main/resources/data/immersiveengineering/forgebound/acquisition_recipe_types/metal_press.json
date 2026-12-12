@@ -1,0 +1,15 @@
+{
+  "result": "result",
+  "live_recipes": true,
+  "tagged_result": true,
+  "tag_result_selection": "immersive_engineering",
+  "inputs": [
+    {
+      "field": "input"
+    },
+    {
+      "field": "mold",
+      "retained": true
+    }
+  ]
+}

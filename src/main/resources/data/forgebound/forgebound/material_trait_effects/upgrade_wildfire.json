@@ -1,0 +1,5 @@
+{
+  "action": "transfer_fire",
+  "when": "melee_damage",
+  "duration_ticks": 120
+}

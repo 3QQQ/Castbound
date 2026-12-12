@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/spectrum_topaz",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

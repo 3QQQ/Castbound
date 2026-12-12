@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:mob_effect/poison",
+      "sprite": "forgebound:radiation"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:mob_effect/instant_damage",
+      "sprite": "forgebound:dragon_burn"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:mob_effect/resistance",
+      "sprite": "forgebound:hardened"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:mob_effect/weakness",
+      "sprite": "forgebound:corroded"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:mob_effect/slowness",
+      "sprite": "forgebound:rooted"
+    }
+  ]
+}

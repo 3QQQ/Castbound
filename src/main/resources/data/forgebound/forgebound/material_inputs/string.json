@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:string",
+  "items": [
+    "minecraft:string"
+  ],
+  "model": "forgebound:ranged_bowstring"
+}

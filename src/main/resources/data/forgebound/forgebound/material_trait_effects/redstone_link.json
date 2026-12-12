@@ -1,0 +1,12 @@
+{
+  "action": "mining",
+  "when": "powered_block",
+  "amount": 0.01,
+  "level_cap": 3,
+  "scope": {
+    "mining_stat": {
+      "model": "forgebound:stock_actions",
+      "stat": "redstone_mining_per_signal"
+    }
+  }
+}

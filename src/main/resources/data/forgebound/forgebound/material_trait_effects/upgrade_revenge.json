@@ -1,0 +1,12 @@
+{
+  "action": "hurt_status",
+  "when": "attack",
+  "effect": "minecraft:strength",
+  "duration_ticks": 120,
+  "combat": {
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "revenge_ticks"},
+      "duration_stat_base_only": true
+    }
+  }
+}

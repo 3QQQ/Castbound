@@ -1,0 +1,81 @@
+{
+  "machines": {
+    "oritech:grinder": {
+      "minimum_tier": 2
+    },
+    "oritech:assembler": {
+      "minimum_tier": 3
+    },
+    "oritech:foundry": {
+      "minimum_tier": 3
+    },
+    "oritech:centrifuge": {
+      "minimum_tier": 3
+    },
+    "oritech:pulverizer": {
+      "minimum_tier": 3
+    },
+    "oritech:cooler": {
+      "minimum_tier": 3
+    },
+    "oritech:centrifuge_fluid": {
+      "minimum_tier": 4
+    },
+    "oritech:laser": {
+      "minimum_tier": 4
+    },
+    "oritech:atomic_forge": {
+      "minimum_tier": 5
+    },
+    "oritech:particle_collision": {
+      "minimum_tier": 5
+    }
+  },
+  "format": {
+    "routes": [
+      {
+        "result": "results",
+        "result_kind": "item",
+        "result_list": true,
+        "coproducts": true,
+        "process": 0,
+        "inputs": [
+          {
+            "field": "ingredients",
+            "kind": "item",
+            "list": true,
+            "optional": true
+          },
+          {
+            "field": "fluidInput",
+            "kind": "fluid",
+            "default_count": 1000,
+            "optional": true
+          }
+        ]
+      },
+      {
+        "result": "fluidOutputs",
+        "result_kind": "fluid",
+        "result_list": true,
+        "coproducts": true,
+        "process": 0,
+        "inputs": [
+          {
+            "field": "ingredients",
+            "kind": "item",
+            "list": true,
+            "optional": true
+          },
+          {
+            "field": "fluidInput",
+            "kind": "fluid",
+            "default_count": 1000,
+            "optional": true
+          }
+        ],
+        "result_default_count": 1000
+      }
+    ]
+  }
+}

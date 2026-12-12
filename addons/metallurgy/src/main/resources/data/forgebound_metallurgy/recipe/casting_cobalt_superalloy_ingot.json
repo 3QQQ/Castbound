@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:ingot_cast"
+  },
+  "fluid": {
+    "id": "forgebound_metallurgy:molten_cobalt_superalloy",
+    "amount": 144
+  },
+  "result": {
+    "id": "forgebound_metallurgy:cobalt_superalloy"
+  },
+  "cooling_ticks": 50
+}

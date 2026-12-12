@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:lapis_block",
+    {
+      "id": "minformax:fortune_upgrade_tier1",
+      "required": false
+    }
+  ]
+}

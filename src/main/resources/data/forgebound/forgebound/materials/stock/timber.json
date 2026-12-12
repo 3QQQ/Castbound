@@ -1,0 +1,51 @@
+{
+  "category": "organic",
+  "state": "compatibility_gameplay_profile",
+  "properties": {
+    "forgebound:classic_durability": {
+      "value": 97,
+      "unit": "1",
+      "source": "Forgebound classic timber gameplay profile",
+      "conditions": "Normalized gameplay baseline for generic wooden stock",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_mining_speed": {
+      "value": 3.5,
+      "unit": "1",
+      "source": "Forgebound classic timber gameplay profile",
+      "conditions": "Normalized gameplay baseline for generic wooden stock",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_attack": {
+      "value": 0,
+      "unit": "1",
+      "source": "Forgebound classic timber gameplay profile",
+      "conditions": "Normalized gameplay baseline for generic wooden stock",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_handle_multiplier": {
+      "value": 1,
+      "unit": "1",
+      "source": "Forgebound classic timber gameplay profile",
+      "conditions": "Normalized gameplay baseline for generic wooden stock",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:harvest_level": {
+      "value": 1,
+      "unit": "1",
+      "source": "Forgebound classic timber gameplay profile",
+      "conditions": "Normalized gameplay baseline for generic wooden stock",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

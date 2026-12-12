@@ -1,0 +1,7 @@
+{
+  "neoforge:conditions": [{"type":"neoforge:mod_loaded", "modid":"twilightforest"}],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:fiery",
+  "max_level": 7,
+  "ingredients": [{"item":"twilightforest:fiery_ingot"}, {"item":"twilightforest:fiery_ingot"}]
+}

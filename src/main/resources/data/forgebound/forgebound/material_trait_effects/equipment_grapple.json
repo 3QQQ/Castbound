@@ -1,0 +1,5 @@
+{
+  "action": "grapple",
+  "amount": 1.2,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "grapple_pull_speed"}}
+}

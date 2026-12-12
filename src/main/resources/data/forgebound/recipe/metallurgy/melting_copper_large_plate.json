@@ -1,0 +1,16 @@
+{
+  "type": "forgebound:melting",
+  "match_cast_charge": true,
+  "ingredient": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_plate",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_large_plate"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 1152
+  },
+  "temperature": 550
+}

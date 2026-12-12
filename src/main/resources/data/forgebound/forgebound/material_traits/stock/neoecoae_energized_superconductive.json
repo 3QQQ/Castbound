@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/neoecoae_energized_superconductive",
+  "bindings": [
+    {
+      "trait": "forgebound:charged",
+      "merge": "max"
+    }
+  ]
+}

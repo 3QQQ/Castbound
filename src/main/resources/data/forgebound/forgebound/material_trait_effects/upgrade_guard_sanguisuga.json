@@ -1,0 +1,6 @@
+{
+  "action": "block_drain",
+  "when": "block",
+  "amount": 1,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_guard_sanguisuga"}}
+}

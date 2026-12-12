@@ -1,0 +1,14 @@
+{
+  "action": "target_damage",
+  "amount": 0.5,
+  "level_cap": 3,
+  "combat": {
+    "target_filter": {
+      "damage_adjustment": {
+        "flat": true,
+        "amount_stat": {"model": "forgebound:stock_actions", "stat": "conductive_damage"},
+        "rain_multiplier": 2
+      }
+    }
+  }
+}

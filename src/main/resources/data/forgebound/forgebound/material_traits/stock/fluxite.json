@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/fluxite",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

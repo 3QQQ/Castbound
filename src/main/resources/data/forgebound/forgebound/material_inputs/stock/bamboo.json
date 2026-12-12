@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/bamboo",
+  "items": [
+    "minecraft:bamboo",
+    "minecraft:bamboo_planks"
+  ],
+  "tags": [
+    "minecraft:bamboo_blocks"
+  ],
+  "model": "forgebound:ranged_stock_shaft"
+}

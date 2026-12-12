@@ -1,0 +1,17 @@
+{
+  "materials": [
+    "forgebound:iron_element_reference",
+    "forgebound:pig_iron"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:magnetic",
+      "roles": [
+        "head"
+      ]
+    }
+  ],
+  "excluded_presets": [
+    "forgebound:classic"
+  ]
+}

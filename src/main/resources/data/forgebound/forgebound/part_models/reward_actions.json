@@ -1,0 +1,22 @@
+{
+  "stats": {
+    "essence_extra": {"base": 1, "min": 0, "max": 32, "terms": []},
+    "established_xp_bonus": {"base": 0.2, "min": 0, "max": 4, "terms": []},
+    "experienced_xp_bonus": {"base": 0.5, "min": 0, "max": 4, "terms": []},
+    "fortune_extra": {"base": 1, "min": 0, "max": 32, "terms": []},
+    "crop_copies": {"base": 1, "min": 0, "max": 32, "terms": []},
+    "ore_item_copies": {"base": 1, "min": 0, "max": 32, "terms": []},
+    "mined_repair": {"base": 4, "min": 0, "max": 32, "terms": []},
+    "prosperity_extra": {"base": 1, "min": 0, "max": 32, "terms": []},
+    "bacon_count": {"base": 1, "min": 0, "max": 32, "terms": []},
+    "unobtainium_copies": {"base": 1, "min": 0, "max": 32, "terms": []},
+    "field_study_xp_bonus": {"base": 0.4, "min": 0, "max": 4, "terms": []},
+    "lucky_star_extra": {"base": 1, "min": 0, "max": 32, "terms": []},
+    "nether_star_fragments": {"base": 1, "min": 0, "max": 32, "terms": []},
+    "established_empty_xp": {"base": 1, "min": 0, "max": 16, "terms": []},
+    "material_luck": {"base": 0.5, "min": 0, "max": 1, "terms": []},
+    "lucky_star_factor": {"base": 0.1, "min": 0, "max": 1, "terms": []},
+    "loot_luck": {"base": 1, "min": 0, "max": 3, "terms": []},
+    "fishing_hook_damage": {"base": 2, "min": 0, "max": 64, "terms": []}
+  }
+}

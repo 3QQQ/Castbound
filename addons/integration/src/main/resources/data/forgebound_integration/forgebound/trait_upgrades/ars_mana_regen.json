@@ -1,0 +1,11 @@
+{
+  "traits": {
+    "forgebound_integration:ars_mana_regen": 1,
+    "forgebound_integration:ars_mana_repair": 1
+  },
+  "targets": [
+    "armor"
+  ],
+  "max_level": 3,
+  "repeat_slot_cost": 0
+}

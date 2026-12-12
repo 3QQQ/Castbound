@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/spectrum_knowledge_gem",
+  "items": [
+    "spectrum:knowledge_gem"
+  ],
+  "model": "forgebound:common_tool_head",
+  "component_values": {
+    "spectrum:stored_experience": "0"
+  }
+}

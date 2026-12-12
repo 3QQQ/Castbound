@@ -1,0 +1,23 @@
+{
+  "type": "forgebound:crossbow",
+  "assembly_heads": [
+    "forgebound_arsenal:heavy_crossbow_limb"
+  ],
+  "head_models": [
+    "forgebound_arsenal:heavy_limb"
+  ],
+  "mineable": "forgebound:weapon_mineable",
+  "incorrect_for_drops": "minecraft:incorrect_for_stone_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 0,
+  "attack_damage_modifier": 0,
+  "attack_speed_modifier": 0,
+  "handle_models": [
+    "forgebound:wood_crossbow_body",
+    "forgebound:copper_crossbow_body"
+  ],
+  "tough_binding_models": [
+    "forgebound:wood_tough_multiplier",
+    "forgebound:copper_tough_multiplier"
+  ]
+}

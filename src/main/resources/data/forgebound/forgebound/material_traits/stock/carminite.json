@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/carminite",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

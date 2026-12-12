@@ -1,0 +1,21 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:crystalshot_random",
+  "ingredients": [
+    {
+      "tag": "forgebound:modifiers/crystalshot_earth"
+    },
+    {
+      "tag": "forgebound:modifiers/crystalshot_mineral"
+    },
+    {
+      "tag": "forgebound:modifiers/crystalshot_dark"
+    },
+    {
+      "tag": "c:ingots/manyullyn"
+    },
+    {
+      "tag": "c:ingots/manyullyn"
+    }
+  ]
+}

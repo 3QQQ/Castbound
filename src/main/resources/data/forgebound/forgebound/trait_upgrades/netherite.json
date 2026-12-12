@@ -1,0 +1,4 @@
+{
+  "traits": {"forgebound:upgrade_netherite": 1},
+  "targets": ["coatable"]
+}

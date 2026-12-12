@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/divinerpg_shadow_dust",
+  "items": [
+    "divinerpg:shadow_dust"
+  ],
+  "definition": {
+    "category": "fictional",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

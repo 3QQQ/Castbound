@@ -1,0 +1,19 @@
+{
+  "type": "forgebound:casting",
+  "mold": [
+    { "item": "forgebound:copper_pickaxe_head" },
+    {
+      "type": "neoforge:components",
+      "items": "forgebound:data_head",
+      "components": { "forgebound:part_definition": "forgebound:oak_pickaxe_head" }
+    }
+  ],
+  "fluid": {
+    "id": "forgebound:molten_gold",
+    "amount": 288
+  },
+  "result": {
+    "id": "forgebound:pickaxe_head_cast"
+  },
+  "cooling_ticks": 50
+}

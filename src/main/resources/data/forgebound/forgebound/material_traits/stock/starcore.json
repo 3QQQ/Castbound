@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/starcore",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

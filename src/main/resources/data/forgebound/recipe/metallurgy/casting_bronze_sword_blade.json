@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:sword_blade_cast"
+  },
+  "fluid": {
+    "id": "forgebound:molten_bronze",
+    "amount": 144
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:bronze_sword_blade"
+    }
+  },
+  "cooling_ticks": 50
+}

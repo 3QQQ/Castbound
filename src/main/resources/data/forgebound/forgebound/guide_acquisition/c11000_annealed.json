@@ -1,0 +1,10 @@
+{
+  "items": [
+    "minecraft:copper_ingot"
+  ],
+  "fluids": [
+    "forgebound:molten_copper"
+  ],
+  "description": "guide.forgebound.acquire.c11000_annealed",
+  "related": []
+}

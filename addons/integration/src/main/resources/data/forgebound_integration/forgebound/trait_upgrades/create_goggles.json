@@ -1,0 +1,5 @@
+{
+  "targets": ["helmet"],
+  "traits": {"forgebound_integration:create_goggles": 1},
+  "slot_cost": 0
+}

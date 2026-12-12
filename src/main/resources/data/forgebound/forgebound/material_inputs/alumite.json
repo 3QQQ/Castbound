@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:alumite",
+  "items": [
+    "forgebound:alumite_ingot"
+  ],
+  "tags": [
+    "c:ingots/alumite"
+  ],
+  "model": "forgebound:common_tool_head"
+}

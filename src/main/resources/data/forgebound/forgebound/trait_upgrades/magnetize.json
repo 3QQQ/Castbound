@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_magnetize": 1
+  },
+  "targets": [
+    "handheld",
+    "armor"
+  ],
+  "max_level": 1
+}

@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/divinerpg_terran_shards",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

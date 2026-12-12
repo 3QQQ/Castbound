@@ -1,0 +1,10 @@
+{
+  "action": "ignite",
+  "duration_ticks": 60,
+  "combat": {
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "ignite_ticks"},
+      "duration_stat_base_only": true
+    }
+  }
+}

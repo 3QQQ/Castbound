@@ -1,0 +1,14 @@
+{
+  "materials": [
+    "forgebound:stock/amethyst"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:crystalbound",
+      "patterns": [
+        "arrowhead",
+        "shuriken"
+      ]
+    }
+  ]
+}

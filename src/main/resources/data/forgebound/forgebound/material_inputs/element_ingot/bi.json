@@ -1,0 +1,31 @@
+{
+  "material": "forgebound:element_ingot/bi",
+  "items": [
+    "chemlib:bismuth_ingot"
+  ],
+  "tags": [
+    "c:ingots/bismuth"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "parent": "forgebound:stock_profiles/structural_metal",
+    "category": "element",
+    "state": "game_element_ingot",
+    "properties": {
+      "forgebound:density": {
+        "value": 9747,
+        "unit": "kg/m3",
+        "source": "NIST X-Ray Mass Attenuation Coefficients",
+        "conditions": "Nominal density for the elemental attenuation model, converted from g/cm3. The table does not specify ingot processing or specimen temperature.",
+        "provenance": {
+          "evidence": "reference",
+          "source_url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html",
+          "locator": "Table 1, Bi (Z = 83)"
+        }
+      }
+    },
+    "nominal_mass_fractions": {
+      "Bi": 1
+    }
+  }
+}

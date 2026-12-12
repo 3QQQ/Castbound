@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:c26000_annealed",
+  "properties": {
+    "forgebound:tensile_strength": {
+      "value": 390,
+      "unit": "MPa",
+      "source": "Example pack game balance input",
+      "conditions": "Game override for this grade, applied to every part",
+      "provenance": {"evidence": "game"}
+    }
+  }
+}

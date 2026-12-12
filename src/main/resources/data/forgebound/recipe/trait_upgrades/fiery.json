@@ -1,0 +1,6 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:fiery",
+  "max_level": 3,
+  "ingredients": [{"item": "minecraft:blaze_rod"}, {"item": "minecraft:blaze_rod"}]
+}

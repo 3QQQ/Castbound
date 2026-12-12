@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_shiny": 1
+  },
+  "targets": [
+    "any"
+  ],
+  "slot_cost": 0
+}

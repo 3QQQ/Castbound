@@ -1,0 +1,14 @@
+{
+  "action": "coating_growth",
+  "amount": 2,
+  "chance": 0.35,
+  "interval_ticks": 100,
+  "scope": {
+    "chance_stat": {"model": "forgebound:stock_actions", "stat": "coating_growth_chance"},
+    "amount_stat": {"model": "forgebound:recovery_actions", "stat": "coating_growth_points"},
+    "interval_stat": {"model": "forgebound:recovery_actions", "stat": "coating_growth_interval_ticks"}
+  },
+  "equipped": {
+    "coating": "overslime"
+  }
+}

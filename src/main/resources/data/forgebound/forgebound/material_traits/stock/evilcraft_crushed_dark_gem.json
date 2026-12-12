@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/evilcraft_crushed_dark_gem",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

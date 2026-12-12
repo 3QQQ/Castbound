@@ -1,0 +1,5 @@
+{
+  "action": "guard",
+  "amount": 0.1,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "protection"}}
+}

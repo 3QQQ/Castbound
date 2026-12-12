@@ -1,0 +1,14 @@
+{
+  "traits": {
+    "forgebound_integration:vis_embroidery": 1
+  },
+  "targets": [
+    "chestplate",
+    "boots"
+  ],
+  "equipment_definitions": [
+    "forgebound:travel_vest",
+    "forgebound:travel_boots"
+  ],
+  "max_level": 5
+}

@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/nautilus_shell",
+  "bindings": [
+    {
+      "trait": "forgebound:shell_gut",
+      "models": [
+        "forgebound:armor_maille"
+      ]
+    }
+  ]
+}

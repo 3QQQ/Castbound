@@ -1,0 +1,6 @@
+{
+  "values": [
+    "minecraft:dragon_breath",
+    {"id": "forbidden_arcanus:eternal_stella", "required": false}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "forgebound:rapier",
+  "assembly_heads": [
+    "forgebound:cactus_sword_blade"
+  ],
+  "head_models": [
+    "forgebound:common_tool_head"
+  ],
+  "handle_models": [
+    "forgebound:wooden_handle",
+    "forgebound:handle"
+  ],
+  "binding_models": [
+    "forgebound:crossbar"
+  ],
+  "mineable": "forgebound:weapon_mineable",
+  "incorrect_for_drops": "minecraft:incorrect_for_stone_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 1,
+  "attack_damage_modifier": 2.2,
+  "attack_damage_base": 0.20000000000000018,
+  "attack_speed_modifier": -2.4,
+  "material_attack_speed": true,
+  "diamond_upgrade": { "slots": 3, "raise_harvest_level": false },
+  "classic_modifiers": {
+    "slots": 3,
+    "allowed": ["quartz", "moss", "luck", "magnetic", "flux", "emerald", "reinforced", "extra_gold", "extra_apple", "extra_star", "silky", "knockback", "fiery", "necrotic", "beheading", "smite", "arthropods"]
+  }
+}

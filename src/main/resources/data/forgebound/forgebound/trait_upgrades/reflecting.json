@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_reflecting": 1
+  },
+  "targets": [
+    "shield"
+  ],
+  "max_level": 1
+}

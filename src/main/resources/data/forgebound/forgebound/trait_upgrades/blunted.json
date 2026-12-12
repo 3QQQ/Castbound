@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_blunted": 1
+  },
+  "targets": [
+    "handheld"
+  ],
+  "slot_cost": 0
+}

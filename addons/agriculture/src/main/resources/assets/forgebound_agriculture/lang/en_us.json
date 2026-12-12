@@ -1,0 +1,8 @@
+{
+  "part.forgebound_agriculture.field_hoe_head": "Field Hoe Head",
+  "part.forgebound_agriculture.harvest_sickle_head": "Harvest Sickle Blade",
+  "tool.forgebound_agriculture.field_hoe": "Field Hoe",
+  "tool.forgebound_agriculture.harvest_sickle": "Harvest Sickle",
+  "forgebound_agriculture.harvest": "Use on ripe crops to harvest and replant with one seed.",
+  "forgebound_agriculture.practice": "Harvest practice %s / %s · At full practice, sneak to harvest a 3×3 field."
+}

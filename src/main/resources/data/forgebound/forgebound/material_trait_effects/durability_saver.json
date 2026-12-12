@@ -1,0 +1,5 @@
+{
+  "action": "save_wear",
+  "chance": 0.2,
+  "scope": {"chance_stat": {"model": "forgebound:stock_actions", "stat": "save_wear_chance"}}
+}

@@ -1,0 +1,6 @@
+{
+  "action": "mining",
+  "when": "rain_exposed",
+  "amount": 0.18,
+  "level_cap": 3
+}

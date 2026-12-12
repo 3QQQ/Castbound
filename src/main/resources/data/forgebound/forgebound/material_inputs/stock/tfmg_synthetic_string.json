@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/tfmg_synthetic_string",
+  "items": ["tfmg:synthetic_string"],
+  "model": "forgebound:ranged_bowstring",
+  "texture_source": "tfmg:textures/item/synthetic_string.png",
+  "definition": {
+    "category": "polymer",
+    "state": "synthetic_fiber",
+    "parent": "forgebound:string",
+    "properties": {}
+  }
+}

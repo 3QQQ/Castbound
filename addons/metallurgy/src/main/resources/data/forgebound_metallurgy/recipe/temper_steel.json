@@ -1,0 +1,12 @@
+{
+  "type": "forgebound_metallurgy:heating",
+  "ingredient": {
+    "item": "forgebound_metallurgy:quenched_steel"
+  },
+  "result": {
+    "id": "forgebound_metallurgy:tempered_steel"
+  },
+  "temperature": 420,
+  "maximum_temperature": 520,
+  "ticks": 160
+}

@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/thaumium",
+  "bindings": [
+    {
+      "trait": "forgebound:thaumic",
+      "merge": "sum"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "machines": {
+    "ltxi:grinding": {
+      "minimum_tier": 2
+    },
+    "ltxi:mixing": {
+      "minimum_tier": 2
+    },
+    "ltxi:material_fusing": {
+      "minimum_tier": 3
+    },
+    "ltxi:chemical_reacting": {
+      "minimum_tier": 3
+    },
+    "ltxi:electro_centrifuging": {
+      "minimum_tier": 3
+    },
+    "ltxi:energizing": {
+      "minimum_tier": 3
+    }
+  },
+  "format": {
+    "routes": [
+      {
+        "result": "item_results",
+        "result_kind": "item",
+        "result_list": true,
+        "coproducts": true,
+        "result_policy": "independent_rolls",
+        "result_entry_roll": "count",
+        "expected_roll": true,
+        "live_recipes": true,
+        "inputs": [
+          {
+            "field": "ingredients",
+            "list": true,
+            "optional": true,
+            "probability": "consume_chance"
+          },
+          {
+            "field": "fluid_ingredients",
+            "kind": "fluid",
+            "list": true,
+            "optional": true,
+            "probability": "consume_chance"
+          }
+        ]
+      },
+      {
+        "result": "fluid_results",
+        "result_kind": "fluid",
+        "result_list": true,
+        "coproducts": true,
+        "result_policy": "independent_rolls",
+        "live_recipes": true,
+        "inputs": [
+          {
+            "field": "ingredients",
+            "list": true,
+            "optional": true,
+            "probability": "consume_chance"
+          },
+          {
+            "field": "fluid_ingredients",
+            "kind": "fluid",
+            "list": true,
+            "optional": true,
+            "probability": "consume_chance"
+          }
+        ]
+      }
+    ]
+  }
+}

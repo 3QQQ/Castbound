@@ -1,0 +1,15 @@
+{
+  "result": "result",
+  "process": 0,
+  "inputs": [
+    {
+      "field": "fluid",
+      "kind": "fluid"
+    },
+    {
+      "field": "mold",
+      "optional": true,
+      "retain_unless_true": "consume_mold"
+    }
+  ]
+}

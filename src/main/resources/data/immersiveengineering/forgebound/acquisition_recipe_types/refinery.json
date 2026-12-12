@@ -1,0 +1,23 @@
+{
+  "result": "result",
+  "result_kind": "fluid",
+  "process": 0,
+  "minimum_tier": 3,
+  "inputs": [
+    {
+      "field": "input0",
+      "kind": "fluid",
+      "optional": true
+    },
+    {
+      "field": "input1",
+      "kind": "fluid",
+      "optional": true
+    },
+    {
+      "field": "catalyst",
+      "retained": true,
+      "optional": true
+    }
+  ]
+}

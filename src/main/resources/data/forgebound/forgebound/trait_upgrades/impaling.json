@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_impaling": 1
+  },
+  "targets": [
+    "projectile"
+  ],
+  "max_level": 3
+}

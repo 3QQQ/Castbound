@@ -1,0 +1,6 @@
+{
+  "action": "extra_drops",
+  "when": "all_drops",
+  "amount": 1,
+  "scope": {"amount_stat": {"model": "forgebound:reward_actions", "stat": "lucky_star_extra"}}
+}

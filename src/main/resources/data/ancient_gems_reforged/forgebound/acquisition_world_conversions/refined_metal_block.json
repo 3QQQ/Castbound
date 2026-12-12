@@ -1,0 +1,12 @@
+{
+  "dimension": "minecraft:overworld",
+  "consumed": {"ancient_gems_reforged:incandescent_metal_block": 1},
+  "retained_fluids": {"minecraft:water": 1000},
+  "harvest": {
+    "block": "ancient_gems_reforged:cold_metal_block",
+    "tool": "minecraft:wooden_pickaxe",
+    "fallback_tools": ["minecraft:stone_pickaxe", "minecraft:iron_pickaxe", "minecraft:diamond_pickaxe", "minecraft:netherite_pickaxe"]
+  },
+  "tier": 3,
+  "condition": "source_water_above/20_tick_updates_2_percent_then_1_percent/harvest_cold_block"
+}

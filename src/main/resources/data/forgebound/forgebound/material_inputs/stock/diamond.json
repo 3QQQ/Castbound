@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/diamond",
+  "items": [
+    "minecraft:diamond",
+    "modern_industrialization:diamond_plate"
+  ],
+  "tags": [
+    "c:gems/diamond"
+  ],
+  "model": "forgebound:common_tool_head"
+}

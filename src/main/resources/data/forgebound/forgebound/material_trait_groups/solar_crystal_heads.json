@@ -1,0 +1,6 @@
+{
+  "materials": ["forgebound:stock/excessive_sun_crystal"],
+  "bindings": [
+    {"trait": "forgebound:solar_powered", "roles": ["head"]}
+  ]
+}

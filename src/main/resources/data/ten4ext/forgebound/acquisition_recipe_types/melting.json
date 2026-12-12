@@ -1,0 +1,15 @@
+{
+  "result": "outputs",
+  "result_list": true,
+  "coproducts": true,
+  "result_kind": "auto",
+  "minimum_tier": 3,
+  "process": 1,
+  "inputs": [
+    {
+      "field": "inputs",
+      "list": true,
+      "kind": "auto"
+    }
+  ]
+}

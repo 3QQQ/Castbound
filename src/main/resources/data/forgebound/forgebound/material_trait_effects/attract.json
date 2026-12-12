@@ -1,0 +1,5 @@
+{
+  "action": "pickup_reach",
+  "amount": 4,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "attract_range"}}
+}

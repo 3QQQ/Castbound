@@ -1,0 +1,4 @@
+{
+  "action": "till_result",
+  "scope": {"tilled_block": "aquaculture:farmland"}
+}

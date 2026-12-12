@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_traveler_stealth": 1
+  },
+  "targets": [
+    "chestplate"
+  ]
+}

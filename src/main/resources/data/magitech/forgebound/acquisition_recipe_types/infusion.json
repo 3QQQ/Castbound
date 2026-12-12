@@ -1,0 +1,34 @@
+{
+  "result": "result",
+  "live_recipes": true,
+  "process": 1,
+  "minimum_tier": 2,
+  "inputs": [
+    {
+      "field": "base"
+    },
+    {
+      "field": "ingredients",
+      "list": true,
+      "optional": true
+    },
+    {
+      "field": "mana",
+      "fixed_resource": "magitech:mana_vessel",
+      "fixed_state": "machine_mana"
+    },
+    {
+      "field": "",
+      "fixed_resource": "magitech:infusion_altar",
+      "fixed_count": 1,
+      "retained": true
+    },
+    {
+      "field": "ingredients",
+      "list_size": true,
+      "fixed_resource": "magitech:pedestal_pylon",
+      "retained": true,
+      "optional": true
+    }
+  ]
+}

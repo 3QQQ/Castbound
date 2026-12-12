@@ -1,0 +1,17 @@
+{
+  "action": "status",
+  "effect": "minecraft:resistance",
+  "duration_ticks": 200,
+  "chance": 0.1,
+  "combat": {
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "resistance_hit_ticks"},
+      "duration_stat_base_only": true,
+      "on_attacker": true,
+      "stacking": {
+        "max_ticks": 600,
+        "max_level": 3
+      }
+    }
+  }
+}

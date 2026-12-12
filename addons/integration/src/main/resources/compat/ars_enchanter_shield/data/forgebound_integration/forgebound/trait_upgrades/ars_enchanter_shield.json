@@ -1,0 +1,10 @@
+{
+  "targets": [
+    "chestplate"
+  ],
+  "traits": {
+    "forgebound_integration:ars_block_regen": 2,
+    "forgebound_integration:ars_block_spell_damage": 2,
+    "forgebound_integration:ars_mana_repair": 1
+  }
+}

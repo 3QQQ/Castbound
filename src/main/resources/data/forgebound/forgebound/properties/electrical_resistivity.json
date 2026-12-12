@@ -1,0 +1,6 @@
+{
+  "unit": "ohm*m",
+  "min": 0,
+  "max": 1e+30,
+  "group": "electromagnetic"
+}

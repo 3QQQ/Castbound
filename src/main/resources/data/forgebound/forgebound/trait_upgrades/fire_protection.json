@@ -1,0 +1,11 @@
+{
+  "uses_focused_slot": "defense",
+  "traits": {
+    "forgebound:upgrade_fire_protection": 1,
+    "forgebound:upgrade_fire_protection_burning_time": 1
+  },
+  "targets": [
+    "defense"
+  ],
+  "max_level": 3
+}

@@ -1,0 +1,14 @@
+{
+  "action": "item_drop",
+  "when": "block_or_melee_hit",
+  "amount": 1,
+  "chance": 0.01,
+  "level_cap": 64,
+  "combat": {"reward_item": "forgebound:bacon"},
+  "scope": {
+    "amount_stat": {"model": "forgebound:reward_actions", "stat": "bacon_count"},
+    "target": "handheld",
+    "item_drop": {"part_weighted": true, "at_player": true},
+    "chance_stat": {"model": "forgebound:stock_actions", "stat": "bacon_drop_chance"}
+  }
+}

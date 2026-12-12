@@ -1,0 +1,20 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/core/splendor",
+  "bindings": [
+    {
+      "trait": "forgebound:luminous",
+      "merge": "max",
+      "roles": [
+        "head",
+        "limb",
+        "plate",
+        "handle",
+        "tough_handle"
+      ]
+    },
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/ironwood",
+  "bindings": [
+    {
+      "trait": "forgebound:deciduous",
+      "merge": "sum"
+    }
+  ]
+}

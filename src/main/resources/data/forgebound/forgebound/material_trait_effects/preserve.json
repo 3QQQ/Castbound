@@ -1,0 +1,5 @@
+{
+  "action": "consumed_duration",
+  "amount": 0.25,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "preserve_duration"}}
+}

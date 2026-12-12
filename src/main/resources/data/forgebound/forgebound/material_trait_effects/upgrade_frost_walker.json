@@ -1,0 +1,7 @@
+{
+  "action": "enchantment",
+  "level_cap": 2,
+  "equipped": {
+    "enchantment": "minecraft:frost_walker"
+  }
+}

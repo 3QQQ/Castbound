@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "minecraft:emerald"
+  },
+  "fluid": {
+    "id": "forgebound:molten_gold",
+    "amount": 288
+  },
+  "result": {
+    "id": "forgebound:gem_cast"
+  },
+  "cooling_ticks": 80
+}

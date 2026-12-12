@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/netherite_scrap",
+  "items": [
+    "minecraft:netherite_scrap"
+  ],
+  "definition": {
+    "category": "fictional",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

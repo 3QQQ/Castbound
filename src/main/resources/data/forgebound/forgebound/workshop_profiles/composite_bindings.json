@@ -1,0 +1,8 @@
+{
+  "materials": [
+    "forgebound:stock/cn_graphene",
+    "forgebound:stock/chemica_carbon_fiber_composite_sheet"
+  ],
+  "model": "forgebound:composite_binding",
+  "templates": [{"pattern": "binding"}]
+}

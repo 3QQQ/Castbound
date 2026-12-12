@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:shield_strap",
+  "ingredients": [
+    {
+      "tag": "forgebound:quiver_fibers"
+    },
+    {
+      "tag": "forgebound:strap_metal"
+    },
+    {
+      "tag": "forgebound:quiver_fibers"
+    }
+  ]
+}

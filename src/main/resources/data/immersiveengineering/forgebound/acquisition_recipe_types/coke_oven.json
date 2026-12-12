@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "result": "result",
+      "process": 0,
+      "minimum_tier": 2,
+      "tagged_result": true,
+      "tag_result_selection": "immersive_engineering",
+      "inputs": [
+        {
+          "field": "input"
+        }
+      ]
+    },
+    {
+      "result": "creosote",
+      "result_kind": "fluid",
+      "process": 0,
+      "minimum_tier": 2,
+      "result_id": "immersiveengineering:creosote",
+      "inputs": [
+        {
+          "field": "input"
+        }
+      ]
+    }
+  ]
+}

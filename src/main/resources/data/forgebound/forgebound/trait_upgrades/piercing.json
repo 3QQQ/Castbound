@@ -1,0 +1,11 @@
+{
+  "traits": {
+    "forgebound:upgrade_piercing": 1
+  },
+  "targets": [
+    "handheld",
+    "launcher",
+    "projectile"
+  ],
+  "max_level": 3
+}

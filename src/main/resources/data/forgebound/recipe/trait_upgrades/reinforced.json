@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:reinforced",
+  "ingredients": [
+    {"item": "minecraft:emerald"},
+    {
+      "type": "neoforge:components",
+      "items": "forgebound:data_plate",
+      "components": {"forgebound:part_definition": "forgebound:obsidian_large_plate"}
+    }
+  ]
+}

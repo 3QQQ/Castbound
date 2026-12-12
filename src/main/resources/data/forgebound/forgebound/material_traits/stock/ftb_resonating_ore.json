@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/ftb_resonating_ore",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

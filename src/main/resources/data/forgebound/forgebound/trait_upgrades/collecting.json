@@ -1,0 +1,12 @@
+{
+  "traits": {
+    "forgebound:equipment_collecting": 1
+  },
+  "targets": [
+    "handheld"
+  ],
+  "max_level": 1,
+  "requires": {
+    "forgebound:fishing": 1
+  }
+}

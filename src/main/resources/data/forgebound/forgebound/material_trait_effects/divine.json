@@ -1,0 +1,8 @@
+{
+  "action": "target_damage",
+  "amount": 0.2,
+  "scope": {"amount_stat": {"model": "forgebound:target_actions", "stat": "divine"}},
+  "combat": {
+    "target_tag": "forgebound:divine_targets"
+  }
+}

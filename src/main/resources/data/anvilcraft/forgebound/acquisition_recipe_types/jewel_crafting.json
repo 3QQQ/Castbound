@@ -1,0 +1,8 @@
+{
+  "live_recipes": true,
+  "result": "result",
+  "process": 0,
+  "minimum_tier": 3,
+  "skip_when": "has_vanishing_curse",
+  "inputs": [{"field": "ingredients", "list": true}]
+}

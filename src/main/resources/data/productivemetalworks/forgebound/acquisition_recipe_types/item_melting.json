@@ -1,0 +1,19 @@
+{
+  "result": "result",
+  "result_list": true,
+  "coproducts": true,
+  "result_kind": "fluid",
+  "process": 0,
+  "minimum_tier": 3,
+  "heat_supply": {
+    "fuel_map": "productivemetalworks:fuel_map",
+    "power_map": "productivemetalworks:power_coil_map",
+    "liquid_heater": "productivemetalworks:liquid_heating_coil",
+    "minimum_temperature": "minimum_temperature"
+  },
+  "inputs": [
+    {
+      "field": "ingredient"
+    }
+  ]
+}

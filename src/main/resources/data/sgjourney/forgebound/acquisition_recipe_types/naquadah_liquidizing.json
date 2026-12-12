@@ -1,0 +1,16 @@
+{
+  "result": "output_fluid",
+  "result_kind": "fluid",
+  "live_recipes": true,
+  "minimum_tier": 3,
+  "process": 1,
+  "inputs": [
+    {
+      "field": "ingredient"
+    },
+    {
+      "field": "input_fluid",
+      "kind": "fluid"
+    }
+  ]
+}

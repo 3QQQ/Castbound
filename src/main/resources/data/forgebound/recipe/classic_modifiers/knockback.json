@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "knockback",
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:piston"
+      },
+      "units": 1
+    }
+  ]
+}

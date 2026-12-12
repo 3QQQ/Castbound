@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "tough_rod",
+  "material": {
+    "item": "minecraft:oak_planks"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:data_tough_handle",
+    "components": {
+      "forgebound:part_definition": "forgebound_large_demo:oak_tough_rod"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/refined_glowstone",
+  "items": [
+    "mekanism:ingot_refined_glowstone",
+    "ftbmaterials:refined_glowstone_ingot"
+  ],
+  "model": "forgebound:common_metal_head"
+}

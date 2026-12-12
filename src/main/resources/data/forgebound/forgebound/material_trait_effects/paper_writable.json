@@ -1,0 +1,6 @@
+{
+  "action": "part_slots",
+  "amount": 1,
+  "scope": {"target": "tool"},
+  "equipped": {"maintenance": {"two_part_head_bonus": 1}}
+}

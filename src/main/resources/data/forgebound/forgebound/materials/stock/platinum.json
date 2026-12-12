@@ -1,0 +1,18 @@
+{
+  "category": "metal",
+  "state": "generic_game_stock",
+  "parent": "forgebound:stock_profiles/structural_metal",
+  "properties": {
+    "forgebound:density": {
+      "value": 21450,
+      "unit": "kg/m3",
+      "source": "NIST X-Ray Mass Attenuation Coefficients",
+      "conditions": "Nominal elemental media density for the NIST attenuation evaluation, converted from g/cm3. No specimen state or temperature is specified.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html",
+        "locator": "Table 1, Pt (Z = 78)"
+      }
+    }
+  }
+}

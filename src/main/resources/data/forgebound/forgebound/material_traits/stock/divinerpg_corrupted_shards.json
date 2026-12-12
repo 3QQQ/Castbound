@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/divinerpg_corrupted_shards",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

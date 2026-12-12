@@ -1,0 +1,18 @@
+{
+  "materials": [
+    "forgebound:stock/quicksilver",
+    "forgebound:stock/azure_silver",
+    "forgebound:stock/embers_dwarven_mithril",
+    "forgebound:stock/irons_mithril",
+    "forgebound:stock/silver",
+    "forgebound:stock/tin_silver"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:holy",
+      "roles": [
+        "head"
+      ]
+    }
+  ]
+}

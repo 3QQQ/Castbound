@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/er_blutonium",
+  "items": [
+    "bigreactors:blutonium_ingot"
+  ],
+  "definition": {
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "category": "fictional",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

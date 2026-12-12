@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/kyanite",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

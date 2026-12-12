@@ -1,0 +1,10 @@
+{
+  "action": "projectile_stats",
+  "level_cap": 2,
+  "equipped": {
+    "projectile": {
+      "damage": 0.5,
+      "damage_stat": {"model": "forgebound:ranged_actions", "stat": "keen_damage"}
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "dimension": "minecraft:overworld",
+  "living_sources": ["minecraft:zombie", "minecraft:skeleton", "minecraft:husk", "minecraft:stray"],
+  "required_living_tags": ["minecraft:undead"],
+  "minimum": 0,
+  "expected": 0.1,
+  "tier": 1,
+  "condition": "overworld/undead_death/first_roll"
+}

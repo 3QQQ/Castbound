@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/energized_gold",
+  "items": [
+    "energizedpower:energized_gold_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "metal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/soft_metal",
+    "properties": {}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/core/combatant",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

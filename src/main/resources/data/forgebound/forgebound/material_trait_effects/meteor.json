@@ -1,0 +1,14 @@
+{
+  "action": "meteor",
+  "scope": {
+    "area_radius_stat": {"model": "forgebound:area_actions", "stat": "meteor_radius"},
+    "area_targets_stat": {"model": "forgebound:area_actions", "stat": "meteor_targets"}
+  },
+  "chance": 0.15,
+  "amount": 4,
+  "duration_ticks": 12,
+  "combat": {
+    "radius": 3,
+    "targets": 3
+  }
+}

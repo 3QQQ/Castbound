@@ -1,0 +1,11 @@
+{
+  "items": [
+    "forgebound_arcana:astral_gold_ingot"
+  ],
+  "fluids": [
+    "forgebound_arcana:molten_astral_gold"
+  ],
+  "item_tags": [],
+  "description": "forgebound_arcana.acquisition",
+  "related": []
+}

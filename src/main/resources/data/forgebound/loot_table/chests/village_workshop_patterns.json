@@ -1,0 +1,94 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 5,
+        "max": 29
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:rod_pattern",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:pickaxe_pattern",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:shovel_pattern",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:hatchet_pattern",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:sword_blade_pattern",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:wide_guard_pattern",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:hand_guard_pattern",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:crossbar_pattern",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:binding_pattern",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:frying_pan_pattern",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:sign_head_pattern",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:knife_blade_pattern",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:chisel_pattern",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:full_guard_pattern",
+          "weight": 40
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_count",
+          "count": {
+            "type": "minecraft:uniform",
+            "min": 1,
+            "max": 3
+          }
+        }
+      ]
+    }
+  ]
+}

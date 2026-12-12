@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:wings",
+  "ingredients": [
+    {
+      "item": "minecraft:elytra"
+    }
+  ]
+}

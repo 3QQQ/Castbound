@@ -1,0 +1,8 @@
+{
+  "action": "target_damage",
+  "amount": 0.25,
+  "scope": {"amount_stat": {"model": "forgebound:target_actions", "stat": "azure"}},
+  "combat": {
+    "target_tag": "forgebound:azure_targets"
+  }
+}

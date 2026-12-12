@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/spectrum_knowledge_gem",
+  "items": [
+    "spectrum:knowledge_gem"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  },
+  "absent_components": [
+    "spectrum:stored_experience"
+  ]
+}

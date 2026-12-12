@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/thermal_springstone",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

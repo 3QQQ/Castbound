@@ -1,0 +1,13 @@
+{
+  "action": "status",
+  "effect": "minecraft:wither",
+  "duration_ticks": 60,
+  "chance": 1,
+  "level_cap": 3,
+  "combat": {
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "wither_ticks"},
+      "duration_stat_base_only": true
+    }
+  }
+}

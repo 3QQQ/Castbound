@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["TP"],
+  "key": {
+    "T": {"item": "forgebound:blank_pattern"},
+    "P": {"item": "minecraft:paper"}
+  },
+  "result": {
+    "id": "forgebound:encyclopedia"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:item_exists", "item": "tconstruct:ichor_slime_crystal"},
+    {"type": "neoforge:not", "value": {"type": "neoforge:tag_empty", "tag": "forgebound:modifiers/crystalshot_ichor"}}
+  ],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:crystalshot_ichor",
+  "ingredients": [
+    {
+      "tag": "forgebound:modifiers/crystalshot_ichor"
+    },
+    {
+      "item": "minecraft:blaze_rod"
+    },
+    {
+      "tag": "forgebound:modifiers/crystalshot_ichor"
+    },
+    {
+      "tag": "c:ingots/manyullyn"
+    },
+    {
+      "tag": "c:ingots/manyullyn"
+    }
+  ]
+}

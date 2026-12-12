@@ -1,0 +1,10 @@
+{
+  "minimum_tier": 2,
+  "result": "output",
+  "process": 0,
+  "inputs": [
+    {
+      "field": "ingredient"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/unify_tarnished_gold",
+  "items": ["unify:tarnished_gold_ingot"],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "properties": {}
+  }
+}

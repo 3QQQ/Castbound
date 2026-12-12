@@ -1,0 +1,16 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "forgebound:part_icon",
+  "textures": {
+    "particle": "forgebound:item/pickaxe/wood_pickaxe_accessory"
+  },
+  "parts": {
+    "forgebound:oak_crossbar": "forgebound:item/parts/wood_crossbar",
+    "forgebound:copper_crossbar": "forgebound:item/parts/copper_crossbar",
+    "forgebound:oak_hand_guard": "forgebound:item/parts/wood_medium_guard",
+    "forgebound:copper_hand_guard": "forgebound:item/parts/copper_medium_guard",
+    "forgebound:oak_wide_guard": "forgebound:item/parts/wood_large_guard",
+    "forgebound:copper_wide_guard": "forgebound:item/parts/copper_large_guard",
+    "forgebound:copper_full_guard": "forgebound:item/parts/_full_guard"
+  }
+}

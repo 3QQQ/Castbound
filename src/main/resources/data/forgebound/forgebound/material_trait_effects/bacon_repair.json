@@ -1,0 +1,5 @@
+{
+  "action": "repair_material",
+  "amount": 25,
+  "equipped": {"repair_item": "forgebound:bacon"}
+}

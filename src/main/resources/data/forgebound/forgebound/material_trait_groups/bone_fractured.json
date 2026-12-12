@@ -1,0 +1,5 @@
+{
+  "materials": ["forgebound:bone"],
+  "excluded_presets": ["forgebound:classic"],
+  "bindings": [{"trait": "forgebound:fractured", "roles": ["handle", "binding", "plate", "tough_handle", "tough_binding"]}]
+}

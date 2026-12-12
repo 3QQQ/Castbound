@@ -1,0 +1,103 @@
+{
+  "stats": {
+    "burning_attacker_damage": {"base": 1, "min": 0, "max": 8, "terms": []},
+    "spell_damage_bonus": {"base": 0.1, "min": 0, "max": 1, "terms": []},
+    "powered_damage_bonus": {"base": 0.2, "min": 0, "max": 1, "terms": []},
+    "energize_capacity_rate": {"base": 0.25, "min": 0, "max": 4, "terms": []},
+    "resin_capacity_rate": {"base": 0.2, "min": 0, "max": 4, "terms": []},
+    "entro_reserve_fe": {"base": 1024, "min": 0, "max": 1000000, "terms": []},
+    "barkskin_capacity": {"base": 24, "min": 0, "max": 4096, "terms": []},
+    "overslime_capacity": {"base": 32, "min": 0, "max": 4096, "terms": []},
+    "frostshield_capacity": {"base": 32, "min": 0, "max": 4096, "terms": []},
+    "overforced_capacity": {"base": 40, "min": 0, "max": 4096, "terms": []},
+    "equipment_tank_capacity_mb": {"base": 1000, "min": 0, "max": 128000, "terms": []},
+    "shield_pierce_chance": {"base": 0.15, "min": 0, "max": 1, "terms": []},
+    "armor_pierce_chance": {"base": 0.15, "min": 0, "max": 1, "terms": []},
+    "ignite_hit_chance": {"base": 1, "min": 0, "max": 1, "terms": []},
+    "slowing_hit_chance": {"base": 1, "min": 0, "max": 1, "terms": []},
+    "freezing_hit_chance": {"base": 1, "min": 0, "max": 1, "terms": []},
+    "poison_hit_chance": {"base": 1, "min": 0, "max": 1, "terms": []},
+    "teleport_ward_chance": {"base": 1, "min": 0, "max": 1, "terms": []},
+    "evasion_chance": {"base": 0.10, "min": 0, "max": 1, "terms": []},
+    "projectile_deflection_chance": {"base": 0.20, "min": 0, "max": 1, "terms": []},
+    "counter_freezing_chance": {"base": 0.15, "min": 0, "max": 1, "terms": []},
+    "ore_nugget_chance": {"base": 1, "min": 0, "max": 1, "terms": []},
+    "mined_repair_chance": {"base": 0.10, "min": 0, "max": 1, "terms": []},
+    "mining_radiation_chance": {"base": 1, "min": 0, "max": 1, "terms": []},
+    "bacon_drop_chance": {"base": 0.01, "min": 0, "max": 1, "terms": []},
+    "slime_spawn_chance": {"base": 0.01, "min": 0, "max": 1, "terms": []},
+    "experience_chance": {"base": 1, "min": 0, "max": 1, "terms": []},
+    "copy_drops_chance": {"base": 1, "min": 0, "max": 1, "terms": []},
+    "kill_heal_chance": {"base": 1, "min": 0, "max": 1, "terms": []},
+    "save_wear_chance": {"base": 0.20, "min": 0, "max": 1, "terms": []},
+    "sunlit_save_wear_chance": {"base": 0.30, "min": 0, "max": 1, "terms": []},
+    "dense_wear_chance": {"base": 0.50, "min": 0, "max": 1, "terms": []},
+    "reinforced_per_point_chance": {"base": 0.15, "min": 0, "max": 1, "terms": []},
+    "ecological_repair_chance": {"base": 0.125, "min": 0, "max": 1, "terms": []},
+    "periodic_repair_chance": {"base": 1, "min": 0, "max": 1, "terms": []},
+    "coating_growth_chance": {"base": 0.35, "min": 0, "max": 1, "terms": []},
+    "held_light": {"base": 10, "min": 0, "max": 15, "terms": []},
+    "slime_fall_reduction": {"base": 0.5, "min": 0, "max": 1, "terms": []},
+    "gold_nuggets": {"base": 1, "min": 0, "max": 64, "terms": []},
+    "conductive_damage": {"base": 0.5, "min": 0, "max": 3, "terms": [{"property": "forgebound:electrical_conductivity", "reference": 58000000, "weight": 0.5, "missing_ratio": 1}]},
+    "dark_damage": {"base": 1, "min": 0, "max": 8, "terms": []},
+    "sharp_damage": {"base": 0.5, "min": 0, "max": 8, "terms": []},
+    "starlight_damage": {"base": 1, "min": 0, "max": 8, "terms": []},
+    "redstone_mining_per_signal": {"base": 0.01, "min": 0, "max": 0.10, "terms": []},
+    "starlight_mining_bonus": {"base": 0.15, "min": 0, "max": 1, "terms": []},
+    "aqua_mining_recovery": {"base": 1, "min": 0, "max": 1, "terms": []},
+    "luminous_hit_ticks": {"base": 40, "min": 0, "max": 1200, "terms": []},
+    "frost_hit_ticks": {"base": 40, "min": 0, "max": 1200, "terms": []},
+    "dark_hit_ticks": {"base": 40, "min": 0, "max": 1200, "terms": []},
+    "enderference_ticks": {"base": 40, "min": 0, "max": 1200, "terms": []},
+    "blast_damage_reduction": {"base": 0.10, "min": 0, "max": 1, "terms": []},
+    "slime_knockback_reduction": {"base": 0.10, "min": 0, "max": 1, "terms": []},
+    "wet_wear_saving": {"base": 1, "min": 0, "max": 64, "terms": []},
+    "steeleaf_ticks_per_point": {"base": 256, "min": 0, "max": 60000, "terms": []},
+    "steeleaf_block_units": {"base": 9, "min": 0, "max": 64, "terms": []},
+    "steeleaf_repair_threshold": {"base": 0, "min": 0, "max": 1, "terms": []},
+    "magnetic_duration_ticks": {"base": 40, "min": 0, "max": 1200, "terms": []},
+    "magnetic_base_radius": {"base": 3, "min": 0, "max": 48, "terms": []},
+    "magnetic_pull_strength": {"base": 0.05, "min": 0, "max": 2, "terms": []},
+    "energy_efficiency": {
+      "base": 0.65,
+      "min": 0.25,
+      "max": 4,
+      "terms": [
+        {"property": "forgebound:electrical_conductivity", "weight": 0.35, "reference": 58000000, "missing_ratio": 1}
+      ]
+    },
+    "crystal_critical_chance": {
+      "base": 0.10,
+      "min": 0,
+      "max": 0.4,
+      "terms": [
+        {"property": "forgebound:hardness_mohs", "weight": 0.10, "reference": 7, "missing_ratio": 1}
+      ]
+    },
+    "essence_drop_chance": {
+      "base": 0.08,
+      "min": 0,
+      "max": 1,
+      "terms": [
+        {"property": "forgebound:magic_power", "weight": 0.12, "reference": 4, "missing_ratio": 1}
+      ]
+    },
+    "charge_per_second": {
+      "base": 5,
+      "min": 0,
+      "max": 100,
+      "terms": [
+        {"property": "forgebound:electrical_conductivity", "weight": 5, "reference": 58000000, "missing_ratio": 1}
+      ]
+    },
+    "charged_damage_multiplier": {
+      "base": 1.75,
+      "min": 1,
+      "max": 2.5,
+      "terms": [
+        {"property": "forgebound:electrical_conductivity", "weight": 0.25, "reference": 58000000, "missing_ratio": 1}
+      ]
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "traits": {
+    "forgebound:upgrade_soul_belt": 1
+  },
+  "targets": [
+    "leggings"
+  ],
+  "requires": {
+    "forgebound:soulbound": 1
+  },
+  "requires_active": true
+}

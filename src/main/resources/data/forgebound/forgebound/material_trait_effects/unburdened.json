@@ -1,0 +1,5 @@
+{
+  "action": "quick_charge",
+  "amount": 0.1,
+  "scope": {"amount_stat": {"model": "forgebound:ranged_actions", "stat": "unburdened"}}
+}

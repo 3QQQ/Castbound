@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["P", "C"],
+  "key": {
+    "P": {"item": "forgebound:blank_pattern"},
+    "C": {"item": "minecraft:chest"}
+  },
+  "result": {"id": "forgebound:pattern_chest"}
+}

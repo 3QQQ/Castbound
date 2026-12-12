@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/heat_resistant_tough_alloy",
+  "bindings": [
+    {
+      "trait": "forgebound:heat_resist",
+      "roles": ["head"]
+    }
+  ]
+}

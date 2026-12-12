@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:ingot_cast"
+  },
+  "fluid": {
+    "id": "forgebound_arcana:molten_astral_gold",
+    "amount": 144
+  },
+  "result": {
+    "id": "forgebound_arcana:astral_gold_ingot"
+  },
+  "cooling_ticks": 65
+}

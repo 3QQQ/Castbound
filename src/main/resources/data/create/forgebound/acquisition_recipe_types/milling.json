@@ -1,0 +1,12 @@
+{
+  "result": "results",
+  "result_list": true,
+  "coproducts": true,
+  "inputs": [
+    {
+      "field": "ingredients",
+      "list": true
+    }
+  ],
+  "process": 0
+}

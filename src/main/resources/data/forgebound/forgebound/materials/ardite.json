@@ -1,0 +1,59 @@
+{
+  "category": "fictional",
+  "state": "classic_game_material",
+  "properties": {
+    "forgebound:classic_handle_multiplier": {
+      "value": 2,
+      "unit": "1",
+      "source": "Tinkers' Construct 1.7.10 gameplay registration",
+      "conditions": "Handle durability multiplier from the original material registration",
+      "provenance": {
+        "evidence": "game",
+        "source_url": "https://github.com/SlimeKnights/TinkersConstruct/blob/9ea7a0e60fe180aff591701b12c89da21da99289/src/main/java/tconstruct/tools/TinkerTools.java#L870",
+        "locator": "registerMaterials, MaterialID.Ardite"
+      }
+    },
+    "forgebound:classic_durability": {
+      "value": 500,
+      "unit": "1",
+      "source": "Tinkers' Construct 1.7.10 tool material registration",
+      "conditions": "Gameplay constant from the original material table",
+      "provenance": {
+        "evidence": "game",
+        "source_url": "https://github.com/SlimeKnights/TinkersConstruct/blob/9ea7a0e60fe180aff591701b12c89da21da99289/src/main/java/tconstruct/tools/TinkerTools.java#L870",
+        "locator": "registerMaterials, MaterialID.Ardite"
+      }
+    },
+    "forgebound:classic_mining_speed": {
+      "value": 8,
+      "unit": "1",
+      "source": "Tinkers' Construct 1.7.10 tool material registration",
+      "conditions": "Gameplay constant from the original material table",
+      "provenance": {
+        "evidence": "game",
+        "source_url": "https://github.com/SlimeKnights/TinkersConstruct/blob/9ea7a0e60fe180aff591701b12c89da21da99289/src/main/java/tconstruct/tools/TinkerTools.java#L870",
+        "locator": "registerMaterials, MaterialID.Ardite"
+      }
+    },
+    "forgebound:classic_attack": {
+      "value": 3,
+      "unit": "1",
+      "source": "Tinkers' Construct 1.7.10 tool material registration",
+      "conditions": "Gameplay constant from the original material table",
+      "provenance": {
+        "evidence": "game",
+        "source_url": "https://github.com/SlimeKnights/TinkersConstruct/blob/9ea7a0e60fe180aff591701b12c89da21da99289/src/main/java/tconstruct/tools/TinkerTools.java#L870",
+        "locator": "registerMaterials, MaterialID.Ardite"
+      }
+    },
+    "forgebound:harvest_level": {
+      "value": 4,
+      "unit": "1",
+      "source": "Forgebound legacy tool calibration",
+      "conditions": "Harvest tier for the current Minecraft block tags, aligned to the established Forgebound classic tool",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

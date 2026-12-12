@@ -1,0 +1,9 @@
+{
+  "action": "undying",
+  "scope": {
+    "amount_stat": {"model": "forgebound:timed_actions", "stat": "upgrade_undying_amount"},
+    "interval_stat": {"model": "forgebound:timed_actions", "stat": "upgrade_undying_interval"}
+  },
+  "amount": 0.5,
+  "interval_ticks": 6000
+}

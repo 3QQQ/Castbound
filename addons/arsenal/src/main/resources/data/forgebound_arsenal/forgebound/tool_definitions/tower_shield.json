@@ -1,0 +1,19 @@
+{
+  "type": "forgebound:plate_shield",
+  "assembly_heads": [
+    "forgebound_arsenal:tower_shield_core"
+  ],
+  "head_models": [
+    "forgebound:wooden_tool_head"
+  ],
+  "handle_models": [
+    "forgebound:copper_shield_plate",
+    "forgebound:iron_shield_plate"
+  ],
+  "mineable": "forgebound:weapon_mineable",
+  "incorrect_for_drops": "minecraft:incorrect_for_stone_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 0,
+  "attack_damage_modifier": 0,
+  "attack_speed_modifier": 0
+}

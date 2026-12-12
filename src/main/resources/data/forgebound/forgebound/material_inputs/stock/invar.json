@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/invar",
+  "tags": [
+    "c:ingots/invar"
+  ],
+  "model": "forgebound:common_metal_head",
+  "items": [
+    "modern_industrialization:invar_plate"
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "pack": {"pack_format": 48, "description": "Silent Gear optional bonsai recipe guard"},
+  "filter": {"block": [{"namespace": "silentgear", "path": "recipe/sapling/netherwood\\.json"}]}
+}

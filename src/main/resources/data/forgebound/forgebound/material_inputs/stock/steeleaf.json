@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/steeleaf",
+  "items": [
+    "twilightforest:steeleaf_ingot"
+  ],
+  "model": "forgebound:common_metal_head"
+}

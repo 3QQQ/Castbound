@@ -1,0 +1,26 @@
+{
+  "routes": [
+    {
+      "when": {"field": "mode", "equals": "inscribe"},
+      "minimum_tier": 3,
+      "result": "result",
+      "process": 0,
+      "inputs": [
+        {"field": "ingredients.middle"},
+        {"field": "ingredients.top", "optional": true, "retained": true},
+        {"field": "ingredients.bottom", "optional": true, "retained": true}
+      ]
+    },
+    {
+      "when": {"field": "mode", "equals": "press"},
+      "minimum_tier": 3,
+      "result": "result",
+      "process": 0,
+      "inputs": [
+        {"field": "ingredients.middle"},
+        {"field": "ingredients.top", "optional": true},
+        {"field": "ingredients.bottom", "optional": true}
+      ]
+    }
+  ]
+}

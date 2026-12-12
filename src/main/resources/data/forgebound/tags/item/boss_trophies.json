@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "#twilightforest:trophies",
+      "required": false
+    },
+    {"id":"cataclysm:kobolediator_skull","required":false},
+    {"id":"cataclysm:monstrous_horn","required":false}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "stats": {
+    "azure": {"base": 0.25, "min": 0, "max": 2, "terms": []},
+    "coldblooded": {"base": 0.2, "min": 0, "max": 2, "terms": []},
+    "crude": {"base": 0.04, "min": 0, "max": 2, "terms": []},
+    "divine": {"base": 0.2, "min": 0, "max": 2, "terms": []},
+    "hellish": {"base": 2, "min": 0, "max": 12, "terms": []},
+    "knightmetal_valiant": {"base": 1.6, "min": 0, "max": 12, "terms": []},
+    "forgotten_attack": {"base": 0.5, "min": 0, "max": 2, "terms": []},
+    "utherium_rotspawn": {"base": 0.5, "min": 0, "max": 2, "terms": []},
+    "upgrade_antiaquatic": {"base": 0.18, "min": 0, "max": 2, "terms": []},
+    "upgrade_bane_of_sssss": {"base": 0.15, "min": 0, "max": 2, "terms": []},
+    "upgrade_cooling": {"base": 0.18, "min": 0, "max": 2, "terms": []},
+    "upgrade_fins_power": {"base": 0.15, "min": 0, "max": 2, "terms": []},
+    "upgrade_killager": {"base": 0.18, "min": 0, "max": 2, "terms": []},
+    "holy": {"base": 0.15, "min": 0, "max": 2, "terms": []}
+  }
+}

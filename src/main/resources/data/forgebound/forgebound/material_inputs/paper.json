@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:paper",
+  "items": [
+    "minecraft:paper"
+  ],
+  "model": "forgebound:common_tool_head"
+}

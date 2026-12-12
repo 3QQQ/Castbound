@@ -1,0 +1,62 @@
+{
+  "category": "metal",
+  "state": "annealed_sheet_uns_n02200",
+  "properties": {
+    "forgebound:density": {
+      "value": 8890,
+      "unit": "kg/m3",
+      "source": "Special Metals Nickel 200 and 201 Technical Bulletin",
+      "conditions": "Grade reference density, converted from 8.89 g/cm3.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.specialmetals.com/documents/technical-bulletins/nickel-200.pdf",
+        "locator": "Table 2, Nickel 200 density"
+      }
+    },
+    "forgebound:tensile_strength": {
+      "value": 380,
+      "unit": "MPa",
+      "source": "Special Metals Nickel 200 and 201 Technical Bulletin",
+      "conditions": "Lower endpoint of the room-temperature nominal range (380–520 MPa).",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.specialmetals.com/documents/technical-bulletins/nickel-200.pdf",
+        "locator": "Table 5, Nickel 200, sheet, annealed, tensile strength"
+      }
+    },
+    "forgebound:yield_strength": {
+      "value": 105,
+      "unit": "MPa",
+      "source": "Special Metals Nickel 200 and 201 Technical Bulletin",
+      "conditions": "Lower endpoint of the room-temperature nominal range (105–210 MPa) at 0.2% offset.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.specialmetals.com/documents/technical-bulletins/nickel-200.pdf",
+        "locator": "Table 5, Nickel 200, sheet, annealed, offset yield"
+      }
+    },
+    "forgebound:elongation": {
+      "value": 0.4,
+      "unit": "1",
+      "source": "Special Metals Nickel 200 and 201 Technical Bulletin",
+      "conditions": "Lower endpoint of the room-temperature nominal range (40–55%) over 2 inches.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.specialmetals.com/documents/technical-bulletins/nickel-200.pdf",
+        "locator": "Table 5, Nickel 200, sheet, annealed, elongation"
+      }
+    },
+    "forgebound:thermal_conductivity": {
+      "value": 70.3,
+      "unit": "W/(m*K)",
+      "source": "Special Metals Nickel 200 and 201 Technical Bulletin",
+      "conditions": "Annealed Nickel 200 grade reference at 20 °C.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.specialmetals.com/documents/technical-bulletins/nickel-200.pdf",
+        "locator": "Table 3, Annealed Nickel 200, 20 °C",
+        "temperature_k": 293.15
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/powah_dielectric_paste",
+  "bindings": [
+    {
+      "trait": "forgebound:resin_patch",
+      "roles": [
+        "binding"
+      ],
+      "merge": "max"
+    }
+  ]
+}

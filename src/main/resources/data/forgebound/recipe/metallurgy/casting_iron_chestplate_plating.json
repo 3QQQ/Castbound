@@ -1,0 +1,18 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:chestplate_plating_cast"
+  },
+  "fluid": {
+    "id": "forgebound:molten_iron",
+    "amount": 864
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:iron_chestplate_plating"
+    }
+  },
+  "consume_mold": false,
+  "cooling_ticks": 50
+}

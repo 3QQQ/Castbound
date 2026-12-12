@@ -1,0 +1,25 @@
+{
+  "action": "context_stats",
+  "amount": 1,
+  "equipped": {
+    "stat_conditions": [
+      {
+        "when":"always", "channels":["mining", "projectile_velocity"],
+        "amount_stats": {
+          "mining": {"model": "forgebound:context_actions", "stat": "upgrade_twilight_twilit_mining"},
+          "projectile_velocity": {"model": "forgebound:context_actions", "stat": "upgrade_twilight_twilit_projectile_velocity"}
+        },
+        "dimensions":["twilightforest:twilight_forest"],
+        "ratio_values":{"mining":1, "projectile_velocity":0.1}
+      },
+      {
+        "when":"always", "channels":["attack"],
+        "amount_stats": {
+          "attack": {"model": "forgebound:context_actions", "stat": "upgrade_twilight_twilit_attack"}
+        },
+        "excluded_dimensions":["twilightforest:twilight_forest"],
+        "ratio_values":{"attack":0.5}
+      }
+    ]
+  }
+}

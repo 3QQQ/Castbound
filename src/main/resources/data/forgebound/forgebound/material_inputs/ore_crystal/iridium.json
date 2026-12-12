@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:ore_crystal/iridium",
+  "items": [
+    "alltheores:iridium_crystal"
+  ],
+  "tags": [
+    "c:crystals/iridium"
+  ],
+  "definition": {
+    "category": "crystal",
+    "state": "ore_refining_intermediate"
+  }
+}

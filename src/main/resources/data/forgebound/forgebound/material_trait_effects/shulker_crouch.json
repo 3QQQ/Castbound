@@ -1,0 +1,6 @@
+{
+  "action": "protection",
+  "when": "sneaking",
+  "amount": 0.06,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "shulker_crouch"}}
+}

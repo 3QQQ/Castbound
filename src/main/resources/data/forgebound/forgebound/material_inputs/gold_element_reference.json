@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:gold_element_reference",
+  "items": [
+    "minecraft:gold_ingot",
+    "create:golden_sheet",
+    "immersiveengineering:plate_gold"
+  ],
+  "tags": [
+    "c:ingots/gold"
+  ],
+  "model": "forgebound:stock_mass"
+}

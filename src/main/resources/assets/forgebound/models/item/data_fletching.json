@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "forgebound:part_icon",
+  "textures": {
+    "particle": "forgebound:item/parts/feather_fletching"
+  },
+  "parts": {
+    "forgebound:feather_fletching": "forgebound:item/parts/feather_fletching"
+  }
+}

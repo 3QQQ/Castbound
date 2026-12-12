@@ -1,0 +1,7 @@
+{
+  "items": ["forgebound:resin_pickaxe_handle"],
+  "item_tags": [
+    "forgebound:cured_resin_stock"
+  ],
+  "description": "guide.forgebound.acquire.sample_resin"
+}

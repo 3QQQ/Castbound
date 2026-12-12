@@ -1,0 +1,6 @@
+{
+  "action": "projectile_stats",
+  "equipped": {
+    "projectile": {"velocity": 0.1, "shooter_damage": 1, "velocity_stat": {"model": "forgebound:ranged_actions", "stat": "spiny_velocity"}}
+  }
+}

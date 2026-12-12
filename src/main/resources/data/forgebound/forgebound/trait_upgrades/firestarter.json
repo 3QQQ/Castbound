@@ -1,0 +1,10 @@
+{
+  "uses_focused_slot": "ability",
+  "traits": {
+    "forgebound:upgrade_firestarter": 1
+  },
+  "targets": [
+    "handheld"
+  ],
+  "max_level": 1
+}

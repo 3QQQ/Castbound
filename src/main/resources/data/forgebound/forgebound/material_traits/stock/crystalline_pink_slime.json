@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/crystalline_pink_slime",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "forgebound:pickaxe",
+  "assembly_heads": [
+    "forgebound_demo:annealed_head",
+    "forgebound_demo:half_hard_head"
+  ],
+  "head_models": ["forgebound:pickaxe_head"],
+  "handle_models": ["forgebound:wooden_handle", "forgebound:handle"],
+  "binding_models": ["forgebound:binding"],
+  "mineable": "minecraft:mineable/pickaxe",
+  "incorrect_for_drops": "minecraft:incorrect_for_stone_tool",
+  "default_mining_speed": 1.0,
+  "wear_per_block": 1,
+  "attack_damage_modifier": 2.0,
+  "attack_speed_modifier": -2.8
+}

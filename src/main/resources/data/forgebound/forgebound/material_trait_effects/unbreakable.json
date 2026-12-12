@@ -1,0 +1,9 @@
+{
+  "action": "cooling",
+  "amount": 0.25,
+  "interval_ticks": 100,
+  "scope": {
+    "amount_stat": {"model": "forgebound:recovery_actions", "stat": "cooling_recovery_fraction"},
+    "interval_stat": {"model": "forgebound:recovery_actions", "stat": "cooling_recovery_interval_ticks"}
+  }
+}

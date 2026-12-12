@@ -1,0 +1,6 @@
+{
+  "action": "projectile_knockback",
+  "amount": 0.5,
+  "level_cap": 3,
+  "scope": {"amount_stat": {"model": "forgebound:ranged_actions", "stat": "upgrade_knockback_thrown"}}
+}

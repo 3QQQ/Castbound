@@ -1,0 +1,20 @@
+{
+  "material": "forgebound:stock/shulker_shell",
+  "part": "forgebound:common_tool_head",
+  "properties": {
+    "forgebound:classic_durability": {
+      "value": 205,
+      "unit": "1",
+      "source": "Forgebound crystal stock profile",
+      "conditions": "Gameplay input for a hard shell arrowhead",
+      "provenance": {"evidence": "game"}
+    },
+    "forgebound:classic_mining_speed": {
+      "value": 5.1,
+      "unit": "1",
+      "source": "Forgebound crystal stock profile",
+      "conditions": "Gameplay input required by the existing head model",
+      "provenance": {"evidence": "game"}
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "result": "ancient_gems_reforged:heart_of_undead",
+  "dimension": "minecraft:the_nether",
+  "living_source": "minecraft:zombified_piglin",
+  "required_living_tags": ["minecraft:undead"],
+  "minimum": 0,
+  "expected": 0.1,
+  "tier": 3,
+  "condition": "nether/undead_death/first_roll"
+}

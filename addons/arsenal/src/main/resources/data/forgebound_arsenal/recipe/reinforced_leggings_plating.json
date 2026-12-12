@@ -1,0 +1,22 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:iron_leggings_plating"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_iron",
+    "amount": 576
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound_arsenal:reinforced_leggings_plating"
+    }
+  },
+  "consume_mold": true,
+  "cooling_ticks": 120
+}

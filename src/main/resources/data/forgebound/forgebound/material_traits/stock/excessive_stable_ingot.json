@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/excessive_stable_ingot",
+  "bindings": [
+    {
+      "trait": "forgebound:reinforced",
+      "roles": [
+        "head",
+        "plate"
+      ],
+      "level": 1
+    },
+    {
+      "trait": "forgebound:inverted_endurance"
+    }
+  ]
+}

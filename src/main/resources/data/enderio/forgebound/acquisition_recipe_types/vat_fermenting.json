@@ -1,0 +1,20 @@
+{
+  "result": "output",
+  "result_kind": "fluid",
+  "process": 0,
+  "minimum_tier": 3,
+  "inputs": [
+    {
+      "field": "input",
+      "kind": "fluid"
+    }
+  ],
+  "reagent_yield": {
+    "data_map": "enderio:vat_reagent",
+    "tags": [
+      "left_reagent",
+      "right_reagent"
+    ],
+    "capacity": 8000
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:alloy",
+  "inputs": [
+    {
+      "id": "forgebound:molten_gold",
+      "amount": 144
+    },
+    {
+      "id": "forgebound:molten_emerald",
+      "amount": 160
+    }
+  ],
+  "result": {
+    "id": "forgebound_arcana:molten_astral_gold",
+    "amount": 144
+  }
+}

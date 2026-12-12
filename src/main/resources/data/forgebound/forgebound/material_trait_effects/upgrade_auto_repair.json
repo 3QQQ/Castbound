@@ -1,0 +1,10 @@
+{
+  "action": "repair_tick",
+  "amount": 5,
+  "interval_ticks": 200,
+  "scope": {
+    "chance_stat": {"model": "forgebound:stock_actions", "stat": "periodic_repair_chance"},
+    "amount_stat": {"model": "forgebound:recovery_actions", "stat": "auto_repair_points"},
+    "interval_stat": {"model": "forgebound:recovery_actions", "stat": "auto_repair_interval_ticks"}
+  }
+}

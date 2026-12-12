@@ -1,0 +1,12 @@
+{
+  "machines": {
+    "cucumber:shaped_transfer_components": {},
+    "functionalstorage:copy_components": {},
+    "immersiveengineering:turn_and_copy": {}
+  },
+  "format": {
+    "result": "result",
+    "process": 0,
+    "inputs": [{"field": "key", "pattern": "pattern", "kind": "auto"}]
+  }
+}

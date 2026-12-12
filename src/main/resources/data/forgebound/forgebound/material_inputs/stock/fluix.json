@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/fluix",
+  "items": [
+    "ae2:fluix_crystal"
+  ],
+  "model": "forgebound:common_tool_head"
+}

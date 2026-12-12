@@ -1,0 +1,5 @@
+{
+  "action": "stat_fluctuation",
+  "amount": 0.12,
+  "interval_ticks": 100
+}

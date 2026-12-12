@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/iolite",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

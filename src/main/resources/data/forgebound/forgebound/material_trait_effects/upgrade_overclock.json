@@ -1,0 +1,9 @@
+{
+  "action": "combo_speed",
+  "amount": 0.05,
+  "level_cap": 4,
+  "combat": {
+    "hits": 3,
+    "window_ticks": 60
+  }
+}

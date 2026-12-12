@@ -1,0 +1,4 @@
+{
+  "materials": ["forgebound:stock/er_cyanite", "forgebound:stock/magentite"],
+  "bindings": [{"trait": "forgebound:reactor_waste", "roles": ["head"], "merge": "max"}]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "forgebound:block/workshop_table",
+  "textures": {
+    "top": "forgebound:block/part_station/stenciltable_oak_top",
+    "bottom": "forgebound:block/part_station/stenciltable_oak_bottom",
+    "side": "forgebound:block/part_station/stenciltable_oak_side"
+  }
+}

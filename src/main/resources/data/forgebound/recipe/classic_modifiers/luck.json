@@ -1,0 +1,8 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "luck",
+  "materials": [
+    {"ingredient": {"tag": "forgebound:modifiers/luck_blocks"}, "units": 9},
+    {"ingredient": {"tag": "forgebound:modifiers/luck"}, "units": 1}
+  ]
+}

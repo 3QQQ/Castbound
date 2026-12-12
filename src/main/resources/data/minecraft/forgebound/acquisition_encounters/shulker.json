@@ -1,0 +1,11 @@
+{
+  "site": {
+    "structure": "minecraft:end_city",
+    "template": "minecraft:end_city/ship",
+    "marker": "Sentry"
+  },
+  "drops": [
+    "minecraft:shulker_shell"
+  ],
+  "tier": 4
+}

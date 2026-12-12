@@ -1,0 +1,20 @@
+{
+  "binding": {
+    "trait": "forgebound:dense",
+    "roles": [
+      "head",
+      "handle",
+      "plate",
+      "tough_handle",
+      "bolt_core"
+    ],
+    "merge": "max"
+  },
+  "property": "forgebound:density",
+  "minimum": 8960,
+  "categories": [
+    "element",
+    "metal",
+    "alloy"
+  ]
+}

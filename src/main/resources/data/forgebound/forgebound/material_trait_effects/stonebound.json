@@ -1,0 +1,5 @@
+{
+  "action": "wear_curve",
+  "level_cap": 64,
+  "equipped": {"maintenance": {"wear_curve": 1}}
+}

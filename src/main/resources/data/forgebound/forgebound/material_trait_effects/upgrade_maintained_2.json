@@ -1,0 +1,6 @@
+{
+  "action": "mining",
+  "when": "intact",
+  "amount": 0.25,
+  "level_cap": 2
+}

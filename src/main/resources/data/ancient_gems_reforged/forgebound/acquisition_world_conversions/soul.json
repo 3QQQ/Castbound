@@ -1,0 +1,9 @@
+{
+  "dimension": "minecraft:overworld",
+  "living_sources": ["minecraft:cow", "minecraft:pig", "minecraft:sheep", "minecraft:chicken"],
+  "excluded_living_tags": ["minecraft:undead", "minecraft:arthropod", "minecraft:aquatic"],
+  "minimum": 0,
+  "expected": 0.162,
+  "tier": 1,
+  "condition": "overworld/living_death/three_independent_rolls"
+}

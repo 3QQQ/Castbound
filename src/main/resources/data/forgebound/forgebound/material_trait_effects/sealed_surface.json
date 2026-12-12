@@ -1,0 +1,10 @@
+{
+  "action": "wet_wear_saving",
+  "when": "wet",
+  "amount": 1,
+  "equipped": {
+    "maintenance": {
+      "wet_wear_stat": {"model": "forgebound:stock_actions", "stat": "wet_wear_saving"}
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/overcharged_diamond",
+  "items": [
+    "create_new_age:overcharged_diamond"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  }
+}

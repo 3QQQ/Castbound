@@ -1,0 +1,6 @@
+{
+  "action": "smelt",
+  "when": "block_or_kill",
+  "amount": 0.2,
+  "level_cap": 3
+}

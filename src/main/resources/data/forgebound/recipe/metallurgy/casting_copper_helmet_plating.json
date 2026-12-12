@@ -1,0 +1,18 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:helmet_plating_cast"
+  },
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 432
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_helmet_plating"
+    }
+  },
+  "consume_mold": false,
+  "cooling_ticks": 50
+}

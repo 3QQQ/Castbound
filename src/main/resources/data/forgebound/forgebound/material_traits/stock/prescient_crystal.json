@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/prescient_crystal",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

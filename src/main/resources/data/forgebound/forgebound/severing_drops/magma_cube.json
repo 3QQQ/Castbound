@@ -1,0 +1,10 @@
+{
+  "entity": "minecraft:magma_cube",
+  "drops": [
+    {
+      "item": "minecraft:magma_cream",
+      "chance_per_level": 0.06,
+      "looting_bonus": 0.01
+    }
+  ]
+}

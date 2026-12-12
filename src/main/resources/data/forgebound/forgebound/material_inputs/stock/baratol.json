@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/baratol",
+  "items": [
+    "nuclearcraft:baratol_ingot"
+  ],
+  "definition": {
+    "category": "fictional",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

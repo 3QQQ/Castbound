@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "forgebound:iron_gravel_ore",
+    "forgebound:gold_gravel_ore",
+    "forgebound:copper_gravel_ore",
+    "forgebound:tin_gravel_ore",
+    "forgebound:aluminum_gravel_ore"
+  ],
+  "step": "underground_ores"
+}

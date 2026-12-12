@@ -1,0 +1,6 @@
+{
+  "drops": ["the_sift:charoite"],
+  "silk_touch_drops": ["the_sift:siftslate_charoite_ore"],
+  "tool": "minecraft:stone_pickaxe",
+  "tier": 4
+}

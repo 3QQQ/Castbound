@@ -1,0 +1,26 @@
+{
+  "action": "attacker_freeze",
+  "when": "block",
+  "duration_ticks": 40,
+  "chance": 0.15,
+  "level_cap": 5,
+  "scope": {
+    "chance_stat": {
+      "model": "forgebound:stock_actions",
+      "stat": "counter_freezing_chance"
+    }
+  },
+  "combat": {
+    "freezing": {
+      "random_ticks": 120,
+      "durability_use": 1
+    },
+    "hit_status": {
+      "duration_stat": {
+        "model": "forgebound:status_actions",
+        "stat": "freeze_counter_ticks"
+      },
+      "duration_stat_base_only": true
+    }
+  }
+}

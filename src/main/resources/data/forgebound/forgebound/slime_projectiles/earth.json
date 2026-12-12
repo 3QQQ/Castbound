@@ -1,0 +1,9 @@
+{
+  "ingredient": {
+    "item": "minecraft:slime_ball"
+  },
+  "projectile": {
+    "damage": 2,
+    "pull": 0.65
+  }
+}

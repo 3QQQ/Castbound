@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    [
+      {
+        "item": "forgebound_metallurgy:refined_iron"
+      },
+      {
+        "tag": "c:ingots/iron"
+      }
+    ],
+    {
+      "item": "minecraft:charcoal"
+    }
+  ],
+  "result": {
+    "id": "forgebound_metallurgy:steel_charge",
+    "count": 1
+  }
+}

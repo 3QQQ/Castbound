@@ -1,0 +1,6 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:freezing",
+  "max_level": 3,
+  "ingredients": [{"item": "minecraft:powder_snow_bucket"}]
+}

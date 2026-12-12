@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/compressed_iron",
+  "items": [
+    "pneumaticcraft:ingot_iron_compressed"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "metal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/structural_metal",
+    "properties": {}
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "result": "output",
+  "live_recipes": true,
+  "minimum_tier": 3,
+  "process": 1,
+  "inputs": [
+    {
+      "field": "crystal_base",
+      "count": "amount"
+    },
+    {
+      "field": "primary_ingredient",
+      "count": "amount",
+      "entry_consume_flag": "deplete",
+      "optional": true
+    },
+    {
+      "field": "secondary_ingredient",
+      "count": "amount",
+      "entry_consume_flag": "deplete",
+      "optional": true
+    },
+    {
+      "field": "input_fluid",
+      "kind": "fluid"
+    }
+  ]
+}

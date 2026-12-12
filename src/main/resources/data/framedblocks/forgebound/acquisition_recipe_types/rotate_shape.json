@@ -1,0 +1,9 @@
+{
+  "result": "result",
+  "minimum_tier": 1,
+  "process": 0,
+  "inputs": [
+    { "field": "block" },
+    { "field": "tool", "retained": true }
+  ]
+}

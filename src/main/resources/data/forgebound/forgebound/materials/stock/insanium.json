@@ -1,0 +1,15 @@
+{
+  "category": "magic",
+  "state": "essence_focus_stock",
+  "properties": {
+    "forgebound:magic_power": {
+      "value": 6,
+      "unit": "1",
+      "source": "Forgebound stock profile",
+      "conditions": "Forgebound progression step of an essence focus",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "action": "landing_bounce",
+  "when": "fall",
+  "amount": 0.2,
+  "scope": {
+    "landing": {"minimum_impact_speed": 0.4}
+  }
+}

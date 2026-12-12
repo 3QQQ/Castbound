@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/metalworks_shiny_meat_ingot",
+  "items": [
+    "productivemetalworks:shiny_meat_ingot"
+  ],
+  "definition": {
+    "category": "organic",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

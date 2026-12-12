@@ -1,0 +1,11 @@
+{
+  "result": "output",
+  "live_recipes": true,
+  "minimum_tier": 2,
+  "skip_present": ["catalyst"],
+  "tier_requirements": [{"field":"mana","at_least":100000,"tier":4}],
+  "inputs": [
+    {"field":"input"},
+    {"field":"","fixed_resource":"botania:mana_pool","fixed_count":1,"retained":true}
+  ]
+}

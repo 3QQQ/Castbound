@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/tornium",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

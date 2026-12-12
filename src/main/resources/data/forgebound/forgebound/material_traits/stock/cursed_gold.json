@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/cursed_gold",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

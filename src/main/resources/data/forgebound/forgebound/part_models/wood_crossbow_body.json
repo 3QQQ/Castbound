@@ -1,0 +1,38 @@
+{
+  "stats": {
+    "durability": {
+      "base": 40,
+      "min": 1,
+      "max": 10000,
+      "terms": [
+        {
+          "property": "forgebound:flexural_strength",
+          "weight": 60,
+          "reference": 105
+        },
+        {
+          "property": "forgebound:compressive_strength",
+          "weight": 20,
+          "reference": 51.3
+        }
+      ]
+    },
+    "weight": {
+      "base": 0,
+      "min": 0.01,
+      "max": 100,
+      "terms": [
+        {
+          "property": "forgebound:density",
+          "weight": 0.25,
+          "reference": 760
+        }
+      ]
+    }
+  },
+  "rules": {
+    "allowed_categories": [
+      "organic"
+    ]
+  }
+}

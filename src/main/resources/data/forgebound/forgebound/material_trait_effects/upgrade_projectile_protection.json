@@ -1,0 +1,8 @@
+{
+  "action": "protection",
+  "when": "projectile",
+  "amount": 0.12,
+  "level_cap": 3,
+  "held_or_worn": true,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_projectile_protection"}}
+}

@@ -1,0 +1,14 @@
+{
+  "type": "forgebound_metallurgy:heating",
+  "ingredient": {
+    "item": "forgebound_metallurgy:packed_steel_pickaxe_head"
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound_metallurgy:case_hardened_steel_pickaxe_head"
+    }
+  },
+  "temperature": 1050,
+  "ticks": 140
+}

@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/the_nether/inferno",
+  "bindings": [
+    {
+      "trait": "forgebound:fire",
+      "merge": "max",
+      "roles": [
+        "head"
+      ]
+    },
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

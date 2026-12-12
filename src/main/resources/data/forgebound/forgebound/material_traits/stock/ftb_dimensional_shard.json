@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/ftb_dimensional_shard",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

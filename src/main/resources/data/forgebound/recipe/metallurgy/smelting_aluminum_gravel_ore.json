@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "forgebound:aluminum_gravel_ore"
+  },
+  "result": {
+    "id": "forgebound:aluminum_ingot"
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

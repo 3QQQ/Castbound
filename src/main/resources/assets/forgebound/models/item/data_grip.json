@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "forgebound:part_icon",
+  "textures": {
+    "particle": "forgebound:item/javelin/grip_tconstruct_wood"
+  },
+  "parts": {}
+}

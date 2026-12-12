@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:ballista",
+  "ingredients": [
+    {
+      "item": "minecraft:crossbow"
+    },
+    {
+      "item": "minecraft:piston"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    }
+  ]
+}

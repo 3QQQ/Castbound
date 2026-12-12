@@ -1,0 +1,20 @@
+{
+  "category": "element",
+  "state": "elemental_reference",
+  "properties": {
+    "forgebound:density": {
+      "value": 7310,
+      "unit": "kg/m3",
+      "source": "NIST X-Ray Mass Attenuation Coefficients",
+      "conditions": "Reference elemental density converted from g/cm3. Temperature and specimen state are not specified in this table.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html",
+        "locator": "Table 1, Sn (Z=50)"
+      }
+    }
+  },
+  "nominal_mass_fractions": {
+    "Sn": 1
+  }
+}

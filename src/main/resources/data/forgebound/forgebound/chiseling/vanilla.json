@@ -1,0 +1,9 @@
+{
+  "blocks": {
+    "minecraft:stone": "minecraft:stone_bricks",
+    "minecraft:sandstone": "minecraft:cut_sandstone",
+    "minecraft:cut_sandstone": "minecraft:chiseled_sandstone",
+    "minecraft:red_sandstone": "minecraft:cut_red_sandstone",
+    "minecraft:cut_red_sandstone": "minecraft:chiseled_red_sandstone"
+  }
+}

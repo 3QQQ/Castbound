@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/cd",
+  "items": [
+    "chemlib:cadmium"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "Cd": 1
+    }
+  }
+}

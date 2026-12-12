@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/orientable",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "side": "forgebound:block/metallurgy/melter_side",
+    "top": "forgebound:block/metallurgy/melter_side",
+    "front": "forgebound:block/metallurgy/melter_active",
+    "particle": "forgebound:block/metallurgy/melter_side"
+  }
+}

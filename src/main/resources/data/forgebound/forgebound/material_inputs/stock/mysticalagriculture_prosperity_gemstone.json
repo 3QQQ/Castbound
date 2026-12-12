@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/mysticalagriculture_prosperity_gemstone",
+  "items": [
+    "mysticalagriculture:prosperity_gemstone"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/crystal",
+    "properties": {}
+  }
+}

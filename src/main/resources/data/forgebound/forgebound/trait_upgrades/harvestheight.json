@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_harvestheight": 1
+  },
+  "targets": [
+    "area_plane"
+  ],
+  "max_level": 2
+}

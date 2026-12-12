@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "forgebound:part_icon",
+  "textures": {
+    "particle": "forgebound:item/parts/wood_toughrod"
+  },
+  "parts": {
+    "forgebound:oak_tough_rod": "forgebound:item/parts/wood_toughrod",
+    "forgebound:copper_tough_rod": "forgebound:item/parts/copper_toughrod",
+    "forgebound_large_demo:oak_tough_rod": "forgebound:item/parts/wood_toughrod"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "item.forgebound_expedition.survey_compass": "Survey Compass",
+  "item.forgebound_expedition.travel_glider": "Travel Glider",
+  "item.forgebound_expedition.climbing_boots": "Climbing Boots",
+  "item.forgebound_expedition.explorer_hood": "Explorer Hood",
+  "item.forgebound_expedition.trail_ration": "Trail Ration",
+  "forgebound_expedition.waypoint.saved": "Waypoint saved at %s",
+  "forgebound_expedition.waypoint.empty": "Sneak and use to mark this location.",
+  "forgebound_expedition.waypoint.distance": "%s · %s blocks away",
+  "forgebound_expedition.waypoint.coordinates": "%s (%s, %s, %s)",
+  "forgebound_expedition.glider_hint": "Chest slot · Use jump while falling to glide",
+  "forgebound_expedition.boots_hint": "Hold sneak and move into a solid wall to climb",
+  "forgebound_expedition.hood_hint": "Water Breathing while submerged and reduced freezing damage",
+  "forgebound_expedition.ration_hint": "Grants Speed for 30 seconds"
+}

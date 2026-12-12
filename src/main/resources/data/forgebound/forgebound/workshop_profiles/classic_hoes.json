@@ -1,0 +1,18 @@
+{
+  "materials": [
+    "forgebound:stone",
+    "forgebound:flint",
+    "forgebound:bone",
+    "forgebound:cactus",
+    "forgebound:netherrack"
+  ],
+  "model": "forgebound:common_tool_head",
+  "templates": [
+    {
+      "pattern": "hoe",
+      "chassis": [
+        "forgebound:iron_hoe"
+      ]
+    }
+  ]
+}

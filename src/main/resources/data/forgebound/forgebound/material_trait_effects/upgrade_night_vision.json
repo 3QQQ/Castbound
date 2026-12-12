@@ -1,0 +1,6 @@
+{
+  "action": "held_status",
+  "effect": "minecraft:night_vision",
+  "duration_ticks": 240,
+  "interval_ticks": 20
+}

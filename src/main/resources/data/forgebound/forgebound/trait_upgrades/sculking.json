@@ -1,0 +1,4 @@
+{
+  "targets":["armor"],
+  "traits": {"forgebound:sculking_blindness":1, "forgebound:sculking_darkness":1}
+}

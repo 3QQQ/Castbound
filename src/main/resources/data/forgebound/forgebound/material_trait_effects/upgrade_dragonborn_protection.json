@@ -1,0 +1,7 @@
+{
+  "action": "protection",
+  "when": "airborne",
+  "amount": 0.06,
+  "level_cap": 2,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_dragonborn_protection"}}
+}

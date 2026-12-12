@@ -1,0 +1,26 @@
+{
+  "action": "hit_variant",
+  "chance": 0.24,
+  "variants": [
+    {
+      "impact": "status",
+      "effect": "minecraft:glowing",
+      "duration_ticks": 120
+    },
+    {
+      "impact": "status",
+      "effect": "minecraft:slowness",
+      "duration_ticks": 80
+    },
+    {
+      "impact": "status",
+      "effect": "minecraft:weakness",
+      "duration_ticks": 80
+    },
+    {
+      "impact": "status",
+      "effect": "minecraft:poison",
+      "duration_ticks": 60
+    }
+  ]
+}

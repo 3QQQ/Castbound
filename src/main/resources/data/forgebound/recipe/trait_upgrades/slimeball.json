@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:slimeball",
+  "ingredients": [
+    {
+      "item": "minecraft:piston"
+    },
+    {
+      "item": "forgebound:blue_slime_ball"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    }
+  ]
+}

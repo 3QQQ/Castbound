@@ -1,0 +1,17 @@
+{
+  "paths": [[
+    { "pool": "minecraft:bastion/starts", "template": "minecraft:bastion/treasure/big_air_full" },
+    { "pool": "minecraft:bastion/treasure/bases", "template": "minecraft:bastion/treasure/bases/lava_basin" },
+    { "pool": "minecraft:bastion/treasure/bases/centers", "template": "minecraft:bastion/treasure/bases/centers/center_0" }
+  ], [
+    { "pool": "minecraft:bastion/starts", "template": "minecraft:bastion/units/air_base" },
+    { "pool": "minecraft:bastion/units/center_pieces", "template": "minecraft:bastion/units/center_pieces/center_0" }
+  ], [
+    { "pool": "minecraft:bastion/starts", "template": "minecraft:bastion/bridge/starting_pieces/entrance_base" },
+    { "pool": "minecraft:bastion/bridge/starting_pieces", "template": "minecraft:bastion/bridge/starting_pieces/entrance" }
+  ], [
+    { "pool": "minecraft:bastion/starts", "template": "minecraft:bastion/hoglin_stable/air_base" },
+    { "pool": "minecraft:bastion/hoglin_stable/starting_pieces", "template": "minecraft:bastion/hoglin_stable/starting_pieces/starting_stairs_0" },
+    { "pool": "minecraft:bastion/hoglin_stable/small_stables/inner", "template": "minecraft:bastion/hoglin_stable/small_stables/inner_2" }
+  ]]
+}

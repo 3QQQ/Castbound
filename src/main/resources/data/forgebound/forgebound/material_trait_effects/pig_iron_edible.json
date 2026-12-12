@@ -1,0 +1,4 @@
+{
+  "action": "edible_stock",
+  "equipped": {"meal": {"nutrition": 2, "saturation": 0.6, "wear": 10, "ticks": 32, "counter_chance": 0.15}}
+}

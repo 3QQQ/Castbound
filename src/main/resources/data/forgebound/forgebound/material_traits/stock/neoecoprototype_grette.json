@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/neoecoprototype_grette",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "material": "forgebound:stock/beryllium",
+  "items": [
+    "modern_industrialization:beryllium_ingot",
+    "modern_industrialization:beryllium_plate"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "metal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/light_metal",
+    "properties": {}
+  }
+}

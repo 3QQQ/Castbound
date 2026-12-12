@@ -1,0 +1,14 @@
+{
+  "material": "forgebound:stock/naquadah_ingot",
+  "items": [
+    "sgjourney:naquadah_ingot",
+    "mekanism_extras:ingot_naquadah"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/refractory_metal",
+    "properties": {}
+  }
+}

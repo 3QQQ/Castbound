@@ -1,0 +1,6 @@
+{
+  "neoforge:conditions": [{"type": "forgebound_integration:ars_spell_discount"}],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound_integration:ars_spell_discount",
+  "ingredients": [{"item": "ars_nouveau:ring_of_lesser_discount"}]
+}

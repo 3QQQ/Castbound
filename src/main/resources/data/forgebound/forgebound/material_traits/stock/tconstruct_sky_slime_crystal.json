@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/tconstruct_sky_slime_crystal",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

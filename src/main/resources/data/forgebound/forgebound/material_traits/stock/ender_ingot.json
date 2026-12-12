@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/ender_ingot",
+  "bindings": [
+    {
+      "trait": "forgebound:enderference",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

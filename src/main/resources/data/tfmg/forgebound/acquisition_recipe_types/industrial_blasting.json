@@ -1,0 +1,15 @@
+{
+  "result": "results",
+  "result_list": true,
+  "coproducts": true,
+  "result_kind": "fluid",
+  "live_recipes": true,
+  "minimum_tier": 3,
+  "process": 1,
+  "inputs": [
+    {"field": "ingredients", "list": true},
+    {"field": "hot_air_usage", "kind": "fluid", "fixed_resource": "tfmg:hot_air", "optional": true},
+    {"field": "", "fixed_resource": "tfmg:blast_furnace_output", "fixed_count": 1, "retained": true},
+    {"field": "", "fixed_resource": "tfmg:blast_furnace_hatch", "fixed_count": 2, "retained": true}
+  ]
+}

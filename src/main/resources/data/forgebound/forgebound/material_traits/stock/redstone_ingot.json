@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/redstone_ingot",
+  "bindings": [
+    {
+      "trait": "forgebound:redstone_link",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

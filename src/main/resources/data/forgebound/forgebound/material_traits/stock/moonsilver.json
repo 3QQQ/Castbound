@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/moonsilver",
+  "bindings": [
+    {
+      "trait": "forgebound:holy",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

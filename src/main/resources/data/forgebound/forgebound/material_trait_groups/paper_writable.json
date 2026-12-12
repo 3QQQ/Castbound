@@ -1,0 +1,5 @@
+{
+  "materials": ["forgebound:paper"],
+  "requires_material_input": false,
+  "bindings": [{"trait": "forgebound:paper_writable"}]
+}

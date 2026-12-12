@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_pockets": 1
+  },
+  "targets": [
+    "leggings"
+  ],
+  "max_level": 2
+}

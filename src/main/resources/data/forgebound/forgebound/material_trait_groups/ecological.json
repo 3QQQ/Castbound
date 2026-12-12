@@ -1,0 +1,7 @@
+{
+  "materials": ["forgebound:oak_white_12pct","forgebound:stock/timber"],
+  "excluded_presets": ["forgebound:classic"],
+  "bindings": [
+    {"trait": "forgebound:ecological", "roles": ["head","handle","binding","tough_handle","tough_binding"]}
+  ]
+}

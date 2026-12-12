@@ -1,0 +1,12 @@
+{
+  "action": "aura",
+  "scope": {
+    "area_radius_stat": {"model": "forgebound:timed_actions", "stat": "calm_radius"}
+  },
+  "interval_ticks": 100,
+  "aura": {
+    "effect": "calm_mobs",
+    "radius": 4,
+    "targets": 2
+  }
+}

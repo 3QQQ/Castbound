@@ -1,0 +1,79 @@
+{
+  "routes": [
+    {
+      "result": "results",
+      "result_list": true,
+      "coproducts": true,
+      "result_kind": "auto",
+      "result_policy": "independent_rolls",
+      "live_recipes": true,
+      "returned_inputs": true,
+      "minimum_tier": 3,
+      "when": {"field": "machines.0", "equals": ["tfmg:mixing", "tfmg:mixer"]},
+      "skip_present": ["machines.1", "pressure"],
+      "tier_requirements": [{"field": "min_size", "at_least": 2, "tier": 4}],
+      "inputs": [
+        {"field": "ingredients", "list": true, "kind": "auto"},
+        {"field": "", "fixed_resource": "tfmg:industrial_mixer", "fixed_count": 1, "retained": true},
+        {"field": "forgebound_vat_body", "entry_ingredient": "choices", "count": "count", "retained": true, "optional": true},
+        {"field": "forgebound_vat_heat", "list": true, "kind": "auto", "optional": true, "entry_consume_flag": "consumed"}
+      ]
+    },
+    {
+      "result": "results",
+      "result_list": true,
+      "coproducts": true,
+      "result_kind": "auto",
+      "result_policy": "independent_rolls",
+      "live_recipes": true,
+      "returned_inputs": true,
+      "minimum_tier": 3,
+      "when": {"field": "machines.0", "equals": "tfmg:centrifuge"},
+      "skip_present": ["machines.1", "pressure"],
+      "tier_requirements": [{"field": "min_size", "at_least": 2, "tier": 4}],
+      "inputs": [
+        {"field": "ingredients", "list": true, "kind": "auto"},
+        {"field": "", "fixed_resource": "tfmg:centrifuge", "fixed_count": 1, "retained": true},
+        {"field": "forgebound_vat_body", "entry_ingredient": "choices", "count": "count", "retained": true, "optional": true},
+        {"field": "forgebound_vat_heat", "list": true, "kind": "auto", "optional": true, "entry_consume_flag": "consumed"}
+      ]
+    },
+    {
+      "result": "results",
+      "result_list": true,
+      "coproducts": true,
+      "result_kind": "auto",
+      "result_policy": "independent_rolls",
+      "live_recipes": true,
+      "returned_inputs": true,
+      "minimum_tier": 3,
+      "when": {"field": "machines", "equals": ["tfmg:electrode", "tfmg:electrode"]},
+      "skip_present": ["pressure"],
+      "tier_requirements": [{"field": "min_size", "at_least": 2, "tier": 4}],
+      "inputs": [
+        {"field": "ingredients", "list": true, "kind": "auto"},
+        {"field": "forgebound_vat_body", "entry_ingredient": "choices", "count": "count", "retained": true},
+        {"field": "machines", "fixed_resource": "tfmg:electrode_holder", "fixed_count": 1, "list_size": true, "retained": true},
+        {"field": "forgebound_vat_electrodes", "entry_ingredient": "choices", "count": "count", "retained": true},
+        {"field": "forgebound_vat_heat", "list": true, "kind": "auto", "optional": true, "entry_consume_flag": "consumed"}
+      ]
+    },
+    {
+      "result": "results",
+      "result_list": true,
+      "coproducts": true,
+      "result_kind": "auto",
+      "result_policy": "independent_rolls",
+      "live_recipes": true,
+      "returned_inputs": true,
+      "minimum_tier": 3,
+      "skip_present": ["machines.0", "pressure"],
+      "tier_requirements": [{"field": "min_size", "at_least": 2, "tier": 4}],
+      "inputs": [
+        {"field": "ingredients", "list": true, "kind": "auto"},
+        {"field": "forgebound_vat_body", "entry_ingredient": "choices", "count": "count", "retained": true},
+        {"field": "forgebound_vat_heat", "list": true, "kind": "auto", "optional": true, "entry_consume_flag": "consumed"}
+      ]
+    }
+  ]
+}

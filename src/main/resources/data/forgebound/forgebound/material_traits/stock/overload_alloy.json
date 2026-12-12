@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/overload_alloy",
+  "bindings": [
+    {
+      "trait": "forgebound:charged",
+      "merge": "max"
+    }
+  ]
+}

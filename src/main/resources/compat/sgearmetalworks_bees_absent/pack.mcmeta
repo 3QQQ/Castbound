@@ -1,0 +1,4 @@
+{
+  "pack": {"pack_format": 48, "description": "Metalworks optional bee recipe guard"},
+  "filter": {"block": [{"namespace": "sgearmetalworks", "path": "recipe/pbees/uru_metal_bee\\.json"}]}
+}

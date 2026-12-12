@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/magitech_fluxium",
+  "bindings": [
+    {
+      "trait": "forgebound:ductile",
+      "merge": "max",
+      "roles": [
+        "head",
+        "handle",
+        "plate",
+        "tough_handle",
+        "bolt_core"
+      ]
+    }
+  ]
+}

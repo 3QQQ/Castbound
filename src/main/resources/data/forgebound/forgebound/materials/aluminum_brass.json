@@ -1,0 +1,15 @@
+{
+  "category": "fictional",
+  "state": "classic_casting_alloy",
+  "properties": {
+    "forgebound:castability": {
+      "value": 1,
+      "unit": "1",
+      "source": "Forgebound processing definition",
+      "conditions": "This game alloy supports reusable mold casting",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

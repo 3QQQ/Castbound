@@ -1,0 +1,7 @@
+{
+  "neoforge:conditions": [{"type":"forgebound_integration:botania_mana_available"}],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound_integration:botania_mana_socket",
+  "store_ingredient": true,
+  "ingredients": [{"item":"botania:mana_tablet"}]
+}

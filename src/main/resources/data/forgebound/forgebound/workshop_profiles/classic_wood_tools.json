@@ -1,0 +1,20 @@
+{
+  "materials": [
+    "forgebound:oak_white_12pct"
+  ],
+  "model": "forgebound:wooden_tool_head",
+  "templates": [
+    {
+      "pattern": "frying_pan",
+      "chassis": [
+        "forgebound:frying_pan"
+      ]
+    },
+    {
+      "pattern": "chisel",
+      "chassis": [
+        "forgebound:chisel"
+      ]
+    }
+  ]
+}

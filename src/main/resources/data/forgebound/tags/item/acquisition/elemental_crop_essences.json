@@ -1,0 +1,8 @@
+{
+  "values": [
+    {"id": "mysticalagriculture:air_essence", "required": false},
+    {"id": "mysticalagriculture:earth_essence", "required": false},
+    {"id": "mysticalagriculture:water_essence", "required": false},
+    {"id": "mysticalagriculture:fire_essence", "required": false}
+  ]
+}

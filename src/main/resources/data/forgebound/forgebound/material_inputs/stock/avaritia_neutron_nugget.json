@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/avaritia_neutron_nugget",
+  "items": [
+    "avaritia:neutron_nugget"
+  ],
+  "definition": {
+    "category": "fictional",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

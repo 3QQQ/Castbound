@@ -1,0 +1,12 @@
+{
+  "action": "teleport_ward",
+  "duration_ticks": 40,
+  "level_cap": 3,
+  "scope": {"chance_stat": {"model": "forgebound:stock_actions", "stat": "teleport_ward_chance"}},
+  "combat": {
+    "hit_status": {
+      "extra_ticks_per_level": 40,
+      "duration_stat": {"model": "forgebound:stock_actions", "stat": "enderference_ticks"}
+    }
+  }
+}

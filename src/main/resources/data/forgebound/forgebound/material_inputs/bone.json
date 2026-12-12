@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:bone",
+  "items": [
+    "minecraft:bone"
+  ],
+  "model": "forgebound:common_tool_head"
+}

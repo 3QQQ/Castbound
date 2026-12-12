@@ -1,0 +1,15 @@
+{
+  "category": "fictional",
+  "state": "game_material",
+  "properties": {
+    "forgebound:modifier_units": {
+      "value": 1,
+      "unit": "1",
+      "source": "Forgebound processing definition",
+      "conditions": "A single dust provides one redstone upgrade unit",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

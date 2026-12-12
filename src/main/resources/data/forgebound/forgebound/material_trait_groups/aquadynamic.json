@@ -1,0 +1,8 @@
+{
+  "materials": ["forgebound:stock/prismarine_shard"],
+  "excluded_presets": ["forgebound:classic"],
+  "bindings": [
+    {"trait": "forgebound:aquadynamic", "roles": ["head", "handle", "binding", "plate", "tough_handle", "tough_binding"]},
+    {"trait": "forgebound:jagged", "roles": ["head"]}
+  ]
+}

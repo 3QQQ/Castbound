@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:tough_rod_cast"
+  },
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 432
+  },
+  "result": {
+    "id": "forgebound:data_tough_handle",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_tough_rod"
+    }
+  },
+  "cooling_ticks": 50
+}

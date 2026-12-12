@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_slimy_soles": 1,
+    "forgebound:upgrade_slimy_soles_rebound": 1
+  },
+  "targets": [
+    "boots"
+  ],
+  "max_level": 1
+}

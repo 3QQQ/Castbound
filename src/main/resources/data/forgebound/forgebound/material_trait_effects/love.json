@@ -1,0 +1,16 @@
+{
+  "action": "aura",
+  "scope": {
+    "area_radius_stat": {"model": "forgebound:timed_actions", "stat": "love_radius"},
+    "area_targets_stat": {"model": "forgebound:timed_actions", "stat": "love_targets"},
+    "amount_stat": {"model": "forgebound:timed_actions", "stat": "love_amount"},
+    "interval_stat": {"model": "forgebound:timed_actions", "stat": "love_interval"}
+  },
+  "interval_ticks": 60,
+  "aura": {
+    "effect": "heal_animals",
+    "radius": 4,
+    "targets": 3,
+    "amount": 2
+  }
+}

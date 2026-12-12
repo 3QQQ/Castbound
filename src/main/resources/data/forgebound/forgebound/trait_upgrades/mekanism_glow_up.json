@@ -1,0 +1,7 @@
+{
+  "targets": ["harvest", "melee", "small_axe"],
+  "traits": {
+    "forgebound:mekanism_glow_up": 1
+  },
+  "max_level": 3
+}

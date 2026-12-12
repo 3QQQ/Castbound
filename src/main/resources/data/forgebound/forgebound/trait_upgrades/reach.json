@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_reach": 1
+  },
+  "targets": [
+    "handheld"
+  ],
+  "max_level": 2
+}

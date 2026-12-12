@@ -1,0 +1,6 @@
+{
+  "action": "nugget",
+  "when": "ore",
+  "amount": 1,
+  "scope": {"chance_stat": {"model": "forgebound:stock_actions", "stat": "ore_nugget_chance"}}
+}

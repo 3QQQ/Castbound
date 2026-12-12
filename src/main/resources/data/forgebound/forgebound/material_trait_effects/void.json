@@ -1,0 +1,5 @@
+{
+  "action": "void_pull",
+  "chance": 0.2,
+  "amount": 0.55
+}

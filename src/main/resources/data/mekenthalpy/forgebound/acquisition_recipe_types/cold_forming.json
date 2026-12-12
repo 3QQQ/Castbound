@@ -1,0 +1,17 @@
+{
+  "minimum_tier": 3,
+  "result": "output",
+  "process": 0,
+  "inputs": [
+    {
+      "field": "liquid",
+      "kind": "fluid"
+    },
+    {
+      "field": "mold",
+      "optional": true,
+      "retain_unless_true": "consume_mold"
+    }
+  ],
+  "skip_when": "resume_only"
+}

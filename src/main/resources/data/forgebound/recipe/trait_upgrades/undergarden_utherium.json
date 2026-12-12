@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    }
+  ],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:undergarden_utherium",
+  "ingredients": [
+    {
+      "item": "undergarden:utherium_crystal"
+    },
+    {
+      "item": "undergarden:utherium_crystal"
+    },
+    {
+      "item": "undergarden:utherium_crystal"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/blaze_shaft",
+  "items": [
+    "minecraft:blaze_rod"
+  ],
+  "model": "forgebound:ranged_stock_shaft"
+}

@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/crystal_nitro",
+  "items": [
+    "powah:crystal_nitro"
+  ],
+  "model": "forgebound:common_tool_head"
+}

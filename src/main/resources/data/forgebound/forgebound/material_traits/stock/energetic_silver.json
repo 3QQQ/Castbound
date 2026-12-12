@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/energetic_silver",
+  "bindings": [
+    {
+      "trait": "forgebound:holy",
+      "merge": "max"
+    }
+  ]
+}

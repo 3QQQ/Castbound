@@ -1,0 +1,43 @@
+{
+  "equipment_reference": "chestplate",
+  "stats": {
+    "durability": {
+      "price_as": { "model": "forgebound:common_tool_head", "scale": 0.96 },
+      "base": 0,
+      "min": 1,
+      "max": 10000,
+      "terms": [
+        {
+          "property": "forgebound:classic_durability",
+          "reference": 250,
+          "weight": 240
+        }
+      ]
+    },
+    "armor": {
+      "base": 0,
+      "min": 0,
+      "max": 30,
+      "terms": [
+        {
+          "property": "forgebound:armor_rating",
+          "reference": 2,
+          "missing_ratio": 1,
+          "weight": 5
+        }
+      ]
+    },
+    "knockback_resistance": {"base": 0, "min": 0, "max": 1, "terms": []},
+    "armor_toughness": {"base": 0, "min": 0, "max": 4, "terms": []},
+    "weight": {
+      "base": 0, "min": 0, "max": 65,
+      "terms": [{"property": "forgebound:density", "reference": 7850, "weight": 4.8, "missing_ratio": 0}]
+    },
+    "mining_speed": {
+      "base": 1,
+      "min": 1,
+      "max": 1,
+      "terms": []
+    }
+  }
+}

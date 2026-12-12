@@ -1,0 +1,6 @@
+{
+  "paths": [[
+    { "pool": "minecraft:pillager_outpost/base_plates", "template": "minecraft:pillager_outpost/base_plate" },
+    { "pool": "minecraft:pillager_outpost/towers", "template": "minecraft:pillager_outpost/watchtower_overgrown" }
+  ]]
+}

@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/foundry_rose_gold",
+  "bindings": [
+    {
+      "trait": "forgebound:chrysophilite",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:rose_gold_slots"
+    }
+  ]
+}

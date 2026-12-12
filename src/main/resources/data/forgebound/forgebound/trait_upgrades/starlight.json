@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_starlight": 1
+  },
+  "targets": [
+    "any"
+  ],
+  "max_level": 3
+}

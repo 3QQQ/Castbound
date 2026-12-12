@@ -1,0 +1,14 @@
+{
+  "action": "wetting",
+  "reserve": {
+    "fluid_use": {
+      "dose": 250,
+      "dose_stat": {"model": "forgebound:fluid_actions", "stat": "equipment_fluid_dose_mb"},
+      "effects": [
+        { "tag": "c:potion", "outcome": "potion" },
+        { "tag": "minecraft:water", "outcome": "extinguish" },
+        { "tag": "c:milk", "outcome": "cleanse" }
+      ]
+    }
+  }
+}

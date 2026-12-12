@@ -1,0 +1,18 @@
+{
+  "result": "output",
+  "inputs": [
+    {
+      "field": "main_input",
+      "count": "amount"
+    },
+    {
+      "field": "extra_input",
+      "count": "amount"
+    },
+    {
+      "field": "second_extra_input",
+      "count": "amount",
+      "optional": true
+    }
+  ]
+}

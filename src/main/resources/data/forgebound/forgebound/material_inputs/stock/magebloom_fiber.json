@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/magebloom_fiber",
+  "items": ["ars_nouveau:magebloom_fiber"],
+  "model": "forgebound:armor_maille",
+  "definition": {
+    "category": "organic",
+    "state": "compatibility_gameplay_profile",
+    "properties": {}
+  }
+}

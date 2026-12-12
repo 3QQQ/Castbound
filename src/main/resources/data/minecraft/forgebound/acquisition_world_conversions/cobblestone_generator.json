@@ -1,0 +1,14 @@
+{
+  "result": "minecraft:cobblestone",
+  "dimension": "minecraft:overworld",
+  "retained_fluids": {
+    "minecraft:water": 1000,
+    "minecraft:lava": 1000
+  },
+  "harvest": {
+    "block": "minecraft:cobblestone",
+    "tool": "minecraft:wooden_pickaxe"
+  },
+  "tier": 1,
+  "condition": "flowing_lava_meets_water_reusable_fluid_sources"
+}

@@ -1,0 +1,33 @@
+{
+  "category": "fictional",
+  "state": "cobalt_superalloy",
+  "properties": {
+    "forgebound:classic_durability": {
+      "value": 1250,
+      "unit": "1",
+      "source": "Forgebound Metallurgy authored gameplay profile",
+      "conditions": "Gameplay durability of this processed state.",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_mining_speed": {
+      "value": 12,
+      "unit": "1",
+      "source": "Forgebound Metallurgy authored gameplay profile",
+      "conditions": "Gameplay mining speed of this processed state.",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_attack": {
+      "value": 5,
+      "unit": "1",
+      "source": "Forgebound Metallurgy authored gameplay profile",
+      "conditions": "Gameplay attack rating of this processed state.",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

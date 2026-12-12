@@ -1,0 +1,5 @@
+{
+  "action": "damage",
+  "when": "sprinting_melee",
+  "amount": 0.2
+}

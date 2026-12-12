@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/iridium",
+  "items": [
+    "chemica:iridium_sheet"
+  ],
+  "tags": [
+    "c:ingots/iridium"
+  ],
+  "model": "forgebound:common_metal_head"
+}

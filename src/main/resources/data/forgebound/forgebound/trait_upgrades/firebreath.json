@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:equipment_tank": 1,
+    "forgebound:equipment_firebreath": 1
+  },
+  "targets": [
+    "helmet"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:wetting",
+  "ingredients": [
+    { "item": "minecraft:sponge" },
+    { "item": "forgebound:seared_faucet" },
+    { "item": "minecraft:copper_ingot" }
+  ]
+}

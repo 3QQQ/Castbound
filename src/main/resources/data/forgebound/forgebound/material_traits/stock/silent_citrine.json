@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/silent_citrine",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

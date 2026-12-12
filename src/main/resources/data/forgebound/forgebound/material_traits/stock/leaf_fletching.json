@@ -1,0 +1,4 @@
+{
+  "material": "forgebound:stock/leaf_fletching",
+  "bindings": [{"trait": "forgebound:cheap", "models": ["forgebound:ranged_leaf_fletching"]}]
+}

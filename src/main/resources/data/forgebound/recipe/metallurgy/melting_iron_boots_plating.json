@@ -1,0 +1,16 @@
+{
+  "type": "forgebound:melting",
+  "match_cast_charge": true,
+  "ingredient": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:iron_boots_plating"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_iron",
+    "amount": 288
+  },
+  "temperature": 800
+}

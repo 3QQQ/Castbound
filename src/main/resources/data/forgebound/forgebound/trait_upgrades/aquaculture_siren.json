@@ -1,0 +1,9 @@
+{
+  "targets": ["harvest", "melee", "small_axe"],
+  "traits": {
+    "forgebound:aqua": 1,
+    "forgebound:aquaculture_siren_strike": 1,
+    "forgebound:aquaculture_siren_till": 1
+  },
+  "max_level": 1
+}

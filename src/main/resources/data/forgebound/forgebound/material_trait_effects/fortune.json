@@ -1,0 +1,6 @@
+{
+  "action": "extra_drops",
+  "when": "ore",
+  "amount": 1,
+  "scope": {"amount_stat": {"model": "forgebound:reward_actions", "stat": "fortune_extra"}}
+}

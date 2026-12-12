@@ -1,0 +1,6 @@
+{
+  "action": "displace",
+  "amount": 8,
+  "chance": 0.05,
+  "level_cap": 1
+}

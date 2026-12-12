@@ -1,0 +1,102 @@
+[
+  {
+    "name": "fixed moss payment",
+    "kind": "classic_modifier",
+    "document": {"type": "forgebound:classic_modifier", "modifier": "moss", "ingredients": [{"item": "minecraft:moss_block"}]}
+  },
+  {
+    "name": "progress and fixed ingredients cannot both apply",
+    "kind": "classic_modifier",
+    "document": {"type": "forgebound:classic_modifier", "modifier": "moss", "ingredients": [{"item": "minecraft:moss_block"}], "materials": [{"ingredient": {"item": "minecraft:moss_block"}}]},
+    "error": "exactly one schema alternative"
+  },
+  {
+    "name": "stored input has to exist",
+    "kind": "classic_modifier",
+    "document": {"type": "forgebound:classic_modifier", "modifier": "example:charged", "ingredients": [{"item": "minecraft:paper"}], "store_ingredient": {"index": 1}},
+    "error": "too few entries"
+  },
+  {
+    "name": "empty trait upgrade",
+    "kind": "trait_upgrades",
+    "document": {"traits": {}},
+    "error": "expected"
+  },
+  {
+    "name": "absent channels are allowed",
+    "kind": "material_trait_effects",
+    "document": {"action": "worn_reduction", "scope": {"worn_reductions": [{"channel": "fall", "amount": 0.1}]}}
+  },
+  {
+    "name": "duplicate reduction channel",
+    "kind": "material_trait_effects",
+    "document": {"action": "worn_reduction", "scope": {"worn_reductions": [{"channel": "fall"}, {"channel": "fall"}]}},
+    "error": "invalid number of matching entries"
+  },
+  {
+    "name": "climate needs a reference temperature",
+    "kind": "material_trait_effects",
+    "document": {"action": "context_stats", "equipped": {"stat_conditions": [{"when": "always", "channels": ["mining"], "climate": {"dryness_weight": 0.2}}]}},
+    "error": "climate requires temperature_neutral"
+  },
+  {
+    "name": "shelf rings at capacity",
+    "kind": "acquisition_infusion_setups",
+    "document": {"shelves": {"minecraft:bookshelf": 32}}
+  },
+  {
+    "name": "shelf positions shared between shelf types",
+    "kind": "acquisition_infusion_setups",
+    "document": {"shelves": {"minecraft:bookshelf": 16, "example:shelf": 17}},
+    "error": "at most 32"
+  },
+  {
+    "name": "excavator distance excludes outer boundary",
+    "kind": "acquisition_excavator_sites",
+    "document": {"veins": [{"mix": "example:ore", "distance_squared_ratio": 1}]},
+    "error": "above exclusive maximum"
+  },
+  {
+    "name": "overlapping price grades",
+    "kind": "acquisition_balance.json",
+    "document": {"positions": [0, 0.2, 0.2, 0.8, 1], "stat_responses": {}, "material_defaults": {}, "ingredient_tiers": {}},
+    "error": "positions must increase"
+  },
+  {
+    "name": "implicit Minecraft namespace",
+    "kind": "acquisition_balance.json",
+    "document": {"positions": [0, 0.2, 0.5, 0.8, 1], "stat_responses": {}, "material_defaults": {}, "ingredient_tiers": {}, "power_bands": [{"models": ["head", "minecraft:head"], "stats": {}}]},
+    "error": "duplicate model"
+  },
+  {
+    "name": "singleton table outside server path",
+    "kind": "acquisition_balance.json",
+    "path": "data/example/forgebound/acquisition_balance.json",
+    "document": {"positions": [0, 0.2, 0.5, 0.8, 1], "stat_responses": {}, "material_defaults": {}, "ingredient_tiers": {}},
+    "error": "the server reads this table at"
+  },
+  {
+    "name": "missing elements",
+    "kind": "elements.json",
+    "document": {"source": "sample", "elements": []},
+    "error": "too few entries"
+  },
+  {
+    "name": "material conversion must name a recipe",
+    "kind": "material_conversions",
+    "document": {"aliases": [{"material": "example:metal", "item": "example:sheet"}]},
+    "error": "missing recipe"
+  },
+  {
+    "name": "unknown survey term",
+    "kind": "material_surveys",
+    "document": {"source": "sample", "materials": [{"id": "example:ore", "label": "Ore", "category": "metal", "mods": [], "instances": 1, "row": 2, "terms": ["absent"]}], "terms": [{"id": "test", "label": "Test", "row": 2}]},
+    "error": "unknown term"
+  },
+  {
+    "name": "invalid molten amount",
+    "kind": "smeltery_entity_melting",
+    "document": {"result": {"fluid": "minecraft:water", "amount": 0}},
+    "error": "below minimum"
+  }
+]

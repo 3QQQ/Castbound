@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:double_jump",
+  "ingredients": [
+    {
+      "item": "minecraft:ghast_tear"
+    },
+    {
+      "tag": "forgebound:modifiers/congealed_slime"
+    },
+    {
+      "item": "minecraft:piston"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "action": "blast_mining",
+  "amount": 0.35,
+  "chance": 0.12,
+  "level_cap": 3
+}

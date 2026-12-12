@@ -1,0 +1,6 @@
+{
+  "values": [
+    "minecraft:quartz",
+    { "id": "betternether:nether_ruby", "required": false }
+  ]
+}

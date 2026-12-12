@@ -1,0 +1,14 @@
+{
+  "material": "forgebound:stock/powah_dielectric_rod",
+  "items": [
+    "powah:dielectric_rod",
+    "powah:dielectric_rod_horizontal"
+  ],
+  "model": "forgebound:classic_handle",
+  "definition": {
+    "category": "composite",
+    "state": "insulated_iron",
+    "parent": "forgebound:stock_profiles/structural_metal",
+    "properties": {}
+  }
+}

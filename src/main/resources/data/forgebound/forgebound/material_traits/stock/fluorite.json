@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/fluorite",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal"
+    }
+  ]
+}

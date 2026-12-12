@@ -1,0 +1,56 @@
+{
+  "routes": [
+    {
+      "result": "output",
+      "result_count": "#",
+      "result_kind": "item",
+      "minimum_tier": 4,
+      "process": 0,
+      "live_recipes": true,
+      "when": {
+        "field": "output.#t",
+        "equals": "ae2:i"
+      },
+      "inputs": [
+        {
+          "field": "input_items",
+          "list": true,
+          "optional": true,
+          "count": "amount"
+        },
+        {
+          "field": "input_fluid",
+          "kind": "fluid",
+          "optional": true,
+          "count": "amount"
+        }
+      ]
+    },
+    {
+      "result": "output",
+      "result_count": "#",
+      "result_kind": "fluid",
+      "minimum_tier": 4,
+      "process": 0,
+      "live_recipes": true,
+      "when": {
+        "field": "output.#t",
+        "equals": "ae2:f"
+      },
+      "inputs": [
+        {
+          "field": "input_items",
+          "list": true,
+          "optional": true,
+          "count": "amount"
+        },
+        {
+          "field": "input_fluid",
+          "kind": "fluid",
+          "optional": true,
+          "count": "amount"
+        }
+      ]
+    }
+  ]
+}

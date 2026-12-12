@@ -1,0 +1,10 @@
+{
+  "result": "results",
+  "result_list": true,
+  "live_recipes": true,
+  "process": 0,
+  "inputs": [
+    {"field": "ingredients.0"},
+    {"field": "ingredients.1", "retain_when": "keep_held_item"}
+  ]
+}

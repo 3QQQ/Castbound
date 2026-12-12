@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/packed_ice",
+  "bindings": [
+    {"trait": "forgebound:upgrade_freezing", "patterns": ["arrowhead"], "merge": "max"},
+    {"trait": "forgebound:frostshield", "patterns": ["shield_core"], "merge": "max"}
+  ]
+}

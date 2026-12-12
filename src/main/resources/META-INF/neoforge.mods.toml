@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "forgebound"
+version = "${modVersion}"
+displayName = "Castbound / 铸魂"
+authors = "Forgebound Contributors"
+logoFile = "castbound.png"
+displayURL = "https://github.com/3QQQ/Castbound"
+description = "Build equipment from interchangeable parts. Melt metals, cast alloys and tune material properties with data packs."
+
+[[mixins]]
+config = "forgebound.mixins.json"
+
+[[dependencies.forgebound]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.264,21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.forgebound]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"

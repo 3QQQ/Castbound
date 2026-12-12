@@ -1,0 +1,9 @@
+{
+  "result": "result",
+  "minimum_tier": 3,
+  "process": 0,
+  "inputs": [
+    {"field": "input", "count": "$.count"},
+    {"field": "die", "optional": true, "retained": true}
+  ]
+}

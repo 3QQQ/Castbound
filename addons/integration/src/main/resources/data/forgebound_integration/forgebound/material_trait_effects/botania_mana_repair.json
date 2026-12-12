@@ -1,0 +1,17 @@
+{
+  "action": "repair_tick",
+  "amount": 1,
+  "interval_ticks": 20,
+  "level_cap": 1,
+  "equipped": {
+    "maintenance": {
+      "repair_in_inventory": true,
+      "repair_payment": {
+        "provider": "forgebound_integration:botania_mana_repair",
+        "cost": {"botania:mana": 120},
+        "cost_stats": {"botania:mana": {"model": "forgebound:recovery_actions", "stat": "botania_mana_per_wear"}},
+        "per_wear": true
+      }
+    }
+  }
+}

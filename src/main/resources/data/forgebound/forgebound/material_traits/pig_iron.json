@@ -1,0 +1,21 @@
+{
+  "material": "forgebound:pig_iron",
+  "bindings": [
+    {
+      "trait": "forgebound:reinforced",
+      "level": 1,
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:tasty",
+      "level": 1,
+      "merge": "sum"
+    },
+    {
+      "trait": "forgebound:pig_iron_edible"
+    },
+    {
+      "trait": "forgebound:bacon_repair"
+    }
+  ]
+}

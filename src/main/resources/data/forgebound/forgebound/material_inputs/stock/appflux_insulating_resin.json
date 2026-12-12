@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/appflux_insulating_resin",
+  "items": ["appflux:insulating_resin"],
+  "model": "forgebound:binding",
+  "fallback": true,
+  "definition": {
+    "category": "polymer",
+    "state": "uncured",
+    "properties": {}
+  }
+}

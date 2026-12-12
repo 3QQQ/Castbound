@@ -1,0 +1,4 @@
+{
+  "action": "smelt",
+  "when": "block"
+}

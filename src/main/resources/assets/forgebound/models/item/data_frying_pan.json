@@ -1,0 +1,98 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "textures": {
+    "particle": "forgebound:item/frypan/_frypan_head"
+  },
+  "head": {
+    "fallback": "forgebound:item/frypan/_frypan_head",
+    "materials": {
+      "forgebound:c11000_annealed": "forgebound:item/frypan/copper_frypan_head",
+      "forgebound:c11000_half_hard": "forgebound:item/frypan/copper_frypan_head",
+      "forgebound:bronze": "forgebound:item/frypan/bronze_frypan_head",
+      "forgebound:iron_element_reference": "forgebound:item/frypan/iron_frypan_head",
+      "forgebound:oak_white_12pct": "forgebound:item/frypan/wood_frypan_head",
+      "forgebound:cobalt_element_reference": "forgebound:item/frypan/cobalt_frypan_head",
+      "forgebound:obsidian_chaiten": "forgebound:item/frypan/obsidian_frypan_head",
+      "forgebound:bone": "forgebound:item/frypan/bone_frypan_head",
+      "forgebound:cactus": "forgebound:item/frypan/cactus_frypan_head",
+      "forgebound:flint": "forgebound:item/frypan/flint_frypan_head",
+      "forgebound:paper": "forgebound:item/frypan/paper_frypan_head",
+      "forgebound:stone": "forgebound:item/frypan/stone_frypan_head",
+      "forgebound:manyullyn": "forgebound:item/frypan/manyullyn_frypan_head",
+      "forgebound:ardite": "forgebound:item/frypan/ardite_frypan_head",
+      "forgebound:alumite": "forgebound:item/frypan/alumite_frypan_head",
+      "forgebound:steel": "forgebound:item/frypan/steel_frypan_head",
+      "forgebound:netherrack": "forgebound:item/frypan/netherrack_frypan_head",
+      "forgebound:pig_iron": "forgebound:item/frypan/pigiron_frypan_head",
+      "forgebound:slime_crystal": "forgebound:item/frypan/slime_frypan_head",
+      "forgebound:blue_slime_crystal": "forgebound:item/frypan/blueslime_frypan_head"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/frypan/_frypan_handle",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/frypan/wood_frypan_handle",
+      "forgebound:c11000_annealed": "forgebound:item/frypan/copper_frypan_handle",
+      "forgebound:c11000_half_hard": "forgebound:item/frypan/copper_frypan_handle",
+      "forgebound:iron_element_reference": "forgebound:item/frypan/iron_frypan_handle",
+      "forgebound:cobalt_element_reference": "forgebound:item/frypan/cobalt_frypan_handle",
+      "forgebound:obsidian_chaiten": "forgebound:item/frypan/obsidian_frypan_handle",
+      "forgebound:bronze": "forgebound:item/frypan/bronze_frypan_handle",
+      "forgebound:bone": "forgebound:item/frypan/bone_frypan_handle",
+      "forgebound:cactus": "forgebound:item/frypan/cactus_frypan_handle",
+      "forgebound:flint": "forgebound:item/frypan/flint_frypan_handle",
+      "forgebound:paper": "forgebound:item/frypan/paper_frypan_handle",
+      "forgebound:stone": "forgebound:item/frypan/stone_frypan_handle",
+      "forgebound:manyullyn": "forgebound:item/frypan/manyullyn_frypan_handle",
+      "forgebound:ardite": "forgebound:item/frypan/ardite_frypan_handle",
+      "forgebound:alumite": "forgebound:item/frypan/alumite_frypan_handle",
+      "forgebound:steel": "forgebound:item/frypan/steel_frypan_handle",
+      "forgebound:netherrack": "forgebound:item/frypan/netherrack_frypan_handle",
+      "forgebound:pig_iron": "forgebound:item/frypan/pigiron_frypan_handle",
+      "forgebound:slime_crystal": "forgebound:item/frypan/slime_frypan_handle",
+      "forgebound:blue_slime_crystal": "forgebound:item/frypan/blueslime_frypan_handle"
+    }
+  },
+  "broken_head": {
+    "fallback": "forgebound:item/frypan/_frypan_head_broken",
+    "materials": {
+      "forgebound:c11000_annealed": "forgebound:item/frypan/copper_frypan_head_broken",
+      "forgebound:c11000_half_hard": "forgebound:item/frypan/copper_frypan_head_broken",
+      "forgebound:bronze": "forgebound:item/frypan/bronze_frypan_head_broken",
+      "forgebound:iron_element_reference": "forgebound:item/frypan/iron_frypan_head_broken",
+      "forgebound:oak_white_12pct": "forgebound:item/frypan/wood_frypan_head_broken",
+      "forgebound:cobalt_element_reference": "forgebound:item/frypan/cobalt_frypan_head_broken",
+      "forgebound:obsidian_chaiten": "forgebound:item/frypan/obsidian_frypan_head_broken",
+      "forgebound:bone": "forgebound:item/frypan/bone_frypan_head_broken",
+      "forgebound:cactus": "forgebound:item/frypan/cactus_frypan_head_broken",
+      "forgebound:flint": "forgebound:item/frypan/flint_frypan_head_broken",
+      "forgebound:paper": "forgebound:item/frypan/paper_frypan_head_broken",
+      "forgebound:stone": "forgebound:item/frypan/stone_frypan_head_broken",
+      "forgebound:manyullyn": "forgebound:item/frypan/manyullyn_frypan_head_broken",
+      "forgebound:ardite": "forgebound:item/frypan/ardite_frypan_head_broken",
+      "forgebound:alumite": "forgebound:item/frypan/alumite_frypan_head_broken",
+      "forgebound:steel": "forgebound:item/frypan/steel_frypan_head_broken",
+      "forgebound:netherrack": "forgebound:item/frypan/netherrack_frypan_head_broken",
+      "forgebound:pig_iron": "forgebound:item/frypan/pigiron_frypan_head_broken",
+      "forgebound:slime_crystal": "forgebound:item/frypan/slime_frypan_head_broken",
+      "forgebound:blue_slime_crystal": "forgebound:item/frypan/blueslime_frypan_head_broken"
+    }
+  },
+  "modifier_textures": {
+    "diamond": "forgebound:item/frypan/diamond_frypan_effect",
+    "quartz": "forgebound:item/frypan/quartz_frypan_effect",
+    "moss": "forgebound:item/frypan/moss_frypan_effect",
+    "luck": "forgebound:item/frypan/lapis_frypan_effect",
+    "flux": "forgebound:item/frypan/flux_frypan_effect",
+    "knockback": "forgebound:item/frypan/piston_frypan_effect",
+    "fiery": "forgebound:item/frypan/blaze_frypan_effect",
+    "necrotic": "forgebound:item/frypan/necrotic_frypan_effect",
+    "beheading": "forgebound:item/frypan/beheading_frypan_effect",
+    "smite": "forgebound:item/frypan/smite_frypan_effect",
+    "arthropods": "forgebound:item/frypan/spider_frypan_effect",
+    "emerald": "forgebound:item/frypan/emerald_frypan_effect",
+    "reinforced": "forgebound:item/frypan/reinforced_frypan_effect",
+    "silky": "forgebound:item/frypan/silk_frypan_effect"
+  }
+}

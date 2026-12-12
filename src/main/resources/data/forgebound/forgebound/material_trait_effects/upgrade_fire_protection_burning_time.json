@@ -1,0 +1,7 @@
+{
+  "action": "defense_attribute",
+  "amount": 0.15,
+  "level_cap": 3,
+  "held_or_worn": true,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "burning_time"}, "defense_attribute": "burning_time"}
+}

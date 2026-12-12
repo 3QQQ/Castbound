@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/occultism_soul_gem",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

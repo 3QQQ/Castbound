@@ -1,0 +1,11 @@
+{
+  "action": "context_stats",
+  "amount": 1,
+  "scope": {"target": "handheld"},
+  "equipped": {
+    "stat_conditions": [{"when": "always", "channels": ["attack"],
+    "amount_stats": {
+      "attack": {"model": "forgebound:context_actions", "stat": "fractured_attack"}
+    }, "flat_values": {"attack": 1}}]
+  }
+}

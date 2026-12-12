@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/vmr_rubetine",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

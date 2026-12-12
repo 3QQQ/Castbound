@@ -1,0 +1,5 @@
+{
+  "action": "erratic_shot",
+  "amount": 0.3,
+  "scope": {"amount_stat": {"model": "forgebound:ranged_actions", "stat": "erratic"}}
+}

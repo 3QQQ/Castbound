@@ -1,0 +1,43 @@
+{
+  "category": "alloy",
+  "state": "annealed_steel",
+  "parent": "forgebound:steel",
+  "properties": {
+    "forgebound:classic_durability": {
+      "value": 520,
+      "unit": "1",
+      "source": "Forgebound Metallurgy gameplay profile",
+      "conditions": "Gameplay rating for this processing state",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_mining_speed": {
+      "value": 6.3,
+      "unit": "1",
+      "source": "Forgebound Metallurgy gameplay profile",
+      "conditions": "Gameplay rating for this processing state",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_attack": {
+      "value": 2.5,
+      "unit": "1",
+      "source": "Forgebound Metallurgy gameplay profile",
+      "conditions": "Gameplay rating for this processing state",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:harvest_level": {
+      "value": 2,
+      "unit": "1",
+      "source": "Forgebound Metallurgy gameplay profile",
+      "conditions": "Gameplay rating for this processing state",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

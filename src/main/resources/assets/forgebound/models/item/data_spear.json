@@ -1,0 +1,51 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "mirror_modifier_textures": true,
+  "modifier_textures": {
+    "knockback": "forgebound:item/javelin/piston_javelin_effect",
+    "fiery": "forgebound:item/javelin/blaze_javelin_effect",
+    "necrotic": "forgebound:item/javelin/necrotic_javelin_effect",
+    "beheading": "forgebound:item/javelin/beheading_javelin_effect",
+    "smite": "forgebound:item/javelin/smite_javelin_effect",
+    "arthropods": "forgebound:item/javelin/spider_javelin_effect"
+  },
+  "textures": {
+    "particle": "forgebound:item/javelin/head_tconstruct_wood"
+  },
+  "head": {
+    "fallback": "forgebound:item/javelin/head_tconstruct_wood",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/javelin/head_tconstruct_wood",
+      "forgebound:c11000_annealed": "forgebound:item/javelin/head_tconstruct_copper"
+    }
+  },
+  "broken_head": {
+    "fallback": "forgebound:item/javelin/head_broken_tconstruct_wood",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/javelin/head_broken_tconstruct_wood",
+      "forgebound:c11000_annealed": "forgebound:item/javelin/head_broken_tconstruct_copper"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/javelin/handle_tconstruct_wood",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/javelin/handle_tconstruct_wood",
+      "forgebound:c11000_annealed": "forgebound:item/javelin/handle_tconstruct_copper"
+    }
+  },
+  "accessory": {
+    "fallback": "forgebound:item/javelin/guard_tconstruct_wood",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/javelin/guard_tconstruct_wood",
+      "forgebound:c11000_annealed": "forgebound:item/javelin/guard_tconstruct_copper"
+    }
+  },
+  "extra": {
+    "fallback": "forgebound:item/javelin/grip_tconstruct_wood",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/javelin/grip_tconstruct_wood",
+      "forgebound:c11000_annealed": "forgebound:item/javelin/grip_tconstruct_copper"
+    }
+  }
+}

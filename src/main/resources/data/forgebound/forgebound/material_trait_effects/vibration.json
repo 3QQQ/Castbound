@@ -1,0 +1,13 @@
+{
+  "action": "chain_damage",
+  "scope": {
+    "area_radius_stat": {"model": "forgebound:area_actions", "stat": "vibration_radius"},
+    "area_targets_stat": {"model": "forgebound:area_actions", "stat": "vibration_targets"}
+  },
+  "amount": 1.5,
+  "combat": {
+    "radius": 3,
+    "targets": 3,
+    "element": "vibration"
+  }
+}

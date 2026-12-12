@@ -1,0 +1,10 @@
+{
+  "items": [
+    "minecraft:gold_ingot"
+  ],
+  "fluids": [
+    "forgebound:molten_gold"
+  ],
+  "description": "guide.forgebound.acquire.gold_element_reference",
+  "related": []
+}

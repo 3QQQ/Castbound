@@ -1,0 +1,6 @@
+{
+  "materials": ["forgebound:obsidian_chaiten", "forgebound:stock/obsidian"],
+  "excluded_presets": ["forgebound:classic"],
+  "requires_material_input": false,
+  "bindings": [{"trait": "forgebound:duritos_wear", "roles": ["head", "handle", "binding", "plate", "tough_handle", "tough_binding"]}]
+}

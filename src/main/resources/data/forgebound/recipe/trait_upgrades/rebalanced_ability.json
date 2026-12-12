@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:rebalanced_ability",
+  "ingredients": [
+    {"item": "minecraft:end_crystal"},
+    {"item": "minecraft:magma_cream"},
+    {"item": "minecraft:magma_cream"},
+    {"item": "minecraft:netherite_scrap"},
+    {"item": "minecraft:netherite_scrap"}
+  ]
+}

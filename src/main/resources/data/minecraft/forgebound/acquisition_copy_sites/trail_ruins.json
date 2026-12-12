@@ -1,0 +1,5 @@
+{
+  "paths": [[
+    { "pool": "minecraft:trail_ruins/tower", "template": "minecraft:trail_ruins/tower/tower_1" }
+  ]]
+}

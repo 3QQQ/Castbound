@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_olympic": 1
+  },
+  "targets": [
+    "launcher"
+  ]
+}

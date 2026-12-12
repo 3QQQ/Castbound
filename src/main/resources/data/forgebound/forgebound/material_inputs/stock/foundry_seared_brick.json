@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/foundry_seared_brick",
+  "items": [
+    "tconstruct:seared_brick"
+  ],
+  "definition": {
+    "category": "ceramic",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:blockade",
+  "ingredients": [
+    {
+      "tag": "forgebound:modifiers/blockade_plating"
+    },
+    {
+      "item": "minecraft:chain"
+    }
+  ]
+}

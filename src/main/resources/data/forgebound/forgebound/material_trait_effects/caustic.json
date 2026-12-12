@@ -1,0 +1,6 @@
+{
+  "action": "damage_armor",
+  "amount": 1,
+  "chance": 0.25,
+  "scope": {"chance_stat": {"model": "forgebound:combat_actions", "stat": "caustic_chance"}, "amount_stat": {"model": "forgebound:combat_actions", "stat": "armor_wear_points"}}
+}

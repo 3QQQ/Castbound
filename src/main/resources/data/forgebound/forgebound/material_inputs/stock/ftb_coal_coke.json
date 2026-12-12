@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/ftb_coal_coke",
+  "items": [
+    "ftbmaterials:coal_coke_gem"
+  ],
+  "definition": {
+    "category": "fictional",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

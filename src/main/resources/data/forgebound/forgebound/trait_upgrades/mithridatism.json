@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_mithridatism": 1
+  },
+  "targets": [
+    "armor"
+  ],
+  "max_level": 1
+}

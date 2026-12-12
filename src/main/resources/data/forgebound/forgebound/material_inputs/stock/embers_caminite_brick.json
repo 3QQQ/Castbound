@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/embers_caminite_brick",
+  "items": [
+    "embers:caminite_brick"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "ceramic",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/crystal",
+    "properties": {}
+  }
+}

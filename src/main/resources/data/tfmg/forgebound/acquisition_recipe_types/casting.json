@@ -1,0 +1,19 @@
+{
+  "result": "results",
+  "result_list": true,
+  "live_recipes": true,
+  "inputs": [
+    {
+      "field": "ingredients",
+      "list": true,
+      "kind": "auto"
+    },
+    {
+      "field": "",
+      "fixed_resource": "tfmg:casting_basin",
+      "fixed_count": 1,
+      "retained": true
+    }
+  ],
+  "process": 0
+}

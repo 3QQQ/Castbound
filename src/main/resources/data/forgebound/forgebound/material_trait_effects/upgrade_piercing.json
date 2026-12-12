@@ -1,0 +1,6 @@
+{
+  "action": "pierce",
+  "amount": 0.15,
+  "level_cap": 3,
+  "scope": {"amount_stat": {"model": "forgebound:combat_actions", "stat": "piercing_armor_bypass"}}
+}

@@ -1,0 +1,7 @@
+{
+  "values": [
+    "minecraft:slime_block",
+    {"id": "tconstruct:earth_congealed_slime", "required": false},
+    {"id": "tconstruct:sky_congealed_slime", "required": false}
+  ]
+}

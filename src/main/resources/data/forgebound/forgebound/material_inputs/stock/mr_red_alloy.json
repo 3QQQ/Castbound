@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/mr_red_alloy",
+  "items": [
+    "morered:red_alloy_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "properties": {}
+  }
+}

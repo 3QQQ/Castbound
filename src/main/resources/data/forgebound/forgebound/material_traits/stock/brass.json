@@ -1,0 +1,4 @@
+{
+  "material": "forgebound:stock/brass",
+  "bindings": [{"trait": "forgebound:brass_moderate", "merge": "max"}]
+}

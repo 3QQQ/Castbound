@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:classic_bow_limb_cast"
+  },
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 216
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_classic_bow_limb"
+    }
+  },
+  "cooling_ticks": 50
+}

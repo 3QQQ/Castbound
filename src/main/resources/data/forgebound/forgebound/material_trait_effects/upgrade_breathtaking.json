@@ -1,0 +1,5 @@
+{
+  "action": "steal_air",
+  "when": "melee_damage",
+  "amount": 60
+}

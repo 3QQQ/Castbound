@@ -1,0 +1,7 @@
+{
+  "drops": ["the_sift:siftite_nugget"],
+  "silk_touch_drops": ["the_sift:siftslate_siftite_ore"],
+  "tool": "minecraft:diamond_pickaxe",
+  "fallback_tools": ["minecraft:netherite_pickaxe"],
+  "tier": 4
+}

@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/turquoise",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

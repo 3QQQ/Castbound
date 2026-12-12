@@ -1,0 +1,43 @@
+{
+  "category": "alloy",
+  "state": "tempered_steel",
+  "parent": "forgebound_metallurgy:quenched_steel",
+  "properties": {
+    "forgebound:classic_durability": {
+      "value": 1050,
+      "unit": "1",
+      "source": "Forgebound Metallurgy gameplay profile",
+      "conditions": "Gameplay rating for this processing state",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_mining_speed": {
+      "value": 9.6,
+      "unit": "1",
+      "source": "Forgebound Metallurgy gameplay profile",
+      "conditions": "Gameplay rating for this processing state",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:classic_attack": {
+      "value": 3.6,
+      "unit": "1",
+      "source": "Forgebound Metallurgy gameplay profile",
+      "conditions": "Gameplay rating for this processing state",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:harvest_level": {
+      "value": 4,
+      "unit": "1",
+      "source": "Forgebound Metallurgy gameplay profile",
+      "conditions": "Gameplay rating for this processing state",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

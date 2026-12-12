@@ -1,0 +1,6 @@
+{
+  "action": "save_wear",
+  "when": "sky_light",
+  "chance": 0.3,
+  "scope": {"chance_stat": {"model": "forgebound:stock_actions", "stat": "sunlit_save_wear_chance"}}
+}

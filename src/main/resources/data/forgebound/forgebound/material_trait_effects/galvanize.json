@@ -1,0 +1,6 @@
+{
+  "action": "low_wear_status",
+  "effect": "minecraft:resistance",
+  "duration_ticks": 80,
+  "remaining_below": 0.3
+}

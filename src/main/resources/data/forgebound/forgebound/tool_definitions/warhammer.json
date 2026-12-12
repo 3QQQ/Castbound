@@ -1,0 +1,26 @@
+{
+  "type": "forgebound:warhammer",
+  "assembly_heads": [
+    "forgebound:copper_hammer_head"
+  ],
+  "head_models": [
+    "forgebound:pickaxe_head"
+  ],
+  "handle_models": [
+    "forgebound:wood_tough_multiplier",
+    "forgebound:copper_tough_multiplier"
+  ],
+  "plate_models": [
+    "forgebound:wooden_tool_head",
+    "forgebound:pickaxe_head"
+  ],
+  "mineable": "forgebound:weapon_mineable",
+  "incorrect_for_drops": "minecraft:incorrect_for_stone_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 1,
+  "attack_damage_modifier": 5.75,
+  "material_attack_speed": true,
+  "attack_speed_modifier": -3.25,
+  "attack_damage_base": 4.75,
+  "classic_modifiers": { "slots": 3, "allowed": ["knockback", "fiery", "necrotic", "beheading", "smite", "arthropods"] }
+}

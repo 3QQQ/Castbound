@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "side": "forgebound_engineering:block/machine/redstone_shutter_side",
+    "top": "forgebound_engineering:block/machine/redstone_shutter_top",
+    "front": "forgebound_engineering:block/machine/redstone_shutter_front",
+    "particle": "forgebound_engineering:block/machine/redstone_shutter_side"
+  }
+}

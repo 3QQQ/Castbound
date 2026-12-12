@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/sourcebound_copper_alloy",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

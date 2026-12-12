@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/manganese_oxide",
+  "items": [
+    "nuclearcraft:manganese_oxide_ingot"
+  ],
+  "definition": {
+    "category": "mineral",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

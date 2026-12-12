@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["RFR", "FLF", "RFR"],
+  "key": {
+    "R": { "item": "minecraft:blaze_rod" },
+    "F": { "item": "minecraft:fire_charge" },
+    "L": { "item": "minecraft:lava_bucket" }
+  },
+  "result": { "id": "forgebound:lava_crystal" }
+}

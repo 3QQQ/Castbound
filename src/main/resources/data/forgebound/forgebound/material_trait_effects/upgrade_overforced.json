@@ -1,0 +1,9 @@
+{
+  "action": "coating_capacity",
+  "amount": 40,
+  "scope": {"amount_stat": {"model": "forgebound:stock_actions", "stat": "overforced_capacity"}},
+  "level_cap": 2,
+  "equipped": {
+    "coating": "overslime"
+  }
+}

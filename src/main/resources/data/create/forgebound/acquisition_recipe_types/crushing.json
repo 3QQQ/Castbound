@@ -1,0 +1,13 @@
+{
+  "result": "results",
+  "result_list": true,
+  "coproducts": true,
+  "result_policy": "independent_rolls",
+  "inputs": [
+    {
+      "field": "ingredients",
+      "list": true
+    }
+  ],
+  "process": 0
+}

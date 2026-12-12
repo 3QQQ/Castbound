@@ -1,0 +1,21 @@
+{
+  "routes": [
+    {
+      "result": "transformation.output",
+      "result_kind": "fluid",
+      "process": 0,
+      "minimum_tier": 3,
+      "inputs": [
+        {"field": "transformation.input", "kind": "fluid"},
+        {"field": "transformation.reagent"}
+      ]
+    },
+    {
+      "result": "batch_volume",
+      "process": 0,
+      "minimum_tier": 3,
+      "result_policy": "native_process",
+      "inputs": []
+    }
+  ]
+}

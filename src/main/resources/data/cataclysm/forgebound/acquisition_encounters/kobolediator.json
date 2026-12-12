@@ -1,0 +1,12 @@
+{
+  "site": {
+    "structure": "cataclysm:cursed_pyramid",
+    "template": "cataclysm:cursed_pyramid_lower2",
+    "marker": "kobolediator"
+  },
+  "drops": [
+    "cataclysm:kobolediator_skull",
+    "cataclysm:ancient_metal_ingot"
+  ],
+  "tier": 3
+}

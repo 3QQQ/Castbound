@@ -1,0 +1,6 @@
+{
+  "unit": "MPa*sqrt(m)",
+  "min": 0,
+  "max": 10000,
+  "group": "mechanical"
+}

@@ -1,0 +1,17 @@
+{
+  "material": "forgebound:stock/appflux_charged_redstone",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:redstone_link",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "handheld",
+    "launcher"
+  ],
+  "traits": {
+    "forgebound_integration:wand_cap_base": 1
+  },
+  "conflicts": [
+    "forgebound_integration:wand_cap_standard",
+    "forgebound_integration:wand_cap_thaumium",
+    "forgebound_integration:wand_cap_void"
+  ]
+}

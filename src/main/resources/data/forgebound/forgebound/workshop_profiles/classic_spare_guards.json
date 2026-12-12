@@ -1,0 +1,9 @@
+{
+  "materials": ["forgebound:blue_slime_crystal", "forgebound:obsidian_chaiten"],
+  "model": "forgebound:binding",
+  "templates": [
+    { "pattern": "wide_guard", "model": "forgebound:wide_guard" },
+    { "pattern": "hand_guard", "model": "forgebound:hand_guard" },
+    { "pattern": "crossbar", "model": "forgebound:crossbar" }
+  ]
+}

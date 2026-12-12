@@ -1,0 +1,25 @@
+{
+  "type": "forgebound:arrow",
+  "assembly_heads": [
+    "forgebound:oak_arrowhead",
+    "forgebound:copper_arrowhead",
+    "forgebound:flint_arrowhead"
+  ],
+  "head_models": [
+    "forgebound:wooden_tool_head",
+    "forgebound:pickaxe_head",
+    "forgebound:flint_arrowhead"
+  ],
+  "mineable": "forgebound:weapon_mineable",
+  "incorrect_for_drops": "minecraft:incorrect_for_stone_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 0,
+  "attack_damage_modifier": 0,
+  "attack_speed_modifier": 0,
+  "handle_models": [
+    "forgebound:arrow_shaft",
+    "forgebound:ranged_stock_shaft"
+  ],
+  "diamond_upgrade": { "slots": 2, "raise_harvest_level": false },
+  "classic_modifiers": { "slots": 2, "allowed": ["quartz", "knockback", "fiery", "necrotic", "moss", "emerald", "extra_gold", "extra_apple", "extra_star", "reinforced"] }
+}

@@ -1,0 +1,201 @@
+{
+  "textures": {
+    "particle": "forgebound:block/frying_pan/pan_metal",
+    "pan": "forgebound:block/frying_pan/pan_metal",
+    "cooking": "forgebound:block/frying_pan/cooking_surface"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        2
+      ],
+      "to": [
+        15,
+        1,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cooking"
+        },
+        "south": {
+          "texture": "#cooking"
+        },
+        "east": {
+          "texture": "#cooking"
+        },
+        "west": {
+          "texture": "#cooking"
+        },
+        "up": {
+          "texture": "#cooking"
+        },
+        "down": {
+          "texture": "#cooking"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        1,
+        2
+      ],
+      "to": [
+        2,
+        3,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pan"
+        },
+        "south": {
+          "texture": "#pan"
+        },
+        "east": {
+          "texture": "#pan"
+        },
+        "west": {
+          "texture": "#pan"
+        },
+        "up": {
+          "texture": "#pan"
+        },
+        "down": {
+          "texture": "#pan"
+        }
+      }
+    },
+    {
+      "from": [
+        14,
+        1,
+        2
+      ],
+      "to": [
+        15,
+        3,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pan"
+        },
+        "south": {
+          "texture": "#pan"
+        },
+        "east": {
+          "texture": "#pan"
+        },
+        "west": {
+          "texture": "#pan"
+        },
+        "up": {
+          "texture": "#pan"
+        },
+        "down": {
+          "texture": "#pan"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        1,
+        2
+      ],
+      "to": [
+        14,
+        3,
+        3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pan"
+        },
+        "south": {
+          "texture": "#pan"
+        },
+        "east": {
+          "texture": "#pan"
+        },
+        "west": {
+          "texture": "#pan"
+        },
+        "up": {
+          "texture": "#pan"
+        },
+        "down": {
+          "texture": "#pan"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        1,
+        15
+      ],
+      "to": [
+        14,
+        3,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pan"
+        },
+        "south": {
+          "texture": "#pan"
+        },
+        "east": {
+          "texture": "#pan"
+        },
+        "west": {
+          "texture": "#pan"
+        },
+        "up": {
+          "texture": "#pan"
+        },
+        "down": {
+          "texture": "#pan"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        1,
+        0
+      ],
+      "to": [
+        10,
+        2,
+        2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pan"
+        },
+        "south": {
+          "texture": "#pan"
+        },
+        "east": {
+          "texture": "#pan"
+        },
+        "west": {
+          "texture": "#pan"
+        },
+        "up": {
+          "texture": "#pan"
+        },
+        "down": {
+          "texture": "#pan"
+        }
+      }
+    }
+  ]
+}

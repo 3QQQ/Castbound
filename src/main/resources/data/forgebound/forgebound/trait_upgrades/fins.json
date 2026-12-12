@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_fins": 1,
+    "forgebound:upgrade_fins_power": 1
+  },
+  "targets": [
+    "projectile", "handheld"
+  ],
+  "max_level": 1
+}

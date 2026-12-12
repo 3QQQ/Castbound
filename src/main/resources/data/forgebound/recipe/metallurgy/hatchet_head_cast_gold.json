@@ -1,0 +1,18 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:oak_hatchet_head"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_gold",
+    "amount": 288
+  },
+  "result": {
+    "id": "forgebound:hatchet_head_cast"
+  },
+  "cooling_ticks": 50
+}

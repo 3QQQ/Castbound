@@ -1,0 +1,6 @@
+{
+  "drops": ["chemica:raw_tin"],
+  "silk_touch_drops": ["chemica:tin_ore"],
+  "tool": "minecraft:stone_pickaxe",
+  "tier": 2
+}

@@ -1,0 +1,11 @@
+{
+  "action": "target_damage",
+  "amount": 0.5,
+  "scope": {"amount_stat": {"model": "forgebound:target_actions", "stat": "forgotten_attack"}},
+  "combat": {
+    "target_filter": {
+      "attacker_block_namespaces": ["undergarden"],
+      "melee_only": true
+    }
+  }
+}

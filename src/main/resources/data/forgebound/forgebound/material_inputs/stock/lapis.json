@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/lapis",
+  "items": [
+    "minecraft:lapis_lazuli"
+  ],
+  "tags": [
+    "c:gems/lapis"
+  ],
+  "model": "forgebound:common_tool_head"
+}

@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/stellaris_tharsite",
+  "items": [
+    "stellaris:tharsite_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/structural_metal",
+    "properties": {}
+  }
+}

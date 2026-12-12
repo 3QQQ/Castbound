@@ -1,0 +1,39 @@
+{
+  "parent": "forgebound:item/defense/shield",
+  "loader": "forgebound:tool_layers",
+  "textures": {
+    "particle": "forgebound:item/defense/travelers/shield/wood_tconstruct_wood"
+  },
+  "head": {
+    "fallback": "forgebound:item/defense/travelers/shield/wood_tconstruct_wood",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/defense/travelers/shield/wood_tconstruct_wood"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/defense/travelers/shield/cuirass_tconstruct_leather",
+    "materials": {
+      "forgebound:leather": "forgebound:item/defense/travelers/shield/cuirass_tconstruct_leather"
+    }
+  },
+  "broken_head": {
+    "fallback": "forgebound:item/defense/travelers/shield/wood_broken_tconstruct_wood",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/defense/travelers/shield/wood_broken_tconstruct_wood"
+    }
+  },
+  "broken_handle": {
+    "fallback": "forgebound:item/defense/travelers/shield/cuirass_broken_tconstruct_leather",
+    "materials": {
+      "forgebound:leather": "forgebound:item/defense/travelers/shield/cuirass_broken_tconstruct_leather"
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "forgebound:blocking": 1
+      },
+      "model": "forgebound:item/defense/travelers_shield_blocking"
+    }
+  ]
+}

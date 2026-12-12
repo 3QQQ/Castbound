@@ -1,0 +1,8 @@
+{
+  "result": "ore",
+  "tagged_result": true,
+  "result_bare_tag": true,
+  "tag_result_selection": "ex_deorum",
+  "process": 0,
+  "inputs": [{"field": "ore_chunk", "default_count": 4}]
+}

@@ -1,0 +1,13 @@
+{
+  "items": [
+    "minecraft:obsidian"
+  ],
+  "fluids": [
+    "forgebound:molten_obsidian"
+  ],
+  "description": "guide.forgebound.acquire.obsidian_chaiten",
+  "related": [
+    "forgebound:part_building/obsidian_large_plate",
+    "forgebound:metallurgy/casting_obsidian_large_plate"
+  ]
+}

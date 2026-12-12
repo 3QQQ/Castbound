@@ -1,0 +1,20 @@
+{
+  "machines": {
+    "exdeorum:lava_crucible": {
+      "minimum_tier": 2
+    },
+    "exdeorum:water_crucible": {
+      "minimum_tier": 1
+    }
+  },
+  "format": {
+    "result": "fluid",
+    "process": 0,
+    "inputs": [
+      {
+        "field": "ingredient"
+      }
+    ],
+    "result_kind": "fluid"
+  }
+}

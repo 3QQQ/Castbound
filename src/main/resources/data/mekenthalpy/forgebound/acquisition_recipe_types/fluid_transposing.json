@@ -1,0 +1,39 @@
+{
+  "routes": [
+    {
+      "result": "result",
+      "minimum_tier": 3,
+      "process": 0,
+      "result_policy": "native_process",
+      "inputs": []
+    },
+    {
+      "result": "result",
+      "process": 0,
+      "inputs": [
+        {
+          "field": "input"
+        },
+        {
+          "field": "fluid_input",
+          "kind": "fluid",
+          "optional": true
+        }
+      ],
+      "skip_when": "resume_only",
+      "minimum_tier": 3
+    },
+    {
+      "result": "fluid_output",
+      "process": 0,
+      "inputs": [
+        {
+          "field": "input"
+        }
+      ],
+      "skip_when": "resume_only",
+      "result_kind": "fluid",
+      "minimum_tier": 3
+    }
+  ]
+}

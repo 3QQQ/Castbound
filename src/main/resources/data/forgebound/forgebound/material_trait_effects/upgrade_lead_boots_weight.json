@@ -1,0 +1,5 @@
+{
+  "action": "worn_slowness",
+  "amount": 0.05,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "lead_boots_slowness"}}
+}

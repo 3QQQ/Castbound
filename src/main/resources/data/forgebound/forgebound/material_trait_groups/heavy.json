@@ -1,0 +1,19 @@
+{
+  "materials": [
+    "forgebound:stock/excessive_bedrockium",
+    "forgebound:stock/carminite",
+    "forgebound:stock/lead",
+    "forgebound:stock/lead_platinum"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:heavy",
+      "roles": [
+        "head",
+        "handle",
+        "tough_handle",
+        "plate"
+      ]
+    }
+  ]
+}

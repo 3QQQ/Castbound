@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "bowstring",
+  "material": {
+    "item": "minecraft:string"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:data_bowstring",
+    "components": {
+      "forgebound:part_definition": "forgebound:string_bowstring"
+    }
+  }
+}

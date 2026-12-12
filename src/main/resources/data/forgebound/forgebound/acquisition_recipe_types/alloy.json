@@ -1,0 +1,11 @@
+{
+  "result": "result",
+  "result_kind": "fluid",
+  "inputs": [
+    {
+      "field": "inputs",
+      "kind": "fluid",
+      "list": true
+    }
+  ]
+}

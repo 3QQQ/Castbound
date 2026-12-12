@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["###", "#G#", "###"],
+  "key": {
+    "#": { "item": "minecraft:string" },
+    "G": { "tag": "c:nuggets/gold" }
+  },
+  "result": { "id": "forgebound:silky_cloth" }
+}

@@ -1,0 +1,11 @@
+{
+  "site": {
+    "structure": "minecraft:mansion",
+    "template": "minecraft:woodland_mansion/1x2_d3",
+    "marker": "Mage"
+  },
+  "drops": [
+    "minecraft:totem_of_undying"
+  ],
+  "tier": 4
+}

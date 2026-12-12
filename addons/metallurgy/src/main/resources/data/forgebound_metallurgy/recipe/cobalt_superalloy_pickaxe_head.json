@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:pickaxe_head_cast"
+  },
+  "fluid": {
+    "id": "forgebound_metallurgy:molten_cobalt_superalloy",
+    "amount": 144
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound_metallurgy:cobalt_superalloy_pickaxe_head"
+    }
+  },
+  "cooling_ticks": 50
+}

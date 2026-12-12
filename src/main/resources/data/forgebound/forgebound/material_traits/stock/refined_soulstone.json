@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/refined_soulstone",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:soulbound",
+      "merge": "max"
+    }
+  ]
+}

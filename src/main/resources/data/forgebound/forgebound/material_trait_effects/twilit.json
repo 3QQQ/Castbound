@@ -1,0 +1,26 @@
+{
+  "action": "context_stats",
+  "amount": 1,
+  "equipped": {
+    "stat_conditions": [
+      {
+        "when": "always",
+        "channels": [
+          "mining",
+          "attack"
+        ],
+        "amount_stats": {
+          "mining": {"model": "forgebound:context_actions", "stat": "twilit_mining"},
+          "attack": {"model": "forgebound:context_actions", "stat": "twilit_attack"}
+        },
+        "dimensions": [
+          "twilightforest:twilight_forest"
+        ],
+        "flat_values": {
+          "mining": 2,
+          "attack": -2
+        }
+      }
+    ]
+  }
+}

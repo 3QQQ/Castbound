@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [{"type":"neoforge:mod_loaded", "modid":"twilightforest"}],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:twilight_precipitate",
+  "ingredients": [
+    {"item":"twilightforest:naga_scale"},
+    {"item":"twilightforest:naga_scale"},
+    {"item":"twilightforest:naga_scale"},
+    {"item":"twilightforest:naga_scale"},
+    {"item":"twilightforest:naga_scale"}
+  ]
+}

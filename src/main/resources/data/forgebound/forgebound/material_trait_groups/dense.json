@@ -1,0 +1,32 @@
+{
+  "materials": [
+    "forgebound:stock/warden_carapace",
+    "forgebound:stock/excessive_bedrockium",
+    "forgebound:stock/black_tungsten_alloy",
+    "forgebound:stock/cs_niobium_titanium",
+    "forgebound:stock/cs_tungsten_carbide",
+    "forgebound:stock/ed_titanium_carbide",
+    "forgebound:stock/iridium",
+    "forgebound:stock/niobium_titanium",
+    "forgebound:stock/osmiridium",
+    "forgebound:stock/osmium",
+    "forgebound:stock/roost_titanum",
+    "forgebound:stock/roost_tungsten_steel",
+    "forgebound:stock/sky_osmium",
+    "forgebound:stock/titanium",
+    "forgebound:stock/tungsten",
+    "forgebound:stock/tungsten_carbide"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:dense",
+      "roles": [
+        "head",
+        "handle",
+        "plate",
+        "tough_handle",
+        "bolt_core"
+      ]
+    }
+  ]
+}

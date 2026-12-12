@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "type": "neoforge:difference",
+    "base": { "tag": "c:nuggets" },
+    "subtracted": { "tag": "forgebound:casting_nugget_exclusions" }
+  },
+  "fluid": { "id": "forgebound:molten_gold", "amount": 288 },
+  "result": { "id": "forgebound:nugget_cast" },
+  "cooling_ticks": 50
+}

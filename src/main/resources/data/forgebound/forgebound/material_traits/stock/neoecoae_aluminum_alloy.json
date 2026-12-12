@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/neoecoae_aluminum_alloy",
+  "bindings": [
+    {
+      "trait": "forgebound:luminous",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

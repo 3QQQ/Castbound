@@ -1,0 +1,23 @@
+{
+  "action": "repair_tick",
+  "amount": 4,
+  "interval_ticks": 1,
+  "level_cap": 1,
+  "equipped": {
+    "maintenance": {
+      "repair_in_inventory": true,
+      "repair_payment": {
+        "provider": "forgebound_integration:wand_vis",
+        "cost_multiplier_stat": {"model": "forgebound:recovery_actions", "stat": "wand_vis_cost_multiplier"},
+        "cost": {
+          "forgebound_integration:aer": 11,
+          "forgebound_integration:ignis": 11,
+          "forgebound_integration:aqua": 33,
+          "forgebound_integration:terra": 33,
+          "forgebound_integration:ordo": 22,
+          "forgebound_integration:perditio": 11
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "items": [
+    "forgebound:aluminum_brass_ingot"
+  ],
+  "fluids": [
+    "forgebound:molten_aluminum_brass"
+  ],
+  "description": "guide.forgebound.acquire.aluminum_brass",
+  "related": []
+}

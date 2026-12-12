@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/eudialyte",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

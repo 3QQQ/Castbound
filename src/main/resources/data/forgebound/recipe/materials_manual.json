@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [{"item": "forgebound:encyclopedia"}],
+  "result": {"id": "forgebound:materials_manual"}
+}

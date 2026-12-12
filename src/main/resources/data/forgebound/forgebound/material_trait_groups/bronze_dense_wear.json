@@ -1,0 +1,5 @@
+{
+  "materials": ["forgebound:bronze"],
+  "excluded_presets": ["forgebound:classic"],
+  "bindings": [{"trait": "forgebound:dense_wear", "roles": ["head", "handle", "binding", "plate", "tough_handle", "tough_binding"]}]
+}

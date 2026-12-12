@@ -1,0 +1,17 @@
+{
+  "category": "crystal",
+  "state": "ethiopian_emerald_sample_mean",
+  "properties": {
+    "forgebound:density": {
+      "value": 2720,
+      "unit": "kg/m3",
+      "source": "GIA Gems & Gemology, Land of Origins (2019)",
+      "conditions": "Reported mean for the Ethiopian emerald specimens; reported range 2680–2760 kg/m3. Converted from g/cm3.",
+      "provenance": {
+        "evidence": "measured",
+        "source_url": "https://origin.prod.author.gia.edu/gems-gemology/spring-2019-land-of-origins-gemological-expedition-ethiopia",
+        "locator": "Gemological and microscopic characteristics, density of Ethiopian emeralds"
+      }
+    }
+  }
+}

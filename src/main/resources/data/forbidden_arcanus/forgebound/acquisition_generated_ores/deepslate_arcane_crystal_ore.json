@@ -1,0 +1,8 @@
+{
+  "drops": [
+    "forbidden_arcanus:arcane_crystal"
+  ],
+  "silk_touch_drops": ["forbidden_arcanus:deepslate_arcane_crystal_ore"],
+  "tool": "minecraft:iron_pickaxe",
+  "tier": 3
+}

@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/warden_carapace",
+  "items": [
+    "deeperdarker:warden_carapace"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "composite",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  }
+}

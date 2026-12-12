@@ -1,0 +1,18 @@
+{
+  "material": "forgebound:stock/aquatic",
+  "bindings": [
+    {
+      "trait": "forgebound:aqua",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:upgrade_fins",
+      "roles": ["head"],
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:heart_of_the_sea",
+    {
+      "id": "spectrum:mermaids_gem",
+      "required": false
+    }
+  ]
+}

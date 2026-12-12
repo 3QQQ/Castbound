@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/psi_psionic_alloy",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

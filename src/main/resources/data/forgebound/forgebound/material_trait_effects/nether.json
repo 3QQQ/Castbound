@@ -1,0 +1,5 @@
+{
+  "action": "mining",
+  "when": "nether",
+  "amount": 0.2
+}

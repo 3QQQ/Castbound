@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/pixelmon_crystal",
+  "items": ["pixelmon:crystal"],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  }
+}

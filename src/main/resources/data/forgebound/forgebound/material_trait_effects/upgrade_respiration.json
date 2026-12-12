@@ -1,0 +1,7 @@
+{
+  "action": "enchantment",
+  "level_cap": 3,
+  "equipped": {
+    "enchantment": "minecraft:respiration"
+  }
+}

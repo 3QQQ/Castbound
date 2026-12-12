@@ -1,0 +1,9 @@
+{
+  "action": "part_slots",
+  "amount": 1,
+  "equipped": {
+    "maintenance": {
+      "full_set_slots": 8
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [{"type":"neoforge:mod_loaded", "modid":"deeperdarker"}],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:sculking",
+  "ingredients": [
+    {"item":"deeperdarker:reinforced_echo_shard"},
+    {"item":"minecraft:netherite_ingot"},
+    {"item":"minecraft:diamond"},
+    {"item":"minecraft:diamond"},
+    {"item":"minecraft:diamond"}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "minimum_tier": 2,
+  "result": "result",
+  "process": 0,
+  "inputs": [
+    {
+      "field": "base_fluid",
+      "kind": "fluid"
+    },
+    {
+      "field": "additive_fluid",
+      "kind": "fluid",
+      "default_count": 1000,
+      "retain_unless_true": "consumes_additive"
+    }
+  ]
+}

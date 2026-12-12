@@ -1,0 +1,37 @@
+{
+  "materials": [
+    "forgebound:stock/silver"
+  ],
+  "model": "forgebound:common_metal_head",
+  "templates": [
+    {
+      "pattern": "sword_blade",
+      "chassis": [
+        "forgebound:iron_broadsword",
+        "forgebound:iron_longsword",
+        "forgebound:iron_rapier",
+        "forgebound:cutlass"
+      ]
+    },
+    {
+      "pattern": "arrowhead",
+      "chassis": [
+        "forgebound:arrow",
+        "forgebound:javelin"
+      ]
+    },
+    {
+      "pattern": "wide_guard",
+      "model": "forgebound:wide_guard"
+    },
+    {
+      "pattern": "hand_guard",
+      "model": "forgebound:hand_guard"
+    },
+    {
+      "pattern": "crossbar",
+      "model": "forgebound:crossbar"
+    }
+  ],
+  "templates_from": "forgebound:metal_stock"
+}

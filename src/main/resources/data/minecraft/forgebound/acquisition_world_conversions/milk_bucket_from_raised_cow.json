@@ -1,0 +1,10 @@
+{
+  "result": "minecraft:milk_bucket",
+  "dimension": "minecraft:overworld",
+  "consumed": {"minecraft:bucket": 1},
+  "retained": {"minecraft:cow_spawn_egg": 1},
+  "minimum": 1,
+  "expected": 1,
+  "tier": 2,
+  "condition": "raise_one_cow_from_egg_then_milk_reusable_herd"
+}

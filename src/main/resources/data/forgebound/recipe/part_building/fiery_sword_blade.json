@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "twilightforest:fiery_ingot"
+    }
+  ],
+  "type": "forgebound:part_building",
+  "pattern": "sword_blade",
+  "material": {
+    "item": "twilightforest:fiery_ingot"
+  },
+  "input_units": 2,
+  "required_material": "forgebound:stock/fiery",
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:fiery_sword_blade"
+    }
+  }
+}

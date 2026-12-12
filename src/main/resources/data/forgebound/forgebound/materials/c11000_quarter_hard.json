@@ -1,0 +1,105 @@
+{
+  "category": "metal",
+  "state": "quarter_hard_h01_sheet",
+  "properties": {
+    "forgebound:electrical_resistivity": {
+      "value": 1.72e-8,
+      "unit": "ohm*m",
+      "source": "CDA and CC&BDA Copper Brass Bronze Design Handbook A4039",
+      "conditions": "Reciprocal of the published 5.8e7 S/m reference for C11000 H00/H01 sheet. Rounded to three significant digits.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 1, C11000 H00/H01 sheet, electrical conductivity"
+      }
+    },
+    "forgebound:density": {
+      "value": 8910,
+      "unit": "kg/m3",
+      "source": "CDA and CC&BDA Copper Brass Bronze Design Handbook A4039",
+      "conditions": "Reference grade density shared by H00 and H01; converted from g/cm3.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 1, C11000 sheet"
+      }
+    },
+    "forgebound:tensile_strength": {
+      "value": 262,
+      "unit": "MPa",
+      "source": "CDA and CC&BDA Copper Brass Bronze Design Handbook A4039",
+      "conditions": "H01 quarter-hard sheet as reported.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 1, C11000 H01 sheet"
+      }
+    },
+    "forgebound:yield_strength": {
+      "value": 207,
+      "unit": "MPa",
+      "source": "CDA and CC&BDA Copper Brass Bronze Design Handbook A4039",
+      "conditions": "H01 sheet yield value as reported in the material table.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 1, C11000 H01 sheet"
+      }
+    },
+    "forgebound:elongation": {
+      "value": 0.35,
+      "unit": "1",
+      "source": "CDA and CC&BDA Copper Brass Bronze Design Handbook A4039",
+      "conditions": "H01 sheet reported elongation. Converted from percent.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 1, C11000 H01 sheet"
+      }
+    },
+    "forgebound:elastic_modulus": {
+      "value": 117.2,
+      "unit": "GPa",
+      "source": "CDA and CC&BDA Copper Brass Bronze Design Handbook A4039",
+      "conditions": "H01 sheet modulus value as reported.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 1, C11000 H01 sheet"
+      }
+    },
+    "forgebound:thermal_conductivity": {
+      "value": 391.1,
+      "unit": "W/(m*K)",
+      "source": "CDA and CC&BDA Copper Brass Bronze Design Handbook A4039",
+      "conditions": "Grade value published jointly for H00/H01 sheet. The table does not distinguish a test temperature.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 1, thermal conductivity"
+      }
+    },
+    "forgebound:electrical_conductivity": {
+      "value": 58000000,
+      "unit": "S/m",
+      "source": "CDA and CC&BDA Copper Brass Bronze Design Handbook A4039",
+      "conditions": "Grade value published jointly for H00/H01 sheet; the table also reports 101% IACS.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 1, electrical conductivity"
+      }
+    },
+    "forgebound:thermal_expansion": {
+      "value": 0.0000169,
+      "unit": "1/K",
+      "source": "CDA and CC&BDA Copper Brass Bronze Design Handbook A4039",
+      "conditions": "Linear expansion coefficient in the H01 row, converted to inverse kelvin.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 1, C11000 H01 sheet"
+      }
+    }
+  }
+}

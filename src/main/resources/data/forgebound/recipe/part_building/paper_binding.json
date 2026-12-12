@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "binding",
+  "material": {
+    "item": "forgebound:paper_stack"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:paper_tool_binding"
+  },
+  "byproduct": {
+    "id": "minecraft:paper",
+    "count": 2
+  }
+}

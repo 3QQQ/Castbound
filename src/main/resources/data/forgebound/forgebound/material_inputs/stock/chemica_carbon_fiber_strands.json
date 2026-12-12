@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/chemica_carbon_fiber_strands",
+  "items": ["chemica:carbon_fiber_strands"],
+  "model": "forgebound:ranged_bowstring",
+  "texture_source": "chemica:textures/item/carbon_fiber_strands.png",
+  "definition": {
+    "category": "polymer",
+    "state": "carbon_fiber_strands",
+    "parent": "forgebound:string",
+    "properties": {}
+  }
+}

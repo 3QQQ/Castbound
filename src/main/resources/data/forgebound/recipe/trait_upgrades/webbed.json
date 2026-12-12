@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:webbed",
+  "ingredients": [
+    {
+      "item": "minecraft:cobweb"
+    }
+  ]
+}

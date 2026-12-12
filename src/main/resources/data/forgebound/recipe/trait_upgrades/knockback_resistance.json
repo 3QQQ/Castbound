@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:knockback_resistance",
+  "ingredients": [
+    {
+      "item": "minecraft:anvil"
+    }
+  ]
+}

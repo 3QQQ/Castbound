@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:recapitated",
+  "ingredients": [
+    {
+      "tag": "forgebound:recapitation_heads"
+    }
+  ]
+}

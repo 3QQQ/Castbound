@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SBS",
+    "BFB",
+    "SCS"
+  ],
+  "key": {
+    "S": {
+      "item": "forgebound:seared_brick"
+    },
+    "B": {
+      "tag": "c:ingots/iron"
+    },
+    "F": {
+      "item": "minecraft:blast_furnace"
+    },
+    "C": {
+      "item": "minecraft:coal_block"
+    }
+  },
+  "result": {
+    "id": "forgebound_metallurgy:high_oven",
+    "count": 1
+  }
+}

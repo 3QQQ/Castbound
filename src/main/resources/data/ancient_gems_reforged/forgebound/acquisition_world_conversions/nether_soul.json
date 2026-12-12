@@ -1,0 +1,9 @@
+{
+  "dimension": "minecraft:the_nether",
+  "living_sources": ["minecraft:piglin", "minecraft:hoglin", "minecraft:ghast", "minecraft:magma_cube"],
+  "excluded_living_tags": ["minecraft:undead", "minecraft:arthropod", "minecraft:aquatic"],
+  "minimum": 0,
+  "expected": 0.162,
+  "tier": 3,
+  "condition": "nether/living_death/three_independent_rolls"
+}

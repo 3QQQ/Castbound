@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "side": "forgebound_engineering:block/machine/continuous_casting_side",
+    "top": "forgebound_engineering:block/machine/continuous_casting_top",
+    "front": "forgebound_engineering:block/machine/continuous_casting_front",
+    "particle": "forgebound_engineering:block/machine/continuous_casting_side"
+  }
+}

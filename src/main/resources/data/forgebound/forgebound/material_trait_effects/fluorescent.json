@@ -1,0 +1,5 @@
+{
+  "action": "held_light",
+  "amount": 7,
+  "when": "low_light"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "B B",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "forgebound:seared_brick"
+    }
+  },
+  "result": {
+    "id": "forgebound:smeltery_controller"
+  }
+}

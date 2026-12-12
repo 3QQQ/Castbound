@@ -1,0 +1,6 @@
+{
+  "unit": "kg/m3",
+  "min": 0,
+  "max": 100000,
+  "group": "physical"
+}

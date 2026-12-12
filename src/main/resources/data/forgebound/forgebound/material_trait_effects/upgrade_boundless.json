@@ -1,0 +1,6 @@
+{
+  "action": "protection_cap",
+  "amount": 0.08,
+  "held_or_worn": true,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_boundless"}}
+}

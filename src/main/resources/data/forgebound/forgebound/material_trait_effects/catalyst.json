@@ -1,0 +1,16 @@
+{
+  "action": "aura",
+  "scope": {
+    "area_radius_stat": {"model": "forgebound:timed_actions", "stat": "catalyst_radius"},
+    "area_targets_stat": {"model": "forgebound:timed_actions", "stat": "catalyst_targets"},
+    "amount_stat": {"model": "forgebound:timed_actions", "stat": "catalyst_amount"},
+    "interval_stat": {"model": "forgebound:timed_actions", "stat": "catalyst_interval"}
+  },
+  "interval_ticks": 20,
+  "aura": {
+    "effect": "heat_furnaces",
+    "radius": 3,
+    "targets": 2,
+    "amount": 4
+  }
+}

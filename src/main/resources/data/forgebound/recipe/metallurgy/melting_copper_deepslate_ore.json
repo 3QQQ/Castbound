@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "item": "minecraft:deepslate_copper_ore"
+  },
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 288
+  },
+  "temperature": 550
+}

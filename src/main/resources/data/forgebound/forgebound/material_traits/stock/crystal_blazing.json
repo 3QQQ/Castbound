@@ -1,0 +1,20 @@
+{
+  "material": "forgebound:stock/crystal_blazing",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:charged",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:fire",
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

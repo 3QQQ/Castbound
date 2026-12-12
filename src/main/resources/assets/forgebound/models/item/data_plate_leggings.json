@@ -1,0 +1,37 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "forgebound:tool_layers",
+  "textures": {
+    "particle": "forgebound:item/defense/plate/leggings/plating_tconstruct_copper"
+  },
+  "head": {
+    "fallback": "forgebound:item/defense/plate/leggings/plating_tconstruct_copper",
+    "materials": {
+      "forgebound:c11000_annealed": "forgebound:item/defense/plate/leggings/plating_tconstruct_copper",
+      "forgebound:iron_element_reference": "forgebound:item/defense/plate/leggings/plating_tconstruct_iron"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/defense/plate/leggings/maille_tconstruct_leather",
+    "materials": {
+      "forgebound:leather": "forgebound:item/defense/plate/leggings/maille_tconstruct_leather",
+      "forgebound:c11000_annealed": "forgebound:item/defense/plate/leggings/maille_tconstruct_copper",
+      "forgebound:iron_element_reference": "forgebound:item/defense/plate/leggings/maille_tconstruct_iron"
+    }
+  },
+  "broken_head": {
+    "fallback": "forgebound:item/defense/plate/leggings/plating_broken_tconstruct_copper",
+    "materials": {
+      "forgebound:c11000_annealed": "forgebound:item/defense/plate/leggings/plating_broken_tconstruct_copper",
+      "forgebound:iron_element_reference": "forgebound:item/defense/plate/leggings/plating_broken_tconstruct_iron"
+    }
+  },
+  "broken_handle": {
+    "fallback": "forgebound:item/defense/plate/leggings/maille_broken_tconstruct_leather",
+    "materials": {
+      "forgebound:leather": "forgebound:item/defense/plate/leggings/maille_broken_tconstruct_leather",
+      "forgebound:c11000_annealed": "forgebound:item/defense/plate/leggings/maille_broken_tconstruct_copper",
+      "forgebound:iron_element_reference": "forgebound:item/defense/plate/leggings/maille_broken_tconstruct_iron"
+    }
+  }
+}

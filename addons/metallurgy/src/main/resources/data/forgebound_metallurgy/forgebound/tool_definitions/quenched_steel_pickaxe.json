@@ -1,0 +1,22 @@
+{
+  "type": "forgebound:pickaxe",
+  "assembly_heads": [
+    "forgebound_metallurgy:quenched_steel_pickaxe_head"
+  ],
+  "head_models": [
+    "forgebound:common_metal_head"
+  ],
+  "handle_models": [
+    "forgebound:wooden_handle",
+    "forgebound:handle"
+  ],
+  "binding_models": [
+    "forgebound:binding"
+  ],
+  "mineable": "minecraft:mineable/pickaxe",
+  "incorrect_for_drops": "minecraft:incorrect_for_netherite_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 1,
+  "attack_damage_modifier": 5,
+  "attack_speed_modifier": -2.8
+}

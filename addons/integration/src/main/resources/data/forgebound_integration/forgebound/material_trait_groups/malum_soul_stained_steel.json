@@ -1,0 +1,15 @@
+{
+  "materials": ["forgebound:stock/soul_stained_steel"],
+  "bindings": [
+    {
+      "trait": "forgebound_integration:soul_ward",
+      "patterns": ["helmet_plating", "chestplate_plating", "leggings_plating", "boots_plating"],
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound_integration:soul_reaping",
+      "patterns": ["pickaxe", "shovel", "hatchet", "hoe", "scythe", "sword_blade", "knife_blade"],
+      "merge": "max"
+    }
+  ]
+}

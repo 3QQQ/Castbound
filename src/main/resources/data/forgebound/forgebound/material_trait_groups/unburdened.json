@@ -1,0 +1,13 @@
+{
+  "materials": [
+    "forgebound:stock/bamboo"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:unburdened",
+      "models": [
+        "forgebound:workshop_bow_limb"
+      ]
+    }
+  ]
+}

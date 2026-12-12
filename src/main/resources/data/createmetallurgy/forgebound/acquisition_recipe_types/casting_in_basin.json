@@ -1,0 +1,16 @@
+{
+  "result": "result.item",
+  "process": 0,
+  "minimum_tier": 2,
+  "inputs": [
+    {
+      "field": "ingredients.0",
+      "kind": "fluid"
+    },
+    {
+      "field": "ingredients.1",
+      "optional": true,
+      "retain_unless_true": "mold_consumed"
+    }
+  ]
+}

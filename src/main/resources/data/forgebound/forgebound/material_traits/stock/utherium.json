@@ -1,0 +1,14 @@
+{
+  "material": "forgebound:stock/utherium",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:undergarden_utherium",
+      "roles": ["head"],
+      "merge": "max"
+    }
+  ]
+}

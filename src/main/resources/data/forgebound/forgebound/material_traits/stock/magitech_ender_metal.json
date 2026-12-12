@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/magitech_ender_metal",
+  "bindings": [
+    {
+      "trait": "forgebound:enderference",
+      "merge": "max",
+      "roles": [
+        "head"
+      ]
+    }
+  ]
+}

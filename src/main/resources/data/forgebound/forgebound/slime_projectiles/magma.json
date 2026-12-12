@@ -1,0 +1,16 @@
+{
+  "ingredient": {
+    "item": "minecraft:magma_cream"
+  },
+  "projectile": {
+    "damage": 2.5,
+    "impact": {
+      "action": "area_damage",
+      "amount": 2,
+      "combat": {
+        "radius": 2.5,
+        "targets": 4
+      }
+    }
+  }
+}

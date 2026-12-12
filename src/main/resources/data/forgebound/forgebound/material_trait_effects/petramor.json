@@ -1,0 +1,12 @@
+{
+  "action": "mined_repair",
+  "when": "block",
+  "amount": 4,
+  "chance": 0.1,
+  "scope": {
+    "amount_stat": {"model": "forgebound:reward_actions", "stat": "mined_repair"},
+    "target": "harvest",
+    "mined_block_tag": "forgebound:petramor_rocks",
+    "chance_stat": {"model": "forgebound:stock_actions", "stat": "mined_repair_chance"}
+  }
+}

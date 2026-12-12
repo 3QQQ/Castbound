@@ -1,0 +1,18 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:oak_sword_blade"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_gold",
+    "amount": 288
+  },
+  "result": {
+    "id": "forgebound:sword_blade_cast"
+  },
+  "cooling_ticks": 50
+}

@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/astralsorcery_starmetal",
+  "bindings": [
+    {
+      "trait": "forgebound:starlight",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "action": "heal",
+  "amount": 1,
+  "level_cap": 3,
+  "scope": {"amount_stat": {"model": "forgebound:combat_actions", "stat": "hit_heal_points"}}
+}

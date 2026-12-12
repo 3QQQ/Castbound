@@ -1,0 +1,14 @@
+{
+  "traits": {"forgebound:upgrade_silky": 1},
+  "targets": ["harvest", "armor"],
+  "uses_focused_slot": "ability",
+  "conflicts": [
+    "forgebound:classic_modifiers/silky",
+    "forgebound:classic_modifiers/luck",
+    "forgebound:classic_modifiers/autosmelt",
+    "forgebound:luck",
+    "forgebound:explosive_mining",
+    "forgebound:smelting",
+    "forgebound:smelter"
+  ]
+}

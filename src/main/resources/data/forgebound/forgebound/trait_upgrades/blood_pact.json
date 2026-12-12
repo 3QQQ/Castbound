@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_blood_pact": 1
+  },
+  "targets": [
+    "melee"
+  ],
+  "max_level": 1
+}

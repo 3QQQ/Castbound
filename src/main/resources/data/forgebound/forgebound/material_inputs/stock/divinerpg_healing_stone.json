@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/divinerpg_healing_stone",
+  "items": ["divinerpg:healing_stone"],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/crystal",
+    "properties": {}
+  }
+}

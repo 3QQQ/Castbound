@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "type": "neoforge:difference",
+    "base": {
+      "tag": "c:ingots/aluminum"
+    },
+    "subtracted": {
+      "item": "forgebound:aluminum_ingot"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_aluminum",
+    "amount": 144
+  },
+  "temperature": 300
+}

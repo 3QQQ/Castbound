@@ -1,0 +1,7 @@
+{
+  "action": "experience",
+  "when": "kill",
+  "amount": 0.4,
+  "level_cap": 3,
+  "scope": {"amount_stat": {"model": "forgebound:reward_actions", "stat": "field_study_xp_bonus"}, "chance_stat": {"model": "forgebound:stock_actions", "stat": "experience_chance"}}
+}

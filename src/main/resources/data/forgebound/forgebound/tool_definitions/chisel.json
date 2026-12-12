@@ -1,0 +1,25 @@
+{
+  "type": "forgebound:chisel",
+  "assembly_heads": [
+    "forgebound:copper_chisel_head"
+  ],
+  "head_models": [
+    "forgebound:pickaxe_head"
+  ],
+  "handle_models": [
+    "forgebound:wooden_handle",
+    "forgebound:handle",
+    "forgebound:classic_handle",
+    "forgebound:ranged_stock_shaft"
+  ],
+  "mineable": "forgebound:chisel_workable",
+  "incorrect_for_drops": "minecraft:incorrect_for_stone_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 1,
+  "attack_damage_modifier": 0,
+  "classic_attack": { "base": 0 },
+  "material_attack_speed": true,
+  "attack_speed_modifier": -2.8,
+  "diamond_upgrade": { "slots": 3, "raise_harvest_level": false },
+  "classic_modifiers": { "slots": 3, "allowed": ["redstone", "quartz", "moss", "emerald", "extra_gold", "extra_apple", "extra_star", "reinforced"] }
+}

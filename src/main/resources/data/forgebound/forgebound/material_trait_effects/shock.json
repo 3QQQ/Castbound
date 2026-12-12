@@ -1,0 +1,8 @@
+{
+  "action": "charge_rush",
+  "amount": 0.25,
+  "combat": {
+    "hits": 3,
+    "window_ticks": 60
+  }
+}

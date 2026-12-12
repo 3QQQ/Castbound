@@ -1,0 +1,12 @@
+{
+  "traits": {
+    "forgebound:soulbound": 1,
+    "forgebound:upgrade_ender_pocket": 1
+  },
+  "targets": [
+    "handheld",
+    "launcher",
+    "armor",
+    "shield"
+  ]
+}

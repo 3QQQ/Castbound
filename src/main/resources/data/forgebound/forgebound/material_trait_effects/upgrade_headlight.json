@@ -1,0 +1,5 @@
+{
+  "action": "held_light",
+  "when": "worn",
+  "amount": 10
+}

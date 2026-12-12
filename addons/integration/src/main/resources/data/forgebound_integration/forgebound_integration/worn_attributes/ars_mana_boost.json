@@ -1,0 +1,9 @@
+{
+  "trait": "forgebound_integration:ars_mana_boost",
+  "modifiers": [
+    {
+      "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+      "amount": 25
+    }
+  ]
+}

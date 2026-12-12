@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:harmonious",
+  "ingredients": [
+    {
+      "tag": "c:music_discs"
+    }
+  ]
+}

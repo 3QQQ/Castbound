@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:spitting",
+  "ingredients": [
+    {
+      "item": "forgebound:seared_faucet"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    }
+  ]
+}

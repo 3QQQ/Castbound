@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/ep_crystal_matrix",
+  "items": [
+    "energizedpower:crystal_matrix"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "assembled_composite",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  }
+}

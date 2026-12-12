@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/peridot",
+  "items": [
+    "silentgems:peridot",
+    "alltheores:peridot",
+    "irons_jewelry:peridot",
+    "projectred_core:peridot"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  }
+}

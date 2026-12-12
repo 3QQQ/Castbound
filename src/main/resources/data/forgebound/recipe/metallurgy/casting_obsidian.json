@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:casting",
+  "fluid": {
+    "id": "forgebound:molten_obsidian",
+    "amount": 288
+  },
+  "result": {
+    "id": "minecraft:obsidian"
+  },
+  "basin": true,
+  "cooling_ticks": 100
+}

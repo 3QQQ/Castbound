@@ -1,0 +1,15 @@
+{
+  "machines": {
+    "mekanism:mek_data": {},
+    "pneumaticcraft:crafting_shaped_pressurizable": {},
+    "pneumaticcraft:compressor_upgrade_crafting": {},
+    "sophisticatedcore:upgrade_next_tier": {},
+    "sophisticatedbackpacks:basic_backpack": {},
+    "sophisticatedbackpacks:backpack_upgrade": {}
+  },
+  "format": {
+    "result": "result",
+    "process": 0,
+    "inputs": [{"field": "key", "pattern": "pattern"}]
+  }
+}

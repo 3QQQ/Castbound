@@ -1,0 +1,8 @@
+{
+  "action": "drain_health",
+  "amount": 0.2,
+  "scope": {"amount_stat": {"model": "forgebound:combat_actions", "stat": "eclipse_health_fraction"}},
+  "combat": {
+    "health": 2
+  }
+}

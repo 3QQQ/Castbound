@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_void_touch": 1
+  },
+  "targets": [
+    "handheld"
+  ]
+}

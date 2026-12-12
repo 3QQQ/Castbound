@@ -1,0 +1,16 @@
+{
+  "materials": [
+    "forgebound:gold_element_reference"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:chrysophilite",
+      "roles": [
+        "head"
+      ]
+    }
+  ],
+  "excluded_presets": [
+    "forgebound:classic"
+  ]
+}

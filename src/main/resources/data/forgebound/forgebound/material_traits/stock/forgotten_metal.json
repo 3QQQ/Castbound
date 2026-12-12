@@ -1,0 +1,19 @@
+{
+  "material": "forgebound:stock/forgotten_metal",
+  "bindings": [
+    {
+      "trait": "forgebound:undergarden_forgotten_mining",
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:undergarden_forgotten_edge",
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

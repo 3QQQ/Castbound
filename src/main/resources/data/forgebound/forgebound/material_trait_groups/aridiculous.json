@@ -1,0 +1,5 @@
+{
+  "materials": ["forgebound:netherrack"],
+  "excluded_presets": ["forgebound:classic"],
+  "bindings": [{"trait": "forgebound:aridiculous", "roles": ["head"]}]
+}

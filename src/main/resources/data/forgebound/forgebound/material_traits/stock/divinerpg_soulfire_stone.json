@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/divinerpg_soulfire_stone",
+  "bindings": [
+    {
+      "trait": "forgebound:soulbound",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:fire",
+      "merge": "max"
+    }
+  ]
+}

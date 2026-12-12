@@ -1,0 +1,21 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:trick_quiver",
+  "ingredients": [
+    {
+      "item": "forgebound:silky_cloth"
+    },
+    {
+      "tag": "forgebound:quiver_fibers"
+    },
+    {
+      "item": "forgebound:silky_cloth"
+    },
+    {
+      "tag": "forgebound:quiver_fibers"
+    },
+    {
+      "tag": "forgebound:quiver_fibers"
+    }
+  ]
+}

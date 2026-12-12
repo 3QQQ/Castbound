@@ -1,0 +1,7 @@
+{
+  "traits": {
+    "forgebound:upgrade_slimey_blue": 1
+  },
+  "targets": ["handheld", "armor"],
+  "variant_group": "forgebound:slimey_spawn"
+}

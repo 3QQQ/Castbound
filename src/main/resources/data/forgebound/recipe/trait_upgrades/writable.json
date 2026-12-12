@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:writable",
+  "ingredients": [
+    {
+      "item": "minecraft:writable_book"
+    }
+  ]
+}

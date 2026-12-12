@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/ltx_polymer",
+  "items": [
+    "ltxi:polymer_ingot"
+  ],
+  "model": "forgebound:binding",
+  "definition": {
+    "category": "polymer",
+    "state": "confirmed_game_stock",
+    "properties": {}
+  }
+}

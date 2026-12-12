@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "arthropods",
+  "materials": [
+    {
+      "ingredient": {
+        "item": "minecraft:fermented_spider_eye"
+      },
+      "units": 1
+    }
+  ]
+}

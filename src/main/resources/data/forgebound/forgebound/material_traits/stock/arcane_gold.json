@@ -1,0 +1,17 @@
+{
+  "material": "forgebound:stock/arcane_gold",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:chrysophilite",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "category": "metal",
+  "state": "sheet_uns_r50400",
+  "properties": {
+    "forgebound:density": {
+      "value": 4520,
+      "unit": "kg/m3",
+      "source": "ATI CP Grade 2 Titanium",
+      "conditions": "ATI sheet grade reference, converted from 4.52 g/cm3.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.atimaterials.com/Products/ati-cp2",
+        "locator": "Sheet, density"
+      }
+    },
+    "forgebound:tensile_strength": {
+      "value": 345,
+      "unit": "MPa",
+      "source": "ATI CP Grade 2 Titanium",
+      "conditions": "Published minimum for ATI Grade 2 titanium sheet.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.atimaterials.com/Products/ati-cp2",
+        "locator": "Sheet, tensile strength"
+      }
+    },
+    "forgebound:yield_strength": {
+      "value": 275,
+      "unit": "MPa",
+      "source": "ATI CP Grade 2 Titanium",
+      "conditions": "Published lower specification limit for ATI Grade 2 titanium sheet.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.atimaterials.com/Products/ati-cp2",
+        "locator": "Sheet, yield strength"
+      }
+    },
+    "forgebound:elongation": {
+      "value": 0.2,
+      "unit": "1",
+      "source": "ATI CP Grade 2 Titanium",
+      "conditions": "Published 20% minimum for ATI Grade 2 titanium sheet.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.atimaterials.com/Products/ati-cp2",
+        "locator": "Sheet, elongation"
+      }
+    }
+  }
+}

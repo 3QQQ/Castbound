@@ -1,0 +1,11 @@
+{
+  "minimum_tier": 3,
+  "result": "result",
+  "process": 0,
+  "inputs": [
+    {
+      "field": "pattern.key",
+      "pattern": "pattern.pattern"
+    }
+  ]
+}

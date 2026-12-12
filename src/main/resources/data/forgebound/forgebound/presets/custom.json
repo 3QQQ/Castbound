@@ -1,0 +1,139 @@
+{
+  "acquisition_weight": 0.0,
+  "part_models": {
+    "forgebound:common_tool_head": {
+      "equipment_reference": "tool",
+      "stats": {
+        "durability": {
+          "base": -9,
+          "min": 1,
+          "max": 10000,
+          "terms": [
+            {
+              "property": "forgebound:classic_durability",
+              "weight": 1,
+              "reference": 1
+            },
+            {
+              "property": "forgebound:tensile_strength",
+              "weight": 9,
+              "reference": 235,
+              "missing_ratio": 1
+            }
+          ]
+        },
+        "mining_speed": {
+          "base": 0.1,
+          "min": 0.1,
+          "max": 100,
+          "terms": [
+            {
+              "property": "forgebound:classic_mining_speed",
+              "weight": 1,
+              "reference": 1
+            },
+            {
+              "property": "forgebound:density",
+              "weight": -0.1,
+              "reference": 8910,
+              "missing_ratio": 1
+            }
+          ]
+        },
+        "attack": {
+          "base": 0,
+          "min": 0,
+          "max": 100,
+          "terms": [
+            {
+              "property": "forgebound:classic_attack",
+              "weight": 1,
+              "reference": 1,
+              "missing_ratio": 0
+            }
+          ]
+        },
+        "harvest_level": {
+          "base": 0,
+          "min": 0,
+          "max": 5,
+          "terms": [
+            {
+              "property": "forgebound:harvest_level",
+              "weight": 1,
+              "reference": 1,
+              "missing_ratio": 2
+            }
+          ]
+        }
+      }
+    },
+    "forgebound:common_metal_head": {
+      "equipment_reference": "tool",
+      "stats": {
+        "durability": {
+          "base": -9,
+          "min": 1,
+          "max": 10000,
+          "terms": [
+            {
+              "property": "forgebound:classic_durability",
+              "weight": 1,
+              "reference": 1
+            },
+            {
+              "property": "forgebound:tensile_strength",
+              "weight": 9,
+              "reference": 235,
+              "missing_ratio": 1
+            }
+          ]
+        },
+        "mining_speed": {
+          "base": 0.1,
+          "min": 0.1,
+          "max": 100,
+          "terms": [
+            {
+              "property": "forgebound:classic_mining_speed",
+              "weight": 1,
+              "reference": 1
+            },
+            {
+              "property": "forgebound:density",
+              "weight": -0.1,
+              "reference": 8910,
+              "missing_ratio": 1
+            }
+          ]
+        },
+        "attack": {
+          "base": 0,
+          "min": 0,
+          "max": 100,
+          "terms": [
+            {
+              "property": "forgebound:classic_attack",
+              "weight": 1,
+              "reference": 1,
+              "missing_ratio": 0
+            }
+          ]
+        },
+        "harvest_level": {
+          "base": 0,
+          "min": 0,
+          "max": 5,
+          "terms": [
+            {
+              "property": "forgebound:harvest_level",
+              "weight": 1,
+              "reference": 1,
+              "missing_ratio": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}

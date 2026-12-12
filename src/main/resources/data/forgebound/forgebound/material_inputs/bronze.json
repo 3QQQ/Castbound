@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:bronze",
+  "items": [
+    "forgebound:bronze_ingot",
+    "modern_industrialization:bronze_plate"
+  ],
+  "tags": [
+    "c:ingots/bronze"
+  ],
+  "model": "forgebound:common_metal_head"
+}

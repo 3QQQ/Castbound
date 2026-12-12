@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "entangled_bowstring": {"base": 0.08, "min": 0, "max": 1, "terms": []},
+    "unburdened": {"base": 0.1, "min": 0, "max": 1, "terms": []},
+    "erratic": {"base": 0.3, "min": 0, "max": 3, "terms": []},
+    "upgrade_blindshot": {"base": 0.5, "min": 0, "max": 3, "terms": []},
+    "upgrade_punch": {"base": 0.36, "min": 0, "max": 3, "terms": []},
+    "upgrade_knockback_thrown": {"base": 0.5, "min": 0, "max": 3, "terms": []},
+    "upgrade_impaling": {"base": 1, "min": 0, "max": 5, "terms": []},
+    "upgrade_crystalshot": {"base": 4, "min": 0, "max": 20, "terms": []},
+    "upgrade_quick_charge": {"base": 0.15, "min": 0, "max": 0.75, "terms": []},
+    "upgrade_trueshot": {"base": 0.18, "min": 0, "max": 1, "terms": []},
+    "upgrade_scope": {"base": 0.35, "min": 0, "max": 0.75, "terms": []},
+    "upgrade_multishot": {"base": 1, "min": 0, "max": 2, "terms": []},
+    "upgrade_bounce": {"base": 1, "min": 0, "max": 8, "terms": []},
+    "splitting": {"base": 1, "min": 0, "max": 2, "terms": []},
+    "splitting_chance": {"base": 0.4, "min": 0, "max": 1, "terms": []},
+    "crystalbound_damage": {"base": 0.75, "min": 0, "max": 16, "terms": []},
+    "crystalbound_spread": {"base": -0.18, "min": -0.95, "max": 3, "terms": []},
+    "keen_damage": {"base": 0.5, "min": 0, "max": 16, "terms": []},
+    "spiny_velocity": {"base": 0.1, "min": -0.75, "max": 2, "terms": []},
+    "spiny_throw_damage": {"base": 0.5, "min": 0, "max": 16, "terms": []},
+    "woodwind_spread": {"base": -0.15, "min": -0.95, "max": 3, "terms": []}
+  }
+}

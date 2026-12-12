@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_feather_fall": 1
+  },
+  "targets": [
+    "leggings"
+  ]
+}

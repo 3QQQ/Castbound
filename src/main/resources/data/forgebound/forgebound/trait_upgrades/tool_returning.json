@@ -1,0 +1,6 @@
+{
+  "traits": {"forgebound:upgrade_tool_returning": 1},
+  "targets": ["handheld"],
+  "max_level": 4,
+  "conflicts": ["forgebound:returning"]
+}

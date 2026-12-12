@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:mending_moss",
+  "ingredients": [
+    {
+      "item": "forgebound:mending_moss"
+    }
+  ]
+}

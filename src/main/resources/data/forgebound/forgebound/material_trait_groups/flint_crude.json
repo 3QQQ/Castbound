@@ -1,0 +1,8 @@
+{
+  "materials": ["forgebound:flint"],
+  "excluded_presets": ["forgebound:classic"],
+  "bindings": [
+    {"trait": "forgebound:crude", "roles": ["head"], "level": 2, "merge": "sum"},
+    {"trait": "forgebound:crude", "roles": ["handle", "binding", "plate", "tough_handle", "tough_binding"], "merge": "sum"}
+  ]
+}

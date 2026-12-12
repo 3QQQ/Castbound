@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "mass_per_cubic_cm": {
+      "base": 0,
+      "min": 0.00001,
+      "max": 100,
+      "terms": [
+        {
+          "property": "forgebound:density",
+          "weight": 1,
+          "reference": 1000
+        }
+      ]
+    }
+  }
+}

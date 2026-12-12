@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/blazing_quartz",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "action": "copy_harmful",
+  "when": "melee_damage",
+  "duration_ticks": 120
+}

@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:shovel_head_cast"
+  },
+  "fluid": {
+    "id": "forgebound:molten_ardite",
+    "amount": 144
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:ardite_shovel_head"
+    }
+  },
+  "cooling_ticks": 50
+}

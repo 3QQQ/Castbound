@@ -1,0 +1,4 @@
+{
+  "trait": "forgebound_integration:ars_spell_discount",
+  "modifiers": [{"attribute": "forgebound_integration:ars_spell_discount", "amount": 5}]
+}

@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/lithium_manganese_dioxide",
+  "items": [
+    "nuclearcraft:lithium_manganese_dioxide_ingot"
+  ],
+  "definition": {
+    "category": "fictional",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "neoforge:conditions": [{"type":"forgebound_integration:embers_inflictor_socket_available"}],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound_integration:inflictor_socket",
+  "store_ingredient": true,
+  "ingredients": [{"item":"embers:inflictor_gem"}]
+}

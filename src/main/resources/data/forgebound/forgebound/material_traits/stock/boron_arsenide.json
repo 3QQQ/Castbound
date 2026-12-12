@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/boron_arsenide",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

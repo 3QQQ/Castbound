@@ -1,0 +1,27 @@
+{
+  "materials": [
+    "forgebound:stock/ifmup_shadow_rose",
+    "forgebound:stock/cataclysm_enderite",
+    "forgebound:stock/cataclysm_black_steel",
+    "forgebound:stock/shadowium",
+    "forgebound:stock/excessive_evil_infused_iron",
+    "forgebound:stock/black_iron",
+    "forgebound:stock/black_quartz",
+    "forgebound:stock/black_tungsten_alloy",
+    "forgebound:stock/common_enderium",
+    "forgebound:stock/dark_steel",
+    "forgebound:stock/divinerpg_shadow_dust",
+    "forgebound:stock/evilcraft_crushed_dark_gem",
+    "forgebound:stock/refined_obsidian",
+    "forgebound:stock/shadow_steel",
+    "forgebound:stock/eidolon_repraised_shadow_gem"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:dark",
+      "roles": [
+        "head"
+      ]
+    }
+  ]
+}

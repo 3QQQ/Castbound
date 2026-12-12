@@ -1,0 +1,280 @@
+{
+  "condition_list": "conditions",
+  "machines": {
+    "extended_industrialization:alloy_smelter": {
+      "minimum_tier": 2,
+      "tier_requirements": [
+        {
+          "field": "eu",
+          "at_least": 5,
+          "tier": 3
+        }
+      ]
+    },
+    "extended_industrialization:bending_machine": {
+      "minimum_tier": 2,
+      "tier_requirements": [
+        {
+          "field": "eu",
+          "at_least": 5,
+          "tier": 3
+        }
+      ]
+    },
+    "extended_industrialization:canning_machine": {
+      "minimum_tier": 2,
+      "tier_requirements": [
+        {
+          "field": "eu",
+          "at_least": 5,
+          "tier": 3
+        }
+      ]
+    },
+    "extended_industrialization:composter": {
+      "minimum_tier": 2,
+      "tier_requirements": [
+        {
+          "field": "eu",
+          "at_least": 5,
+          "tier": 3
+        }
+      ]
+    },
+    "modern_industrialization:advanced_coke_oven": {
+      "minimum_tier": 4
+    },
+    "modern_industrialization:assembler": {
+      "minimum_tier": 3
+    },
+    "modern_industrialization:blast_furnace": {
+      "minimum_tier": 2,
+      "tier_requirements": [
+        {
+          "field": "eu",
+          "at_least": 5,
+          "tier": 3
+        }
+      ]
+    },
+    "modern_industrialization:centrifuge": {
+      "minimum_tier": 3
+    },
+    "modern_industrialization:chemical_reactor": {
+      "minimum_tier": 3
+    },
+    "modern_industrialization:coke_oven": {
+      "minimum_tier": 2,
+      "tier_requirements": [
+        {
+          "field": "eu",
+          "at_least": 5,
+          "tier": 3
+        }
+      ]
+    },
+    "modern_industrialization:compressor": {
+      "minimum_tier": 2,
+      "tier_requirements": [
+        {
+          "field": "eu",
+          "at_least": 5,
+          "tier": 3
+        }
+      ]
+    },
+    "modern_industrialization:cutting_machine": {
+      "minimum_tier": 2,
+      "tier_requirements": [
+        {
+          "field": "eu",
+          "at_least": 5,
+          "tier": 3
+        }
+      ]
+    },
+    "modern_industrialization:distillation_tower": {
+      "minimum_tier": 4
+    },
+    "modern_industrialization:distillery": {
+      "minimum_tier": 3
+    },
+    "modern_industrialization:electrolyzer": {
+      "minimum_tier": 3
+    },
+    "modern_industrialization:ftb_constructor": {
+      "minimum_tier": 5
+    },
+    "modern_industrialization:furnace": {
+      "minimum_tier": 2,
+      "tier_requirements": [
+        {
+          "field": "eu",
+          "at_least": 5,
+          "tier": 3
+        }
+      ]
+    },
+    "modern_industrialization:fusion_reactor": {
+      "minimum_tier": 5
+    },
+    "modern_industrialization:heat_exchanger": {
+      "minimum_tier": 4
+    },
+    "modern_industrialization:implosion_compressor": {
+      "minimum_tier": 4
+    },
+    "modern_industrialization:macerator": {
+      "minimum_tier": 2,
+      "tier_requirements": [
+        {
+          "field": "eu",
+          "at_least": 5,
+          "tier": 3
+        }
+      ]
+    },
+    "modern_industrialization:mixer": {
+      "minimum_tier": 2,
+      "tier_requirements": [
+        {
+          "field": "eu",
+          "at_least": 5,
+          "tier": 3
+        }
+      ]
+    },
+    "modern_industrialization:oil_drilling_rig": {
+      "minimum_tier": 3
+    },
+    "modern_industrialization:packer": {
+      "minimum_tier": 2,
+      "tier_requirements": [
+        {
+          "field": "eu",
+          "at_least": 5,
+          "tier": 3
+        }
+      ]
+    },
+    "modern_industrialization:polarizer": {
+      "minimum_tier": 3
+    },
+    "modern_industrialization:pressurizer": {
+      "minimum_tier": 3
+    },
+    "modern_industrialization:pumpjack": {
+      "minimum_tier": 4
+    },
+    "modern_industrialization:quarry": {
+      "minimum_tier": 3
+    },
+    "modern_industrialization:unpacker": {
+      "minimum_tier": 2,
+      "tier_requirements": [
+        {
+          "field": "eu",
+          "at_least": 5,
+          "tier": 3
+        }
+      ]
+    },
+    "modern_industrialization:vacuum_freezer": {
+      "minimum_tier": 4
+    },
+    "modern_industrialization:wiremill": {
+      "minimum_tier": 2,
+      "tier_requirements": [
+        {
+          "field": "eu",
+          "at_least": 5,
+          "tier": 3
+        }
+      ]
+    }
+  },
+  "format": {
+    "routes": [
+      {
+        "result": "item_outputs",
+        "result_list": true,
+        "result_list_or_single": true,
+        "coproducts": true,
+        "result_kind": "item",
+        "result_count": "amount",
+        "result_probability": "probability",
+        "process": 0,
+        "tier_requirements": [
+          {
+            "field": "eu",
+            "at_least": 33,
+            "tier": 4
+          },
+          {
+            "field": "eu",
+            "at_least": 129,
+            "tier": 5
+          }
+        ],
+        "inputs": [
+          {
+            "field": "item_inputs",
+            "kind": "item",
+            "count": "amount",
+            "probability": "probability",
+            "list_or_single": true,
+            "optional": true
+          },
+          {
+            "field": "fluid_inputs",
+            "kind": "fluid",
+            "default_count": 1,
+            "probability": "probability",
+            "list_or_single": true,
+            "optional": true
+          }
+        ]
+      },
+      {
+        "result": "fluid_outputs",
+        "result_list": true,
+        "result_list_or_single": true,
+        "coproducts": true,
+        "result_kind": "fluid",
+        "result_count": "amount",
+        "result_probability": "probability",
+        "process": 0,
+        "tier_requirements": [
+          {
+            "field": "eu",
+            "at_least": 33,
+            "tier": 4
+          },
+          {
+            "field": "eu",
+            "at_least": 129,
+            "tier": 5
+          }
+        ],
+        "inputs": [
+          {
+            "field": "item_inputs",
+            "kind": "item",
+            "count": "amount",
+            "probability": "probability",
+            "list_or_single": true,
+            "optional": true
+          },
+          {
+            "field": "fluid_inputs",
+            "kind": "fluid",
+            "default_count": 1,
+            "probability": "probability",
+            "list_or_single": true,
+            "optional": true
+          }
+        ]
+      }
+    ]
+  }
+}

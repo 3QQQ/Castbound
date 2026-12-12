@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumcraft:enchanted_fabric",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:fabric",
+      "required": false
+    }
+  ]
+}

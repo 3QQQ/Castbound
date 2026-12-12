@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:obsidian",
+    {
+      "id": "rainbowcompound:obsidianite_upgrade_kit",
+      "required": false
+    }
+  ]
+}

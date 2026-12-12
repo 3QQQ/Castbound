@@ -1,0 +1,8 @@
+{
+  "minimum_tier": 4,
+  "result": "output",
+  "result_kind": "fluid",
+  "result_policy": "industrial_foregoing_fluid_drill",
+  "process": 0,
+  "inputs": [{"field": "catalyst", "retained": true}]
+}

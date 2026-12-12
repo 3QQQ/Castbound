@@ -1,0 +1,5 @@
+{
+  "action": "damage",
+  "when": "open_sky",
+  "amount": 0.15
+}

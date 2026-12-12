@@ -1,0 +1,15 @@
+{
+  "result": "result",
+  "live_recipes": true,
+  "process": 0,
+  "minimum_tier": 2,
+  "tick_usage": {
+    "flag": "",
+    "duration_field": "cookingtime",
+    "fuel_map": "aether:altar_fuel"
+  },
+  "inputs": [
+    {"field": "ingredient"},
+    {"field": "", "fixed_resource": "aether:altar", "fixed_count": 1, "retained": true}
+  ]
+}

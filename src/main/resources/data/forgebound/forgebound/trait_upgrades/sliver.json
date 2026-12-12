@@ -1,0 +1,11 @@
+{
+  "traits": {
+    "forgebound:equipment_sliver": 1
+  },
+  "targets": [
+    "handheld"
+  ],
+  "requires": {
+    "forgebound:slimeball": 1
+  }
+}

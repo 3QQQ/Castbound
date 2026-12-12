@@ -1,0 +1,18 @@
+{
+  "materials": [
+    "forgebound:leather",
+    "forgebound:stock/tfmg_synthetic_string",
+    "forgebound:stock/chemica_carbon_fiber_strands",
+    "forgebound:stock/vine",
+    "forgebound:stock/twisting_vines",
+    "forgebound:stock/weeping_vines",
+    "forgebound:stock/sky_slime_vine",
+    "forgebound:stock/ender_slime_vine"
+  ],
+  "model": "forgebound:ranged_bowstring",
+  "templates": [
+    {
+      "pattern": "bowstring"
+    }
+  ]
+}

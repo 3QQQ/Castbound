@@ -1,0 +1,5 @@
+{
+  "action": "immunity",
+  "effect": "minecraft:blindness",
+  "scope": {"clear_active_effects":true}
+}

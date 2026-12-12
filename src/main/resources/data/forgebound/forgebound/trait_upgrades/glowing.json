@@ -1,0 +1,13 @@
+{
+  "traits": {
+    "forgebound:upgrade_glowing": 1,
+    "forgebound:upgrade_glow_walker": 1,
+    "forgebound:upgrade_projectile_glow": 1
+  },
+  "targets": [
+    "handheld",
+    "boots",
+    "launcher"
+  ],
+  "max_level": 1
+}

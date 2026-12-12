@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_hydraulic": 1,
+    "forgebound:upgrade_hydraulic_rain": 1
+  },
+  "targets": [
+    "harvest"
+  ],
+  "max_level": 3
+}

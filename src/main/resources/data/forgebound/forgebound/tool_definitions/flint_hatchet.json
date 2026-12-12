@@ -1,0 +1,27 @@
+{
+  "type": "forgebound:hatchet",
+  "assembly_heads": [
+    "forgebound:flint_hatchet_head"
+  ],
+  "head_models": [
+    "forgebound:common_tool_head"
+  ],
+  "handle_models": [
+    "forgebound:wooden_handle",
+    "forgebound:handle"
+  ],
+  "mineable": "forgebound:hatchet_mineable",
+  "incorrect_for_drops": "minecraft:incorrect_for_stone_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 1,
+  "attack_damage_modifier": 4,
+  "attack_damage_base": 2,
+  "material_attack_speed": true,
+  "attack_speed_modifier": -2.8,
+  "material_harvest": true,
+  "diamond_upgrade": { "slots": 3, "raise_harvest_level": true },
+  "classic_modifiers": {
+    "slots": 3,
+    "allowed": ["redstone", "quartz", "moss", "luck", "magnetic", "autosmelt", "flux", "emerald", "reinforced", "extra_gold", "extra_apple", "extra_star", "silky", "necrotic", "beheading", "smite", "arthropods"]
+  }
+}

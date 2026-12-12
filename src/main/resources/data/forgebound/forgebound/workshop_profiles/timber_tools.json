@@ -1,0 +1,51 @@
+{
+  "materials": [
+    "forgebound:stock/timber",
+    "forgebound:stock/chorus_wood",
+    "forgebound:stock/treated_wood",
+    "forgebound:stock/excessive_magical_wood"
+  ],
+  "model": "forgebound:wooden_tool_head",
+  "templates": [
+    {
+      "pattern": "pickaxe",
+      "chassis": [
+        "forgebound:iron_pickaxe"
+      ]
+    },
+    {
+      "pattern": "shovel",
+      "chassis": [
+        "forgebound:iron_shovel"
+      ]
+    },
+    {
+      "pattern": "hatchet",
+      "chassis": [
+        "forgebound:iron_hatchet",
+        "forgebound:mattock"
+      ]
+    },
+    {
+      "pattern": "sword_blade",
+      "chassis": [
+        "forgebound:iron_broadsword",
+        "forgebound:iron_longsword",
+        "forgebound:iron_rapier",
+        "forgebound:cutlass"
+      ]
+    },
+    {
+      "pattern": "frying_pan",
+      "chassis": [
+        "forgebound:frying_pan"
+      ]
+    },
+    {
+      "pattern": "chisel",
+      "chassis": [
+        "forgebound:chisel"
+      ]
+    }
+  ]
+}

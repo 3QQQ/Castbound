@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/appflux_insulating_resin",
+  "bindings": [
+    {"trait": "forgebound:resin_patch", "roles": ["binding"], "merge": "max"},
+    {"trait": "forgebound:soft", "roles": ["binding"], "merge": "max"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/chemlib_praseodymium_ingot",
+  "items": [
+    "chemlib:praseodymium_ingot"
+  ],
+  "definition": {
+    "category": "mineral",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

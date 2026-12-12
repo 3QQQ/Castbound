@@ -1,0 +1,9 @@
+{
+  "action": "block_projectile_reflect",
+  "when": "block",
+  "amount": 2,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_guard_mirrors"}},
+  "combat": {
+    "target_tag": "forgebound:shield_reflectable"
+  }
+}

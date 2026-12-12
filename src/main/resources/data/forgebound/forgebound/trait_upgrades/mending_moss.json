@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_mending_moss": 1
+  },
+  "targets": [
+    "coatable",
+    "projectile"
+  ],
+  "max_level": 3
+}

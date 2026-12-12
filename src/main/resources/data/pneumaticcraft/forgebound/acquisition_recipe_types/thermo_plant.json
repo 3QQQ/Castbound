@@ -1,0 +1,37 @@
+{
+  "routes": [
+    {
+      "result": "outputs.fluid_output",
+      "result_kind": "fluid",
+      "process": 0,
+      "minimum_tier": 3,
+      "inputs": [
+        {
+          "field": "inputs.fluid",
+          "kind": "fluid",
+          "optional": true
+        },
+        {
+          "field": "inputs.item",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "result": "outputs.item_output",
+      "process": 0,
+      "minimum_tier": 3,
+      "inputs": [
+        {
+          "field": "inputs.fluid",
+          "kind": "fluid",
+          "optional": true
+        },
+        {
+          "field": "inputs.item",
+          "optional": true
+        }
+      ]
+    }
+  ]
+}

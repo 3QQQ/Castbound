@@ -1,0 +1,13 @@
+{
+  "values": [
+    "forgebound:radiation",
+    {
+      "id": "mekanism:radiation",
+      "required": false
+    },
+    {
+      "id": "#c:is_radiation",
+      "required": false
+    }
+  ]
+}

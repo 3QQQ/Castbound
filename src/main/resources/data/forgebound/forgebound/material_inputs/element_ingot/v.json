@@ -1,0 +1,32 @@
+{
+  "material": "forgebound:element_ingot/v",
+  "items": [
+    "chemlib:vanadium_ingot",
+    "create_creative:vanadium_ingot"
+  ],
+  "tags": [
+    "c:ingots/vanadium"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "parent": "forgebound:stock_profiles/structural_metal",
+    "category": "element",
+    "state": "game_element_ingot",
+    "properties": {
+      "forgebound:density": {
+        "value": 6110,
+        "unit": "kg/m3",
+        "source": "NIST X-Ray Mass Attenuation Coefficients",
+        "conditions": "Nominal density for the elemental attenuation model, converted from g/cm3. The table does not specify ingot processing or specimen temperature.",
+        "provenance": {
+          "evidence": "reference",
+          "source_url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html",
+          "locator": "Table 1, V (Z = 23)"
+        }
+      }
+    },
+    "nominal_mass_fractions": {
+      "V": 1
+    }
+  }
+}

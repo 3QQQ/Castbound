@@ -1,0 +1,4 @@
+{
+  "action": "projectile_stats",
+  "equipped": {"projectile": {"fuse_ticks": 10}}
+}

@@ -1,0 +1,93 @@
+{
+  "routes": [
+    {
+      "live_recipes": true,
+      "minimum_tier": 3,
+      "tier_requirements": [
+        {
+          "field": "energy",
+          "at_least": 1000000,
+          "tier": 4
+        },
+        {
+          "field": "energy",
+          "at_least": 5000000,
+          "tier": 5
+        }
+      ],
+      "skip_present": [
+        "key_inputs.0",
+        "key_outputs.0",
+        "molds.0"
+      ],
+      "result_list": true,
+      "coproducts": true,
+      "inputs": [
+        {
+          "field": "ingredients",
+          "list": true,
+          "optional": true,
+          "batch_limit": 1000000
+        },
+        {
+          "field": "input_fluids",
+          "list": true,
+          "optional": true,
+          "kind": "fluid",
+          "batch_limit": 100000000
+        },
+        {
+          "field": "mold",
+          "optional": true,
+          "retained": true
+        }
+      ],
+      "result": "outputs"
+    },
+    {
+      "live_recipes": true,
+      "minimum_tier": 3,
+      "tier_requirements": [
+        {
+          "field": "energy",
+          "at_least": 1000000,
+          "tier": 4
+        },
+        {
+          "field": "energy",
+          "at_least": 5000000,
+          "tier": 5
+        }
+      ],
+      "skip_present": [
+        "key_inputs.0",
+        "key_outputs.0",
+        "molds.0"
+      ],
+      "result_list": true,
+      "coproducts": true,
+      "inputs": [
+        {
+          "field": "ingredients",
+          "list": true,
+          "optional": true,
+          "batch_limit": 1000000
+        },
+        {
+          "field": "input_fluids",
+          "list": true,
+          "optional": true,
+          "kind": "fluid",
+          "batch_limit": 100000000
+        },
+        {
+          "field": "mold",
+          "optional": true,
+          "retained": true
+        }
+      ],
+      "result": "output_fluids",
+      "result_kind": "fluid"
+    }
+  ]
+}

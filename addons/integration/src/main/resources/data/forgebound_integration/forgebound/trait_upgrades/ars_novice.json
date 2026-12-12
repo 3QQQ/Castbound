@@ -1,0 +1,14 @@
+{
+  "targets": [
+    "armor"
+  ],
+  "traits": {
+    "forgebound_integration:ars_mana_boost": 1,
+    "forgebound_integration:ars_mana_regen": 1,
+    "forgebound_integration:ars_mana_repair": 1
+  },
+  "conflicts": [
+    "forgebound_integration:ars_mana_boost",
+    "forgebound_integration:ars_mana_regen"
+  ]
+}

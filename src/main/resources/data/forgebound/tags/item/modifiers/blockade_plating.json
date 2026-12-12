@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:iron_block",
+    {
+      "id": "#sgjourney:iris",
+      "required": false
+    }
+  ]
+}

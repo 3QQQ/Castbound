@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/noctis_rozuli",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

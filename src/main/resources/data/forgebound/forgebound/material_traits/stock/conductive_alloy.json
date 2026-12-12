@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/conductive_alloy",
+  "bindings": [
+    {
+      "trait": "forgebound:conductive"
+    }
+  ]
+}

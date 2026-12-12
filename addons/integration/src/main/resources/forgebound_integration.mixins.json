@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.forgebound.integration.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "dev.forgebound.compat.mixin.OptionalMixinConfig"
+}

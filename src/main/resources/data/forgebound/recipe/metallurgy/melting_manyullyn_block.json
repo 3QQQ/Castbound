@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "tag": "c:storage_blocks/manyullyn"
+  },
+  "fluid": {
+    "id": "forgebound:molten_manyullyn",
+    "amount": 1296
+  },
+  "temperature": 850
+}

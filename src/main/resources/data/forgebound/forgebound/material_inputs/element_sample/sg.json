@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/sg",
+  "items": [
+    "chemlib:seaborgium"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "Sg": 1
+    }
+  }
+}

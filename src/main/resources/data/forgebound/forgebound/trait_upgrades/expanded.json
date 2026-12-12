@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_expanded": 1
+  },
+  "targets": [
+    "area_tool"
+  ],
+  "max_level": 1
+}

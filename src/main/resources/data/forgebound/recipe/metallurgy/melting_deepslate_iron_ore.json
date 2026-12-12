@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "item": "minecraft:deepslate_iron_ore"
+  },
+  "fluid": {
+    "id": "forgebound:molten_iron",
+    "amount": 288
+  },
+  "temperature": 600
+}

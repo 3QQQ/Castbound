@@ -1,0 +1,53 @@
+{
+  "category": "alloy",
+  "state": "s30400_reference",
+  "properties": {
+    "forgebound:thermal_conductivity": {
+      "value": 15.1,
+      "unit": "W/(m*K)",
+      "source": "NIST Cryogenic Material Properties / 304 Stainless",
+      "conditions": "Evaluated at 293 K from the NIST log-polynomial. Source fit error relative to data: 2%.",
+      "provenance": {
+        "evidence": "fit",
+        "source_url": "https://trc.nist.gov/cryogenics/materials/304Stainless/304Stainless_rev.htm",
+        "locator": "Thermal conductivity coefficients",
+        "temperature_k": 293
+      }
+    },
+    "forgebound:specific_heat": {
+      "value": 471,
+      "unit": "J/(kg*K)",
+      "source": "NIST Cryogenic Material Properties / 304 Stainless",
+      "conditions": "Evaluated at 293 K from the NIST log-polynomial. Source fit error relative to data: 5%.",
+      "provenance": {
+        "evidence": "fit",
+        "source_url": "https://trc.nist.gov/cryogenics/materials/304Stainless/304Stainless_rev.htm",
+        "locator": "Specific heat coefficients",
+        "temperature_k": 293
+      }
+    },
+    "forgebound:elastic_modulus": {
+      "value": 199.5,
+      "unit": "GPa",
+      "source": "NIST Cryogenic Material Properties / 304 Stainless",
+      "conditions": "Evaluated at 293 K using the polynomial for 57 to 293 K. Source fit error relative to data: 1%.",
+      "provenance": {
+        "evidence": "fit",
+        "source_url": "https://trc.nist.gov/cryogenics/materials/304Stainless/304Stainless_rev.htm",
+        "locator": "Young's modulus, upper-range polynomial",
+        "temperature_k": 293
+      }
+    },
+    "forgebound:relative_permeability": {
+      "value": 1,
+      "unit": "1",
+      "source": "NIST JRES 121.019 reference example",
+      "conditions": "Approximate relative permeability for the nonferromagnetic S30400 example in the cited discussion. Sample condition and measurement frequency are unspecified.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=919229",
+        "locator": "Article discussion of S30400 reference material"
+      }
+    }
+  }
+}

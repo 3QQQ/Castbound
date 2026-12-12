@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:casting",
+  "fluid": {
+    "id": "forgebound:molten_gold",
+    "amount": 1296
+  },
+  "result": {
+    "id": "minecraft:gold_block"
+  },
+  "basin": true,
+  "cooling_ticks": 100
+}

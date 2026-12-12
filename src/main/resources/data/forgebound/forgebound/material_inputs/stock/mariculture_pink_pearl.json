@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/mariculture_pink_pearl",
+  "items": [
+    "mariculture:pink_pearl"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/crystal",
+    "properties": {}
+  }
+}

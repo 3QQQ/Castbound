@@ -1,0 +1,11 @@
+{
+  "action": "critical_strike",
+  "chance": 0,
+  "level_cap": 3,
+  "scope": {
+    "chance_stat": {
+      "model": "forgebound:stock_actions",
+      "stat": "crystal_critical_chance"
+    }
+  }
+}

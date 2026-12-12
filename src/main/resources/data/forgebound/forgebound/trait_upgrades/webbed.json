@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_webbed": 1
+  },
+  "targets": [
+    "melee",
+    "projectile"
+  ],
+  "max_level": 3
+}

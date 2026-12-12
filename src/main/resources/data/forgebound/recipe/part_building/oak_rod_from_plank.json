@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "rod",
+  "material": {
+    "item": "minecraft:oak_planks"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:oak_pickaxe_handle"
+  },
+  "byproduct": {
+    "id": "minecraft:stick"
+  }
+}

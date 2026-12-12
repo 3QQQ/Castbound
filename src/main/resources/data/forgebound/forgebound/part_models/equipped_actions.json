@@ -1,0 +1,33 @@
+{
+  "stats": {
+    "poseidon_gravity": {"base": 1, "min": 0, "max": 1, "terms": []},
+    "poseidon_swim": {"base": 0.5, "min": 0, "max": 1, "terms": []},
+    "attract_range": {"base": 4, "min": 0, "max": 8, "terms": []},
+    "clarity_duration": {"base": 0.3, "min": 0, "max": 1, "terms": []},
+    "entwined_speed": {"base": 0.08, "min": 0, "max": 1, "terms": []},
+    "preserve_duration": {"base": 0.25, "min": 0, "max": 2, "terms": []},
+    "skyfall_gravity": {"base": 0.12, "min": 0, "max": 1, "terms": []},
+    "turtles_grace_swim": {"base": 0.1, "min": 0, "max": 1, "terms": []},
+    "armor_power": {"base": 0.05, "min": 0, "max": 1, "terms": []},
+    "dragonborn_critical": {"base": 0.07, "min": 0, "max": 1, "terms": []},
+    "lead_boots_slowness": {"base": 0.05, "min": 0, "max": 1, "terms": []},
+    "lightspeed": {"base": 0.15, "min": 0, "max": 1, "terms": []},
+    "magic_protection_duration": {"base": 0.07, "min": 0, "max": 1, "terms": []},
+    "magnetize_range": {"base": 5, "min": 0, "max": 8, "terms": []},
+    "item_use_speed": {"base": 0.08, "min": 0, "max": 1, "terms": []},
+    "interaction_reach": {"base": 1, "min": 0, "max": 4, "terms": []},
+    "mining_area_expansion": {"base": 1, "min": 0, "max": 2, "terms": []},
+    "mining_area_width": {"base": 1, "min": 0, "max": 2, "terms": []},
+    "mining_area_height": {"base": 1, "min": 0, "max": 2, "terms": []},
+    "speedy": {"base": 0.05, "min": 0, "max": 1, "terms": []},
+    "turtle_shell_swim": {"base": 0.12, "min": 0, "max": 1, "terms": []},
+    "blast_knockback": {"base": 0.15, "min": 0, "max": 1, "terms": []},
+    "burning_time": {"base": 0.15, "min": 0, "max": 1, "terms": []},
+    "projectile_knockback_resistance": {"base": 0.05, "min": 0, "max": 1, "terms": []},
+    "charge_draw_time": {"base": 1, "min": 0.125, "max": 8, "terms": []},
+    "charge_force": {"base": 1, "min": 0.125, "max": 8, "terms": []},
+    "charge_reach": {"base": 1, "min": 0.125, "max": 8, "terms": []},
+    "charge_travel_time": {"base": 1, "min": 0.125, "max": 8, "terms": []},
+    "grapple_pull_speed": {"base": 1.2, "min": 0, "max": 2.5, "terms": []}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": [
+    { "item": "minecraft:copper_ore" },
+    { "item": "forgebound:copper_gravel_ore" }
+  ],
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 288
+  },
+  "temperature": 550
+}

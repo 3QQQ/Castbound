@@ -1,0 +1,6 @@
+{
+  "action": "multishot",
+  "amount": 1,
+  "level_cap": 2,
+  "scope": {"amount_stat": {"model": "forgebound:ranged_actions", "stat": "upgrade_multishot"}}
+}

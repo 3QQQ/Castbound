@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/energized_copper",
+  "bindings": [
+    {
+      "trait": "forgebound:charged",
+      "merge": "max"
+    }
+  ]
+}

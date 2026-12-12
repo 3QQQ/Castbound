@@ -1,0 +1,31 @@
+{
+  "materials": [
+    "forgebound:stock/appflux_insulating_resin",
+    "forgebound:stock/powah_dielectric_paste",
+    "forgebound:stock/ltx_polymer",
+    "forgebound:stock/rubber",
+    "forgebound:stock/plastic_sheet",
+    "forgebound:stock/tfmg_synthetic_string",
+    "forgebound:stock/nylon",
+    "forgebound:stock/chemica_carbon_fiber_strands",
+    "forgebound:bone",
+    "forgebound:cactus",
+    "forgebound:string",
+    "forgebound:leather",
+    "forgebound:stock/timber",
+    "forgebound:stock/chorus_wood",
+    "forgebound:stock/treated_wood",
+    "forgebound:stock/excessive_magical_wood",
+    "forgebound:stock/vine",
+    "forgebound:stock/twisting_vines",
+    "forgebound:stock/weeping_vines",
+    "forgebound:stock/sky_slime_vine",
+    "forgebound:stock/ender_slime_vine"
+  ],
+  "model": "forgebound:binding",
+  "templates": [
+    {
+      "pattern": "binding"
+    }
+  ]
+}

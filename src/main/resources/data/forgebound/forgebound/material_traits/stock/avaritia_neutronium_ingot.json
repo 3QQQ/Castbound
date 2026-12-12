@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/avaritia_neutronium_ingot",
+  "bindings": [
+    {
+      "trait": "forgebound:neutronium_punt",
+      "merge": "sum"
+    }
+  ]
+}

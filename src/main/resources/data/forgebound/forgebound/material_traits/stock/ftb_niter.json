@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/ftb_niter",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

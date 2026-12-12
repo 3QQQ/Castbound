@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "item": "minecraft:deepslate_gold_ore"
+  },
+  "fluid": {
+    "id": "forgebound:molten_gold",
+    "amount": 288
+  },
+  "temperature": 400
+}

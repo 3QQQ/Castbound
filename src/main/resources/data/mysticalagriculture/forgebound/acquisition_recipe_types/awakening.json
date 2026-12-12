@@ -1,0 +1,18 @@
+{
+  "minimum_tier": 5,
+  "result": "result",
+  "process": 0,
+  "inputs": [
+    {
+      "field": "input"
+    },
+    {
+      "field": "ingredients",
+      "list": true
+    },
+    {
+      "field": "essences",
+      "list": true
+    }
+  ]
+}

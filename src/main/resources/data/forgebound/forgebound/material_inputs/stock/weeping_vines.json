@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/weeping_vines",
+  "items": [
+    "minecraft:weeping_vines"
+  ],
+  "model": "forgebound:ranged_bowstring"
+}

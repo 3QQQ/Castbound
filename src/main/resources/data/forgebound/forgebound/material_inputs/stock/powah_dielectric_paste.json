@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/powah_dielectric_paste",
+  "items": [
+    "powah:dielectric_paste"
+  ],
+  "model": "forgebound:binding",
+  "definition": {
+    "category": "polymer",
+    "state": "uncured",
+    "properties": {}
+  }
+}

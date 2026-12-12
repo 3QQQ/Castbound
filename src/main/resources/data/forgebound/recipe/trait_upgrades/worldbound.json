@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:worldbound",
+  "ingredients": [
+    {
+      "item": "minecraft:netherite_scrap"
+    }
+  ]
+}

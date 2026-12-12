@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/phantom_membrane",
+  "bindings": [
+    {
+      "trait": "forgebound:skyfall",
+      "models": [
+        "forgebound:armor_maille"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:impaling",
+  "ingredients": [
+    {
+      "tag": "forgebound:modifiers/impaling_reagents"
+    },
+    {
+      "item": "minecraft:flint"
+    }
+  ]
+}

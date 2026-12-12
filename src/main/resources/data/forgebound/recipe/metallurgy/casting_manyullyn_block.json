@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:casting",
+  "fluid": {
+    "id": "forgebound:molten_manyullyn",
+    "amount": 1296
+  },
+  "result": {
+    "id": "forgebound:manyullyn_block"
+  },
+  "basin": true,
+  "cooling_ticks": 100
+}

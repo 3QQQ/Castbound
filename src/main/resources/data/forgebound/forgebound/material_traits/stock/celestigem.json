@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/celestigem",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

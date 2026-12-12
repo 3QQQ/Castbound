@@ -1,0 +1,6 @@
+{
+  "action": "target_damage",
+  "when": "full_health_target",
+  "amount": 0.20,
+  "scope": {"amount_stat": {"model": "forgebound:target_actions", "stat": "coldblooded"}, "target": "handheld"}
+}

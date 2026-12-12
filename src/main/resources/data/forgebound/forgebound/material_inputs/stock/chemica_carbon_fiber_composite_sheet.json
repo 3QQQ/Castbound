@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/chemica_carbon_fiber_composite_sheet",
+  "items": ["chemica:carbon_fiber_composite_sheet"],
+  "model": "forgebound:composite_binding",
+  "texture_source": "chemica:textures/item/carbon_fiber_composite_sheet.png",
+  "definition": {
+    "category": "composite",
+    "state": "carbon_fiber_epoxy_sheet",
+    "properties": {}
+  }
+}

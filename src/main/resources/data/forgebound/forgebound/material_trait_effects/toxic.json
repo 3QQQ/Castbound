@@ -1,0 +1,14 @@
+{
+  "action": "status",
+  "effect": "minecraft:poison",
+  "duration_ticks": 60,
+  "chance": 1,
+  "level_cap": 3,
+  "scope": {"chance_stat": {"model": "forgebound:stock_actions", "stat": "poison_hit_chance"}},
+  "combat": {
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "poison_ticks"},
+      "duration_stat_base_only": true
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "hit_intervals": {
+    "forgebound:broadsword": 10,
+    "forgebound:longsword": 10,
+    "forgebound:rapier": 5,
+    "forgebound:dagger": 10,
+    "forgebound:cutlass": 10,
+    "forgebound:frying_pan": 10,
+    "forgebound:battlesign": 10,
+    "forgebound:battleaxe": 10,
+    "forgebound:cleaver": 17
+  }
+}

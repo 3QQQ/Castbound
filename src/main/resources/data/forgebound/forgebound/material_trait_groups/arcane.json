@@ -1,0 +1,11 @@
+{
+  "materials": [
+    "forgebound:stock/excessive_enchanted_metal",
+    "forgebound:stock/appgen_ember_crystal"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:arcane"
+    }
+  ]
+}

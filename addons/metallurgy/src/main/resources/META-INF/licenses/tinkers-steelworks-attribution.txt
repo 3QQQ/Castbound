@@ -1,0 +1,5 @@
+Tinkers' Steelworks highoven_active.png, highoven_inactive.png, highoven_side.png,
+scorchedbrick.png, and deeptank_controller.png are used unchanged from Toops and
+Tinkers' Steelworks contributors.
+Source: https://github.com/Toops/TinkersSteelworks/tree/dcc27aa06e6002acc00d74a47341db607b0e8853/resources/assets/tsteelworks/textures/blocks
+Licensed under Creative Commons Attribution 3.0 Unported.

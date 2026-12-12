@@ -1,0 +1,7 @@
+{
+  "minimum_tier": 3,
+  "result": "outputs",
+  "result_policy": "salvaging",
+  "process": 0,
+  "inputs": [{"field": "input"}]
+}

@@ -1,0 +1,9 @@
+{
+  "role": "head",
+  "material": "forgebound:c11000_annealed",
+  "model": "forgebound:pickaxe_head",
+  "core": {
+    "material": "forgebound:oak_white_12pct",
+    "model": "forgebound:oak_bolt_insert"
+  }
+}

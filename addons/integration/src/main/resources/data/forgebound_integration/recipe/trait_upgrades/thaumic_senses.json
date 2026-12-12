@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumcraft"
+    },
+    {
+      "type": "forgebound_integration:thaumcraft_vision"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "forgebound_integration:thaumometers"
+      }
+    }
+  ],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound_integration:thaumic_senses",
+  "ingredients": [
+    {
+      "tag": "forgebound_integration:thaumometers"
+    }
+  ]
+}

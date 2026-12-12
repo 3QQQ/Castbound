@@ -1,0 +1,6 @@
+{
+  "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": "create"}],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound_integration:create_mechanical_arm",
+  "ingredients": [{"item": "create:mechanical_arm"}]
+}

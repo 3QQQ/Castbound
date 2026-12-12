@@ -1,0 +1,16 @@
+{
+  "materials": [
+    "forgebound:stock/mysticalagradditions_insanium_gemstone",
+    "forgebound:stock/mysticalagriculture_awakened_supremium_gemstone",
+    "forgebound:stock/mysticalagriculture_imperium_gemstone",
+    "forgebound:stock/mysticalagriculture_inferium_gemstone",
+    "forgebound:stock/mysticalagriculture_prudentium_gemstone",
+    "forgebound:stock/mysticalagriculture_supremium_gemstone",
+    "forgebound:stock/mysticalagriculture_tertium_gemstone"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:essence"
+    }
+  ]
+}

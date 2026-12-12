@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_sleeves": 1
+  },
+  "targets": [
+    "chestplate"
+  ],
+  "max_level": 3
+}

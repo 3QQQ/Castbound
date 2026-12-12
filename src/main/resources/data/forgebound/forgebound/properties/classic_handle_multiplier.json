@@ -1,0 +1,6 @@
+{
+  "unit": "1",
+  "min": 0.01,
+  "max": 64,
+  "group": "processing"
+}

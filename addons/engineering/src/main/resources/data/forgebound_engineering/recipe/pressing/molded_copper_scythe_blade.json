@@ -1,0 +1,17 @@
+{
+  "type": "forgebound_engineering:pressing",
+  "input": {
+    "item": "minecraft:copper_ingot"
+  },
+  "count": 8,
+  "die": {
+    "item": "forgebound:scythe_blade_cast"
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_scythe_blade"
+    }
+  },
+  "ticks": 160
+}

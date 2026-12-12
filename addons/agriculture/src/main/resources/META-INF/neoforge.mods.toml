@@ -1,0 +1,30 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+[[mods]]
+modId = "${addonId}"
+version = "${modVersion}"
+authors = "Forgebound Contributors"
+displayURL = "https://github.com/3QQQ/Castbound"
+displayName = "Castbound ${addonName}"
+
+[[dependencies.${addonId}]]
+modId = "forgebound"
+type = "required"
+versionRange = "[${modVersion}]"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.${addonId}]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.264,21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${addonId}]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"

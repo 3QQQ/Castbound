@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/xychorium_gem_green",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "forgebound:block/metallurgy/drain_basin",
+    "south": "forgebound:block/metallurgy/drain_out",
+    "east": "forgebound:block/metallurgy/drain_side",
+    "west": "forgebound:block/metallurgy/drain_side",
+    "up": "forgebound:block/metallurgy/drain_side",
+    "down": "forgebound:block/metallurgy/drain_side",
+    "particle": "forgebound:block/metallurgy/drain_side"
+  }
+}

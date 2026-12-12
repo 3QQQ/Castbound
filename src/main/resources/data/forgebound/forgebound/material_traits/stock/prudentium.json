@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/prudentium",
+  "bindings": [
+    {
+      "trait": "forgebound:essence"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "forgebound:melting",
+  "match_cast_charge": true,
+  "ingredient": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_handle",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_crossbow_body"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 720
+  },
+  "temperature": 550
+}

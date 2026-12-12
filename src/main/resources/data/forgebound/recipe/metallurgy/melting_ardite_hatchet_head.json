@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:ardite_hatchet_head"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_ardite",
+    "amount": 144
+  },
+  "temperature": 900
+}

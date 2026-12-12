@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "forgebound_engineering:block/redstone_shutter"
+    },
+    "powered=true": {
+      "model": "forgebound_engineering:block/redstone_shutter_open"
+    }
+  }
+}

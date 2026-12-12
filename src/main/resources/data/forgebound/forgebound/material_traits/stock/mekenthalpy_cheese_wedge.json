@@ -1,0 +1,6 @@
+{
+  "material": "forgebound:stock/mekenthalpy_cheese_wedge",
+  "bindings": [
+    {"trait": "forgebound:savory", "models": ["forgebound:armor_maille"]}
+  ]
+}

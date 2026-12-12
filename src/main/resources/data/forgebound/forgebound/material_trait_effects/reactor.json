@@ -1,0 +1,16 @@
+{
+  "action": "reactive_blast",
+  "when": "attack",
+  "chance": 0.25,
+  "amount": 2,
+  "scope": {
+    "chance_stat": {"model": "forgebound:retaliation_actions", "stat": "reactor_chance"},
+    "amount_stat": {"model": "forgebound:retaliation_actions", "stat": "reactor_amount"},
+    "area_radius_stat": {"model": "forgebound:area_actions", "stat": "reactor_radius"},
+    "area_targets_stat": {"model": "forgebound:area_actions", "stat": "reactor_targets"}
+  },
+  "combat": {
+    "radius": 3,
+    "targets": 4
+  }
+}

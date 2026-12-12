@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/netherites_iron",
+  "bindings": [
+    {
+      "trait": "forgebound:magnetic",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

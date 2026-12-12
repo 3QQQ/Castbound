@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/sp_reinforced_obsidian",
+  "items": [
+    "smallprogressions:reinforced_obsidian_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/refractory_metal",
+    "properties": {}
+  }
+}

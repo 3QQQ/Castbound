@@ -1,0 +1,15 @@
+{
+  "action": "repair_tick",
+  "amount": 1,
+  "interval_ticks": 100,
+  "chance": 0.125,
+  "scope": {
+    "target": "handheld",
+    "chance_stat": {"model": "forgebound:stock_actions", "stat": "ecological_repair_chance"},
+    "amount_stat": {"model": "forgebound:recovery_actions", "stat": "repair_points"},
+    "interval_stat": {"model": "forgebound:recovery_actions", "stat": "repair_interval_ticks"}
+  },
+  "equipped": {
+    "maintenance": {"repair_in_inventory": true, "repair_only_when_idle": true}
+  }
+}

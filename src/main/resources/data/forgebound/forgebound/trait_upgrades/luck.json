@@ -1,0 +1,10 @@
+{
+  "traits": {"forgebound:upgrade_luck": 1},
+  "targets": ["handheld", "launcher", "armor"],
+  "max_level": 3,
+  "conflicts": [
+    "forgebound:classic_modifiers/luck",
+    "forgebound:classic_modifiers/silky",
+    "forgebound:explosive_mining"
+  ]
+}

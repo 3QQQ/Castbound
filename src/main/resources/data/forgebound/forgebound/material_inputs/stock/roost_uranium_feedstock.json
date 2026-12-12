@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/roost_uranium_feedstock",
+  "items": [
+    "chicken_roost:ingot_uranium"
+  ],
+  "definition": {
+    "category": "mineral",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

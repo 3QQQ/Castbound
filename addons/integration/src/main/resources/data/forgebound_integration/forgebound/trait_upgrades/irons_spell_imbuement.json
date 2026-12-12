@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound_integration:irons_spell_imbuement": 1
+  },
+  "targets": [
+    "melee",
+    "chestplate"
+  ],
+  "max_level": 1
+}

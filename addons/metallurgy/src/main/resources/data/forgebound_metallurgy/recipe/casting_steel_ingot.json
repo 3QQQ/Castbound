@@ -1,0 +1,7 @@
+{
+  "type": "forgebound:casting",
+  "mold": {"item": "forgebound:ingot_cast"},
+  "fluid": {"id": "forgebound:molten_steel", "amount": 144},
+  "result": {"id":"forgebound_metallurgy:steel_ingot"},
+  "cooling_ticks": 50
+}

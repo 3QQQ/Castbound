@@ -1,0 +1,6 @@
+{
+  "action": "mining",
+  "when": "bright_light",
+  "amount": 0.15,
+  "level_cap": 3
+}

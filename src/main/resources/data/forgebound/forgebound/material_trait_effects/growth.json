@@ -1,0 +1,14 @@
+{
+  "action": "aura",
+  "scope": {
+    "area_radius_stat": {"model": "forgebound:timed_actions", "stat": "growth_radius"},
+    "area_targets_stat": {"model": "forgebound:timed_actions", "stat": "growth_targets"},
+    "interval_stat": {"model": "forgebound:timed_actions", "stat": "growth_interval"}
+  },
+  "interval_ticks": 100,
+  "aura": {
+    "effect": "grow_crops",
+    "radius": 3,
+    "targets": 1
+  }
+}

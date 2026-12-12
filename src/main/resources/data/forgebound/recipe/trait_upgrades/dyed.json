@@ -1,0 +1,5 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:dyed",
+  "ingredients": [{ "tag": "c:dyes" }]
+}

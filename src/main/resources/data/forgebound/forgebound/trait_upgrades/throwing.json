@@ -1,0 +1,9 @@
+{
+  "uses_focused_slot": "ability",
+  "traits": {
+    "forgebound:equipment_throwing": 1
+  },
+  "targets": [
+    "handheld"
+  ]
+}

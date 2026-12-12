@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:wide_guard_cast"
+  },
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 72
+  },
+  "result": {
+    "id": "forgebound:data_binding",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_wide_guard"
+    }
+  },
+  "cooling_ticks": 50
+}

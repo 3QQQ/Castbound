@@ -1,0 +1,16 @@
+{
+  "materials": [
+    "forgebound:stock/coniceras_shell",
+    "forgebound:stock/shulker_shell",
+    "forgebound:stock/packed_ice"
+  ],
+  "model": "forgebound:common_tool_head",
+  "templates": [
+    {
+      "pattern": "arrowhead",
+      "chassis": [
+        "forgebound:arrow"
+      ]
+    }
+  ]
+}

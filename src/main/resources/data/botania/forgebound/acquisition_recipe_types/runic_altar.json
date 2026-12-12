@@ -1,0 +1,11 @@
+{
+  "result": "output",
+  "live_recipes": true,
+  "minimum_tier": 3,
+  "tier_requirements": [{"field":"mana","at_least":100000,"tier":5}],
+  "inputs": [
+    {"field":"ingredients","list":true,"retained_item_tag":"botania:runes","retain_tag_unless_false":"return_runes"},
+    {"field":"","fixed_resource":"botania:livingrock","fixed_count":1},
+    {"field":"","fixed_resource":"botania:runic_altar","fixed_count":1,"retained":true}
+  ]
+}

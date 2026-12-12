@@ -1,0 +1,19 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_handle",
+    "components": {
+      "forgebound:part_definition": "forgebound:leather_maille"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_gold",
+    "amount": 288
+  },
+  "result": {
+    "id": "forgebound:maille_cast"
+  },
+  "consume_mold": false,
+  "cooling_ticks": 50
+}

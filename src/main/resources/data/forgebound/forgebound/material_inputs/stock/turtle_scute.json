@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/turtle_scute",
+  "items": [
+    "minecraft:turtle_scute"
+  ],
+  "model": "forgebound:armor_maille",
+  "definition": {
+    "category": "organic",
+    "state": "confirmed_game_stock",
+    "properties": {}
+  }
+}

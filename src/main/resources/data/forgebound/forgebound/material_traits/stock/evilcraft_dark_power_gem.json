@@ -1,0 +1,17 @@
+{
+  "material": "forgebound:stock/evilcraft_dark_power_gem",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:dark",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

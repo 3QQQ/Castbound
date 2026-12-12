@@ -1,0 +1,8 @@
+{
+  "minimum_tier": 3,
+  "result": "result",
+  "tagged_result": true,
+  "tag_result_selection": "immersive_engineering",
+  "process": 0,
+  "inputs": [{"field": "input"}]
+}

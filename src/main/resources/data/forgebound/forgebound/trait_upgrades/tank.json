@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:equipment_tank": 1
+  },
+  "targets": [
+    "coatable"
+  ],
+  "max_level": 4
+}

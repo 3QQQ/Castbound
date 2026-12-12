@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:nuggets/platinum",
+      "required": false
+    },
+    {
+      "id": "#c:nuggets/cobalt",
+      "required": false
+    }
+  ]
+}

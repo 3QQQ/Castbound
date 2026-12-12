@@ -1,0 +1,11 @@
+{
+  "action": "block_ignite",
+  "when": "block",
+  "duration_ticks": 40,
+  "combat": {
+    "target_tag": "minecraft:undead",
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "guard_light_ticks"}
+    }
+  }
+}

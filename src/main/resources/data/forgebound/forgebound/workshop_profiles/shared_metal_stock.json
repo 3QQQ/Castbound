@@ -1,0 +1,12 @@
+{
+  "materials": [
+    "forgebound:stock/magitech_ender_metal",
+    "forgebound:stock/magitech_fluxium",
+    "forgebound:stock/magitech_radiant_steel",
+    "forgebound:stock/thaumium",
+    "forgebound:stock/void_metal"
+  ],
+  "materials_from": "forgebound:element_stock",
+  "model": "forgebound:common_metal_head",
+  "templates": []
+}

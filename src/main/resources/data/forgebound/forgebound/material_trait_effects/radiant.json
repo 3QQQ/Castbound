@@ -1,0 +1,7 @@
+{
+  "action": "radiance",
+  "amount": 10,
+  "equipped": {
+    "burn_ticks": 60
+  }
+}

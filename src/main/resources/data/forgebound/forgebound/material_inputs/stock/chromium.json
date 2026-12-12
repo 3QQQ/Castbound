@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/chromium",
+  "tags": [
+    "c:ingots/chromium"
+  ],
+  "model": "forgebound:common_metal_head",
+  "items": [
+    "modern_industrialization:chromium_plate"
+  ]
+}

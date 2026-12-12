@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/metalworks_meat_ingot",
+  "items": [
+    "productivemetalworks:meat_ingot"
+  ],
+  "definition": {
+    "category": "organic",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

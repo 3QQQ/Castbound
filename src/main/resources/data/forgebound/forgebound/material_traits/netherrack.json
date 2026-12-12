@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:netherrack",
+  "bindings": [
+    {
+      "trait": "forgebound:stonebound",
+      "level": 1
+    }
+  ]
+}

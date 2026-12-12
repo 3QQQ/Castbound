@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "forgebound_engineering:metering_pump"
+    },
+    {
+      "item": "forgebound_engineering:casting_collector"
+    },
+    {
+      "item": "minecraft:redstone"
+    }
+  ],
+  "result": {
+    "id": "forgebound_engineering:continuous_casting"
+  }
+}

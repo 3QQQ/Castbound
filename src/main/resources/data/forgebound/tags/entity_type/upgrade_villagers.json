@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:villager",
+    "minecraft:wandering_trader",
+    "#minecraft:illager",
+    "minecraft:witch",
+    "minecraft:iron_golem",
+    "minecraft:ravager",
+    {"id": "#c:villagers", "required": false},
+    {"id": "#c:illagers", "required": false}
+  ]
+}

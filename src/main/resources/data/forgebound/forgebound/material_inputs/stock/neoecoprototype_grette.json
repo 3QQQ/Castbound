@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/neoecoprototype_grette",
+  "items": [
+    "neoecoprototype:grette_crystal"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  },
+  "tags": [
+    "c:gems/grette"
+  ]
+}

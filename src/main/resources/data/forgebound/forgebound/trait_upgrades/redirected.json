@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_redirected": 1
+  },
+  "targets": [
+    "launcher"
+  ],
+  "max_level": 1
+}

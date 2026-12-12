@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/nerospace_xertz_quartz",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

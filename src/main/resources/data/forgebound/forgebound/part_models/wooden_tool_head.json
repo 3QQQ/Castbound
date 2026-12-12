@@ -1,0 +1,42 @@
+{
+  "stats": {
+    "durability": {
+      "base": 97,
+      "min": 97,
+      "max": 97,
+      "terms": []
+    },
+    "mining_speed": {
+      "base": 3.5,
+      "min": 3.5,
+      "max": 3.5,
+      "terms": []
+    },
+    "attack": {
+      "base": 0,
+      "min": 0,
+      "max": 100,
+      "terms": [
+        {
+          "property": "forgebound:classic_attack",
+          "weight": 1,
+          "reference": 1,
+          "missing_ratio": 0
+        }
+      ]
+    },
+    "harvest_level": {
+      "base": 0,
+      "min": 0,
+      "max": 5,
+      "terms": [
+        {
+          "property": "forgebound:harvest_level",
+          "weight": 1,
+          "reference": 1,
+          "missing_ratio": 0
+        }
+      ]
+    }
+  }
+}

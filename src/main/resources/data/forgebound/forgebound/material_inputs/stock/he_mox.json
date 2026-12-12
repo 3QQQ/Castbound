@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/he_mox",
+  "items": [
+    "modern_industrialization:he_mox_ingot"
+  ],
+  "definition": {
+    "category": "metal",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

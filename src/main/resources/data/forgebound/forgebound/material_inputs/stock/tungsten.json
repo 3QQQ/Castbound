@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/tungsten",
+  "tags": [
+    "c:ingots/tungsten"
+  ],
+  "model": "forgebound:common_metal_head",
+  "items": [
+    "modern_industrialization:tungsten_plate"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "traits": {
+    "forgebound:upgrade_silky_aoe_shears": 1
+  },
+  "targets": [
+    "handheld"
+  ],
+  "max_level": 1,
+  "requires_any": [{"silky": 1}, {"forgebound:silky": 1}],
+  "requires_active": true
+}

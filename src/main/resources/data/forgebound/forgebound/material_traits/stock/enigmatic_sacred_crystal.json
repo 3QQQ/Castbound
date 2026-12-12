@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/enigmatic_sacred_crystal",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

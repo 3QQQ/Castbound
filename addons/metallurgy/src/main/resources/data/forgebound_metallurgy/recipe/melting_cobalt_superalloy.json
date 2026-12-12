@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "item": "forgebound_metallurgy:cobalt_superalloy"
+  },
+  "fluid": {
+    "id": "forgebound_metallurgy:molten_cobalt_superalloy",
+    "amount": 144
+  },
+  "temperature": 1300
+}

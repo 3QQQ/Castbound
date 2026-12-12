@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumcraft:gold_wand_cap",
+      "required": false
+    },
+    {
+      "id": "thaumcraft:charged_silver_wand_cap",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_cap_gold",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_cap_silver",
+      "required": false
+    }
+  ]
+}

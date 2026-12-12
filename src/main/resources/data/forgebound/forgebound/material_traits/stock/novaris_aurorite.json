@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/novaris_aurorite",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

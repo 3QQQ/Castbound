@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/cindrite_block",
+  "items": [
+    "nerospace:cindrite_block"
+  ],
+  "definition": {
+    "category": "mineral",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

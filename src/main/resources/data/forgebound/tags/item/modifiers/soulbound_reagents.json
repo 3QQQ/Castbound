@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:phantom_membrane",
+    {"id":"cataclysm:cursium_ingot","required":false},
+    {"id":"botania:gaia_ingot","required":false},
+    {"id":"forbidden_arcanus:soul_binding_crystal","required":false}
+  ]
+}

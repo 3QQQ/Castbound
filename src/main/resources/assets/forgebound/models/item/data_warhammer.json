@@ -1,0 +1,4 @@
+{
+  "loader": "forgebound:shared_tool",
+  "base_model": "forgebound:item/data_hammer"
+}

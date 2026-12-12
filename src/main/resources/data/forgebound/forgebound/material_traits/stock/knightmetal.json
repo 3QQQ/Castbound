@@ -1,0 +1,18 @@
+{
+  "material": "forgebound:stock/knightmetal",
+  "bindings": [
+    {
+      "trait": "forgebound:knightmetal_valiant",
+      "roles": [
+        "head",
+        "limb",
+        "plate"
+      ],
+      "merge": "sum"
+    },
+    {
+      "trait": "forgebound:twilight_stalwart",
+      "merge": "max"
+    }
+  ]
+}

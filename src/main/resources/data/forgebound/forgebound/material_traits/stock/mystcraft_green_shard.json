@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/mystcraft_green_shard",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "entity": "#forgebound:severing_spiders",
+  "drops": [
+    {
+      "item": "minecraft:cobweb",
+      "chance_per_level": 0.06,
+      "looting_bonus": 0.01
+    }
+  ]
+}

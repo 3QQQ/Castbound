@@ -1,0 +1,123 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "textures": {
+    "particle": "forgebound:item/cutlass/_cutlass_blade"
+  },
+  "head": {
+    "fallback": "forgebound:item/cutlass/_cutlass_blade",
+    "materials": {
+      "forgebound:c11000_annealed": "forgebound:item/cutlass/copper_cutlass_blade",
+      "forgebound:c11000_half_hard": "forgebound:item/cutlass/copper_cutlass_blade",
+      "forgebound:bronze": "forgebound:item/cutlass/bronze_cutlass_blade",
+      "forgebound:iron_element_reference": "forgebound:item/cutlass/iron_cutlass_blade",
+      "forgebound:oak_white_12pct": "forgebound:item/cutlass/wood_cutlass_blade",
+      "forgebound:cobalt_element_reference": "forgebound:item/cutlass/cobalt_cutlass_blade",
+      "forgebound:obsidian_chaiten": "forgebound:item/cutlass/obsidian_cutlass_blade",
+      "forgebound:bone": "forgebound:item/cutlass/bone_cutlass_blade",
+      "forgebound:cactus": "forgebound:item/cutlass/cactus_cutlass_blade",
+      "forgebound:flint": "forgebound:item/cutlass/flint_cutlass_blade",
+      "forgebound:paper": "forgebound:item/cutlass/paper_cutlass_blade",
+      "forgebound:stone": "forgebound:item/cutlass/stone_cutlass_blade",
+      "forgebound:manyullyn": "forgebound:item/cutlass/manyullyn_cutlass_blade",
+      "forgebound:ardite": "forgebound:item/cutlass/ardite_cutlass_blade",
+      "forgebound:alumite": "forgebound:item/cutlass/alumite_cutlass_blade",
+      "forgebound:steel": "forgebound:item/cutlass/steel_cutlass_blade",
+      "forgebound:netherrack": "forgebound:item/cutlass/netherrack_cutlass_blade",
+      "forgebound:pig_iron": "forgebound:item/cutlass/pigiron_cutlass_blade",
+      "forgebound:slime_crystal": "forgebound:item/cutlass/slime_cutlass_blade",
+      "forgebound:blue_slime_crystal": "forgebound:item/cutlass/blueslime_cutlass_blade"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/cutlass/_cutlass_handle",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/cutlass/wood_cutlass_handle",
+      "forgebound:c11000_annealed": "forgebound:item/cutlass/copper_cutlass_handle",
+      "forgebound:c11000_half_hard": "forgebound:item/cutlass/copper_cutlass_handle",
+      "forgebound:iron_element_reference": "forgebound:item/cutlass/iron_cutlass_handle",
+      "forgebound:cobalt_element_reference": "forgebound:item/cutlass/cobalt_cutlass_handle",
+      "forgebound:obsidian_chaiten": "forgebound:item/cutlass/obsidian_cutlass_handle",
+      "forgebound:bronze": "forgebound:item/cutlass/bronze_cutlass_handle",
+      "forgebound:bone": "forgebound:item/cutlass/bone_cutlass_handle",
+      "forgebound:cactus": "forgebound:item/cutlass/cactus_cutlass_handle",
+      "forgebound:flint": "forgebound:item/cutlass/flint_cutlass_handle",
+      "forgebound:paper": "forgebound:item/cutlass/paper_cutlass_handle",
+      "forgebound:stone": "forgebound:item/cutlass/stone_cutlass_handle",
+      "forgebound:manyullyn": "forgebound:item/cutlass/manyullyn_cutlass_handle",
+      "forgebound:ardite": "forgebound:item/cutlass/ardite_cutlass_handle",
+      "forgebound:alumite": "forgebound:item/cutlass/alumite_cutlass_handle",
+      "forgebound:steel": "forgebound:item/cutlass/steel_cutlass_handle",
+      "forgebound:netherrack": "forgebound:item/cutlass/netherrack_cutlass_handle",
+      "forgebound:pig_iron": "forgebound:item/cutlass/pigiron_cutlass_handle",
+      "forgebound:slime_crystal": "forgebound:item/cutlass/slime_cutlass_handle",
+      "forgebound:blue_slime_crystal": "forgebound:item/cutlass/blueslime_cutlass_handle"
+    }
+  },
+  "broken_head": {
+    "fallback": "forgebound:item/cutlass/_cutlass_blade_broken",
+    "materials": {
+      "forgebound:c11000_annealed": "forgebound:item/cutlass/copper_cutlass_blade_broken",
+      "forgebound:c11000_half_hard": "forgebound:item/cutlass/copper_cutlass_blade_broken",
+      "forgebound:bronze": "forgebound:item/cutlass/bronze_cutlass_blade_broken",
+      "forgebound:iron_element_reference": "forgebound:item/cutlass/iron_cutlass_blade_broken",
+      "forgebound:oak_white_12pct": "forgebound:item/cutlass/wood_cutlass_blade_broken",
+      "forgebound:cobalt_element_reference": "forgebound:item/cutlass/cobalt_cutlass_blade_broken",
+      "forgebound:obsidian_chaiten": "forgebound:item/cutlass/obsidian_cutlass_blade_broken",
+      "forgebound:bone": "forgebound:item/cutlass/bone_cutlass_blade_broken",
+      "forgebound:cactus": "forgebound:item/cutlass/cactus_cutlass_blade_broken",
+      "forgebound:flint": "forgebound:item/cutlass/flint_cutlass_blade_broken",
+      "forgebound:paper": "forgebound:item/cutlass/paper_cutlass_blade_broken",
+      "forgebound:stone": "forgebound:item/cutlass/stone_cutlass_blade_broken",
+      "forgebound:manyullyn": "forgebound:item/cutlass/manyullyn_cutlass_blade_broken",
+      "forgebound:ardite": "forgebound:item/cutlass/ardite_cutlass_blade_broken",
+      "forgebound:alumite": "forgebound:item/cutlass/alumite_cutlass_blade_broken",
+      "forgebound:steel": "forgebound:item/cutlass/steel_cutlass_blade_broken",
+      "forgebound:netherrack": "forgebound:item/cutlass/netherrack_cutlass_blade_broken",
+      "forgebound:pig_iron": "forgebound:item/cutlass/pigiron_cutlass_blade_broken",
+      "forgebound:slime_crystal": "forgebound:item/cutlass/slime_cutlass_blade_broken",
+      "forgebound:blue_slime_crystal": "forgebound:item/cutlass/blueslime_cutlass_blade_broken"
+    }
+  },
+  "binding": {
+    "fallback": "forgebound:item/cutlass/_cutlass_guard",
+    "materials": {
+      "forgebound:c11000_annealed": "forgebound:item/cutlass/copper_cutlass_guard",
+      "forgebound:c11000_half_hard": "forgebound:item/cutlass/copper_cutlass_guard",
+      "forgebound:bronze": "forgebound:item/cutlass/bronze_cutlass_guard",
+      "forgebound:iron_element_reference": "forgebound:item/cutlass/iron_cutlass_guard",
+      "forgebound:oak_white_12pct": "forgebound:item/cutlass/wood_cutlass_guard",
+      "forgebound:cobalt_element_reference": "forgebound:item/cutlass/cobalt_cutlass_guard",
+      "forgebound:obsidian_chaiten": "forgebound:item/cutlass/obsidian_cutlass_guard",
+      "forgebound:bone": "forgebound:item/cutlass/bone_cutlass_guard",
+      "forgebound:cactus": "forgebound:item/cutlass/cactus_cutlass_guard",
+      "forgebound:flint": "forgebound:item/cutlass/flint_cutlass_guard",
+      "forgebound:paper": "forgebound:item/cutlass/paper_cutlass_guard",
+      "forgebound:stone": "forgebound:item/cutlass/stone_cutlass_guard",
+      "forgebound:manyullyn": "forgebound:item/cutlass/manyullyn_cutlass_guard",
+      "forgebound:ardite": "forgebound:item/cutlass/ardite_cutlass_guard",
+      "forgebound:alumite": "forgebound:item/cutlass/alumite_cutlass_guard",
+      "forgebound:steel": "forgebound:item/cutlass/steel_cutlass_guard",
+      "forgebound:netherrack": "forgebound:item/cutlass/netherrack_cutlass_guard",
+      "forgebound:pig_iron": "forgebound:item/cutlass/pigiron_cutlass_guard",
+      "forgebound:slime_crystal": "forgebound:item/cutlass/slime_cutlass_guard",
+      "forgebound:blue_slime_crystal": "forgebound:item/cutlass/blueslime_cutlass_guard"
+    }
+  },
+  "modifier_textures": {
+    "diamond": "forgebound:item/cutlass/diamond_cutlass_effect",
+    "quartz": "forgebound:item/cutlass/quartz_cutlass_effect",
+    "moss": "forgebound:item/cutlass/moss_cutlass_effect",
+    "luck": "forgebound:item/cutlass/lapis_cutlass_effect",
+    "flux": "forgebound:item/cutlass/flux_cutlass_effect",
+    "knockback": "forgebound:item/cutlass/piston_cutlass_effect",
+    "fiery": "forgebound:item/cutlass/blaze_cutlass_effect",
+    "necrotic": "forgebound:item/cutlass/necrotic_cutlass_effect",
+    "beheading": "forgebound:item/cutlass/beheading_cutlass_effect",
+    "smite": "forgebound:item/cutlass/smite_cutlass_effect",
+    "arthropods": "forgebound:item/cutlass/spider_cutlass_effect",
+    "emerald": "forgebound:item/cutlass/emerald_cutlass_effect",
+    "reinforced": "forgebound:item/cutlass/reinforced_cutlass_effect",
+    "silky": "forgebound:item/cutlass/silk_cutlass_effect"
+  }
+}

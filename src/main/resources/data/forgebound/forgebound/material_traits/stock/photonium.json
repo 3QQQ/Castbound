@@ -1,0 +1,4 @@
+{
+  "material": "forgebound:stock/photonium",
+  "bindings": [{"trait":"forgebound:luminous","roles":["head"],"merge":"max"}]
+}

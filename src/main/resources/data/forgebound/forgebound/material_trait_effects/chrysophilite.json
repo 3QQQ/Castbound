@@ -1,0 +1,14 @@
+{
+  "action": "nugget",
+  "when": "ore",
+  "amount": 1,
+  "level_cap": 3,
+  "scope": {
+    "chance_stat": {"model": "forgebound:stock_actions", "stat": "ore_nugget_chance"},
+    "nugget": {
+      "ore_family": "gold",
+      "result_item": "minecraft:gold_nugget",
+      "count_stat": {"model": "forgebound:stock_actions", "stat": "gold_nuggets"}
+    }
+  }
+}

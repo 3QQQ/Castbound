@@ -1,0 +1,27 @@
+{
+  "type": "forgebound:shovel",
+  "assembly_heads": [
+    "forgebound:cobalt_shovel_head"
+  ],
+  "head_models": [
+    "forgebound:common_metal_head"
+  ],
+  "handle_models": [
+    "forgebound:wooden_handle",
+    "forgebound:handle"
+  ],
+  "mineable": "minecraft:mineable/shovel",
+  "incorrect_for_drops": "minecraft:incorrect_for_netherite_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 1,
+  "attack_damage_modifier": 2.5,
+  "attack_damage_base": -0.5,
+  "material_attack_speed": true,
+  "attack_speed_modifier": -3,
+  "material_harvest": true,
+  "diamond_upgrade": { "slots": 3, "raise_harvest_level": true },
+  "classic_modifiers": {
+    "slots": 3,
+    "allowed": ["redstone", "quartz", "moss", "luck", "magnetic", "autosmelt", "flux", "emerald", "reinforced", "extra_gold", "extra_apple", "extra_star", "silky", "necrotic", "beheading", "smite", "arthropods"]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/insanium",
+  "items": [
+    "mysticalagradditions:insanium_essence"
+  ],
+  "model": "forgebound:essence_focus"
+}

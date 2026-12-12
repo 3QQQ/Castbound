@@ -1,0 +1,92 @@
+{
+  "category": "organic",
+  "state": "clear_wood_12pct_moisture",
+  "properties": {
+    "forgebound:classic_handle_multiplier": {
+      "value": 1,
+      "unit": "1",
+      "source": "Tinkers' Construct 1.7.10 gameplay registration",
+      "conditions": "Handle durability multiplier from the original material registration",
+      "provenance": {
+        "evidence": "game",
+        "source_url": "https://github.com/SlimeKnights/TinkersConstruct/blob/9ea7a0e60fe180aff591701b12c89da21da99289/src/main/java/tconstruct/tools/TinkerTools.java#L859",
+        "locator": "registerMaterials, MaterialID.Wood"
+      }
+    },
+    "forgebound:classic_attack": {
+      "value": 0,
+      "unit": "1",
+      "source": "Tinkers' Construct 1.7.10 gameplay registration",
+      "conditions": "Head attack contribution from the original material registration",
+      "provenance": {
+        "evidence": "game",
+        "source_url": "https://github.com/SlimeKnights/TinkersConstruct/blob/9ea7a0e60fe180aff591701b12c89da21da99289/src/main/java/tconstruct/tools/TinkerTools.java#L859",
+        "locator": "registerMaterials, MaterialID.Wood"
+      }
+    },
+    "forgebound:density": {
+      "value": 760,
+      "unit": "kg/m3",
+      "source": "USDA Forest Products Laboratory / Wood Handbook FPL-GTR-282",
+      "conditions": "Approximate bulk density at 12% moisture content from specific gravity 0.68, using 1000 kg/m3 water density and a 1.12 moisture mass factor.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://research.fs.usda.gov/download/treesearch/62244.pdf",
+        "locator": "Table 5–3a, White oak, 12% and footnote b"
+      }
+    },
+    "forgebound:flexural_strength": {
+      "value": 105,
+      "unit": "MPa",
+      "source": "USDA Forest Products Laboratory / Wood Handbook FPL-GTR-282",
+      "conditions": "Static bending modulus of rupture for clear wood at 12% moisture content. Converted from kPa.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://research.fs.usda.gov/download/treesearch/62244.pdf",
+        "locator": "Table 5–3a, White oak, 12%"
+      }
+    },
+    "forgebound:elastic_modulus": {
+      "value": 12.3,
+      "unit": "GPa",
+      "source": "USDA Forest Products Laboratory / Wood Handbook FPL-GTR-282",
+      "conditions": "Center-loaded static bending at 12% moisture content, span-to-depth ratio 14. Converted from MPa.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://research.fs.usda.gov/download/treesearch/62244.pdf",
+        "locator": "Table 5–3a, White oak, 12%, footnote c"
+      }
+    },
+    "forgebound:compressive_strength": {
+      "value": 51.3,
+      "unit": "MPa",
+      "source": "USDA Forest Products Laboratory / Wood Handbook FPL-GTR-282",
+      "conditions": "Compression parallel to grain at 12% moisture content. Converted from kPa.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://research.fs.usda.gov/download/treesearch/62244.pdf",
+        "locator": "Table 5–3a, White oak, 12%"
+      }
+    },
+    "forgebound:hardness_janka": {
+      "value": 6000,
+      "unit": "N",
+      "source": "USDA Forest Products Laboratory / Wood Handbook FPL-GTR-282",
+      "conditions": "Side indentation perpendicular to grain at 12% moisture content.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://research.fs.usda.gov/download/treesearch/62244.pdf",
+        "locator": "Table 5–3a, White oak, 12%, side hardness"
+      }
+    },
+    "forgebound:harvest_level": {
+      "value": 1,
+      "unit": "1",
+      "source": "Forgebound legacy tool calibration",
+      "conditions": "Harvest tier for the current Minecraft block tags, aligned to the established Forgebound classic tool",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

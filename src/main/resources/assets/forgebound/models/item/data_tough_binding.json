@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "forgebound:part_icon",
+  "textures": {
+    "particle": "forgebound:item/parts/wood_toughbind"
+  },
+  "parts": {
+    "forgebound:oak_tough_binding": "forgebound:item/parts/wood_toughbind",
+    "forgebound:copper_tough_binding": "forgebound:item/parts/copper_toughbind",
+    "forgebound_large_demo:oak_tough_binding": "forgebound:item/parts/wood_toughbind"
+  }
+}

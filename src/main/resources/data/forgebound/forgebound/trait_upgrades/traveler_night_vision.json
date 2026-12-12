@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_traveler_night_vision": 1
+  },
+  "targets": [
+    "helmet"
+  ]
+}

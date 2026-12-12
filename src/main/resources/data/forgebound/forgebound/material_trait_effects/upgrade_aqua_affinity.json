@@ -1,0 +1,7 @@
+{
+  "action": "enchantment",
+  "level_cap": 1,
+  "equipped": {
+    "enchantment": "minecraft:aqua_affinity"
+  }
+}

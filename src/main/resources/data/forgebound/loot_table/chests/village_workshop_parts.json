@@ -1,0 +1,1866 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 3,
+        "max": 26
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:oak_pickaxe_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:stone_pickaxe_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:iron_pickaxe_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:flint_pickaxe_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:cactus_pickaxe_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:bone_pickaxe_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:obsidian_pickaxe_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:slime_pickaxe_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:paper_pickaxe_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:copper_pickaxe_head",
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:bronze_pickaxe_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:blueslime_pickaxe_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:oak_shovel_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:stone_shovel_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:iron_shovel_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:flint_shovel_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:cactus_shovel_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:bone_shovel_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:obsidian_shovel_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:slime_shovel_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:paper_shovel_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:copper_shovel_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:bronze_shovel_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:blueslime_shovel_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:oak_hatchet_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:stone_hatchet_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:iron_hatchet_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:flint_hatchet_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:cactus_hatchet_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:bone_hatchet_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:obsidian_hatchet_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:slime_hatchet_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:paper_hatchet_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:copper_hatchet_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:bronze_hatchet_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:blueslime_hatchet_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:oak_sword_blade"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:stone_sword_blade"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:iron_sword_blade"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:flint_sword_blade"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:cactus_sword_blade"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:bone_sword_blade"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:obsidian_sword_blade"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:slime_sword_blade"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:paper_sword_blade"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:copper_sword_blade"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:bronze_sword_blade"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:blueslime_sword_blade"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:oak_wide_guard"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/wide_guard/forgebound/stone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/wide_guard/forgebound/iron_element_reference"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/wide_guard/forgebound/flint"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/wide_guard/forgebound/cactus"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/wide_guard/forgebound/bone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/wide_guard/forgebound/obsidian_chaiten"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/wide_guard/forgebound/slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/wide_guard/forgebound/paper"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:copper_wide_guard"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/wide_guard/forgebound/bronze"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/wide_guard/forgebound/blue_slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:oak_hand_guard"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/hand_guard/forgebound/stone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/hand_guard/forgebound/iron_element_reference"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/hand_guard/forgebound/flint"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/hand_guard/forgebound/cactus"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/hand_guard/forgebound/bone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/hand_guard/forgebound/obsidian_chaiten"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/hand_guard/forgebound/slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/hand_guard/forgebound/paper"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:copper_hand_guard"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/hand_guard/forgebound/bronze"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/hand_guard/forgebound/blue_slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:oak_crossbar"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/crossbar/forgebound/stone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/crossbar/forgebound/iron_element_reference"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/crossbar/forgebound/flint"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/crossbar/forgebound/cactus"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/crossbar/forgebound/bone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/crossbar/forgebound/obsidian_chaiten"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/crossbar/forgebound/slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/crossbar/forgebound/paper"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:copper_crossbar"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/crossbar/forgebound/bronze"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/crossbar/forgebound/blue_slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:wooden_tool_binding",
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/binding/forgebound/stone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/binding/forgebound/iron_element_reference"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/binding/forgebound/flint"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/binding/forgebound/cactus"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/binding/forgebound/bone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/binding/forgebound/obsidian_chaiten"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/binding/forgebound/slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:paper_tool_binding",
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/binding/forgebound/c11000_annealed"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/binding/forgebound/bronze"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_binding",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/binding/forgebound/blue_slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/frying_pan/forgebound/oak_white_12pct"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/frying_pan/forgebound/stone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/frying_pan/forgebound/iron_element_reference"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/frying_pan/forgebound/flint"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/frying_pan/forgebound/cactus"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/frying_pan/forgebound/bone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/frying_pan/forgebound/obsidian_chaiten"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/frying_pan/forgebound/slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/frying_pan/forgebound/paper"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:copper_frying_pan_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/frying_pan/forgebound/bronze"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/frying_pan/forgebound/blue_slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:oak_sign_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/sign_head/forgebound/stone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/sign_head/forgebound/iron_element_reference"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/sign_head/forgebound/flint"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/sign_head/forgebound/cactus"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/sign_head/forgebound/bone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/sign_head/forgebound/obsidian_chaiten"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/sign_head/forgebound/slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/sign_head/forgebound/paper"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:copper_sign_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/sign_head/forgebound/bronze"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/sign_head/forgebound/blue_slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:oak_knife_blade"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/knife_blade/forgebound/stone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/knife_blade/forgebound/iron_element_reference"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/knife_blade/forgebound/flint"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/knife_blade/forgebound/cactus"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/knife_blade/forgebound/bone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/knife_blade/forgebound/obsidian_chaiten"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/knife_blade/forgebound/slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/knife_blade/forgebound/paper"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:copper_knife_blade"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/knife_blade/forgebound/bronze"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/knife_blade/forgebound/blue_slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/chisel/forgebound/oak_white_12pct"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/chisel/forgebound/stone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/chisel/forgebound/iron_element_reference"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/chisel/forgebound/flint"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/chisel/forgebound/cactus"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/chisel/forgebound/bone"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/chisel/forgebound/obsidian_chaiten"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/chisel/forgebound/slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/chisel/forgebound/paper"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:copper_chisel_head"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/chisel/forgebound/bronze"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "forgebound:data_head",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "forgebound:part_definition": "forgebound:workshop/chisel/forgebound/blue_slime_crystal"
+              }
+            }
+          ],
+          "weight": 15
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

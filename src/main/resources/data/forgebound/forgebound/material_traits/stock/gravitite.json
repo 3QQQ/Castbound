@@ -1,0 +1,6 @@
+{
+  "material": "forgebound:stock/gravitite",
+  "bindings": [
+    {"trait": "forgebound:aether", "roles": ["head"]}
+  ]
+}

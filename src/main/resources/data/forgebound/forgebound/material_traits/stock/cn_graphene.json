@@ -1,0 +1,18 @@
+{
+  "material": "forgebound:stock/cn_graphene",
+  "bindings": [
+    {
+      "trait": "forgebound:conductive",
+      "roles": [
+        "binding",
+        "handle"
+      ],
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:ductile",
+      "roles": ["binding", "tough_binding"],
+      "merge": "max"
+    }
+  ]
+}

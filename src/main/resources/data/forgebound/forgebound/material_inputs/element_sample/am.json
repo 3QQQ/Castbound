@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/am",
+  "items": [
+    "chemlib:americium"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "Am": 1
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:melee_protection",
+  "ingredients": [
+    {
+      "item": "forgebound:cobalt_ingot"
+    },
+    {
+      "item": "minecraft:obsidian"
+    },
+    {
+      "item": "minecraft:chain"
+    }
+  ]
+}

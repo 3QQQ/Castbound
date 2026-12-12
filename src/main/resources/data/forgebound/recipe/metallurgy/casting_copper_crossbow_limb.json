@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:crossbow_limb_cast"
+  },
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 576
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_crossbow_limb"
+    }
+  },
+  "cooling_ticks": 50
+}

@@ -1,0 +1,6 @@
+{
+  "variant_group": "forgebound:rebalanced",
+  "rebalance_slots": true,
+  "slot_cost": 0,
+  "boost_primary_trait": true
+}

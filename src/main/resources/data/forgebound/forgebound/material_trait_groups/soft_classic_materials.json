@@ -1,0 +1,20 @@
+{
+  "materials": [
+    "forgebound:tin_element_reference"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:soft",
+      "roles": [
+        "head",
+        "handle",
+        "plate",
+        "tough_handle",
+        "bolt_core"
+      ]
+    }
+  ],
+  "excluded_presets": [
+    "forgebound:classic"
+  ]
+}

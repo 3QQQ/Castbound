@@ -1,0 +1,14 @@
+{
+  "materials": [
+    "forgebound:stock/cataclysm_cursium",
+    "forgebound:stock/botania_gaia",
+    "forgebound:stock/soulium",
+    "forgebound:stock/mysticalagriculture_soulium_gemstone",
+    "forgebound:stock/occultism_soul_gem"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:soulbound"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "result": "cell_disassembly_items",
+  "result_list": true,
+  "coproducts": true,
+  "process": 0,
+  "minimum_tier": 2,
+  "inputs": [{"field": "cell"}]
+}

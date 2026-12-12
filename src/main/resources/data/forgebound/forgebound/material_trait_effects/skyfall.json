@@ -1,0 +1,5 @@
+{
+  "action": "worn_gravity",
+  "amount": 0.12,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "skyfall_gravity"}}
+}

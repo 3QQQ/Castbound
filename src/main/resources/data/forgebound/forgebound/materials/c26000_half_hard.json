@@ -1,0 +1,57 @@
+{
+  "category": "alloy",
+  "state": "h02_flat_0_04_in",
+  "nominal_mass_fractions": {
+    "Cu": 0.7,
+    "Zn": 0.3
+  },
+  "properties": {
+    "forgebound:density": {
+      "value": 8530,
+      "unit": "kg/m3",
+      "source": "CDA and CC&BDA Copper Brass Bronze Design Handbook A4039",
+      "conditions": "H02 sheet grade density. Converted from g/cm3.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 1, C26000 H02 sheet"
+      }
+    },
+    "forgebound:tensile_strength": {
+      "value": 427,
+      "unit": "MPa",
+      "source": "Copper Development Association / C26000 alloy data",
+      "conditions": "Typical H02 flat product value from 62 ksi, rounded after conversion. Section 0.04 in.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://alloys.copper.org/alloy/C26000",
+        "locator": "Mechanical properties, Flat Products / H02, 0.04 in",
+        "temperature_k": 293.15
+      }
+    },
+    "forgebound:elongation": {
+      "value": 0.25,
+      "unit": "1",
+      "source": "Copper Development Association / C26000 alloy data",
+      "conditions": "Typical H02 flat product elongation. Converted from percent.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://alloys.copper.org/alloy/C26000",
+        "locator": "Mechanical properties, Flat Products / H02, 0.04 in",
+        "temperature_k": 293.15
+      }
+    },
+    "forgebound:hardness_rockwell_b": {
+      "value": 70,
+      "unit": "HRB",
+      "source": "Copper Development Association / C26000 alloy data",
+      "conditions": "Typical Rockwell B hardness of H02 flat product, section 0.04 in.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://alloys.copper.org/alloy/C26000",
+        "locator": "Mechanical properties, Flat Products / H02, Rockwell B",
+        "temperature_k": 293.15
+      }
+    }
+  }
+}

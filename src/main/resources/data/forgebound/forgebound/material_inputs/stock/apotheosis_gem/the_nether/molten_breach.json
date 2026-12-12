@@ -1,0 +1,17 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/the_nether/molten_breach",
+  "items": [
+    "apotheosis:gem"
+  ],
+  "component_values": {
+    "apotheosis:gem": "apotheosis:the_nether/molten_breach"
+  },
+  "texture_source": "apotheosis:textures/items/gems/molten_breach.png",
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  }
+}

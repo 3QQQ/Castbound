@@ -1,0 +1,8 @@
+{
+  "stats": {
+    "attack_damage": 0.12,
+    "equipment_performance": 0.1
+  },
+  "level_cap": 1,
+  "assembly_mode": "fitted_bolt_core"
+}

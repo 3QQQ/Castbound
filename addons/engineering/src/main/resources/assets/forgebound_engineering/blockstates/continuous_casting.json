@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "forgebound_engineering:block/continuous_casting"
+    },
+    "facing=east": {
+      "model": "forgebound_engineering:block/continuous_casting",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "forgebound_engineering:block/continuous_casting",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "forgebound_engineering:block/continuous_casting",
+      "y": 270
+    }
+  }
+}

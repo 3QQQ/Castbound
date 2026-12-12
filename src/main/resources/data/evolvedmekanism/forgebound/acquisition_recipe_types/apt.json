@@ -1,0 +1,7 @@
+{
+  "result": "output",
+  "tick_usage": {"fixed_batch": true},
+  "minimum_tier": 5,
+  "process": 0,
+  "inputs": [{"field": "item_input"}, {"field": "chemical_input", "kind": "chemical"}]
+}

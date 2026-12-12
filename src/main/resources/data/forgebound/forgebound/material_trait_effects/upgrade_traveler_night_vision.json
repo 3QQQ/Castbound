@@ -1,0 +1,7 @@
+{
+  "action": "worn_status",
+  "when": "helmet_toggle",
+  "effect": "minecraft:night_vision",
+  "duration_ticks": 300,
+  "interval_ticks": 20
+}

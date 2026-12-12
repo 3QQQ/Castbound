@@ -1,0 +1,6 @@
+{
+  "action": "worn_speed",
+  "amount": 0.05,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "speedy"}},
+  "level_cap": 3
+}

@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/vmr_solar_rosarium",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

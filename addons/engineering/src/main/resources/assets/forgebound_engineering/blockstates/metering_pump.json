@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "forgebound_engineering:block/metering_pump"
+    },
+    "facing=east": {
+      "model": "forgebound_engineering:block/metering_pump",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "forgebound_engineering:block/metering_pump",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "forgebound_engineering:block/metering_pump",
+      "y": 270
+    }
+  }
+}

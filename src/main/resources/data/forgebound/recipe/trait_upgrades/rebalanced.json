@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:rebalanced",
+  "ingredients": [
+    {"item": "minecraft:end_crystal"},
+    {"item": "forgebound:blue_slime_crystal"},
+    {"item": "forgebound:blue_slime_crystal"},
+    {"item": "minecraft:gold_ingot"},
+    {"item": "minecraft:gold_ingot"}
+  ]
+}

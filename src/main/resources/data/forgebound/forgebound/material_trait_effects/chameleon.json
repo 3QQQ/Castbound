@@ -1,0 +1,39 @@
+{
+  "action": "context_stats",
+  "amount": 0.1,
+  "equipped": {
+    "stat_conditions": [
+      {
+        "when": "cold",
+        "channels": [
+          "attack_speed"
+        ],
+        "amount_stats": {
+          "attack_speed": {"model": "forgebound:context_actions", "stat": "chameleon_attack_speed"}
+        }
+      },
+      {
+        "when": "hot",
+        "channels": [
+          "attack",
+          "ranged"
+        ],
+        "amount_stats": {
+          "attack": {"model": "forgebound:context_actions", "stat": "chameleon_attack"},
+          "ranged": {"model": "forgebound:context_actions", "stat": "chameleon_ranged"}
+        }
+      },
+      {
+        "when": "mild",
+        "channels": [
+          "mining",
+          "armor"
+        ],
+        "amount_stats": {
+          "mining": {"model": "forgebound:context_actions", "stat": "chameleon_mining"},
+          "armor": {"model": "forgebound:context_actions", "stat": "chameleon_armor"}
+        }
+      }
+    ]
+  }
+}

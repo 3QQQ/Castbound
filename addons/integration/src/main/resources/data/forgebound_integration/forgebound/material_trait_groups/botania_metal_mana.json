@@ -1,0 +1,8 @@
+{
+  "materials": [
+    "forgebound:stock/botania_manasteel",
+    "forgebound:stock/botania_elementium",
+    "forgebound:stock/botania_terrasteel"
+  ],
+  "bindings": [{"trait":"forgebound_integration:botania_mana_repair","roles":["head","plate"],"merge":"max"}]
+}

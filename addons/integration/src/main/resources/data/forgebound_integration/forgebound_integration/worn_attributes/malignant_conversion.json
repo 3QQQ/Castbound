@@ -1,0 +1,9 @@
+{
+  "trait": "forgebound_integration:malignant_conversion",
+  "modifiers": [
+    {
+      "attribute": "malum:malignant_conversion",
+      "amount": 0.25
+    }
+  ]
+}

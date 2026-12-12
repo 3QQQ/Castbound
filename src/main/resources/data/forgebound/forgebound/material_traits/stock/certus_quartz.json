@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/certus_quartz",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal"
+    }
+  ]
+}

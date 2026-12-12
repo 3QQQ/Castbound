@@ -1,0 +1,100 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "textures": {
+    "particle": "forgebound:item/battlesign/wood_battlesign_head"
+  },
+  "head": {
+    "fallback": "forgebound:item/battlesign/wood_battlesign_head",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/battlesign/wood_battlesign_head",
+      "forgebound:c11000_annealed": "forgebound:item/battlesign/copper_battlesign_head",
+      "forgebound:c11000_half_hard": "forgebound:item/battlesign/copper_battlesign_head",
+      "forgebound:iron_element_reference": "forgebound:item/battlesign/iron_battlesign_head",
+      "forgebound:cobalt_element_reference": "forgebound:item/battlesign/cobalt_battlesign_head",
+      "forgebound:obsidian_chaiten": "forgebound:item/battlesign/obsidian_battlesign_head",
+      "forgebound:bronze": "forgebound:item/battlesign/bronze_battlesign_head",
+      "forgebound:bone": "forgebound:item/battlesign/bone_battlesign_head",
+      "forgebound:cactus": "forgebound:item/battlesign/cactus_battlesign_head",
+      "forgebound:flint": "forgebound:item/battlesign/flint_battlesign_head",
+      "forgebound:paper": "forgebound:item/battlesign/paper_battlesign_head",
+      "forgebound:stone": "forgebound:item/battlesign/stone_battlesign_head",
+      "forgebound:manyullyn": "forgebound:item/battlesign/manyullyn_battlesign_head",
+      "forgebound:ardite": "forgebound:item/battlesign/ardite_battlesign_head",
+      "forgebound:alumite": "forgebound:item/battlesign/alumite_battlesign_head",
+      "forgebound:steel": "forgebound:item/battlesign/steel_battlesign_head",
+      "forgebound:netherrack": "forgebound:item/battlesign/netherrack_battlesign_head",
+      "forgebound:pig_iron": "forgebound:item/battlesign/pigiron_battlesign_head",
+      "forgebound:slime_crystal": "forgebound:item/battlesign/slime_battlesign_head",
+      "forgebound:blue_slime_crystal": "forgebound:item/battlesign/blueslime_battlesign_head"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/battlesign/wood_battlesign_handle",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/battlesign/wood_battlesign_handle",
+      "forgebound:c11000_annealed": "forgebound:item/battlesign/copper_battlesign_handle",
+      "forgebound:c11000_half_hard": "forgebound:item/battlesign/copper_battlesign_handle",
+      "forgebound:iron_element_reference": "forgebound:item/battlesign/iron_battlesign_handle",
+      "forgebound:cobalt_element_reference": "forgebound:item/battlesign/cobalt_battlesign_handle",
+      "forgebound:obsidian_chaiten": "forgebound:item/battlesign/obsidian_battlesign_handle",
+      "forgebound:bronze": "forgebound:item/battlesign/bronze_battlesign_handle",
+      "forgebound:bone": "forgebound:item/battlesign/bone_battlesign_handle",
+      "forgebound:cactus": "forgebound:item/battlesign/cactus_battlesign_handle",
+      "forgebound:flint": "forgebound:item/battlesign/flint_battlesign_handle",
+      "forgebound:paper": "forgebound:item/battlesign/paper_battlesign_handle",
+      "forgebound:stone": "forgebound:item/battlesign/stone_battlesign_handle",
+      "forgebound:manyullyn": "forgebound:item/battlesign/manyullyn_battlesign_handle",
+      "forgebound:ardite": "forgebound:item/battlesign/ardite_battlesign_handle",
+      "forgebound:alumite": "forgebound:item/battlesign/alumite_battlesign_handle",
+      "forgebound:steel": "forgebound:item/battlesign/steel_battlesign_handle",
+      "forgebound:netherrack": "forgebound:item/battlesign/netherrack_battlesign_handle",
+      "forgebound:pig_iron": "forgebound:item/battlesign/pigiron_battlesign_handle",
+      "forgebound:slime_crystal": "forgebound:item/battlesign/slime_battlesign_handle",
+      "forgebound:blue_slime_crystal": "forgebound:item/battlesign/blueslime_battlesign_handle"
+    }
+  },
+  "broken_head": {
+    "fallback": "forgebound:item/battlesign/wood_battlesign_head_broken",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/battlesign/wood_battlesign_head_broken",
+      "forgebound:c11000_annealed": "forgebound:item/battlesign/copper_battlesign_head_broken",
+      "forgebound:c11000_half_hard": "forgebound:item/battlesign/copper_battlesign_head_broken",
+      "forgebound:iron_element_reference": "forgebound:item/battlesign/iron_battlesign_head_broken",
+      "forgebound:cobalt_element_reference": "forgebound:item/battlesign/cobalt_battlesign_head_broken",
+      "forgebound:obsidian_chaiten": "forgebound:item/battlesign/obsidian_battlesign_head_broken",
+      "forgebound:bronze": "forgebound:item/battlesign/bronze_battlesign_head_broken",
+      "forgebound:bone": "forgebound:item/battlesign/bone_battlesign_head_broken",
+      "forgebound:cactus": "forgebound:item/battlesign/cactus_battlesign_head_broken",
+      "forgebound:flint": "forgebound:item/battlesign/flint_battlesign_head_broken",
+      "forgebound:paper": "forgebound:item/battlesign/paper_battlesign_head_broken",
+      "forgebound:stone": "forgebound:item/battlesign/stone_battlesign_head_broken",
+      "forgebound:manyullyn": "forgebound:item/battlesign/manyullyn_battlesign_head_broken",
+      "forgebound:ardite": "forgebound:item/battlesign/ardite_battlesign_head_broken",
+      "forgebound:alumite": "forgebound:item/battlesign/alumite_battlesign_head_broken",
+      "forgebound:steel": "forgebound:item/battlesign/steel_battlesign_head_broken",
+      "forgebound:netherrack": "forgebound:item/battlesign/netherrack_battlesign_head_broken",
+      "forgebound:pig_iron": "forgebound:item/battlesign/pigiron_battlesign_head_broken",
+      "forgebound:slime_crystal": "forgebound:item/battlesign/slime_battlesign_head_broken",
+      "forgebound:blue_slime_crystal": "forgebound:item/battlesign/blueslime_battlesign_head_broken"
+    }
+  },
+  "modifier_textures": {
+    "knockback": "forgebound:item/battlesign/piston_battlesign_effect",
+    "fiery": "forgebound:item/battlesign/blaze_battlesign_effect",
+    "necrotic": "forgebound:item/battlesign/necrotic_battlesign_effect",
+    "beheading": "forgebound:item/battlesign/beheading_battlesign_effect",
+    "smite": "forgebound:item/battlesign/smite_battlesign_effect",
+    "arthropods": "forgebound:item/battlesign/spider_battlesign_effect",
+    "emerald": "forgebound:item/battlesign/emerald_battlesign_effect",
+    "reinforced": "forgebound:item/battlesign/reinforced_battlesign_effect",
+    "silky": "forgebound:item/battlesign/silk_battlesign_effect",
+    "diamond": "forgebound:item/battlesign/diamond_battlesign_effect",
+    "quartz": "forgebound:item/battlesign/quartz_battlesign_effect",
+    "redstone": "forgebound:item/battlesign/redstone_battlesign_effect",
+    "moss": "forgebound:item/battlesign/moss_battlesign_effect",
+    "luck": "forgebound:item/battlesign/lapis_battlesign_effect",
+    "autosmelt": "forgebound:item/battlesign/lava_battlesign_effect",
+    "flux": "forgebound:item/battlesign/flux_battlesign_effect"
+  }
+}

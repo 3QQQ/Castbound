@@ -1,0 +1,11 @@
+{
+  "entity": "minecraft:wither_skeleton",
+  "drops": [
+    {
+      "item": "minecraft:wither_skeleton_skull",
+      "chance_per_level": 0.05,
+      "looting_bonus": 0.01,
+      "unique": true
+    }
+  ]
+}

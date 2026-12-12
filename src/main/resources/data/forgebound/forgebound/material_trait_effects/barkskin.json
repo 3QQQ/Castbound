@@ -1,0 +1,8 @@
+{
+  "action": "coating_capacity",
+  "amount": 24,
+  "scope": {"amount_stat": {"model": "forgebound:stock_actions", "stat": "barkskin_capacity"}},
+  "equipped": {
+    "coating": "barkskin"
+  }
+}

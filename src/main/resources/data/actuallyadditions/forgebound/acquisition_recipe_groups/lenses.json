@@ -1,0 +1,19 @@
+{
+  "machines": {
+    "actuallyadditions:laser": {
+      "minimum_tier": 3
+    },
+    "actuallyadditions:color_change": {
+      "minimum_tier": 3
+    }
+  },
+  "format": {
+    "result": "result",
+    "process": 0,
+    "inputs": [
+      {
+        "field": "ingredient"
+      }
+    ]
+  }
+}

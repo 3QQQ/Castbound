@@ -1,0 +1,8 @@
+{
+  "values": {
+    "sgjourney:naquadah_power_cell": {
+      "neoforge:conditions": [{"type": "neoforge:item_exists", "item": "sgjourney:naquadah_power_cell"}],
+      "value": "sgjourney:energy"
+    }
+  }
+}

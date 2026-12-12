@@ -1,0 +1,6 @@
+{
+  "message_id": "forgebound.material_fire",
+  "scaling": "never",
+  "exhaustion": 0.1,
+  "effects": "burning"
+}

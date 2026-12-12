@@ -1,0 +1,6 @@
+{
+  "action": "guard",
+  "when": "fall",
+  "amount": 0.25,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_slimy_soles"}}
+}

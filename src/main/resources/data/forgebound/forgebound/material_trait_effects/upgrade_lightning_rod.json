@@ -1,0 +1,5 @@
+{
+  "action": "damage",
+  "when": "thunder",
+  "amount": 0.5
+}

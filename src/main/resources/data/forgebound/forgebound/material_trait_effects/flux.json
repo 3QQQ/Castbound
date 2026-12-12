@@ -1,0 +1,13 @@
+{
+  "action": "power_pulse",
+  "scope": {
+    "area_radius_stat": {"model": "forgebound:area_actions", "stat": "flux_radius"},
+    "area_targets_stat": {"model": "forgebound:area_actions", "stat": "flux_targets"}
+  },
+  "amount": 3,
+  "combat": {
+    "radius": 4,
+    "targets": 3,
+    "energy": 64
+  }
+}

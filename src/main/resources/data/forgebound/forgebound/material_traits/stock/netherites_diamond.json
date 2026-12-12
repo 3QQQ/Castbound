@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/netherites_diamond",
+  "bindings": [
+    {
+      "trait": "forgebound:sharp",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

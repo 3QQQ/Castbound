@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:ore_crystal/copper",
+  "items": [
+    "alltheores:copper_crystal"
+  ],
+  "tags": [
+    "c:crystals/copper"
+  ],
+  "definition": {
+    "category": "crystal",
+    "state": "ore_refining_intermediate"
+  }
+}

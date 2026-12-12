@@ -1,0 +1,17 @@
+{
+  "action": "area_status",
+  "scope": {
+    "area_radius_stat": {"model": "forgebound:area_actions", "stat": "upgrade_dragon_breath_radius"},
+    "area_targets_stat": {"model": "forgebound:area_actions", "stat": "upgrade_dragon_breath_targets"}
+  },
+  "effect": "forgebound:dragon_burn",
+  "duration_ticks": 80,
+  "combat": {
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "dragon_burn_ticks"},
+      "duration_stat_base_only": true
+    },
+    "radius": 3,
+    "targets": 3
+  }
+}

@@ -1,0 +1,163 @@
+plugins {
+    id 'java-library'
+    id 'maven-publish'
+    id 'net.neoforged.moddev' version '2.0.146'
+}
+
+apply from: 'gradle/pickaxe-textures.gradle'
+
+group = 'dev.forgebound'
+version = mod_version
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    mavenCentral()
+    exclusiveContent {
+        forRepository { maven { url = 'https://api.modrinth.com/maven' } }
+        filter {
+            ['jei', 'emi', 'jade', 'apothic-enchanting', 'apotheosis', 'placebo'].each { includeModule('maven.modrinth', it) }
+        }
+    }
+    exclusiveContent {
+        forRepository { maven { url = 'https://www.cursemaven.com' } }
+        filter {
+            includeModule('curse.maven', 'mariculture-reborn-1793503')
+            includeModule('curse.maven', 'the-one-probe-245211')
+        }
+    }
+}
+
+neoForge {
+    version = neo_version
+    addModdingDependenciesTo sourceSets.test
+    runs {
+        client {
+            client()
+            gameDirectory = file('run/client')
+        }
+        server {
+            server()
+            gameDirectory = file('run/server')
+            programArgument '--nogui'
+        }
+    }
+    mods {
+        forgebound {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+apply from: 'gradle/addons.gradle'
+apply from: 'gradle/sdk.gradle'
+
+// Dedicated-server checks are opt-in and never enter the mod, SDK or client runtime.
+def verification = sourceSets.create('qa') {
+    compileClasspath += sourceSets.main.output + sourceSets.forgeboundApi.output
+}
+configurations.qaCompileOnly.extendsFrom(configurations.compileOnly)
+neoForge.addModdingDependenciesTo verification
+tasks.register('qaJar', Jar) {
+    group = 'verification'
+    description = 'Builds the dedicated server regression module for throwaway worlds.'
+    archiveFileName = 'castbound-server-qa.jar'
+    destinationDirectory = layout.buildDirectory.dir('qa')
+    from verification.output
+}
+
+dependencies {
+    compileOnly('maven.modrinth:jei:eBag7ypX') { transitive = false }
+    compileOnly('maven.modrinth:emi:5sIPA1To') { transitive = false }
+    def localJade = providers.gradleProperty('jadeApiJar')
+    if (localJade.isPresent()) {
+        compileOnly files(localJade.get())
+    } else {
+        compileOnly('maven.modrinth:jade:eYz2YBGT') { transitive = false }
+    }
+    def localProbe = providers.gradleProperty('theOneProbeApiJar')
+    if (localProbe.isPresent()) {
+        compileOnly files(localProbe.get())
+    } else {
+        compileOnly('curse.maven:the-one-probe-245211:7292875') { transitive = false }
+    }
+    compileOnly('maven.modrinth:apothic-enchanting:JAQJkLJ1') { transitive = false }
+    compileOnly('maven.modrinth:apotheosis:veL1ccTb') { transitive = false }
+    compileOnly('maven.modrinth:placebo:B5zbSVlT') { transitive = false }
+    compileOnly('curse.maven:mariculture-reborn-1793503:9807418') { transitive = false }
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.11.4'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+// Empty folders left by older data packs do not exist in a fresh checkout.
+tasks.withType(Jar).configureEach {
+    includeEmptyDirs = false
+}
+
+tasks.named('runServer', JavaExec) {
+    standardInput = System.in
+}
+
+test {
+    inputs.files(fileTree('addons') {
+        include '*/src/main/resources/data/*/tags/**', '*/src/main/resources/assets/*/lang/*.json'
+    }).withPathSensitivity(PathSensitivity.RELATIVE)
+    useJUnitPlatform()
+}
+
+processResources {
+    inputs.property 'modVersion', project.version
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand(modVersion: project.version)
+    }
+}
+
+jar {
+    from(files('LICENSE', 'TEMPLATE_LICENSE.txt', 'THIRD_PARTY_NOTICES.md')) {
+        into 'META-INF'
+    }
+}
+
+// Gradle's default file-tree exclusions also apply to individual .gitignore
+// and .gitattributes inputs. Stage only these two files under neutral names.
+def sourceMetadataDir = layout.buildDirectory.dir('generated/source-metadata')
+def sourceMetadata = tasks.register('prepareSourceMetadata') {
+    def metadata = ['gitignore', 'gitattributes'].collect { layout.projectDirectory.file('.' + it).asFile }
+    inputs.files(metadata)
+    outputs.dir(sourceMetadataDir)
+    doLast {
+        def target = sourceMetadataDir.get().asFile
+        target.mkdirs()
+        metadata.each { source -> new File(target, source.name.substring(1)).bytes = source.bytes }
+    }
+}
+
+// Use the files that produced the local build, including sources not yet in Git.
+tasks.register('sourceBundle', Zip) {
+    group = 'distribution'
+    description = 'Packages the local build inputs, tests, SDK, examples and documentation without game instances.'
+    archiveBaseName = 'castbound-source'
+    destinationDirectory = layout.buildDirectory.dir('distributions')
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    includeEmptyDirs = false
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+    from(sourceMetadata) {
+        include 'gitignore', 'gitattributes'
+        rename { '.' + it }
+    }
+    from(projectDir) {
+        include 'build.gradle', 'settings.gradle', 'gradle.properties', 'gradlew', 'gradlew.bat'
+        include 'gradle/**', 'src/**', 'addons/*/src/**', 'docs/**', 'examples/**', 'tools/*.java'
+        include 'sdk/*.gradle', 'sdk/schemas/**', 'sdk/kubejs/**', 'sdk/tests/**'
+        include '.run/Castbound Client.run.xml'
+        include 'README.md', 'CHANGELOG.md', 'LICENSE', 'TEMPLATE_LICENSE.txt', 'THIRD_PARTY_NOTICES.md'
+        exclude 'docs/project-status.md', 'docs/architecture-roadmap.md'
+        exclude '**/.gradle/**', '**/.idea/**', '**/build/**', '**/run/**', '**/runs/**', '**/logs/**'
+        filesMatching('gradlew') { permissions { unix('rwxr-xr-x') } }
+    }
+}

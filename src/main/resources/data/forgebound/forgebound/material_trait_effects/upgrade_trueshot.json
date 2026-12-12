@@ -1,0 +1,6 @@
+{
+  "action": "precise_shot",
+  "amount": 0.18,
+  "level_cap": 3,
+  "scope": {"amount_stat": {"model": "forgebound:ranged_actions", "stat": "upgrade_trueshot"}}
+}

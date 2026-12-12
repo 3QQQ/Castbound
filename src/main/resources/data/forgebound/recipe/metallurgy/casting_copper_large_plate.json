@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:large_plate_cast"
+  },
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 1152
+  },
+  "result": {
+    "id": "forgebound:data_plate",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_large_plate"
+    }
+  },
+  "cooling_ticks": 50
+}

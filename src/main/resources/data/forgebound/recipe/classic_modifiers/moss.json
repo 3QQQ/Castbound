@@ -1,0 +1,7 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "moss",
+  "materials": [
+    {"ingredient": {"tag": "forgebound:modifiers/moss"}, "units": 1}
+  ]
+}

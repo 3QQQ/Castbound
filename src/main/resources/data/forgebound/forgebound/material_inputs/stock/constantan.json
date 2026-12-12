@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/constantan",
+  "items": [
+    "immersiveengineering:plate_constantan"
+  ],
+  "tags": [
+    "c:ingots/constantan"
+  ],
+  "model": "forgebound:common_metal_head"
+}

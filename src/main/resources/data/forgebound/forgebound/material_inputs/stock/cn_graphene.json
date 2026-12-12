@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/cn_graphene",
+  "items": [
+    "createnuclear:graphene"
+  ],
+  "model": "forgebound:composite_binding",
+  "definition": {
+    "category": "composite",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/structural_metal",
+    "properties": {},
+    "nominal_mass_fractions": {
+      "C": 1
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "action": "target_damage",
+  "when": "armor_coverage",
+  "amount": 1.6,
+  "scope": {"amount_stat": {"model": "forgebound:target_actions", "stat": "knightmetal_valiant"}},
+  "level_cap": 3
+}

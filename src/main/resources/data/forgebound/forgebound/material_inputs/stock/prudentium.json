@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/prudentium",
+  "items": [
+    "mysticalagriculture:prudentium_essence"
+  ],
+  "model": "forgebound:essence_focus"
+}

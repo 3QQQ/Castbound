@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "modifier_textures": {
+    "knockback": "forgebound:item/bolt/piston_bolt_effect",
+    "fiery": "forgebound:item/bolt/blaze_bolt_effect",
+    "necrotic": "forgebound:item/bolt/necrotic_bolt_effect"
+  },
+  "textures": {
+    "particle": "forgebound:item/bolt/copper_bolt_head"
+  },
+  "head": {
+    "fallback": "forgebound:item/bolt/copper_bolt_head",
+    "materials": {
+      "forgebound:c11000_annealed": "forgebound:item/bolt/copper_bolt_head"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/bolt/wood_bolt_shaft_feather"
+  }
+}

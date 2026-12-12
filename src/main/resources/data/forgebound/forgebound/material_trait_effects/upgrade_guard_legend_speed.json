@@ -1,0 +1,12 @@
+{
+  "action": "hurt_status",
+  "when": "block",
+  "effect": "minecraft:speed",
+  "duration_ticks": 200,
+  "combat": {
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "legend_buff_ticks"},
+      "duration_stat_base_only": true
+    }
+  }
+}

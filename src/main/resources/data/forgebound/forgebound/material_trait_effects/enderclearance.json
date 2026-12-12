@@ -1,0 +1,7 @@
+{
+  "action": "attacker_displace",
+  "when": "block",
+  "amount": 8,
+  "scope": {"chance_stat": {"model": "forgebound:retaliation_actions", "stat": "enderclearance_chance"}, "amount_stat": {"model": "forgebound:retaliation_actions", "stat": "enderclearance_amount"}},
+  "chance": 0.25
+}

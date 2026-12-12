@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "hatchet",
+  "material": {
+    "item": "minecraft:cactus"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:cactus_hatchet_head"
+    }
+  }
+}

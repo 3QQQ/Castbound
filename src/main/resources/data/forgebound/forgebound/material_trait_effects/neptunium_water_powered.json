@@ -1,0 +1,6 @@
+{
+  "action": "reduce_wear",
+  "when": "wet",
+  "amount": 0.75,
+  "scope": {"wet_wear": {"wading": 0.5, "rain": 0.3}}
+}

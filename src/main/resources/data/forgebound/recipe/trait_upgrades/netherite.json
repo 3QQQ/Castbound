@@ -1,0 +1,8 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:netherite",
+  "ingredients": [
+    {"item": "minecraft:netherite_upgrade_smithing_template"},
+    {"tag": "c:ingots/netherite"}
+  ]
+}

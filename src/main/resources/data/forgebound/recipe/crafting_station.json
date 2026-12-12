@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["C"],
+  "key": {"C": {"item": "minecraft:crafting_table"}},
+  "result": {"id": "forgebound:crafting_station"}
+}

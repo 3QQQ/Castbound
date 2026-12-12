@@ -1,0 +1,30 @@
+{
+  "materials": [
+    "forgebound:element_ingot/po",
+    "forgebound:element_ingot/ra",
+    "forgebound:element_ingot/th",
+    "forgebound:element_ingot/u",
+    "forgebound:stock/createatomic_refined_uranium",
+    "forgebound:stock/er_blutonium",
+    "forgebound:stock/he_uranium",
+    "forgebound:stock/le_uranium",
+    "forgebound:stock/neptunium",
+    "forgebound:stock/ouranium",
+    "forgebound:stock/uranium",
+    "forgebound:stock/uranium_235",
+    "forgebound:stock/uranium_238",
+    "forgebound:stock/yellorium",
+    "forgebound:element_ingot/pu",
+    "forgebound:stock/mysticalextendedtier_ouranium_gemstone",
+    "forgebound:stock/stellaris_neptunium_ingot",
+    "forgebound:stock/mysticalextendedtier_ouranium_crystal"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:radioactive",
+      "roles": [
+        "head"
+      ]
+    }
+  ]
+}

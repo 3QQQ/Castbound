@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/refined_glowstone",
+  "bindings": [
+    {
+      "trait": "forgebound:luminous",
+      "roles": [
+        "head",
+        "limb"
+      ]
+    }
+  ]
+}

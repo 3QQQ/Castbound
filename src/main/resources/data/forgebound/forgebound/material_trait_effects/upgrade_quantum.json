@@ -1,0 +1,9 @@
+{
+  "action": "pierce",
+  "amount": 1,
+  "chance": 0.15,
+  "scope": {
+    "chance_stat": {"model": "forgebound:stock_actions", "stat": "armor_pierce_chance"},
+    "amount_stat": {"model": "forgebound:combat_actions", "stat": "quantum_armor_bypass"}
+  }
+}

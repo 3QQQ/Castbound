@@ -1,0 +1,41 @@
+{
+  "parent": "forgebound:item/defense/shield",
+  "loader": "forgebound:tool_layers",
+  "textures": {
+    "particle": "forgebound:item/defense/plate/shield/core_tconstruct_wood"
+  },
+  "head": {
+    "fallback": "forgebound:item/defense/plate/shield/core_tconstruct_wood",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/defense/plate/shield/core_tconstruct_wood"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/defense/plate/shield/plating_tconstruct_copper",
+    "materials": {
+      "forgebound:c11000_annealed": "forgebound:item/defense/plate/shield/plating_tconstruct_copper",
+      "forgebound:iron_element_reference": "forgebound:item/defense/plate/shield/plating_tconstruct_iron"
+    }
+  },
+  "broken_head": {
+    "fallback": "forgebound:item/defense/plate/shield/core_broken_tconstruct_wood",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/defense/plate/shield/core_broken_tconstruct_wood"
+    }
+  },
+  "broken_handle": {
+    "fallback": "forgebound:item/defense/plate/shield/plating_broken_tconstruct_copper",
+    "materials": {
+      "forgebound:c11000_annealed": "forgebound:item/defense/plate/shield/plating_broken_tconstruct_copper",
+      "forgebound:iron_element_reference": "forgebound:item/defense/plate/shield/plating_broken_tconstruct_iron"
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "forgebound:blocking": 1
+      },
+      "model": "forgebound:item/defense/plate_shield_blocking"
+    }
+  ]
+}

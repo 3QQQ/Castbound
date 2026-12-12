@@ -1,0 +1,6 @@
+{
+  "drops": ["chemica:raw_silver"],
+  "silk_touch_drops": ["chemica:deepslate_silver_ore"],
+  "tool": "minecraft:iron_pickaxe",
+  "tier": 3
+}

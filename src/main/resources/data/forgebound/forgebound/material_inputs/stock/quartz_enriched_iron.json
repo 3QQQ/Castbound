@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/quartz_enriched_iron",
+  "items": [
+    "refinedstorage:quartz_enriched_iron"
+  ],
+  "model": "forgebound:common_metal_head"
+}

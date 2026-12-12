@@ -1,0 +1,17 @@
+{
+  "machines": {
+    "sophisticatedstorage:storage_tier_upgrade": {},
+    "sophisticatedstorage:storage_tier_upgrade_shapeless": {},
+    "sophisticatedstorage:double_chest_tier_upgrade": {},
+    "sophisticatedstorage:double_chest_tier_upgrade_shapeless": {},
+    "sophisticatedstorage:generic_wood_storage": {},
+    "sophisticatedstorage:shulker_box_from_chest": {},
+    "sophisticatedstorage:shulker_box_from_vanilla_shapeless": {}
+  },
+  "format": {
+    "result": "result",
+    "process": 0,
+    "result_policy": "native_process",
+    "inputs": []
+  }
+}

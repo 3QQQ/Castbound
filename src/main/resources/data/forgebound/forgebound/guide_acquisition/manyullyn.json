@@ -1,0 +1,10 @@
+{
+  "items": [
+    "forgebound:manyullyn_ingot"
+  ],
+  "fluids": [
+    "forgebound:molten_manyullyn"
+  ],
+  "description": "guide.forgebound.acquire.manyullyn",
+  "related": []
+}

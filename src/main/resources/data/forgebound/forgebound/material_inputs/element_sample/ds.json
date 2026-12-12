@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/ds",
+  "items": [
+    "chemlib:darmstadtium"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "Ds": 1
+    }
+  }
+}

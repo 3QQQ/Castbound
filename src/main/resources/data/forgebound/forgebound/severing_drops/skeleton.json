@@ -1,0 +1,11 @@
+{
+  "entity": "minecraft:skeleton",
+  "drops": [
+    {
+      "item": "minecraft:skeleton_skull",
+      "chance_per_level": 0.06,
+      "looting_bonus": 0.01,
+      "unique": true
+    }
+  ]
+}

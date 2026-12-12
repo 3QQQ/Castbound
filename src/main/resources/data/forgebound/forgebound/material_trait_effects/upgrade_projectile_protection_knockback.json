@@ -1,0 +1,7 @@
+{
+  "action": "defense_attribute",
+  "amount": 0.05,
+  "level_cap": 3,
+  "held_or_worn": true,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "projectile_knockback_resistance"}, "defense_attribute": "knockback_resistance"}
+}

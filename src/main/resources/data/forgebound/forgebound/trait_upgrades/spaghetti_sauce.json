@@ -1,0 +1,4 @@
+{
+  "traits": {"forgebound:equipment_food_saturation": 1},
+  "targets": ["coatable"]
+}

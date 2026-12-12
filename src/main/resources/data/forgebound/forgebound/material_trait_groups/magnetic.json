@@ -1,0 +1,23 @@
+{
+  "materials": [
+    "forgebound:stock/black_iron",
+    "forgebound:stock/carminite",
+    "forgebound:stock/cast_iron_ingot",
+    "forgebound:stock/compressed_iron",
+    "forgebound:stock/crimson_iron",
+    "forgebound:stock/excessive_evil_infused_iron",
+    "forgebound:stock/ferricore",
+    "forgebound:stock/fiery",
+    "forgebound:stock/ironwood",
+    "forgebound:stock/quartz_enriched_iron",
+    "forgebound:stock/twilightforest_wrought_iron_bar"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:magnetic",
+      "roles": [
+        "head"
+      ]
+    }
+  ]
+}

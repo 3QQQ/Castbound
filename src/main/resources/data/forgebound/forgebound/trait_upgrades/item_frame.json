@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:equipment_item_frame": 1
+  },
+  "targets": [
+    "helmet"
+  ]
+}

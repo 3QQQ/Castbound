@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_lumberjack": 1
+  },
+  "targets": [
+    "small_axe"
+  ],
+  "max_level": 1
+}

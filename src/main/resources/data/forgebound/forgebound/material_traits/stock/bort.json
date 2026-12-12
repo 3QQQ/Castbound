@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/bort",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

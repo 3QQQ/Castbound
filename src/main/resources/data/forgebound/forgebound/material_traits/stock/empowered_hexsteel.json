@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/empowered_hexsteel",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

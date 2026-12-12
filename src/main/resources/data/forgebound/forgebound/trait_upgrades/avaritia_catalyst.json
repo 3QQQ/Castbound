@@ -1,0 +1,10 @@
+{
+  "targets": [
+    "handheld",
+    "ranged",
+    "shield"
+  ],
+  "slot_cost": 0,
+  "slots_granted": 5,
+  "max_level": 1
+}

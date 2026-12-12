@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:magma_cream",
+    {
+      "id": "#c:ingots/cinderslime",
+      "required": false
+    }
+  ]
+}

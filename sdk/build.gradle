@@ -1,0 +1,331 @@
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
+import java.awt.image.BufferedImage
+import javax.imageio.ImageIO
+
+def inputs = providers
+def readJson = { File source -> new JsonSlurper().parse(source, 'UTF-8') }
+def schema = providers.provider { readJson(file('schemas/forgebound-v1.schema.json')).'$defs' }
+// Only public entry points can be loaded as data files. Helpers such as "id"
+// and "term" are meaningful inside another schema, never as pack directories.
+def publicSchemas = providers.provider {
+    def definitions = schema.get()
+    def prefix = './forgebound-v1.schema.json#/$defs/'
+    fileTree('schemas').include('*.schema.json').exclude('forgebound-v1.schema.json').files.collect { entry ->
+        def reference = readJson(entry).'$ref'
+        if (!(reference instanceof String) || !reference.startsWith(prefix) || !definitions.containsKey(reference.substring(prefix.size()))) {
+            throw new GradleException("Invalid schema entry point: ${entry.name}")
+        }
+        reference.substring(prefix.size())
+    }.toSet()
+}
+
+def setting = { String key ->
+    def value = inputs.gradleProperty(key).orNull
+    if (!value) throw new GradleException("Missing -P${key}")
+    value
+}
+
+// Validates the keywords used by the bundled schemas. Minecraft's codecs still
+// validate registry references, material inheritance and cross-file rules.
+def validate
+validate = { Map definition, Object value, String location, Map definitions, List errors ->
+    if (definition.'$ref') {
+        validate(definitions[definition.'$ref'.split('/').last()] as Map, value, location, definitions, errors)
+        return
+    }
+    if (definition.containsKey('const') && definition['const'] != value) errors << "${location}: expected ${definition['const']}"
+    if (definition.enum && !definition.enum.contains(value)) errors << "${location}: expected one of ${definition.enum}"
+    def type = definition.type
+    boolean matches = type == null || switch (type) {
+        case 'object' -> value instanceof Map
+        case 'array' -> value instanceof List
+        case 'integer' -> value instanceof Number && value.toBigDecimal().stripTrailingZeros().scale() <= 0
+        case 'number' -> value instanceof Number
+        case 'boolean' -> value instanceof Boolean
+        case 'string' -> value instanceof String
+        default -> false
+    }
+    if (!matches) {
+        errors << "${location}: expected ${type}"
+        return
+    }
+    if (value instanceof Map) {
+        if (definition.minProperties != null && value.size() < definition.minProperties) errors << "${location}: too few properties"
+        if (definition.maxProperties != null && value.size() > definition.maxProperties) errors << "${location}: too many properties"
+        definition.dependentRequired?.each { key, fields ->
+            if (value.containsKey(key)) fields.each { field ->
+                if (!value.containsKey(field)) errors << "${location}: ${key} requires ${field}"
+            }
+        }
+        (definition.required ?: []).each { key ->
+            if (!value.containsKey(key)) errors << "${location}: missing ${key}"
+        }
+        value.each { key, child ->
+            if (definition.propertyNames instanceof Map) {
+                validate(definition.propertyNames as Map, key, "${location}.${key} (key)", definitions, errors)
+            }
+            def rule = definition.properties?.get(key)
+            if (rule == null && definition.additionalProperties instanceof Map) rule = definition.additionalProperties
+            if (rule instanceof Map) validate(rule, child, "${location}.${key}", definitions, errors)
+            else if (rule == null && definition.additionalProperties == false) errors << "${location}: unknown field ${key}"
+        }
+    } else if (value instanceof List) {
+        if (definition.minItems != null && value.size() < definition.minItems) errors << "${location}: too few entries"
+        if (definition.maxItems != null && value.size() > definition.maxItems) errors << "${location}: too many entries"
+        if (definition.uniqueItems && new HashSet(value).size() != value.size()) errors << "${location}: duplicate entries"
+        if (definition.contains instanceof Map) {
+            int matched = value.count { child -> matchesRule(definition.contains as Map, child, location, definitions, validate) }
+            if (matched < (definition.minContains == null ? 1 : definition.minContains) ||
+                    (definition.maxContains != null && matched > definition.maxContains)) {
+                errors << "${location}: invalid number of matching entries (${matched}) for ${definition.contains}"
+            }
+        }
+        if (definition.items instanceof Map) value.eachWithIndex { child, index ->
+            validate(definition.items as Map, child, "${location}[${index}]", definitions, errors)
+        }
+    } else if (value instanceof Number) {
+        if (definition.minimum != null && value < definition.minimum) errors << "${location}: below minimum"
+        if (definition.maximum != null && value > definition.maximum) errors << "${location}: above maximum"
+        if (definition.exclusiveMinimum != null && value <= definition.exclusiveMinimum) errors << "${location}: below exclusive minimum"
+        if (definition.exclusiveMaximum != null && value >= definition.exclusiveMaximum) errors << "${location}: above exclusive maximum"
+    } else if (value instanceof String) {
+        if (definition.minLength != null && value.length() < definition.minLength) errors << "${location}: too short"
+        if (definition.maxLength != null && value.length() > definition.maxLength) errors << "${location}: too long"
+        if (definition.pattern && !(value =~ definition.pattern).find()) errors << "${location}: invalid format"
+    }
+    (definition.allOf ?: []).each { rule -> validate(rule as Map, value, location, definitions, errors) }
+    if (definition.oneOf && definition.oneOf.count { rule ->
+        matchesRule(rule as Map, value, location, definitions, validate)
+    } != 1) {
+        errors << "${location}: expected exactly one schema alternative"
+    }
+    if (definition.anyOf && !definition.anyOf.any { rule -> matchesRule(rule as Map, value, location, definitions, validate) }) {
+        def alternatives = definition.anyOf.collect { rule -> rule.required?.join(' + ') ?: '[schema condition]' }
+        errors << "${location}: expected ${alternatives.join(' or ')}"
+    }
+    if (definition['not'] && matchesRule(definition['not'] as Map, value, location, definitions, validate)) {
+        def forbidden = definition['not'].required?.join(' + ') ?: 'schema condition'
+        errors << "${location}: unexpected ${forbidden}"
+    }
+    if (definition['if']) {
+        def branch = matchesRule(definition['if'] as Map, value, location, definitions, validate) ? 'then' : 'else'
+        def rule = definition[branch]
+        if (rule) validate(rule as Map, value, location, definitions, errors)
+    }
+}
+
+static boolean matchesRule(Map definition, Object value, String location, Map definitions, Closure validate) {
+    def errors = []
+    validate(definition, value, location, definitions, errors)
+    return errors.isEmpty()
+}
+
+// These keys are local to one survey. Registry and pack references need the running server.
+static void validateSurveyLinks(Map survey, String location, List errors) {
+    def terms = new HashSet<String>()
+    survey.terms.eachWithIndex { term, index ->
+        if (!terms.add(term.id)) errors << "${location}.terms[${index}]: duplicate term ${term.id}"
+    }
+    def materials = new HashSet<String>()
+    survey.materials.eachWithIndex { material, index ->
+        if (!materials.add(material.id)) errors << "${location}.materials[${index}]: duplicate material ${material.id}"
+        material.terms?.each { term ->
+            if (!terms.contains(term)) errors << "${location}.materials[${index}]: unknown term ${term}"
+        }
+    }
+    def modifiers = new HashSet<String>()
+    survey.modifiers?.entries?.eachWithIndex { modifier, index ->
+        String key = modifier.edition + '/' + modifier.id
+        if (!modifiers.add(key)) errors << "${location}.modifiers.entries[${index}]: duplicate modifier ${key}"
+    }
+}
+
+static void validateElements(Map table, String location, List errors) {
+    def numbers = new HashSet<Integer>()
+    def symbols = new HashSet<String>()
+    table.elements.eachWithIndex { element, index ->
+        def path = "${location}.elements[${index}]"
+        if (!numbers.add(element.atomic_number.intValue())) errors << "${path}: duplicate atomic number ${element.atomic_number}"
+        if (!symbols.add(element.symbol)) errors << "${path}: duplicate symbol ${element.symbol}"
+        if (element.representative_isotope_mass_number != null && element.representative_isotope_mass_number < element.atomic_number) {
+            errors << "${path}: isotope mass number below atomic number"
+        }
+        String weight = element.standard_atomic_weight
+        if (weight != null) {
+            def values = weight.startsWith('[') ? weight.substring(1, weight.length() - 1).split(',') : [weight.tokenize('(').first()]
+            double low = Double.parseDouble(values[0])
+            double high = Double.parseDouble(values[values.size() - 1])
+            if (low <= 0 || high < low || !Double.isFinite(high)) errors << "${path}: invalid atomic weight ${weight}"
+        }
+    }
+}
+
+static String canonicalId(String id) {
+    return id.contains(':') ? id : 'minecraft:' + id
+}
+
+static void validateBalance(Map balance, String location, List errors) {
+    for (int i = 1; i < balance.positions.size(); i++) {
+        if (balance.positions[i] <= balance.positions[i - 1]) errors << "${location}.positions[${i}]: positions must increase"
+    }
+    def models = new HashSet<String>()
+    balance.power_bands?.eachWithIndex { band, index ->
+        def path = "${location}.power_bands[${index}]"
+        band.models.each { model ->
+            if (!models.add(canonicalId(model))) errors << "${path}: duplicate model ${model}"
+        }
+        band.stats.each { stat, rule ->
+            rule.tiers?.eachWithIndex { bounds, tier ->
+                if (bounds[0] > bounds[1]) errors << "${path}.stats.${stat}.tiers[${tier}]: reversed range"
+            }
+            rule.position_ranges?.each { tier, bounds ->
+                if (bounds[0] > bounds[1]) errors << "${path}.stats.${stat}.position_ranges.${tier}: reversed range"
+            }
+        }
+    }
+    balance.stock_stat_profiles?.each { stat, group ->
+        def materials = new HashSet<String>()
+        group.profiles.each { name, profile ->
+            profile.materials.each { material ->
+                if (!materials.add(canonicalId(material))) errors << "${location}.stock_stat_profiles.${stat}.profiles.${name}: duplicate material ${material}"
+            }
+        }
+    }
+}
+
+def validateDocument = { String kind, Object payload, String relative, Map definitions, List errors ->
+    int before = errors.size()
+    validate(definitions[kind] as Map, payload, relative, definitions, errors)
+    if (errors.size() != before) return
+    if (kind == 'material_surveys') validateSurveyLinks(payload, relative, errors)
+    if (kind == 'elements.json') validateElements(payload, relative, errors)
+    if (kind == 'acquisition_balance.json') validateBalance(payload, relative, errors)
+    if (kind in ['elements.json', 'acquisition_balance.json'] && relative != "data/forgebound/forgebound/${kind}") {
+        errors << "${relative}: the server reads this table at data/forgebound/forgebound/${kind}"
+    }
+    // EnchantingTableBlock.BOOKSHELF_OFFSETS has two rings of 16 positions in 1.21.1.
+    if (kind == 'acquisition_infusion_setups' && payload.shelves.values().sum(0) > 32) {
+        errors << "${relative}.shelves: at most 32 shelf positions in Minecraft 1.21.1"
+    }
+}
+
+tasks.register('verifySchemas') {
+    group = 'verification'
+    description = 'Verifies the public schema entry points and positive and negative data samples.'
+    doLast {
+        def definitions = schema.get()
+        def roots = publicSchemas.get()
+        def samples = readJson(file('tests/pack-validation.json'))
+        samples.each { sample ->
+            if (!roots.contains(sample.kind)) throw new GradleException("Missing schema for ${sample.kind}")
+            def errors = []
+            validateDocument(sample.kind, sample.document, sample.path ?: "data/forgebound/forgebound/${sample.kind}", definitions, errors)
+            if (sample.error ? !errors.any { it.toString().contains(sample.error) } : !errors.isEmpty()) {
+                throw new GradleException("${sample.name}: expected ${sample.error ?: 'valid'}, got ${errors}")
+            }
+        }
+        logger.lifecycle("Verified ${roots.size()} public schemas and ${samples.size()} samples.")
+    }
+}
+
+tasks.register('checkPack') {
+    group = 'verification'
+    description = 'Checks Castbound SDK JSON definitions in an unpacked data pack or add-on resources directory.'
+    doLast {
+        File root = file(setting('packDir'))
+        if (!root.isDirectory() || !new File(root, 'data').isDirectory()) {
+            throw new GradleException("Expected a resources directory containing data/: ${root}")
+        }
+        def definitions = schema.get()
+        def roots = publicSchemas.get()
+        def errors = []
+        int checked = 0
+        int parsedOnly = 0
+        def skipped = new TreeMap<String, Integer>()
+        fileTree(root).include('data/**/*.json', 'pack.mcmeta').files.sort().each { source ->
+            def relative = root.toPath().relativize(source.toPath()).toString().replace('\\', '/')
+            try {
+                def payload = readJson(source)
+                def match = relative =~ /^data\/[^\/]+\/(forgebound(?:_[a-z0-9_.-]+)?)\/([^\/]+)(?:\/.*\.json)?$/
+                def kind = match.matches() ? (match.group(1) == 'forgebound' ? match.group(2) : match.group(1) + ':' + match.group(2)) : null
+                if (kind == null && relative.contains('/recipe/') && payload instanceof Map
+                        && payload.type instanceof String && payload.type ==~ /^forgebound(?:_[a-z0-9_.-]+)?:.+$/) {
+                    kind = payload.type.startsWith('forgebound:') ? payload.type.substring('forgebound:'.length()) : payload.type
+                }
+                if (kind == null) {
+                    parsedOnly++
+                } else if (!roots.contains(kind)) {
+                    skipped[kind] = (skipped[kind] ?: 0) + 1
+                } else {
+                    checked++
+                    validateDocument(kind, payload, relative, definitions, errors)
+                }
+            } catch (Exception error) {
+                errors << "${relative}: ${error.message}"
+            }
+        }
+        logger.lifecycle("Skipped ${skipped.values().sum(0)} unsupported Castbound definitions ${skipped}. Parsed ${parsedOnly} other JSON files.")
+        if (!errors.isEmpty()) {
+            logger.lifecycle("Checked ${checked} Castbound definitions in ${root}")
+            throw new GradleException(errors.join(System.lineSeparator()))
+        }
+        logger.lifecycle("Validated ${checked} Castbound definitions in ${root}")
+    }
+}
+
+tasks.register('newMaterial') {
+    group = 'forgebound'
+    description = 'Writes a material skeleton with an empty observation set.'
+    doLast {
+        File root = file(setting('packDir'))
+        def id = setting('materialId')
+        if (!(id ==~ /[a-z0-9_.-]+:[a-z0-9_-]+(?:\/[a-z0-9_-]+)*/)) {
+            throw new GradleException('Use a namespaced material ID such as example:specimen')
+        }
+        def (namespace, key) = id.tokenize(':')
+        if (!root.isDirectory() || namespace in ['.', '..']) throw new GradleException('Invalid pack directory or namespace')
+        def source = [category: setting('materialCategory'),
+                      state: inputs.gradleProperty('materialState').getOrElse('unspecified'),
+                      properties: new LinkedHashMap()]
+        def errors = []
+        validate(schema.get().materials, source, id, schema.get(), errors)
+        if (!errors.isEmpty()) throw new GradleException(errors.join(System.lineSeparator()))
+        File output = new File(root, "data/${namespace}/forgebound/materials/${key}.json")
+        if (output.exists()) throw new GradleException("Material already exists: ${output}")
+        output.parentFile.mkdirs()
+        output.setText(JsonOutput.prettyPrint(JsonOutput.toJson(source)) + '\n', 'UTF-8')
+        logger.lifecycle("Created ${output}")
+    }
+}
+
+tasks.register('tintLayer') {
+    group = 'forgebound'
+    description = 'Tints a supplied grayscale equipment layer using a hex color, preserving its alpha channel.'
+    doLast {
+        File source = file(setting('textureInput'))
+        File output = file(setting('textureOutput'))
+        if (output.exists()) throw new GradleException("Output already exists: ${output}")
+        def tint = setting('textureColor')
+        if (!(tint ==~ /[a-fA-F0-9]{6}/)) throw new GradleException('Provide a six-digit RGB color')
+        def rgb = Integer.parseInt(tint, 16)
+        def original = ImageIO.read(source)
+        if (original == null) throw new GradleException("Unreadable bitmap: ${source}")
+        def tinted = new BufferedImage(original.width, original.height, BufferedImage.TYPE_INT_ARGB)
+        for (int y = 0; y < original.height; y++) {
+            for (int x = 0; x < original.width; x++) {
+                int pixel = original.getRGB(x, y)
+                int gray = Math.round(0.2126F * ((pixel >>> 16) & 255) +
+                        0.7152F * ((pixel >>> 8) & 255) + 0.0722F * (pixel & 255))
+                int red = Math.round(((rgb >>> 16) & 255) * gray / 255F)
+                int green = Math.round(((rgb >>> 8) & 255) * gray / 255F)
+                int blue = Math.round((rgb & 255) * gray / 255F)
+                int outputPixel = ((pixel >>> 24) << 24) | (red << 16) | (green << 8) | blue
+                tinted.setRGB(x, y, outputPixel)
+            }
+        }
+        output.parentFile?.mkdirs()
+        if (!ImageIO.write(tinted, 'png', output)) throw new GradleException('No PNG writer available')
+        logger.lifecycle("Created ${output}")
+    }
+}

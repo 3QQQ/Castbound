@@ -1,0 +1,5 @@
+{
+  "action": "auto_light",
+  "when": "worn",
+  "amount": 2
+}

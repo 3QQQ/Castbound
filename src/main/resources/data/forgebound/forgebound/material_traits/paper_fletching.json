@@ -1,0 +1,4 @@
+{
+  "material": "forgebound:paper",
+  "bindings": [{"trait": "forgebound:weak", "models": ["forgebound:ranged_leaf_fletching"]}]
+}

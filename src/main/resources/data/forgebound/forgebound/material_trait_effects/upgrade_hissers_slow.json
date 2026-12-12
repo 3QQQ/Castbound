@@ -1,0 +1,10 @@
+{
+  "action": "status",
+  "when": "melee_damage",
+  "effect": "minecraft:slowness",
+  "duration_ticks": 24,
+  "combat": {
+    "target_tag": "forgebound:upgrade_hissers",
+    "hit_status": {"duration_stat": {"model": "forgebound:status_actions", "stat": "hissers_slow_ticks"}, "duration_stat_base_only": true, "amplifier": 1}
+  }
+}

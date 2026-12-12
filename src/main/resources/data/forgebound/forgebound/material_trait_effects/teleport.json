@@ -1,0 +1,6 @@
+{
+  "action": "teleport",
+  "when": "sneaking",
+  "amount": 6,
+  "interval_ticks": 80
+}

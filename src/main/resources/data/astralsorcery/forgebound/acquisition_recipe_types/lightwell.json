@@ -1,0 +1,9 @@
+{
+  "result": "generated_fluid",
+  "result_kind": "fluid",
+  "result_policy": "native_process",
+  "live_recipes": true,
+  "minimum_tier": 2,
+  "process": 0,
+  "inputs": []
+}

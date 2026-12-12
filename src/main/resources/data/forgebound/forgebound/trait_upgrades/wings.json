@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_wings": 1
+  },
+  "targets": [
+    "chestplate"
+  ],
+  "slot_cost": 2
+}

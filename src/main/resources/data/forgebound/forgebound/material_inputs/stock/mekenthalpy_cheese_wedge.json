@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/mekenthalpy_cheese_wedge",
+  "items": ["mekenthalpy:cheese_wedge"],
+  "model": "forgebound:armor_maille",
+  "definition": {
+    "category": "organic",
+    "state": "confirmed_game_stock",
+    "properties": {}
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "action": "experience",
+  "when": "block_or_kill",
+  "amount": 0.5,
+  "scope": {"amount_stat": {"model": "forgebound:reward_actions", "stat": "experienced_xp_bonus"}, "chance_stat": {"model": "forgebound:stock_actions", "stat": "experience_chance"}}
+}

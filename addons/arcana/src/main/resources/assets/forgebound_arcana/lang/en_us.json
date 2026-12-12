@@ -1,0 +1,18 @@
+{
+  "item.forgebound_arcana.astral_gold_ingot": "Astral Gold Ingot",
+  "item.forgebound_arcana.soul_seal": "Soul Seal",
+  "item.forgebound_arcana.resonance_rune": "Resonance Rune",
+  "item.forgebound_arcana.mana_dust": "Mana Dust",
+  "item.forgebound_arcana.molten_astral_gold_bucket": "Molten Astral Gold Bucket",
+  "fluid_type.forgebound_arcana.molten_astral_gold": "Molten Astral Gold",
+  "block.forgebound_arcana.molten_astral_gold": "Molten Astral Gold",
+  "block.forgebound_arcana.soul_forge": "Soul Forge",
+  "material.forgebound_arcana.astral_gold": "Astral Gold",
+  "part.forgebound_arcana.soulforged_pickaxe_head": "Soulforged Pickaxe Head",
+  "tool.forgebound_arcana.soulforged_pickaxe": "Soulforged Pickaxe",
+  "forgebound_arcana.mana": "Rune mana %s / %s",
+  "forgebound_arcana.requires_levels": "Soul forging requires 2 experience levels.",
+  "forgebound_arcana.acquisition": "Alloy molten gold and emerald in a smeltery. Cast an ingot, then use it on a Soul Forge with a Soul Seal in your off hand and 2 levels.",
+  "forgebound_arcana.rune_use": "Inscribe gear with a Resonance Rune at a Soul Forge. Mana Dust replenishes rune mana.",
+  "tag.item.forgebound_arcana.repair_materials.astral_gold": "Astral Gold Repair Materials"
+}

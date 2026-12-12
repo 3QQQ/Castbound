@@ -1,0 +1,5 @@
+{
+  "action": "swim_speed",
+  "amount": 0.1,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "turtles_grace_swim"}}
+}

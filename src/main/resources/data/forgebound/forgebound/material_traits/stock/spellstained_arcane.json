@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/spellstained_arcane",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "materials": ["forgebound:obsidian_chaiten"],
+  "model": "forgebound:common_tool_head",
+  "templates": [
+    { "pattern": "knife_blade", "chassis": ["forgebound:dagger", "forgebound:throwing_knife"] },
+    { "pattern": "chisel", "chassis": ["forgebound:chisel"] }
+  ]
+}

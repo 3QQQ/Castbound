@@ -1,0 +1,21 @@
+{
+  "type": "forgebound:hoe",
+  "assembly_heads": [
+    "forgebound:iron_hoe_head"
+  ],
+  "head_models": [
+    "forgebound:iron_hoe_head"
+  ],
+  "handle_models": [
+    "forgebound:hoe_handle",
+    "forgebound:wooden_handle"
+  ],
+  "mineable": "minecraft:mineable/hoe",
+  "incorrect_for_drops": "minecraft:incorrect_for_iron_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 1,
+  "attack_damage_modifier": 0,
+  "material_attack_speed": true,
+  "attack_speed_modifier": -1,
+  "material_harvest": true
+}

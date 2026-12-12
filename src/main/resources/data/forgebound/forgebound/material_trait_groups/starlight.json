@@ -1,0 +1,14 @@
+{
+  "materials": [
+    "forgebound:stock/ifmup_star_ether_alloy",
+    "forgebound:stock/starcore"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:starlight",
+      "roles": [
+        "head"
+      ]
+    }
+  ]
+}

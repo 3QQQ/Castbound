@@ -1,0 +1,7 @@
+{
+  "result": "output.resource",
+  "minimum_tier": 3,
+  "process": 0,
+  "result_policy": "native_process",
+  "inputs": []
+}

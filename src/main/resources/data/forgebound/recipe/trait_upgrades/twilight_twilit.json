@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [{"type":"neoforge:mod_loaded", "modid":"twilightforest"}],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:twilight_twilit",
+  "ingredients": [
+    {"item":"twilightforest:fiery_ingot"},
+    {"item":"twilightforest:fiery_ingot"},
+    {"item":"twilightforest:fiery_ingot"},
+    {"item":"twilightforest:steeleaf_ingot"},
+    {"item":"twilightforest:naga_scale"}
+  ]
+}

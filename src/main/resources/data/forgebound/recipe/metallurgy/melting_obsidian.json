@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "item": "minecraft:obsidian"
+  },
+  "fluid": {
+    "id": "forgebound:molten_obsidian",
+    "amount": 288
+  },
+  "temperature": 800
+}

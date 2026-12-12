@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:spyglass"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "forgebound:blank_pattern"
+    }
+  ],
+  "result": {
+    "id": "forgebound_integration:material_analyzer",
+    "count": 1
+  }
+}

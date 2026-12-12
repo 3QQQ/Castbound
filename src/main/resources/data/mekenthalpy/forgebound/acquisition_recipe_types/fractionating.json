@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "result": "light",
+      "process": 0,
+      "inputs": [
+        {
+          "field": "input",
+          "kind": "fluid"
+        }
+      ],
+      "result_kind": "fluid",
+      "minimum_tier": 4
+    },
+    {
+      "result": "heavy",
+      "process": 0,
+      "inputs": [
+        {
+          "field": "input",
+          "kind": "fluid"
+        }
+      ],
+      "result_kind": "fluid",
+      "minimum_tier": 4
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "targets": [
+    "helmet"
+  ],
+  "traits": {
+    "forgebound_integration:thaumic_senses": 1
+  },
+  "conflicts": [
+    "forgebound_integration:thaumic_vision"
+  ]
+}

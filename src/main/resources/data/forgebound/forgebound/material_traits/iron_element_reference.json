@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:iron_element_reference",
+  "bindings": [
+    {
+      "trait": "forgebound:reinforced",
+      "level": 1,
+      "merge": "max"
+    }
+  ]
+}

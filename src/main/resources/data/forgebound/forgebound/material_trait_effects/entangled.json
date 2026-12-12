@@ -1,0 +1,11 @@
+{
+  "action": "context_stats",
+  "amount": 0.12,
+  "equipped": {
+    "stat_conditions": [{"when": "always", "channels": ["mining"],
+    "amount_stats": {
+      "mining": {"model": "forgebound:context_actions", "stat": "entangled_mining"}
+    }}],
+    "unequip_damage": 1
+  }
+}

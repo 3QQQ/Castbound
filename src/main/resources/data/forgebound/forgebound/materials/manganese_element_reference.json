@@ -1,0 +1,20 @@
+{
+  "category": "element",
+  "state": "elemental_density_reference",
+  "nominal_mass_fractions": {
+    "Mn": 1
+  },
+  "properties": {
+    "forgebound:density": {
+      "value": 7440,
+      "unit": "kg/m3",
+      "source": "NIST X-Ray Mass Attenuation Coefficients",
+      "conditions": "Nominal elemental media density for the NIST attenuation evaluation, converted from g/cm3. No specimen state or temperature is specified.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html",
+        "locator": "Table 1, Mn (Z = 25)"
+      }
+    }
+  }
+}

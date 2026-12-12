@@ -1,0 +1,7 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "flux",
+  "ingredients": [
+    {"tag": "forgebound:modifiers/flux_batteries"}
+  ]
+}

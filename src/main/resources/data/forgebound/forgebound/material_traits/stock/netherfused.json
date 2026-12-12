@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/netherfused",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

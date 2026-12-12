@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/ac",
+  "items": [
+    "chemlib:actinium"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "Ac": 1
+    }
+  }
+}

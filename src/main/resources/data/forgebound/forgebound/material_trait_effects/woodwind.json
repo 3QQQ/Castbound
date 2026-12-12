@@ -1,0 +1,10 @@
+{
+  "action": "projectile_stats",
+  "level_cap": 2,
+  "equipped": {
+    "projectile": {
+      "spread": -0.15,
+      "spread_stat": {"model": "forgebound:ranged_actions", "stat": "woodwind_spread"}
+    }
+  }
+}

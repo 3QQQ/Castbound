@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/embers_inflictor_gem",
+  "items": [
+    "embers:inflictor_gem"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  },
+  "absent_components": [
+    "minecraft:custom_data"
+  ]
+}

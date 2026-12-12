@@ -1,0 +1,19 @@
+{
+  "machines": {
+    "mekenthalpy:reclaiming_sawing": {
+      "minimum_tier": 2
+    },
+    "mekanism:sawing": {
+      "minimum_tier": 2
+    }
+  },
+  "format": {
+    "result": "main_output",
+    "process": 0,
+    "inputs": [
+      {
+        "field": "input"
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "type": "forgebound:battleaxe",
+  "assembly_heads": [
+    "forgebound:oak_broad_axe_head"
+  ],
+  "head_models": [
+    "forgebound:wooden_tool_head"
+  ],
+  "handle_models": [
+    "forgebound:wood_tough_multiplier",
+    "forgebound:copper_tough_multiplier"
+  ],
+  "tough_binding_models": [
+    "forgebound:wood_tough_multiplier",
+    "forgebound:copper_tough_multiplier"
+  ],
+  "mineable": "minecraft:mineable/axe",
+  "incorrect_for_drops": "minecraft:incorrect_for_wooden_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 1,
+  "attack_damage_modifier": 3,
+  "material_attack_speed": true,
+  "attack_speed_modifier": -3.1,
+  "secondary_head": {
+    "parts": [
+      "forgebound:oak_broad_axe_head",
+      "forgebound:copper_broad_axe_head"
+    ]
+  },
+  "attack_damage_base": 3,
+  "material_harvest": true,
+  "diamond_upgrade": { "slots": 3, "raise_harvest_level": true },
+  "classic_modifiers": {
+    "slots": 3,
+    "allowed": ["redstone", "quartz", "moss", "luck", "magnetic", "autosmelt", "flux", "emerald", "reinforced", "extra_gold", "extra_apple", "extra_star", "silky", "knockback", "fiery", "necrotic", "beheading", "smite", "arthropods"]
+  }
+}

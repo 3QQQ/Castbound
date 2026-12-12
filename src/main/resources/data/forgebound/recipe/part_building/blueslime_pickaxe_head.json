@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "pickaxe",
+  "material": {
+    "tag": "forgebound:materials/blue_slime_crystals"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:blueslime_pickaxe_head"
+    }
+  }
+}

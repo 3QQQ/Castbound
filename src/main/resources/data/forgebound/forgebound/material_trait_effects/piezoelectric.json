@@ -1,0 +1,14 @@
+{
+  "action": "charge_arc",
+  "scope": {
+    "area_radius_stat": {"model": "forgebound:area_actions", "stat": "piezoelectric_radius"},
+    "area_targets_stat": {"model": "forgebound:area_actions", "stat": "piezoelectric_targets"}
+  },
+  "amount": 2,
+  "combat": {
+    "hits": 3,
+    "radius": 4,
+    "targets": 3,
+    "element": "electric"
+  }
+}

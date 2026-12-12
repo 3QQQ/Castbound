@@ -1,0 +1,11 @@
+{
+  "action": "warping",
+  "equipped": {
+    "use_charge": {
+      "ticks": 18,
+      "reach": 9,
+      "draw_time_stat": {"model": "forgebound:equipped_actions", "stat": "charge_draw_time"},
+      "reach_stat": {"model": "forgebound:equipped_actions", "stat": "charge_reach"}
+    }
+  }
+}

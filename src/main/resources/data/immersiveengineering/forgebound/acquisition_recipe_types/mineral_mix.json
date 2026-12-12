@@ -1,0 +1,7 @@
+{
+  "minimum_tier": 4,
+  "result": "ores",
+  "result_policy": "excavator",
+  "process": 0,
+  "inputs": []
+}

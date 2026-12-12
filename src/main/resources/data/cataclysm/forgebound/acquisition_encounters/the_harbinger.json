@@ -1,0 +1,15 @@
+{
+  "site": {
+    "structure": "cataclysm:ancient_factory",
+    "template": "cataclysm:the_harbinger",
+    "root_pool": "cataclysm:ancient_factory/start_pool",
+    "pool": "cataclysm:ancient_factory/mob/the_harbinger"
+  },
+  "drops": [
+    "cataclysm:witherite_block"
+  ],
+  "consumed": {
+    "minecraft:nether_star": 1
+  },
+  "tier": 5
+}

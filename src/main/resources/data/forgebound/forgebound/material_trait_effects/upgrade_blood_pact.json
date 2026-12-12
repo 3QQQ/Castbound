@@ -1,0 +1,7 @@
+{
+  "action": "blood_damage",
+  "amount": 0.15,
+  "combat": {
+    "health": 1
+  }
+}

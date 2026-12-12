@@ -1,0 +1,6 @@
+{
+  "values": [
+    "minecraft:lapis_lazuli",
+    {"id": "energizedpower:crystallized_lapis_lazuli", "required": false}
+  ]
+}

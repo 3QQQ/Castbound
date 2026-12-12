@@ -1,0 +1,6 @@
+{
+  "action": "extra_drops",
+  "when": "block_or_kill",
+  "amount": 1,
+  "scope": {"amount_stat": {"model": "forgebound:reward_actions", "stat": "prosperity_extra"}}
+}

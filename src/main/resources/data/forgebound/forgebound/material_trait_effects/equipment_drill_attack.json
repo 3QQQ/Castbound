@@ -1,0 +1,17 @@
+{
+  "action": "drill_attack",
+  "amount": 1.5,
+  "equipped": {
+    "use_charge": {
+      "ticks": 14,
+      "forward": 1.2,
+      "lift": 0.12,
+      "reach": 6,
+      "travel_ticks": 12,
+      "draw_time_stat": {"model": "forgebound:equipped_actions", "stat": "charge_draw_time"},
+      "force_stat": {"model": "forgebound:equipped_actions", "stat": "charge_force"},
+      "reach_stat": {"model": "forgebound:equipped_actions", "stat": "charge_reach"},
+      "travel_time_stat": {"model": "forgebound:equipped_actions", "stat": "charge_travel_time"}
+    }
+  }
+}

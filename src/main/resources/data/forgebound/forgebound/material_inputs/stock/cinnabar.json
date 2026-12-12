@@ -1,0 +1,14 @@
+{
+  "material": "forgebound:stock/cinnabar",
+  "items": [
+    "alltheores:cinnabar",
+    "ftbmaterials:cinnabar_gem"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/crystal",
+    "properties": {}
+  }
+}

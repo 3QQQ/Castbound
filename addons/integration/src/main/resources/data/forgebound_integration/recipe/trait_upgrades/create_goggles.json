@@ -1,0 +1,6 @@
+{
+  "neoforge:conditions": [{"type": "forgebound_integration:create_goggles"}],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound_integration:create_goggles",
+  "ingredients": [{"item": "create:goggles"}]
+}

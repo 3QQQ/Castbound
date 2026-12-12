@@ -1,0 +1,19 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:embossment",
+  "ingredients": [
+    {
+      "item": "forgebound:slime_crystal"
+    },
+    {
+      "item": "forgebound:blue_slime_crystal"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "item": "minecraft:gold_block"
+    }
+  ],
+  "donor_part": true
+}

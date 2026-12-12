@@ -1,0 +1,27 @@
+{
+  "action": "status_bundle",
+  "when": "melee_damage",
+  "chance": 0.05,
+  "variants": [
+    {
+      "impact": "status",
+      "effect": "minecraft:slowness",
+      "duration_ticks": 60
+    },
+    {
+      "impact": "status",
+      "effect": "minecraft:nausea",
+      "duration_ticks": 60
+    },
+    {
+      "impact": "status",
+      "effect": "minecraft:blindness",
+      "duration_ticks": 60
+    },
+    {
+      "impact": "status",
+      "effect": "minecraft:weakness",
+      "duration_ticks": 60
+    }
+  ]
+}

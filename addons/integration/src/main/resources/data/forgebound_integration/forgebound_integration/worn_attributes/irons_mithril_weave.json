@@ -1,0 +1,17 @@
+{
+  "trait": "forgebound_integration:irons_mithril_weave_mana",
+  "modifiers": [
+    {
+      "attribute": "irons_spellbooks:max_mana",
+      "amount": 150
+    },
+    {
+      "attribute": "irons_spellbooks:spell_power",
+      "operation": "add_multiplied_base",
+      "amount": 0.1
+    }
+  ],
+  "slots": [
+    "chest"
+  ]
+}

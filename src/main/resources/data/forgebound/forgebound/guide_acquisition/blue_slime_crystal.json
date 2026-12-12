@@ -1,0 +1,13 @@
+{
+  "items": [
+    "forgebound:blue_slime_crystal",
+    "forgebound:blue_slimy_mud",
+    "forgebound:blue_slime_ball"
+  ],
+  "fluids": [],
+  "item_tags": [
+    "forgebound:materials/blue_slime_crystals"
+  ],
+  "description": "guide.forgebound.acquire.blue_slime_crystal",
+  "related": []
+}

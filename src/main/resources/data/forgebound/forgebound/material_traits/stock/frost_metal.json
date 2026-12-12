@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/frost_metal",
+  "bindings": [
+    {
+      "trait": "forgebound:frost",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

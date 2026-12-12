@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "armor_wear_points": {"base": 1, "min": 0, "max": 64, "terms": []},
+    "caustic_chance": {"base": 0.25, "min": 0, "max": 1, "terms": []},
+    "cosmic_armor_bypass": {"base": 0.25, "min": 0, "max": 1, "terms": []},
+    "piercing_armor_bypass": {"base": 0.15, "min": 0, "max": 1, "terms": []},
+    "quantum_armor_bypass": {"base": 1, "min": 0, "max": 1, "terms": []},
+    "hit_heal_points": {"base": 1, "min": 0, "max": 64, "terms": []},
+    "kill_heal_points": {"base": 2, "min": 0, "max": 64, "terms": []},
+    "eclipse_health_fraction": {"base": 0.2, "min": 0, "max": 1, "terms": []},
+    "necrotic_health_fraction": {"base": 0.1, "min": 0, "max": 1, "terms": []},
+    "lifesteal_health_fraction": {"base": 0.05, "min": 0, "max": 1, "terms": []},
+    "plasma_damage": {"base": 1.5, "min": 0, "max": 64, "terms": []},
+    "sharp_edge_damage": {"base": 2, "min": 0, "max": 64, "terms": []}
+  }
+}

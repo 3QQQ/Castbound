@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/amethyst",
+  "items": [
+    "minecraft:amethyst_shard"
+  ],
+  "tags": [
+    "c:gems/amethyst"
+  ],
+  "model": "forgebound:common_tool_head"
+}

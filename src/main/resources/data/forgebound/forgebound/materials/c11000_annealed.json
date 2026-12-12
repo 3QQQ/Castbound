@@ -1,0 +1,82 @@
+{
+  "category": "metal",
+  "state": "annealed_os025",
+  "properties": {
+    "forgebound:electrical_conductivity": {
+      "value": 58580000,
+      "unit": "S/m",
+      "source": "Copper Development Association C11000 grade reference",
+      "conditions": "Typical grade conductivity from 101% IACS at 20 deg C using the NBS reference of 58 MS/m. Used for the existing annealed copper stock.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://alloys.copper.org/alloy/C11000",
+        "locator": "Physical Properties, electrical conductivity at 68 deg F",
+        "temperature_k": 293.15
+      }
+    },
+    "forgebound:classic_handle_multiplier": {
+      "value": 1.15,
+      "unit": "1",
+      "source": "Tinkers' Construct 1.7.10 gameplay registration",
+      "conditions": "Handle durability multiplier from the original material registration",
+      "provenance": {
+        "evidence": "game",
+        "source_url": "https://github.com/SlimeKnights/TinkersConstruct/blob/9ea7a0e60fe180aff591701b12c89da21da99289/src/main/java/tconstruct/tools/TinkerTools.java#L872",
+        "locator": "registerMaterials, MaterialID.Copper"
+      }
+    },
+    "forgebound:classic_attack": {
+      "value": 2,
+      "unit": "1",
+      "source": "Tinkers' Construct 1.7.10 gameplay registration",
+      "conditions": "Head attack contribution from the original material registration",
+      "provenance": {
+        "evidence": "game",
+        "source_url": "https://github.com/SlimeKnights/TinkersConstruct/blob/9ea7a0e60fe180aff591701b12c89da21da99289/src/main/java/tconstruct/tools/TinkerTools.java#L872",
+        "locator": "registerMaterials, MaterialID.Copper"
+      }
+    },
+    "forgebound:density": {
+      "value": 8910,
+      "unit": "kg/m3",
+      "source": "CDA A4039 Table 1, https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+      "conditions": "C11000; grade density, converted from g/cm3",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 1, C11000 grade density"
+      }
+    },
+    "forgebound:tensile_strength": {
+      "value": 235,
+      "unit": "MPa",
+      "source": "CDA A4039 Table 4, https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+      "conditions": "C11000 OS025; typical ultimate tensile strength, published MPa value",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 4, C11000 OS025, tensile strength"
+      }
+    },
+    "forgebound:elongation": {
+      "value": 0.45,
+      "unit": "1",
+      "source": "CDA A4039 Table 4, https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+      "conditions": "C11000 OS025; typical elongation over 2 in, percent converted to fraction",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 4, C11000 OS025, elongation"
+      }
+    },
+    "forgebound:harvest_level": {
+      "value": 1,
+      "unit": "1",
+      "source": "Forgebound legacy tool calibration",
+      "conditions": "Harvest tier for the current Minecraft block tags, aligned to the established Forgebound classic tool",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

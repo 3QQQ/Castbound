@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "hatchet",
+  "material": {
+    "item": "minecraft:bone"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:bone_hatchet_head"
+    }
+  }
+}

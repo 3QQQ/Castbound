@@ -1,0 +1,17 @@
+{
+  "materials": [
+    "forgebound:stock/cataclysm_enderite",
+    "forgebound:stock/common_enderium",
+    "forgebound:stock/excessive_ender_sand_alloy",
+    "forgebound:stock/excessive_ender_flux_crystal",
+    "forgebound:stock/ender_crystal"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:enderference",
+      "roles": [
+        "head"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "diamond",
+  "ingredients": [
+    {"item": "minecraft:diamond"}
+  ]
+}

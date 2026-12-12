@@ -1,0 +1,6 @@
+{
+  "action": "combo_damage",
+  "amount": 0.25,
+  "combat": {"hits": 5, "window_ticks": 40},
+  "scope": {"target": "handheld", "target_streak": true, "fixed_strike_damage": true}
+}

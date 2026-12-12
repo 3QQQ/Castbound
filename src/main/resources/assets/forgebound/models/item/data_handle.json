@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "loader": "forgebound:part_icon",
+  "textures": {
+    "particle": "forgebound:item/parts/wood_rod"
+  },
+  "parts": {
+    "forgebound:hoe_handle": "forgebound:item/parts/wood_rod",
+    "forgebound:oak_crossbow_body": "forgebound:item/parts/wood_crossbow_body",
+    "forgebound:copper_crossbow_body": "forgebound:item/parts/copper_crossbow_body",
+    "forgebound:oak_arrow_shaft": "forgebound:item/parts/_arrow_shaft",
+    "forgebound:leather_maille": "forgebound:item/defense/parts/maille_tconstruct_leather",
+    "forgebound:copper_maille": "forgebound:item/defense/parts/maille_tconstruct_copper",
+    "forgebound:iron_maille": "forgebound:item/defense/parts/maille_tconstruct_iron",
+    "forgebound:leather_shield_face": "forgebound:item/defense/travelers/shield/cuirass_tconstruct_leather",
+    "forgebound:copper_shield_plate": "forgebound:item/defense/plate/shield/plating_tconstruct_copper",
+    "forgebound:iron_shield_plate": "forgebound:item/defense/plate/shield/plating_tconstruct_iron",
+    "forgebound:copper_tool_rod": "forgebound:item/pickaxe/_pickaxe_handle"
+  }
+}

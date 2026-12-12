@@ -1,0 +1,14 @@
+{
+  "material": "forgebound:stock/ep_energized_crystal_matrix",
+  "bindings": [
+    {
+      "trait": "forgebound:energize",
+      "roles": [
+        "head",
+        "limb",
+        "plate"
+      ],
+      "merge": "max"
+    }
+  ]
+}

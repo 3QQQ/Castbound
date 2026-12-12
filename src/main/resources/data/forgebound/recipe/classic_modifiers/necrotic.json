@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "necrotic",
+  "ingredients": [
+    {
+      "item": "forgebound:necrotic_bone"
+    }
+  ]
+}

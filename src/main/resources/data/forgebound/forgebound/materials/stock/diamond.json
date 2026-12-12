@@ -1,0 +1,16 @@
+{
+  "category": "crystal",
+  "state": "generic_game_stock",
+  "parent": "forgebound:stock_profiles/hard_crystal",
+  "properties": {
+    "forgebound:harvest_level": {
+      "value": 3,
+      "unit": "1",
+      "source": "Forgebound vanilla gameplay calibration",
+      "conditions": "Matching mining capability of the corresponding vanilla tier",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

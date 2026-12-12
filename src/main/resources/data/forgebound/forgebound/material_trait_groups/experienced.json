@@ -1,0 +1,16 @@
+{
+  "materials": [
+    "forgebound:stock/steeleaf"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:experienced",
+      "roles": [
+        "head"
+      ],
+      "models": [
+        "forgebound:common_metal_head"
+      ]
+    }
+  ]
+}

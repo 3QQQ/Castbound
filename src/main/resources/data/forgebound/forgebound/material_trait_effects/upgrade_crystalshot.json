@@ -1,0 +1,5 @@
+{
+  "action": "crystalshot",
+  "amount": 4,
+  "scope": {"amount_stat": {"model": "forgebound:ranged_actions", "stat": "upgrade_crystalshot"}}
+}

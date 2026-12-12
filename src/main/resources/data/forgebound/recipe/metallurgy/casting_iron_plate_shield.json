@@ -1,0 +1,26 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:oak_shield_core"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_iron",
+    "amount": 432
+  },
+  "result": {
+    "id": "forgebound:data_plate_shield",
+    "components": {
+      "forgebound:tool_definition": "forgebound:plate_shield",
+      "forgebound:two_part_tool_parts": {
+        "head": "forgebound:oak_shield_core",
+        "handle": "forgebound:iron_shield_plate"
+      }
+    }
+  },
+  "consume_mold": true,
+  "cooling_ticks": 100
+}

@@ -1,0 +1,33 @@
+{
+  "routes": [
+    {
+      "live_recipes": true,
+      "result": "results",
+      "result_list": true,
+      "coproducts": true,
+      "result_entry_roll": "count",
+      "expected_roll": true,
+      "result_policy": "independent_rolls",
+      "process": 0,
+      "minimum_tier": 3,
+      "inputs": [
+        {"field": "ingredients", "list": true, "holder_field": "items"},
+        {"field": "fluid", "kind": "fluid", "optional": true}
+      ]
+    },
+    {
+      "live_recipes": true,
+      "result": "transform",
+      "result_kind": "fluid",
+      "result_list": true,
+      "result_list_or_single": true,
+      "coproducts": true,
+      "process": 0,
+      "minimum_tier": 3,
+      "inputs": [
+        {"field": "ingredients", "list": true, "holder_field": "items"},
+        {"field": "fluid", "kind": "fluid", "optional": true}
+      ]
+    }
+  ]
+}

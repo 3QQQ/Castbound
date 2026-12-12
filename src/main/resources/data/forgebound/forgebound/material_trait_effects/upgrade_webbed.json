@@ -1,0 +1,7 @@
+{
+  "action": "status",
+  "effect": "minecraft:slowness",
+  "duration_ticks": 20,
+  "level_cap": 3,
+  "combat": {"hit_status": {"duration_stat": {"model": "forgebound:status_actions", "stat": "webbed_ticks"}, "duration_stat_base_only": true, "extra_ticks_per_level": 20, "amplifier": 1}}
+}

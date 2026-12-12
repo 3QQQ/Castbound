@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/vivid_alloy",
+  "bindings": [
+    {
+      "trait": "forgebound:chrysophilite",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

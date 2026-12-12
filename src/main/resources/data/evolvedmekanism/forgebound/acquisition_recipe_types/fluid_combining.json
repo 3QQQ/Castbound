@@ -1,0 +1,18 @@
+{
+  "result": "output",
+  "result_kind": "fluid",
+  "process": 0,
+  "minimum_tier": 3,
+  "tagged_result": true,
+  "tag_result_selection": "prefer_source",
+  "inputs": [
+    {
+      "field": "main_input",
+      "kind": "fluid"
+    },
+    {
+      "field": "extra_input",
+      "kind": "fluid"
+    }
+  ]
+}

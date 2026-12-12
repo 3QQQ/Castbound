@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/overworld/earth",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

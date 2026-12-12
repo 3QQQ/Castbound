@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/hexium",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

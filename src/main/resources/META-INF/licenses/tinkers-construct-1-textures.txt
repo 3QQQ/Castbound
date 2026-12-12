@@ -1,0 +1,227 @@
+Tinkers' Construct 1 pickaxe and shovel textures by the Tinkers' Construct contributors.
+Creative Commons Attribution 3.0 Unported (CC BY 3.0).
+https://creativecommons.org/licenses/by/3.0/
+
+The Tinkers' Construct 1.7.10 README records the texture license:
+https://github.com/SlimeKnights/TinkersConstruct/blob/9ea7a0e60fe180aff591701b12c89da21da99289/README.md#licenses
+
+Classic food and blue slime textures by the Tinkers' Construct contributors,
+distributed unmodified under the same license. Upstream paths under
+resources/assets/tinker/textures are listed with their Forgebound destinations.
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures
+
+mob/slimeedible.png -> entity/blue_slime.png
+items/food/edibleslime.png -> item/blue_slime_ball.png
+items/food/bacon.png -> item/bacon.png
+blocks/slimesandblue.png -> item/blue_slimy_mud.png
+items/materials/material_blueslimecrystal.png -> item/blue_slime_crystal.png
+blocks/searedstone.png -> block/metallurgy/searedstone.png (casting channel)
+
+The source files listed below are distributed as unmodified bitmaps under
+assets/forgebound/textures/item/pickaxe/ in Forgebound.
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items/pickaxe
+
+_pickaxe_handle.png
+_pickaxe_head.png
+_pickaxe_accessory.png
+copper_pickaxe_head.png
+wood_pickaxe_handle.png
+wood_pickaxe_accessory.png
+paper_pickaxe_accessory.png
+_pickaxe_head_broken.png
+copper_pickaxe_head_broken.png
+
+The following unmodified shovel bitmaps are distributed under
+assets/forgebound/textures/item/shovel/ in Forgebound.
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items/shovel
+
+_shovel_handle.png
+_shovel_head.png
+_shovel_head_broken.png
+copper_shovel_head.png
+copper_shovel_head_broken.png
+wood_shovel_handle.png
+
+The following unmodified bitmaps are distributed under
+assets/forgebound/textures/ in Forgebound under the same CC BY 3.0 license.
+
+item/hammer/
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items/hammer
+_hammer_back.png
+_hammer_front.png
+_hammer_handle_broken.png
+_hammer_handle.png
+_hammer_head.png
+copper_hammer_back.png
+copper_hammer_front.png
+copper_hammer_head.png
+wood_hammer_handle_broken.png
+wood_hammer_handle.png
+
+item/excavator/
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items/excavator
+_excavator_binding.png
+_excavator_grip.png
+_excavator_handle.png
+_excavator_head_broken.png
+_excavator_head.png
+copper_excavator_binding.png
+copper_excavator_head_broken.png
+copper_excavator_head.png
+wood_excavator_grip.png
+wood_excavator_handle.png
+
+block/
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/blocks
+toolforge_iron.png
+toolforge_top.png
+
+item/lumberaxe/
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items/lumberaxe
+_lumberaxe_binding.png
+_lumberaxe_handle.png
+_lumberaxe_head_broken.png
+_lumberaxe_head.png
+_lumberaxe_shield.png
+copper_lumberaxe_head_broken.png
+copper_lumberaxe_head.png
+copper_lumberaxe_shield.png
+wood_lumberaxe_binding.png
+wood_lumberaxe_handle.png
+
+item/scythe/
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items/scythe
+_scythe_accessory.png
+_scythe_binding.png
+_scythe_handle.png
+_scythe_head_broken.png
+_scythe_head.png
+copper_scythe_head_broken.png
+copper_scythe_head.png
+wood_scythe_accessory.png
+wood_scythe_binding.png
+wood_scythe_handle.png
+
+item/ball_of_moss.png
+https://github.com/SlimeKnights/TinkersConstruct/blob/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items/materials/material_mossball.png
+Renamed unchanged from material_mossball.png.
+
+Additional tool modifier overlays (original names and pixels):
+item/{pickaxe,shovel,hammer,excavator,lumberaxe,scythe}/{diamond,redstone,quartz,moss}_{tool}_effect.png
+item/{pickaxe,shovel,hammer,excavator,lumberaxe,scythe}/{lapis,lava,flux}_{tool}_effect.png
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items
+
+item/lava_crystal.png
+https://github.com/SlimeKnights/TinkersConstruct/blob/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items/materials/material_lavacrystal.png
+Renamed unchanged from material_lavacrystal.png.
+
+block/metallurgy/
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/blocks
+grout.png, searedbrick.png, lavatank_{side,top}.png, searedgague_{side,top,bottom}.png
+castingtable_{side,top,bottom}.png, blockcast_{side,top,bottom}.png, faucet.png
+liquid_{copper,gold}{,_flow}.png and their original animation metadata.
+
+item/metallurgy/
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items
+material_searedbrick.png, cast_ingot.png, cast_pickaxe.png, bucket_copper.png, bucket_gold.png.
+
+gui/smeltery.png and gui/smelteryside.png (original files)
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/gui
+
+Additional original files in block/metallurgy/
+smeltery_{side,active,inactive}.png, drain_{side,out,basin}.png, ore_tin.png
+compressed_{tin,bronze}.png, liquid_{tin,bronze}{,_flow}.png and their animation metadata.
+
+Additional original files in item/metallurgy/
+material_tiningot.png, material_bronzeingot.png, bucket_tin.png, bucket_bronze.png.
+
+Core alloy expansion (original artwork and animation metadata)
+block/metallurgy/liquid_{iron,steel,aluminum,alubrass,alumite,cobalt,ardite,manyullyn,pigiron,obsidian,villager,cow}{,_flow}.png
+block/metallurgy/{ore_aluminum,nether_cobalt,nether_ardite,compressed_aluminum,compressed_alubrass,compressed_alumite,compressed_cobalt,compressed_ardite,compressed_manyullyn}.png
+item/metallurgy/cast_gem.png
+item/metallurgy/material_{aluminum,alubrass,alumite,cobalt,ardite,manyullyn,pigiron}ingot.png
+item/metallurgy/bucket_{iron,steel,aluminum,alubrass,alumite,cobalt,ardite,manyullyn,pigiron,obsidian,emerald,blood}.png
+
+Part stations (original artwork)
+gui/patternshaper.png, gui/toolparts.png, gui/classic_stencil_icons.png (renamed from the original gui/icons.png).
+block/part_station/{stenciltable,partbuilder}_oak_{top,bottom,side}.png
+item/part_station/{blank_pattern,material_paperstack,pattern_rod,pattern_binding,pattern_largerod,pattern_toughbinding,pattern_pickaxe,pattern_shovel,cast_shovel}.png
+item/{pickaxe,shovel}/wood_{pickaxe,shovel}_head{,_broken}.png
+
+Large-tool fabrication (original artwork)
+item/part_station/pattern_{hammerhead,excavator,broadaxe,scythe,largeplate}.png
+item/part_station/cast_{hammerhead,excavator,broadaxe,scythe,largeplate,largerod,toughbinding}.png
+item/parts/{wood,copper}_{hammer_head,excavator_head,lumberaxe_head,scythe_head,largeplate,toughrod,toughbind}.png
+The original wood and copper tool layers are additionally reused from the hammer, excavator, lumberaxe and scythe directories linked above.
+
+Hatchet and mattock (original artwork)
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items/axe
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items/mattock
+item/axe and item/mattock use the original stencils, wood and copper layers, and modifier overlays.
+item/parts/{wood,copper}_axe_head.png and item/part_station/{pattern_axe,cast_axe}.png are unchanged.
+
+Classic melee weapons (original artwork)
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items
+item/{broadsword,longsword,rapier,dagger,cleaver,battleaxe}/ contains original grayscale
+templates, wood and copper layers, broken head layers, and diamond, redstone, quartz,
+moss, lapis, lava and flux overlays under their upstream file names.
+item/parts/{wood,copper}_{knife_blade,sword_blade,large_sword_blade,crossbar,medium_guard,large_guard}.png
+item/part_station/{pattern,cast}_{knifeblade,swordblade,largeblade,crossbar,mediumguard,largeguard}.png
+
+Classic ranged equipment (original and adapted artwork)
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items
+The original shortbow, longbow, crossbow, javelin, shuriken, arrow and bolt
+directories supply the equipment layers. Item parts, casts and patterns come
+from the upstream parts, materials and patterns directories, with renamed paths
+in item/part_station/. Grayscale sources were recolored for missing wood, copper
+and flint variations. The shuriken layers were mirrored and the bolt shaft and
+feather were composited from their original layers.
+
+Battlesign and Traveler's Gear (original artwork)
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures
+item/battlesign/ contains the original gray, oak, copper, broken and modifier layers.
+item/parts/{wood,copper}_battlesign_head.png and item/part_station/{pattern,cast}_sign_head.png
+come from the original items/parts and items/materials folders.
+item/travelgear/travel_{goggles,vest,wings,boots}.png retains the original item art.
+The 15 traveler modifier overlays retain the original PNGs from items/travelgear:
+goggles_{nightvision,thaumic1,thaumic2,moss}.png
+vest_{dodge,stealth,moss}.png
+wings_{doublejump,featherfall,moss}.png
+boots_{doublejump,waterwalk,leadweight,slimysole,moss}.png
+models/armor/travel_layer_{1,2}.png and travel_wings_layer_2.png retain the original armor sheets.
+
+Common tool materials and encyclopedia (original artwork)
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures
+Selected intact and broken material heads use the original PNGs from
+items/{pickaxe,shovel,axe,broadsword,longsword,rapier}/ and items/parts/.
+item/encyclopedia.png is items/tinkerbook_blue.png.
+item/slime_crystal.png is items/materials/material_slimecrystal.png.
+item/slimy_mud.png is blocks/slimedirt_green.png.
+
+Classic Emerald, Reinforced and Silky (original artwork)
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items
+The emerald_*, reinforced_* and silk_* effect layers come from the corresponding
+upstream equipment directories. item/parts/obsidian_largeplate.png comes from
+items/parts/. item/silky_cloth.png and item/silky_jewel.png are the original
+materials/material_silkycloth.png and materials/material_silkyjewel.png.
+
+Crafting Station stats panel (original artwork)
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/gui
+gui/workshop/description.png is the original gui/description.png.
+
+Classic combat modifiers (original artwork)
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures
+The original piston, blaze, necrotic, beheading, smite and spider effect layers
+are used on models with the corresponding original silhouette. Necrotic Bone
+uses items/materials/material_necroticbone.png. The two soils use blocks/graveyardsoil.png
+and blocks/consecratedsoil.png.
+
+Classic material variants (original artwork)
+https://github.com/SlimeKnights/TinkersConstruct/tree/9ea7a0e60fe180aff591701b12c89da21da99289/resources/assets/tinker/textures/items
+Classic material variants use the same file names and equipment directories
+as the upstream artwork, including damaged variants and bow drawing stages.
+The item/classic_original directory holds original files whose names overlap
+with an earlier project asset. The item model JSON identifies each selected layer.
+item/metallurgy/cast_nugget.png reproduces the original items/materials/cast_nugget.png.
+item/part_station/cast_binding.png and gui/workshop/battlesign_text.png reproduce
+items/materials/cast_binding.png and gui/battlesignText.png from the same commit.

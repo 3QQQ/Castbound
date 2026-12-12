@@ -1,0 +1,8 @@
+{
+  "materials": [
+    "forgebound:stock/stainless_steel",
+    "forgebound:stock/standard_stainless_steel",
+    "forgebound:stock/ed_stainless_steel"
+  ],
+  "bindings": [{"trait": "forgebound:corrosion_resist", "roles": ["head", "plate"], "merge": "max"}]
+}

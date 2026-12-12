@@ -1,0 +1,38 @@
+{
+  "category": "metal",
+  "state": "half_hard_h02",
+  "parent": "forgebound:c11000_annealed",
+  "properties": {
+    "forgebound:tensile_strength": {
+      "value": 283,
+      "unit": "MPa",
+      "source": "CDA A4039 Table 4, https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+      "conditions": "C11000 H02; typical ultimate tensile strength, published MPa value",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 4, C11000 H02, printed MPa column"
+      }
+    },
+    "forgebound:elongation": {
+      "value": 0.14,
+      "unit": "1",
+      "source": "CDA A4039 Table 4, https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+      "conditions": "C11000 H02; typical elongation over 2 in, percent converted to fraction",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 4, C11000 H02, elongation"
+      }
+    },
+    "forgebound:harvest_level": {
+      "value": 1,
+      "unit": "1",
+      "source": "Forgebound legacy tool calibration",
+      "conditions": "Harvest tier for the current Minecraft block tags, aligned to the established Forgebound classic tool",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

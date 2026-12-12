@@ -1,0 +1,11 @@
+{
+  "traits": {
+    "forgebound:upgrade_lightspeed": 1,
+    "forgebound:upgrade_lightspeed_boots": 1
+  },
+  "targets": [
+    "harvest",
+    "boots"
+  ],
+  "max_level": 3
+}

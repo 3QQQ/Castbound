@@ -1,0 +1,12 @@
+{
+  "targets": [
+    "helmet"
+  ],
+  "traits": {
+    "forgebound_integration:thaumic_vision": 1
+  },
+  "variant_group": "forgebound_integration:thaumic_vision",
+  "conflicts": [
+    "forgebound_integration:thaumic_senses"
+  ]
+}

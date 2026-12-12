@@ -1,0 +1,6 @@
+{
+  "material": "forgebound_sdk_sample:survey_copper",
+  "traits": [
+    "forgebound_sdk_sample:survey"
+  ]
+}

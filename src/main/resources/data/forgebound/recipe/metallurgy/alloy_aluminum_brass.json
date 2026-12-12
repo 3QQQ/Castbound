@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:alloy",
+  "inputs": [
+    {
+      "id": "forgebound:molten_aluminum",
+      "amount": 48
+    },
+    {
+      "id": "forgebound:molten_copper",
+      "amount": 16
+    }
+  ],
+  "result": {
+    "id": "forgebound:molten_aluminum_brass",
+    "amount": 64
+  }
+}

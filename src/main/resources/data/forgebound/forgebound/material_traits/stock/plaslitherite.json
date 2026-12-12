@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/plaslitherite",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

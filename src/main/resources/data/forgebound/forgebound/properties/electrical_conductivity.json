@@ -1,0 +1,6 @@
+{
+  "unit": "S/m",
+  "min": 0,
+  "max": 1000000000000,
+  "group": "electromagnetic"
+}

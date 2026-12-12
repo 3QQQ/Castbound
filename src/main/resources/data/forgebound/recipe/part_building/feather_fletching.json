@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "fletching",
+  "material": {
+    "item": "minecraft:feather"
+  },
+  "input_units": 2,
+  "result": {
+    "id": "forgebound:data_fletching",
+    "components": {
+      "forgebound:part_definition": "forgebound:feather_fletching"
+    }
+  }
+}

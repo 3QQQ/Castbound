@@ -1,0 +1,21 @@
+{
+  "classic_modifiers": {
+    "slots": 3,
+    "allowed": [
+      "moss"
+    ],
+    "trait_upgrades": [
+      "forgebound:traveler_night_vision",
+      "forgebound_integration:thaumic_senses",
+      "forgebound_integration:thaumic_vision",
+      "forgebound_integration:thaumic_vision_from_senses",
+      "forgebound_integration:runic_shielding",
+      "forgebound_integration:ars_mana_boost",
+      "forgebound_integration:ars_mana_regen",
+      "forgebound_integration:irons_upgrade_orb"
+    ]
+  },
+  "repair_stock": {
+    "item": "minecraft:leather"
+  }
+}

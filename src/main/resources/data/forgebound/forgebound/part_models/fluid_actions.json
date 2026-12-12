@@ -1,0 +1,5 @@
+{
+  "stats": {
+    "equipment_fluid_dose_mb": {"base": 250, "min": 1, "max": 128000, "terms": []}
+  }
+}

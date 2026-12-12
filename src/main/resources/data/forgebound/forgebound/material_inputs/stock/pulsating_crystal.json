@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/pulsating_crystal",
+  "items": [
+    "enderio:pulsating_crystal"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/crystal",
+    "properties": {}
+  }
+}

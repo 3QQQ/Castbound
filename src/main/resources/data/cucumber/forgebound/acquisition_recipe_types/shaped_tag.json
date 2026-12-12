@@ -1,0 +1,13 @@
+{
+  "minimum_tier": 1,
+  "result": "result",
+  "process": 0,
+  "inputs": [
+    {
+      "field": "key",
+      "pattern": "pattern"
+    }
+  ],
+  "tagged_result": true,
+  "tag_result_selection": "cucumber"
+}

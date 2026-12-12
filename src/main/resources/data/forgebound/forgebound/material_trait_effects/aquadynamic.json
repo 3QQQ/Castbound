@@ -1,0 +1,5 @@
+{
+  "action": "aquatic_mining",
+  "amount": 1,
+  "scope": {"target": "harvest", "rain_mining_bonus": 0.15}
+}

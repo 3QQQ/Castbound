@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/naga_scale",
+  "items": [
+    "twilightforest:naga_scale"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "composite",
+    "state": "mod_identity_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal"
+  }
+}

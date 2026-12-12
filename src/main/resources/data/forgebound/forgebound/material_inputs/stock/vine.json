@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/vine",
+  "items": [
+    "minecraft:vine"
+  ],
+  "model": "forgebound:ranged_bowstring"
+}

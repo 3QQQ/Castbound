@@ -1,0 +1,5 @@
+{
+  "targets": ["melee"],
+  "traits": {"forgebound:equipment_dual_wielding": 1},
+  "conflicts": ["forgebound:dual_wielding"]
+}

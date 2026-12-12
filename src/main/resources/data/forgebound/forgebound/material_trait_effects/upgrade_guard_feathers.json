@@ -1,0 +1,7 @@
+{
+  "action": "shield_recovery",
+  "when": "block",
+  "amount": 0.25,
+  "level_cap": 3,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_guard_feathers"}}
+}

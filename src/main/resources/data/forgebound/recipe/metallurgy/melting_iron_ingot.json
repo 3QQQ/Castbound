@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "item": "minecraft:iron_ingot"
+  },
+  "fluid": {
+    "id": "forgebound:molten_iron",
+    "amount": 144
+  },
+  "temperature": 550
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "forgebound:block/copper_gravel_ore"
+    }
+  }
+}

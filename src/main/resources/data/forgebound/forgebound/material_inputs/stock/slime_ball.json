@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/slime_ball",
+  "items": [
+    "minecraft:slime_ball"
+  ],
+  "model": "forgebound:ranged_slime_fletching"
+}

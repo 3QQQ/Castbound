@@ -1,0 +1,11 @@
+{
+  "type": "forgebound_metallurgy:heating",
+  "ingredient": {
+    "item": "forgebound_metallurgy:steel_charge"
+  },
+  "result": {
+    "id": "forgebound_metallurgy:steel_ingot"
+  },
+  "temperature": 1150,
+  "ticks": 160
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:guard_gluttony",
+  "ingredients": [
+    {
+      "item": "forgebound:pig_iron_ingot"
+    },
+    {
+      "item": "minecraft:arrow"
+    }
+  ]
+}

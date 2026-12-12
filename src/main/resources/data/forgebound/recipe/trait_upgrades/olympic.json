@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:olympic",
+  "ingredients": [
+    {
+      "item": "minecraft:target"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    }
+  ]
+}

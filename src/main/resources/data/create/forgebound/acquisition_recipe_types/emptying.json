@@ -1,0 +1,14 @@
+{
+  "result": "results",
+  "result_list": true,
+  "coproducts": true,
+  "result_kind": "auto",
+  "process": 0,
+  "minimum_tier": 2,
+  "inputs": [
+    {
+      "field": "ingredients",
+      "list": true
+    }
+  ]
+}

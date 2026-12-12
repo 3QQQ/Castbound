@@ -1,0 +1,7 @@
+{
+  "targets": ["any"],
+  "slot_cost": 1,
+  "uses_focused_slot": "ability",
+  "requires_focused_slot": true,
+  "slots_granted": 2
+}

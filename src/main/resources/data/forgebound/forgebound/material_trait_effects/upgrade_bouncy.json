@@ -1,0 +1,5 @@
+{
+  "action": "landing_bounce",
+  "when": "fall",
+  "amount": 1
+}

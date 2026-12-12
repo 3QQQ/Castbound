@@ -1,0 +1,14 @@
+{
+  "materials": [
+    "forgebound:stock/prismarine_shard"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:fins_ammo",
+      "patterns": [
+        "arrowhead",
+        "shuriken"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/refined_obsidian",
+  "items": [
+    "mekanism:ingot_refined_obsidian",
+    "ftbmaterials:refined_obsidian_ingot"
+  ],
+  "model": "forgebound:common_metal_head"
+}

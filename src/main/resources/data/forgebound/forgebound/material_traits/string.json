@@ -1,0 +1,4 @@
+{
+  "material": "forgebound:string",
+  "bindings": [{"trait": "forgebound:stringy", "models": ["forgebound:binding", "forgebound:ranged_bowstring"]}]
+}

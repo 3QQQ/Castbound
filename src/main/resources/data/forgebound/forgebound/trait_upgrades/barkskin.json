@@ -1,0 +1,13 @@
+{
+  "traits": {
+    "forgebound:barkskin": 1
+  },
+  "max_level": 1,
+  "targets": [
+    "coatable"
+  ],
+  "refill": {
+    "coating": "barkskin",
+    "amount": 24
+  }
+}

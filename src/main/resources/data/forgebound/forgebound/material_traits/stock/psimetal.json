@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/psimetal",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

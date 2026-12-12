@@ -1,0 +1,14 @@
+{
+  "action": "aura",
+  "scope": {
+    "area_radius_stat": {"model": "forgebound:timed_actions", "stat": "enticing_radius"},
+    "area_targets_stat": {"model": "forgebound:timed_actions", "stat": "enticing_targets"},
+    "interval_stat": {"model": "forgebound:timed_actions", "stat": "enticing_interval"}
+  },
+  "interval_ticks": 40,
+  "aura": {
+    "effect": "attract_animals",
+    "radius": 6,
+    "targets": 3
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "drops": ["tfmg:fireclay_ball"],
+  "tool": "minecraft:stone_shovel",
+  "fallback_tools": ["minecraft:iron_shovel"],
+  "tier": 2
+}

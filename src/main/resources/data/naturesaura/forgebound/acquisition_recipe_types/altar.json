@@ -1,0 +1,22 @@
+{
+  "result": "output",
+  "live_recipes": true,
+  "minimum_tier": 2,
+  "tier_requirements": [
+    {
+      "field": "aura",
+      "at_least": 100000,
+      "tier": 3
+    }
+  ],
+  "inputs": [
+    {
+      "field": "input"
+    },
+    {
+      "field": "catalyst",
+      "optional": true,
+      "retained": true
+    }
+  ]
+}

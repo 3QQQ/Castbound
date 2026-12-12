@@ -1,0 +1,17 @@
+{
+  "type": "forgebound_engineering:pressing",
+  "input": {
+    "item": "minecraft:copper_ingot"
+  },
+  "count": 3,
+  "die": {
+    "item": "forgebound:helmet_plating_cast"
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_helmet_plating"
+    }
+  },
+  "ticks": 60
+}

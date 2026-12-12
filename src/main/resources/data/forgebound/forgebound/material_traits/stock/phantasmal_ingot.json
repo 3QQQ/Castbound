@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/phantasmal_ingot",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

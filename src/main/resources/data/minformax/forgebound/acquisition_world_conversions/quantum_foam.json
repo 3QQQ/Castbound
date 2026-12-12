@@ -1,0 +1,10 @@
+{
+  "consumed": {
+    "minformax:quantum_ingot": 1
+  },
+  "retained": {
+    "minformax:eternal_generator": 1
+  },
+  "tier": 4,
+  "condition": "eternal_generator/sneak_use/consumes_5120_overload"
+}

@@ -1,0 +1,12 @@
+{
+  "stats": {
+    "durability": 0.03,
+    "mining_speed": 0.03,
+    "attack_damage": 0.03,
+    "attack_speed": 0.03,
+    "repair_yield": 0.03,
+    "equipment_performance": 0.03
+  },
+  "level_cap": 6,
+  "assembly_mode": "duplicate_material"
+}

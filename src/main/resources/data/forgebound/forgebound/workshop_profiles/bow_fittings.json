@@ -1,0 +1,19 @@
+{
+  "materials": [
+    "forgebound:cactus",
+    "forgebound:aluminum_element_reference",
+    "forgebound:stock/timber",
+    "forgebound:stock/chorus_wood",
+    "forgebound:stock/treated_wood",
+    "forgebound:stock/bamboo"
+  ],
+  "model": "forgebound:classic_handle",
+  "templates": [
+    {
+      "pattern": "bow_limb"
+    },
+    {
+      "pattern": "bow_grip"
+    }
+  ]
+}

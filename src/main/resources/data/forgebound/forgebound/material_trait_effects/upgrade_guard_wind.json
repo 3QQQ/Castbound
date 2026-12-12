@@ -1,0 +1,6 @@
+{
+  "action": "reflect_knockback",
+  "when": "block",
+  "amount": 0.4,
+  "scope": {"chance_stat": {"model": "forgebound:retaliation_actions", "stat": "guard_wind_chance"}, "amount_stat": {"model": "forgebound:retaliation_actions", "stat": "guard_wind_amount"}}
+}

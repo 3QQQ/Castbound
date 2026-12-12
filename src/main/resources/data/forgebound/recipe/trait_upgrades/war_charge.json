@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:war_charge",
+  "ingredients": [
+    {
+      "item": "minecraft:piston"
+    },
+    {
+      "item": "minecraft:redstone_block"
+    },
+    {
+      "item": "forgebound:cobalt_ingot"
+    }
+  ]
+}

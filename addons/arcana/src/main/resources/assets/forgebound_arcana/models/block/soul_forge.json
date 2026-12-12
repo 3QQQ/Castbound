@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "side": "forgebound_arcana:block/machine/soul_forge_side",
+    "top": "forgebound_arcana:block/machine/soul_forge_top",
+    "front": "forgebound_arcana:block/machine/soul_forge_front",
+    "particle": "forgebound_arcana:block/machine/soul_forge_side"
+  }
+}

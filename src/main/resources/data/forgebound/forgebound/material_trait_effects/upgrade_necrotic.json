@@ -1,0 +1,7 @@
+{
+  "action": "drain_health",
+  "amount": 0.1,
+  "level_cap": 10,
+  "scope": {"amount_stat": {"model": "forgebound:combat_actions", "stat": "necrotic_health_fraction"}},
+  "combat": {"health": 2}
+}

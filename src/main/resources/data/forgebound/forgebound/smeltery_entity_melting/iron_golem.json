@@ -1,0 +1,4 @@
+{
+  "entity": "minecraft:iron_golem",
+  "result": { "fluid": "forgebound:molten_iron", "amount": 40 }
+}

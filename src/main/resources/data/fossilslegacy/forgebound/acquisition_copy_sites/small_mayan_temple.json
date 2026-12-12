@@ -1,0 +1,50 @@
+{
+  "paths": [
+    [
+      {
+        "pool": "fossilslegacy:small_mayan_temple/starts",
+        "template": "fossilslegacy:small_mayan_temple/small_mayan_temple"
+      },
+      {
+        "pool": "fossilslegacy:small_mayan_temple/loot",
+        "template": "fossilslegacy:small_mayan_temple/loot/small_mayan_loot_vase_blank"
+      }
+    ],
+    [
+      {
+        "pool": "fossilslegacy:small_mayan_temple/starts",
+        "template": "fossilslegacy:small_mayan_temple/small_mayan_temple"
+      },
+      {
+        "pool": "fossilslegacy:small_mayan_temple/loot",
+        "template": "fossilslegacy:small_mayan_temple/loot/small_mayan_loot_vase_jade"
+      }
+    ],
+    [
+      {
+        "pool": "fossilslegacy:small_mayan_temple/starts",
+        "template": "fossilslegacy:small_mayan_temple/small_mayan_temple"
+      },
+      {
+        "pool": "fossilslegacy:small_mayan_temple/loot",
+        "template": "fossilslegacy:small_mayan_temple/loot/small_mayan_loot_vase_ocelot"
+      }
+    ],
+    [
+      {
+        "pool": "fossilslegacy:small_mayan_temple/starts",
+        "template": "fossilslegacy:small_mayan_temple/small_mayan_temple"
+      },
+      {
+        "pool": "fossilslegacy:small_mayan_temple/loot",
+        "template": "fossilslegacy:small_mayan_temple/loot/small_mayan_loot_vase_villager"
+      }
+    ]
+  ],
+  "containers": [
+    "fossilslegacy:mayan_vase",
+    "fossilslegacy:mayan_jade_vase",
+    "fossilslegacy:mayan_ocelot_vase",
+    "fossilslegacy:mayan_villager_vase"
+  ]
+}

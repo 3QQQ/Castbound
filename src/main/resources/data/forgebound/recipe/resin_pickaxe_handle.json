@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "forgebound:cured_resin_stock"
+      }
+    }
+  ],
+  "type": "forgebound:part_building",
+  "pattern": "rod",
+  "material": {
+    "tag": "forgebound:cured_resin_stock"
+  },
+  "input_units": 1,
+  "required_material": "forgebound:sample_resin",
+  "result": {
+    "id": "forgebound:resin_pickaxe_handle"
+  }
+}

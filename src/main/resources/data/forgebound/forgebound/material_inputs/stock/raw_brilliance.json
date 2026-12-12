@@ -1,0 +1,14 @@
+{
+  "material": "forgebound:stock/raw_brilliance",
+  "items": [
+    "malum:raw_brilliance",
+    "malum:cluster_of_brilliance"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/crystal",
+    "properties": {}
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:alloy",
+  "inputs": [
+    {
+      "id": "forgebound:molten_cobalt",
+      "amount": 16
+    },
+    {
+      "id": "forgebound:molten_ardite",
+      "amount": 16
+    }
+  ],
+  "result": {
+    "id": "forgebound:molten_manyullyn",
+    "amount": 16
+  }
+}

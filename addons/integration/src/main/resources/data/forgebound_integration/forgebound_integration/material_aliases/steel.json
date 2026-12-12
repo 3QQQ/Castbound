@@ -1,0 +1,8 @@
+{
+  "item_tag": "c:ingots/steel",
+  "material": "forgebound:steel",
+  "part_materials": [
+    "forgebound:steel"
+  ],
+  "trait": "hardened"
+}

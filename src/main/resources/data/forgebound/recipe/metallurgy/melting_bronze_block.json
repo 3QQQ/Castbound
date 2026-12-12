@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "tag": "c:storage_blocks/bronze"
+  },
+  "fluid": {
+    "id": "forgebound:molten_bronze",
+    "amount": 1296
+  },
+  "temperature": 600
+}

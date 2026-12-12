@@ -1,0 +1,15 @@
+{
+  "targets": [
+    "armor"
+  ],
+  "traits": {
+    "forgebound_integration:ars_mana_boost": 1,
+    "forgebound_integration:ars_mana_regen": 1,
+    "forgebound_integration:ars_mana_repair": 1
+  },
+  "requires": {
+    "forgebound_integration:ars_novice": 1,
+    "forgebound_integration:ars_mage": 1
+  },
+  "requires_active": true
+}

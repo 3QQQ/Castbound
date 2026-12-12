@@ -1,0 +1,10 @@
+{
+  "result": "neoecoae:energized_crystal_block",
+  "consumed": {"neoecoae:damaged_budding_energized_crystal": 1},
+  "harvest": {
+    "block": "neoecoae:damaged_budding_energized_crystal",
+    "tool": "minecraft:stone_pickaxe"
+  },
+  "tier": 3,
+  "condition": "place_then_harvest_damaged_bud_without_silk_touch"
+}

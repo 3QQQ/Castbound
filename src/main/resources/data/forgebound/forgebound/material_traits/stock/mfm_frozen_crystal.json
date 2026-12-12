@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/mfm_frozen_crystal",
+  "bindings": [
+    {
+      "trait": "forgebound:frost",
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "action": "energy_capacity",
+  "amount": 0.2,
+  "scope": {"amount_stat": {"model": "forgebound:stock_actions", "stat": "resin_capacity_rate"}},
+  "level_cap": 1
+}

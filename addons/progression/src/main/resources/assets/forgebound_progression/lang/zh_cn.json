@@ -1,0 +1,11 @@
+{
+  "item.forgebound_progression.training_manual": "工匠训练手册",
+  "forgebound_progression.training": "等级 %s · 经验 %s · 专精熟练度 %s · %s",
+  "forgebound_progression.level_up": "%s 升到 %s 级",
+  "forgebound_progression.focus.none": "通用",
+  "forgebound_progression.focus.miner": "采掘",
+  "forgebound_progression.focus.combat": "战斗",
+  "forgebound_progression.focus.defense": "防御",
+  "forgebound_progression.manual_use": "把一级及以上的模块装备放在另一只手，持手册右键选择专精。",
+  "forgebound_progression.next_level": "下一级需要累计 %s 经验"
+}

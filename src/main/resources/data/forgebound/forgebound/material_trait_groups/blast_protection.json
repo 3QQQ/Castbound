@@ -1,0 +1,27 @@
+{
+  "materials": [
+    "forgebound:stock/rainbowcompound_obsidianite",
+    "forgebound:stock/blastproof_alloy",
+    "forgebound:stock/de_solidified_obsidian",
+    "forgebound:stock/obsidian",
+    "forgebound:stock/obsidiansteel",
+    "forgebound:stock/refined_obsidian",
+    "forgebound:stock/sp_reinforced_obsidian"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:blast_protection",
+      "models": [
+        "forgebound:workshop_plating/helmet",
+        "forgebound:workshop_plating/chestplate",
+        "forgebound:workshop_plating/leggings",
+        "forgebound:workshop_plating/boots",
+        "forgebound:iron_helmet_plating",
+        "forgebound:iron_chestplate_plating",
+        "forgebound:iron_leggings_plating",
+        "forgebound:iron_boots_plating"
+      ],
+      "merge": "max"
+    }
+  ]
+}

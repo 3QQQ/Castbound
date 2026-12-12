@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "side": "forgebound_engineering:block/machine/mechanical_press_side",
+    "top": "forgebound_engineering:block/machine/mechanical_press_top",
+    "front": "forgebound_engineering:block/machine/mechanical_press_front",
+    "particle": "forgebound_engineering:block/machine/mechanical_press_side"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "forgebound:block/workshop_table",
+  "textures": {
+    "bottom": "forgebound:block/part_station/toolstation_bottom",
+    "top": "forgebound:block/part_station/toolstation_top",
+    "side": "forgebound:block/part_station/toolstation_side"
+  }
+}

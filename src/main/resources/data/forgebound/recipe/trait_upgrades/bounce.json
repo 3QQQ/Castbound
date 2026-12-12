@@ -1,0 +1,8 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:bounce",
+  "ingredients": [
+    {"item": "minecraft:piston"},
+    {"tag": "forgebound:modifiers/bounce_stock"}
+  ]
+}

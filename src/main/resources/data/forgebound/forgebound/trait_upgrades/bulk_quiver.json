@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_bulk_quiver": 1
+  },
+  "targets": [
+    "bow"
+  ]
+}

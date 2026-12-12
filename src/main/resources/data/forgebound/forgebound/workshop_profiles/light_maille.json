@@ -1,0 +1,25 @@
+{
+  "materials": [
+    "forgebound:aluminum_element_reference",
+    "forgebound:gold_element_reference",
+    "forgebound:stock/vine",
+    "forgebound:stock/twisting_vines",
+    "forgebound:stock/weeping_vines",
+    "forgebound:stock/turtle_scute",
+    "forgebound:stock/nautilus_shell",
+    "forgebound:stock/phantom_membrane",
+    "forgebound:stock/shulker_shell",
+    "forgebound:stock/magebloom_fiber",
+    "forgebound:stock/cn_graphene",
+    "forgebound:stock/irons_magic_cloth",
+    "forgebound:stock/irons_mithril_weave",
+    "forgebound:stock/honey",
+    "forgebound:stock/mekenthalpy_cheese_wedge"
+  ],
+  "model": "forgebound:armor_maille",
+  "templates": [
+    {
+      "pattern": "maille"
+    }
+  ]
+}

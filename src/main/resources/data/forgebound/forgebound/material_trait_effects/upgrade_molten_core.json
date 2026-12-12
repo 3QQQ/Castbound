@@ -1,0 +1,5 @@
+{
+  "action": "mining",
+  "when": "near_lava",
+  "amount": 0.2
+}

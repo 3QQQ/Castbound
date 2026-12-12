@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_shield_strap": 1
+  },
+  "targets": [
+    "leggings"
+  ]
+}

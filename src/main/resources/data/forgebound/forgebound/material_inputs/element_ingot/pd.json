@@ -1,0 +1,43 @@
+{
+  "material": "forgebound:element_ingot/pd",
+  "items": [
+    "chemlib:palladium_ingot"
+  ],
+  "tags": [
+    "c:ingots/palladium"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "parent": "forgebound:stock_profiles/structural_metal",
+    "category": "element",
+    "state": "game_element_ingot",
+    "properties": {
+      "forgebound:electrical_resistivity": {
+        "value": 1.054e-7,
+        "unit": "ohm*m",
+        "source": "Matula, evaluated electrical resistivity of copper, gold, palladium and silver",
+        "conditions": "Reference for annealed bulk palladium with the source's thermal expansion correction. Used as the nominal gameplay reference for this ingot.",
+        "provenance": {
+          "evidence": "reference",
+          "source_url": "https://doi.org/10.1063/1.555614",
+          "locator": "Table 8, Pd, total solid resistivity at 293 K",
+          "temperature_k": 293
+        }
+      },
+      "forgebound:density": {
+        "value": 12020,
+        "unit": "kg/m3",
+        "source": "NIST X-Ray Mass Attenuation Coefficients",
+        "conditions": "Nominal density for the elemental attenuation model, converted from g/cm3. The table does not specify ingot processing or specimen temperature.",
+        "provenance": {
+          "evidence": "reference",
+          "source_url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html",
+          "locator": "Table 1, Pd (Z = 46)"
+        }
+      }
+    },
+    "nominal_mass_fractions": {
+      "Pd": 1
+    }
+  }
+}

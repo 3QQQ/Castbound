@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/tconstruct_sky_slime_crystal",
+  "items": [
+    "tconstruct:sky_slime_crystal"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/crystal",
+    "properties": {}
+  }
+}

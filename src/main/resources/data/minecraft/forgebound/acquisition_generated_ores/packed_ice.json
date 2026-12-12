@@ -1,0 +1,10 @@
+{
+  "drops": [
+    "minecraft:packed_ice"
+  ],
+  "silk_touch_drops": [
+    "minecraft:packed_ice"
+  ],
+  "tool": "minecraft:wooden_pickaxe",
+  "tier": 2
+}

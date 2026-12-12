@@ -1,0 +1,21 @@
+{
+  "materials": [
+    "forgebound:alumite",
+    "forgebound:stock/cs_magnesium_aluminum",
+    "forgebound:stock/cs_manganese_aluminum",
+    "forgebound:stock/neoecoae_aluminum_alloy",
+    "forgebound:stock/lightweight_tough_alloy"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:lightweight",
+      "roles": [
+        "head",
+        "handle",
+        "plate",
+        "tough_handle",
+        "bolt_core"
+      ]
+    }
+  ]
+}

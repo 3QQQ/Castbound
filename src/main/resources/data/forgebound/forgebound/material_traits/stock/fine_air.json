@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/fine_air",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

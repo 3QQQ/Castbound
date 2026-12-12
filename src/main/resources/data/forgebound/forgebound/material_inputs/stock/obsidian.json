@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/obsidian",
+  "items": [
+    "minecraft:obsidian"
+  ],
+  "model": "forgebound:common_tool_head"
+}

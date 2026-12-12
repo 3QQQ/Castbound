@@ -1,0 +1,15 @@
+{
+  "action": "status",
+  "effect": "minecraft:glowing",
+  "duration_ticks": 600,
+  "level_cap": 3,
+  "combat": {
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "glow_ticks"},
+      "duration_stat_base_only": true,
+      "amplifier": 0,
+      "extra_ticks_per_level": 600,
+      "melee_only": true
+    }
+  }
+}

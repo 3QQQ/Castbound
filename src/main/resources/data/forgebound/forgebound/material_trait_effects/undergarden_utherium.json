@@ -1,0 +1,11 @@
+{
+  "action": "target_damage",
+  "amount": 0.5,
+  "scope": {"amount_stat": {"model": "forgebound:target_actions", "stat": "utherium_rotspawn"}},
+  "combat": {
+    "target_tag": "undergarden:rotspawn",
+    "target_filter": {
+      "melee_only": true
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/vmr_aurantium",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

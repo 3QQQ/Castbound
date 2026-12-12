@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:tank",
+  "ingredients": [
+    {
+      "type": "neoforge:components",
+      "items": "forgebound:seared_tank",
+      "components": {},
+      "strict": true
+    }
+  ]
+}

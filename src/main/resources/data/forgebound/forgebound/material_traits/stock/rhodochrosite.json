@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/rhodochrosite",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

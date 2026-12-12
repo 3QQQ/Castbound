@@ -1,0 +1,14 @@
+{
+  "materials": [
+    "forgebound:stock/quantum_alloy"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:quantum",
+      "roles": [
+        "head",
+        "limb"
+      ]
+    }
+  ]
+}

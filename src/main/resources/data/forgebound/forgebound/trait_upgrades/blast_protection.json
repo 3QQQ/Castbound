@@ -1,0 +1,11 @@
+{
+  "uses_focused_slot": "defense",
+  "traits": {
+    "forgebound:upgrade_blast_protection": 1,
+    "forgebound:upgrade_blast_protection_knockback": 1
+  },
+  "targets": [
+    "defense"
+  ],
+  "max_level": 3
+}

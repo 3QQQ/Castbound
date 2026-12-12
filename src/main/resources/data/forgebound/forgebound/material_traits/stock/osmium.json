@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/osmium",
+  "bindings": [
+    {
+      "trait": "forgebound:osmium_kinetic",
+      "roles": ["head", "handle", "binding", "plate", "tough_handle"],
+      "merge": "max"
+    }
+  ]
+}

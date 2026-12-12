@@ -1,0 +1,17 @@
+{
+  "result": "results",
+  "result_list": true,
+  "coproducts": true,
+  "result_kind": "auto",
+  "process": 0,
+  "minimum_tier": 3,
+  "inputs": [
+    {
+      "field": "ingredients.0"
+    },
+    {
+      "field": "ingredients.1",
+      "retain_when": "keep_held_item"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "forgebound:alumite_block"
+    }
+  ],
+  "result": {
+    "id": "forgebound:alumite_ingot",
+    "count": 9
+  }
+}

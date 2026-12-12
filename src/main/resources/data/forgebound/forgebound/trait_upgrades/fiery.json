@@ -1,0 +1,6 @@
+{
+  "traits": {"forgebound:upgrade_fiery": 1},
+  "targets": ["melee","launcher","projectile"],
+  "max_level": 7,
+  "conflicts": ["forgebound:classic_modifiers/fiery"]
+}

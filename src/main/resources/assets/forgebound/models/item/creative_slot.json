@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/knowledge_book"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "forgebound:creative_slot_kind": 1
+      },
+      "model": "forgebound:item/creative_defense_slot"
+    },
+    {
+      "predicate": {
+        "forgebound:creative_slot_kind": 2
+      },
+      "model": "forgebound:item/creative_ability_slot"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "action": "projectile_bounce",
+  "amount": 1,
+  "level_cap": 3,
+  "scope": {"amount_stat": {"model": "forgebound:ranged_actions", "stat": "upgrade_bounce"}}
+}

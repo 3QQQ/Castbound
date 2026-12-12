@@ -1,0 +1,8 @@
+{
+  "action": "protection",
+  "when": "melee_damage",
+  "amount": 0.08,
+  "level_cap": 3,
+  "held_or_worn": true,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_melee_protection_defense"}}
+}

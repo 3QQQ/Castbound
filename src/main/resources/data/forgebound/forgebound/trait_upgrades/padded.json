@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_padded": 1
+  },
+  "targets": [
+    "melee"
+  ],
+  "max_level": 2
+}

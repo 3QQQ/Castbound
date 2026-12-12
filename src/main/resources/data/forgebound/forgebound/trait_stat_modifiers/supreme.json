@@ -1,0 +1,10 @@
+{
+  "stats": {
+    "durability": 0.1,
+    "mining_speed": 0.1,
+    "attack_damage": 0.1,
+    "attack_speed": 0.1,
+    "repair_yield": 0.1,
+    "equipment_performance": 0.1
+  }
+}

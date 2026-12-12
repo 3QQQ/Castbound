@@ -1,0 +1,7 @@
+{
+  "action": "reflect_knockback",
+  "amount": 0.75,
+  "scope": {"chance_stat": {"model": "forgebound:retaliation_actions", "stat": "springy_chance"}, "amount_stat": {"model": "forgebound:retaliation_actions", "stat": "springy_amount"}},
+  "chance": 0.15,
+  "level_cap": 2
+}

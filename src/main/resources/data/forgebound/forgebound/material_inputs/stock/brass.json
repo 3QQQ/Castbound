@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/brass",
+  "tags": [
+    "c:ingots/brass"
+  ],
+  "model": "forgebound:common_metal_head",
+  "items": [
+    "create:brass_sheet"
+  ]
+}

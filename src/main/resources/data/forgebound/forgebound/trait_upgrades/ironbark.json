@@ -1,0 +1,7 @@
+{
+  "targets": ["harvest"],
+  "primary_part_materials": ["forgebound:oak_white_12pct", "forgebound:stock/timber", "forgebound:stock/chorus_wood"],
+  "donor_materials": ["forgebound:stock/ironwood"],
+  "fortify_part": true,
+  "slot_cost": 0
+}

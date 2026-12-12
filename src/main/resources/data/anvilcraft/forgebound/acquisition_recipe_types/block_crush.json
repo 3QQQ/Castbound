@@ -1,0 +1,8 @@
+{
+  "live_recipes": true,
+  "result": "result",
+  "block_result": true,
+  "process": 0,
+  "minimum_tier": 2,
+  "inputs": [{"field": "input", "holder_field": "blocks"}]
+}

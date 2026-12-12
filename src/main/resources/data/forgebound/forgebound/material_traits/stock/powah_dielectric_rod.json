@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/powah_dielectric_rod",
+  "bindings": [
+    {
+      "trait": "forgebound:resin_insulation",
+      "roles": [
+        "handle",
+        "binding"
+      ],
+      "merge": "max"
+    }
+  ]
+}

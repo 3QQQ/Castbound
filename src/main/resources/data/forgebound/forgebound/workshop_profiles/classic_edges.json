@@ -1,0 +1,51 @@
+{
+  "materials": [
+    "forgebound:stone",
+    "forgebound:flint",
+    "forgebound:bone",
+    "forgebound:cactus",
+    "forgebound:netherrack",
+    "forgebound:slime_crystal",
+    "forgebound:paper"
+  ],
+  "model": "forgebound:common_tool_head",
+  "templates": [
+    {
+      "pattern": "knife_blade",
+      "chassis": [
+        "forgebound:dagger",
+        "forgebound:throwing_knife"
+      ]
+    },
+    {
+      "pattern": "small_blade",
+      "chassis": [
+        "forgebound:spear"
+      ]
+    },
+    {
+      "pattern": "shuriken",
+      "chassis": [
+        "forgebound:shuriken"
+      ]
+    },
+    {
+      "pattern": "wide_guard",
+      "model": "forgebound:wide_guard"
+    },
+    {
+      "pattern": "hand_guard",
+      "model": "forgebound:hand_guard"
+    },
+    {
+      "pattern": "crossbar",
+      "model": "forgebound:crossbar"
+    },
+    {
+      "pattern": "chisel",
+      "chassis": [
+        "forgebound:chisel"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "targets": ["harvest", "melee", "small_axe"],
+  "traits": {
+    "forgebound:undergarden_froststeel": 1
+  },
+  "max_level": 1
+}

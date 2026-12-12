@@ -1,0 +1,6 @@
+{
+  "action": "copy_drops",
+  "when": "crop",
+  "amount": 1,
+  "scope": {"amount_stat": {"model": "forgebound:reward_actions", "stat": "crop_copies"}, "chance_stat": {"model": "forgebound:stock_actions", "stat": "copy_drops_chance"}}
+}

@@ -1,0 +1,9 @@
+{
+  "stats": {
+    "worn_jump": 0.12,
+    "equipment": {
+      "safe_fall_distance": 1
+    }
+  },
+  "level_cap": 2
+}

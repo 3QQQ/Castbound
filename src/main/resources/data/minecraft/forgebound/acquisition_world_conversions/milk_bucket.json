@@ -1,0 +1,9 @@
+{
+  "dimension": "minecraft:overworld",
+  "consumed": {"minecraft:bucket": 1},
+  "living_sources": ["minecraft:cow", "minecraft:mooshroom", "minecraft:goat"],
+  "minimum": 1,
+  "expected": 1,
+  "tier": 1,
+  "condition": "milk_adult_animal_with_empty_bucket"
+}

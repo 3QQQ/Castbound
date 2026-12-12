@@ -1,0 +1,6 @@
+{
+  "action": "quick_charge",
+  "amount": 0.15,
+  "level_cap": 3,
+  "scope": {"amount_stat": {"model": "forgebound:ranged_actions", "stat": "upgrade_quick_charge"}}
+}

@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/advanced_composite_tough_alloy",
+  "items": [
+    "chemica:advanced_composite_tough_alloy"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/refractory_metal",
+    "properties": {}
+  }
+}

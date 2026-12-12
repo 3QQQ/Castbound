@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/chemlib_francium_ingot",
+  "items": [
+    "chemlib:francium_ingot"
+  ],
+  "definition": {
+    "category": "mineral",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "armor"
+  ],
+  "traits": {
+    "forgebound:undergarden_masticate": 1
+  },
+  "max_level": 3
+}

@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/honey",
+  "items": ["minecraft:honey_block"],
+  "model": "forgebound:armor_maille",
+  "definition": {
+    "category": "organic",
+    "state": "confirmed_game_stock",
+    "properties": {}
+  }
+}

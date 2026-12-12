@@ -1,0 +1,21 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:bulk_quiver",
+  "ingredients": [
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "tag": "forgebound:quiver_fibers"
+    },
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "tag": "forgebound:quiver_fibers"
+    },
+    {
+      "tag": "forgebound:quiver_fibers"
+    }
+  ]
+}

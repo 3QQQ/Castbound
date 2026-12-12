@@ -1,0 +1,7 @@
+{
+  "action": "powered_damage",
+  "level_cap": 3,
+  "scope": {
+    "damage_stat": {"model": "forgebound:stock_actions", "stat": "powered_damage_bonus"}
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/knightmetal",
+  "items": [
+    "twilightforest:knightmetal_ingot",
+    "tconstruct:knightmetal_ingot"
+  ],
+  "model": "forgebound:common_metal_head"
+}

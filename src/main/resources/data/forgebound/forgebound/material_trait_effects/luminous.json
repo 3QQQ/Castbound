@@ -1,0 +1,14 @@
+{
+  "action": "status",
+  "effect": "minecraft:glowing",
+  "duration_ticks": 40,
+  "level_cap": 5,
+  "combat": {
+    "hit_status": {
+      "amplifier": 0,
+      "extra_ticks_per_level": 40,
+      "duration_stat": {"model": "forgebound:stock_actions", "stat": "luminous_hit_ticks"},
+      "held_light": {"brightness_stat": {"model": "forgebound:stock_actions", "stat": "held_light"}, "level_cap": 3}
+    }
+  }
+}

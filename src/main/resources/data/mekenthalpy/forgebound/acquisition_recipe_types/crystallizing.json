@@ -1,0 +1,15 @@
+{
+  "minimum_tier": 3,
+  "result": "primary",
+  "process": 0,
+  "inputs": [
+    {
+      "field": "input"
+    },
+    {
+      "field": "fluid_input",
+      "kind": "fluid"
+    }
+  ],
+  "skip_when": "resume_only"
+}

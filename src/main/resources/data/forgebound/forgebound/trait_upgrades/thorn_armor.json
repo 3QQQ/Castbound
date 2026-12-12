@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_thorn_armor": 1,
+    "forgebound:upgrade_guard_thorns": 1
+  },
+  "targets": [
+    "defense"
+  ],
+  "max_level": 1
+}

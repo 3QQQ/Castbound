@@ -1,0 +1,8 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "quartz",
+  "materials": [
+    {"ingredient": {"tag": "forgebound:modifiers/quartz_blocks"}, "units": 4},
+    {"ingredient": {"tag": "forgebound:modifiers/quartz"}, "units": 1}
+  ]
+}

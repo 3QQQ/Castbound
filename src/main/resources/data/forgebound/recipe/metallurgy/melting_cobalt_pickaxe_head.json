@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:cobalt_pickaxe_head"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_cobalt",
+    "amount": 144
+  },
+  "temperature": 900
+}

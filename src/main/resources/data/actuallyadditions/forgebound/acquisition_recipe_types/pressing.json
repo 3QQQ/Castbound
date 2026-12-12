@@ -1,0 +1,11 @@
+{
+  "result": "fluid",
+  "process": 0,
+  "minimum_tier": 2,
+  "inputs": [
+    {
+      "field": "ingredient"
+    }
+  ],
+  "result_kind": "fluid"
+}

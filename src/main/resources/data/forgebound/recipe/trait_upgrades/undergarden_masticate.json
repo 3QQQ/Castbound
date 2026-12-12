@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "undergarden"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "undergarden:masticator_scales"
+    }
+  ],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:undergarden_masticate",
+  "ingredients": [
+    {
+      "item": "undergarden:masticator_scales"
+    },
+    {
+      "item": "undergarden:masticator_scales"
+    }
+  ]
+}

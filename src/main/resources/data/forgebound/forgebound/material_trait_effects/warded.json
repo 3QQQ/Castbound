@@ -1,0 +1,6 @@
+{
+  "action": "guard",
+  "when": "full_health",
+  "amount": 0.12,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "warded"}}
+}

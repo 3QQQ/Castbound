@@ -1,0 +1,21 @@
+{
+  "machines": {
+    "oreberriesreplanted:furnace": {
+      "minimum_tier": 1
+    },
+    "oreberriesreplanted:blasting": {
+      "minimum_tier": 2
+    }
+  },
+  "format": {
+    "result": "result",
+    "process": 1,
+    "inputs": [
+      {
+        "field": "ingredient"
+      }
+    ],
+    "tagged_result": true,
+    "tag_result_selection": "first"
+  }
+}

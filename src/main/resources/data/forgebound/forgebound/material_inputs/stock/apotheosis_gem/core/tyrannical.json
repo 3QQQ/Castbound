@@ -1,0 +1,17 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/core/tyrannical",
+  "items": [
+    "apotheosis:gem"
+  ],
+  "component_values": {
+    "apotheosis:gem": "apotheosis:core/tyrannical"
+  },
+  "texture_source": "apotheosis:textures/items/gems/tyrannical.png",
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "action": "worn_gravity",
+  "when": "submerged_not_sneaking",
+  "amount": 1,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "poseidon_gravity"}, "target": "leggings"}
+}

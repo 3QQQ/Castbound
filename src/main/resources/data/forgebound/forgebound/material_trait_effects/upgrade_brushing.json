@@ -1,0 +1,7 @@
+{
+  "action": "tool_interaction",
+  "level_cap": 1,
+  "equipped": {
+    "tool_interaction": "brush"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "action": "cleanse",
+  "scope": {
+    "amount_stat": {"model": "forgebound:timed_actions", "stat": "purify_amount"},
+    "interval_stat": {"model": "forgebound:timed_actions", "stat": "purify_interval"}
+  },
+  "amount": 1,
+  "interval_ticks": 200
+}

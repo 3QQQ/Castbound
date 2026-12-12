@@ -1,0 +1,22 @@
+{
+  "attacks": {
+    "forgebound:pickaxe": { "base": 1 },
+    "forgebound:shovel": { "base": 2 },
+    "forgebound:hatchet": { "base": 3 },
+    "forgebound:mattock": { "base": 3 },
+    "forgebound:hammer": { "base": 2 },
+    "forgebound:excavator": { "base": 2 },
+    "forgebound:lumberaxe": { "base": 0 },
+    "forgebound:scythe": { "base": 4, "multiplier": 0.75 },
+    "forgebound:broadsword": { "base": 4 },
+    "forgebound:longsword": { "base": 4 },
+    "forgebound:rapier": { "base": 2, "multiplier": 0.8 },
+    "forgebound:cleaver": { "base": 5, "multiplier": 1.4 },
+    "forgebound:battleaxe": { "base": 4 },
+    "forgebound:dagger": { "base": 1 },
+    "forgebound:cutlass": { "base": 4 },
+    "forgebound:frying_pan": { "base": 2 },
+    "forgebound:battlesign": { "base": 1 },
+    "forgebound:chisel": { "base": 0 }
+  }
+}

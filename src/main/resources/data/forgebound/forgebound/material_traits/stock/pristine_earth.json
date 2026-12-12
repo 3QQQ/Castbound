@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/pristine_earth",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

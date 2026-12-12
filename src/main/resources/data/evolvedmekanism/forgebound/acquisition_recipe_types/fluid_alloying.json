@@ -1,0 +1,21 @@
+{
+  "result": "output",
+  "result_kind": "fluid",
+  "tagged_result": true,
+  "tag_result_selection": "prefer_source",
+  "inputs": [
+    {
+      "field": "main_input",
+      "kind": "fluid"
+    },
+    {
+      "field": "extra_input",
+      "kind": "fluid"
+    },
+    {
+      "field": "second_extra_input",
+      "kind": "fluid",
+      "optional": true
+    }
+  ]
+}

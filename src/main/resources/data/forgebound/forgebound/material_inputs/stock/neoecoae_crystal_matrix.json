@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/neoecoae_crystal_matrix",
+  "items": [
+    "neoecoae:crystal_matrix"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "industrial_feedstock_identity",
+    "parent": "forgebound:stock_profiles/crystal",
+    "properties": {}
+  }
+}

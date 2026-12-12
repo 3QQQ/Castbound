@@ -1,0 +1,7 @@
+{
+  "type": "forgebound:casting",
+  "fluid": { "tag": "c:potion", "amount": 50 },
+  "consume_mold": true,
+  "cooling_ticks": 20,
+  "treatment": "potion_tip"
+}

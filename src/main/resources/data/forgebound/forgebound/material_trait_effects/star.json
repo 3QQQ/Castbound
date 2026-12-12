@@ -1,0 +1,27 @@
+{
+  "action": "context_stats",
+  "amount": 0.1,
+  "equipped": {
+    "stat_conditions": [
+      {
+        "when": "night",
+        "channels": [
+          "attack",
+          "attack_speed",
+          "mining",
+          "armor",
+          "ranged",
+          "guard"
+        ],
+        "amount_stats": {
+          "attack": {"model": "forgebound:context_actions", "stat": "star_attack"},
+          "attack_speed": {"model": "forgebound:context_actions", "stat": "star_attack_speed"},
+          "mining": {"model": "forgebound:context_actions", "stat": "star_mining"},
+          "armor": {"model": "forgebound:context_actions", "stat": "star_armor"},
+          "ranged": {"model": "forgebound:context_actions", "stat": "star_ranged"},
+          "guard": {"model": "forgebound:context_actions", "stat": "star_guard"}
+        }
+      }
+    ]
+  }
+}

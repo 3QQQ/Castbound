@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "rod",
+  "material": {
+    "item": "forgebound:oak_pickaxe_handle"
+  },
+  "input_units": 1,
+  "result": {
+    "id": "forgebound:data_handle",
+    "components": {
+      "forgebound:part_definition": "forgebound:hoe_handle"
+    }
+  }
+}

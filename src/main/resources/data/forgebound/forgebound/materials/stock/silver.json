@@ -1,0 +1,30 @@
+{
+  "category": "metal",
+  "state": "generic_game_stock",
+  "parent": "forgebound:stock_profiles/soft_metal",
+  "properties": {
+    "forgebound:electrical_resistivity": {
+      "value": 1.587e-8,
+      "unit": "ohm*m",
+      "source": "Matula, evaluated electrical resistivity of copper, gold, palladium and silver",
+      "conditions": "Reference for annealed high-purity bulk silver with the source's thermal expansion correction. Used as the nominal gameplay reference for this ingot.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://doi.org/10.1063/1.555614",
+        "locator": "Table 11, Ag, total solid resistivity at 293 K",
+        "temperature_k": 293
+      }
+    },
+    "forgebound:density": {
+      "value": 10500,
+      "unit": "kg/m3",
+      "source": "NIST X-Ray Mass Attenuation Coefficients",
+      "conditions": "Nominal elemental media density for the NIST attenuation evaluation, converted from g/cm3. No specimen state or temperature is specified.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html",
+        "locator": "Table 1, Ag (Z = 47)"
+      }
+    }
+  }
+}

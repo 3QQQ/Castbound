@@ -1,0 +1,16 @@
+{
+  "type": "forgebound:melting",
+  "match_cast_charge": true,
+  "ingredient": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:iron_pickaxe_head"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_iron",
+    "amount": 144
+  },
+  "temperature": 800
+}

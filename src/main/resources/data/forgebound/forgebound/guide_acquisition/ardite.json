@@ -1,0 +1,10 @@
+{
+  "items": [
+    "forgebound:ardite_ingot"
+  ],
+  "fluids": [
+    "forgebound:molten_ardite"
+  ],
+  "description": "guide.forgebound.acquire.ardite",
+  "related": []
+}

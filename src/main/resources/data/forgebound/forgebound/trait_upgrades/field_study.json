@@ -1,0 +1,11 @@
+{
+  "traits": {
+    "forgebound:upgrade_field_study": 1
+  },
+  "targets": [
+    "melee",
+    "launcher",
+    "projectile"
+  ],
+  "max_level": 3
+}

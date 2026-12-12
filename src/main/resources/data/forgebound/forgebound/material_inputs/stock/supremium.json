@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/supremium",
+  "items": [
+    "mysticalagriculture:supremium_essence"
+  ],
+  "model": "forgebound:essence_focus"
+}

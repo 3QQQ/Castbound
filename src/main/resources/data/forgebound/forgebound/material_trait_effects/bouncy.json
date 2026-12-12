@@ -1,0 +1,5 @@
+{
+  "action": "reflect_knockback",
+  "amount": 0.5,
+  "scope": {"chance_stat": {"model": "forgebound:retaliation_actions", "stat": "bouncy_chance"}, "amount_stat": {"model": "forgebound:retaliation_actions", "stat": "bouncy_amount"}}
+}

@@ -1,0 +1,13 @@
+{
+  "action": "area_damage",
+  "scope": {
+    "area_radius_stat": {"model": "forgebound:area_actions", "stat": "sonic_radius"},
+    "area_targets_stat": {"model": "forgebound:area_actions", "stat": "sonic_targets"}
+  },
+  "amount": 2,
+  "combat": {
+    "radius": 4,
+    "targets": 4,
+    "element": "sonic"
+  }
+}

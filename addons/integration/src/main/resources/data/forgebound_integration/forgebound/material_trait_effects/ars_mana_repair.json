@@ -1,0 +1,15 @@
+{
+  "action": "repair_tick",
+  "amount": 1,
+  "interval_ticks": 200,
+  "equipped": {
+    "maintenance": {
+      "repair_in_inventory": true,
+      "repair_payment": {
+        "provider": "forgebound_integration:ars_mana",
+        "cost": {"ars_nouveau:mana": 20},
+        "cost_stats": {"ars_nouveau:mana": {"model": "forgebound:recovery_actions", "stat": "ars_mana_per_repair"}}
+      }
+    }
+  }
+}

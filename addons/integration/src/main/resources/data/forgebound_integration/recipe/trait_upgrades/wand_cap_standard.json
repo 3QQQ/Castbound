@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "forgebound_integration:wand_vis"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "forgebound_integration:wand_caps/standard"
+      }
+    }
+  ],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound_integration:wand_cap_standard",
+  "ingredients": [
+    {
+      "tag": "forgebound_integration:wand_caps/standard"
+    }
+  ]
+}

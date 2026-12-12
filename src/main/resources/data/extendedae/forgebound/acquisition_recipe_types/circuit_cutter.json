@@ -1,0 +1,6 @@
+{
+  "minimum_tier": 4,
+  "result": "output",
+  "process": 0,
+  "inputs": [{"field": "input", "count": "amount"}]
+}

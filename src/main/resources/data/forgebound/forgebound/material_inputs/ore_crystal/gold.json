@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:ore_crystal/gold",
+  "items": [
+    "alltheores:gold_crystal"
+  ],
+  "tags": [
+    "c:crystals/gold"
+  ],
+  "definition": {
+    "category": "crystal",
+    "state": "ore_refining_intermediate"
+  }
+}

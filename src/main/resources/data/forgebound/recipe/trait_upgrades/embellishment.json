@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:embellishment",
+  "ingredients": [
+    {"tag": "forgebound:shield_wood_finishes"},
+    {"item": "forgebound:blank_pattern"},
+    {"tag": "forgebound:shield_wood_finishes"}
+  ]
+}

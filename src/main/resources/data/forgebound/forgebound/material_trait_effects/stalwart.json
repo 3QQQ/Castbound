@@ -1,0 +1,6 @@
+{
+  "action": "guard",
+  "when": "attacker_held_items",
+  "amount": 0.07,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "stalwart"}}
+}

@@ -1,0 +1,12 @@
+{
+  "source_block": "ae2:flawless_budding_quartz",
+  "source_structure": "ae2:meteorite",
+  "budding_block": "neoecoae:flawless_budding_energized_crystal",
+  "harvest_block": "neoecoae:energized_crystal_cluster",
+  "result": "neoecoae:energized_crystal",
+  "lightning_rod": "minecraft:lightning_rod",
+  "tool": "minecraft:stone_pickaxe",
+  "strikes_per_conversion": 3,
+  "growth_checks": 120,
+  "tier": 3
+}

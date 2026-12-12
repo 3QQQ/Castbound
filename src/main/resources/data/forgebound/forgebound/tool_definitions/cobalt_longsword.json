@@ -1,0 +1,29 @@
+{
+  "type": "forgebound:longsword",
+  "assembly_heads": [
+    "forgebound:cobalt_sword_blade"
+  ],
+  "head_models": [
+    "forgebound:common_metal_head"
+  ],
+  "handle_models": [
+    "forgebound:wooden_handle",
+    "forgebound:handle"
+  ],
+  "binding_models": [
+    "forgebound:hand_guard"
+  ],
+  "mineable": "forgebound:weapon_mineable",
+  "incorrect_for_drops": "minecraft:incorrect_for_netherite_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 1,
+  "attack_damage_modifier": 6,
+  "attack_damage_base": 3,
+  "material_attack_speed": true,
+  "attack_speed_modifier": -2.4,
+  "diamond_upgrade": { "slots": 3, "raise_harvest_level": false },
+  "classic_modifiers": {
+    "slots": 3,
+    "allowed": ["quartz", "moss", "luck", "magnetic", "flux", "emerald", "reinforced", "extra_gold", "extra_apple", "extra_star", "silky", "knockback", "fiery", "necrotic", "beheading", "smite", "arthropods"]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "materials": [
+    "forgebound:stock/quartz"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:keen",
+      "patterns": [
+        "arrowhead",
+        "shuriken"
+      ]
+    }
+  ]
+}

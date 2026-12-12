@@ -1,0 +1,15 @@
+{
+  "materials": [
+    "forgebound:stock/cataclysm_ignitium",
+    "forgebound:stock/excessive_demon_metal",
+    "forgebound:stock/crude_fire"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:fire",
+      "roles": [
+        "head"
+      ]
+    }
+  ]
+}

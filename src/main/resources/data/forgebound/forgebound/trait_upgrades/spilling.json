@@ -1,0 +1,8 @@
+{
+  "uses_focused_slot": "ability",
+  "traits": {
+    "forgebound:equipment_tank": 1,
+    "forgebound:equipment_spilling": 1
+  },
+  "targets": ["melee"]
+}

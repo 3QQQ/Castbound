@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/naga_scale",
+  "bindings": [
+    {
+      "trait": "forgebound:precipitate",
+      "merge": "max"
+    }
+  ]
+}

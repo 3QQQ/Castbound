@@ -1,0 +1,14 @@
+{
+  "result": "result",
+  "process": 0,
+  "minimum_tier": 2,
+  "inputs": [
+    {
+      "field": "ingredient"
+    }
+  ],
+  "result_list": true,
+  "coproducts": true,
+  "result_entry": "result",
+  "result_policy": "actually_additions_crusher"
+}

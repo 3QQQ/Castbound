@@ -1,0 +1,8 @@
+{
+  "materials": ["forgebound:bone"],
+  "excluded_presets": ["forgebound:classic"],
+  "bindings": [
+    {"trait": "forgebound:splintering", "roles": ["head"]},
+    {"trait": "forgebound:splitting", "roles": ["handle"], "models": ["forgebound:ranged_stock_shaft"]}
+  ]
+}

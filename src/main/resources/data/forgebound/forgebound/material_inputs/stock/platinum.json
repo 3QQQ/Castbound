@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/platinum",
+  "tags": [
+    "c:ingots/platinum"
+  ],
+  "model": "forgebound:common_metal_head",
+  "items": [
+    "modern_industrialization:platinum_plate",
+    "chicken_roost:ingot_platinum"
+  ]
+}

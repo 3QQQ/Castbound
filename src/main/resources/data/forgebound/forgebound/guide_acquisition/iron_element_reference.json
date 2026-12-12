@@ -1,0 +1,10 @@
+{
+  "items": [
+    "minecraft:iron_ingot"
+  ],
+  "fluids": [
+    "forgebound:molten_iron"
+  ],
+  "description": "guide.forgebound.acquire.iron_element_reference",
+  "related": []
+}

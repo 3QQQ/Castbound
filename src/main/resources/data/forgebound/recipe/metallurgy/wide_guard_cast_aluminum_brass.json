@@ -1,0 +1,18 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_binding",
+    "components": {
+      "forgebound:part_definition": "forgebound:oak_wide_guard"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_aluminum_brass",
+    "amount": 144
+  },
+  "result": {
+    "id": "forgebound:wide_guard_cast"
+  },
+  "cooling_ticks": 50
+}

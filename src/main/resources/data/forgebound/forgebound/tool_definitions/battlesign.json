@@ -1,0 +1,28 @@
+{
+  "type": "forgebound:battlesign",
+  "assembly_heads": [
+    "forgebound:oak_sign_head",
+    "forgebound:copper_sign_head"
+  ],
+  "head_models": [
+    "forgebound:wooden_tool_head",
+    "forgebound:pickaxe_head"
+  ],
+  "handle_models": [
+    "forgebound:wooden_handle",
+    "forgebound:handle"
+  ],
+  "mineable": "forgebound:weapon_mineable",
+  "incorrect_for_drops": "minecraft:incorrect_for_stone_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 0,
+  "attack_damage_modifier": 1,
+  "attack_damage_base": 0,
+  "attack_speed_modifier": -2.4,
+  "material_attack_speed": true,
+  "diamond_upgrade": { "slots": 4, "raise_harvest_level": false },
+  "classic_modifiers": {
+    "slots": 4,
+    "allowed": ["quartz", "moss", "luck", "magnetic", "flux", "emerald", "reinforced", "extra_gold", "extra_apple", "extra_star", "silky", "knockback", "fiery", "necrotic", "beheading", "smite", "arthropods"]
+  }
+}

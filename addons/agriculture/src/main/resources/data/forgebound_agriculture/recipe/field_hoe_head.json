@@ -1,0 +1,22 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:iron_hoe_head"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_iron",
+    "amount": 16
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound_agriculture:field_hoe_head"
+    }
+  },
+  "consume_mold": true,
+  "cooling_ticks": 50
+}

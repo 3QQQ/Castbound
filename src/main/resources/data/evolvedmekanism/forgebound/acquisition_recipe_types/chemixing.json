@@ -1,0 +1,17 @@
+{
+  "result": "output",
+  "process": 0,
+  "minimum_tier": 4,
+  "inputs": [
+    {
+      "field": "main_input"
+    },
+    {
+      "field": "extra_input"
+    },
+    {
+      "field": "chemical_input",
+      "kind": "chemical"
+    }
+  ]
+}

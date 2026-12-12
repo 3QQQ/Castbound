@@ -1,0 +1,4 @@
+{
+  "entity": "minecraft:villager",
+  "result": { "fluid": "forgebound:molten_emerald", "amount": 40, "baby_amount": 5 }
+}

@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:netherrack",
+  "items": [
+    "minecraft:netherrack"
+  ],
+  "model": "forgebound:common_tool_head"
+}

@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_turtle_shell_protection": 1,
+    "forgebound:upgrade_turtle_shell_swim": 1
+  },
+  "targets": [
+    "armor"
+  ],
+  "max_level": 2
+}

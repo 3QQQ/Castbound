@@ -1,0 +1,18 @@
+{
+  "type": "forgebound_engineering:pressing",
+  "input": {
+    "item": "minecraft:copper_ingot"
+  },
+  "count": 1,
+  "die": {
+    "item": "forgebound:knife_blade_cast"
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_knife_blade"
+    },
+    "count": 2
+  },
+  "ticks": 40
+}

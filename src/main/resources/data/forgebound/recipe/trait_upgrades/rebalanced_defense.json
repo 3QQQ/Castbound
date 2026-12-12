@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:rebalanced_defense",
+  "ingredients": [
+    {"item": "minecraft:end_crystal"},
+    {"item": "forgebound:slime_crystal"},
+    {"item": "forgebound:slime_crystal"},
+    {"item": "forgebound:cobalt_ingot"},
+    {"item": "forgebound:cobalt_ingot"}
+  ]
+}

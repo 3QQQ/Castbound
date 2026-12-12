@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/xe",
+  "items": [
+    "chemlib:xenon"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "Xe": 1
+    }
+  }
+}

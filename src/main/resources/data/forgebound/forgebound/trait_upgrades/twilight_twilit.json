@@ -1,0 +1,4 @@
+{
+  "targets": ["harvest", "melee", "ranged"],
+  "traits": {"forgebound:upgrade_twilight_twilit":1}
+}

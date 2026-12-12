@@ -1,0 +1,18 @@
+{
+  "type": "forgebound:plate_boots",
+  "assembly_heads": [
+    "forgebound_arsenal:reinforced_boots_plating"
+  ],
+  "head_models": [
+    "forgebound_arsenal:reinforced_boots_plating"
+  ],
+  "handle_models": [
+    "forgebound:armor_maille"
+  ],
+  "mineable": "forgebound:weapon_mineable",
+  "incorrect_for_drops": "minecraft:incorrect_for_stone_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 0,
+  "attack_damage_modifier": 0,
+  "attack_speed_modifier": 0
+}

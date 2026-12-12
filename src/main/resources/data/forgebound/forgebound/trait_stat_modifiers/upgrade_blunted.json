@@ -1,0 +1,8 @@
+{
+  "stats": {
+    "equipment": {
+      "suppress_melee": true
+    }
+  },
+  "level_cap": 1
+}

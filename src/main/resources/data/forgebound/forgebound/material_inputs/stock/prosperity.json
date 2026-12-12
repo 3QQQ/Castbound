@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/prosperity",
+  "items": [
+    "mysticalagriculture:prosperity_shard"
+  ],
+  "model": "forgebound:common_tool_head"
+}

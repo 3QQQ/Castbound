@@ -1,0 +1,4 @@
+{
+  "material": "forgebound:leather",
+  "bindings": [{"trait": "forgebound:tanned", "models": ["forgebound:binding", "forgebound:ranged_bowstring", "forgebound:armor_maille"]}]
+}

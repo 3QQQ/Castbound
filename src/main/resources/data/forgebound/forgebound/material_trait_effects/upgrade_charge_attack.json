@@ -1,0 +1,6 @@
+{
+  "action": "damage",
+  "when": "sprinting_melee",
+  "amount": 0.18,
+  "level_cap": 3
+}

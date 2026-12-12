@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:ore_crystal/nickel",
+  "items": [
+    "alltheores:nickel_crystal"
+  ],
+  "tags": [
+    "c:crystals/nickel"
+  ],
+  "definition": {
+    "category": "crystal",
+    "state": "ore_refining_intermediate"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "action": "chance_damage",
+  "amount": 0.75,
+  "chance": 0.60,
+  "scope": {"target": "handheld", "fixed_strike_damage": true}
+}

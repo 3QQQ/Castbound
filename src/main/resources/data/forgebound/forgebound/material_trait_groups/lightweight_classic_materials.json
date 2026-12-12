@@ -1,0 +1,21 @@
+{
+  "materials": [
+    "forgebound:aluminum_element_reference",
+    "forgebound:cobalt_element_reference"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:lightweight",
+      "roles": [
+        "head",
+        "handle",
+        "plate",
+        "tough_handle",
+        "bolt_core"
+      ]
+    }
+  ],
+  "excluded_presets": [
+    "forgebound:classic"
+  ]
+}

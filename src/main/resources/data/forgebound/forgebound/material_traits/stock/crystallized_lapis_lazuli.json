@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/crystallized_lapis_lazuli",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

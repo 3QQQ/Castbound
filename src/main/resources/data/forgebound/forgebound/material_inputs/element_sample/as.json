@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:element_sample/as",
+  "items": [
+    "chemlib:arsenic"
+  ],
+  "definition": {
+    "category": "element",
+    "state": "game_element_sample",
+    "nominal_mass_fractions": {
+      "As": 1
+    }
+  }
+}

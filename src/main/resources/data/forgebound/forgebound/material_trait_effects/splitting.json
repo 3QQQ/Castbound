@@ -1,0 +1,11 @@
+{
+  "action": "multishot",
+  "amount": 1,
+  "chance": 0.40,
+  "scope": {
+    "target": "projectile",
+    "ammo_multishot": true,
+    "amount_stat": {"model": "forgebound:ranged_actions", "stat": "splitting"},
+    "chance_stat": {"model": "forgebound:ranged_actions", "stat": "splitting_chance"}
+  }
+}

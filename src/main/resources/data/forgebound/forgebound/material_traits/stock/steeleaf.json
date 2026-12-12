@@ -1,0 +1,14 @@
+{
+  "material": "forgebound:stock/steeleaf",
+  "bindings": [
+    {
+      "trait": "forgebound:steeleaf_refill",
+      "roles": [
+        "head",
+        "handle",
+        "plate",
+        "tough_handle"
+      ]
+    }
+  ]
+}

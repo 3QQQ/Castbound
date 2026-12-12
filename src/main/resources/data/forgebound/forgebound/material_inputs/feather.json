@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:feather",
+  "items": [
+    "minecraft:feather"
+  ],
+  "model": "forgebound:ranged_fletching"
+}

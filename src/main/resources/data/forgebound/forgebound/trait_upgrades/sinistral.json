@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_sinistral": 1
+  },
+  "targets": [
+    "crossbow"
+  ]
+}

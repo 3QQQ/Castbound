@@ -1,0 +1,18 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:oak_pickaxe_handle"
+  },
+  "consume_mold": true,
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 144
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_oak_bolt_core"
+    }
+  },
+  "cooling_ticks": 150
+}

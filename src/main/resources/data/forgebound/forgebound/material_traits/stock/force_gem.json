@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/force_gem",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

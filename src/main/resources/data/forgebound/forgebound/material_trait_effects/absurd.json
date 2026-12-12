@@ -1,0 +1,24 @@
+{
+  "action": "hit_variant",
+  "chance": 0.18,
+  "variants": [
+    {
+      "impact": "status",
+      "effect": "minecraft:weakness",
+      "duration_ticks": 80
+    },
+    {
+      "impact": "heal",
+      "amount": 2
+    },
+    {
+      "impact": "backlash",
+      "amount": 2
+    },
+    {
+      "impact": "fire",
+      "amount": 2,
+      "duration_ticks": 60
+    }
+  ]
+}

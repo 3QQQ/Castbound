@@ -1,0 +1,12 @@
+{
+  "site": {
+    "structure": "cataclysm:soul_black_smith",
+    "template": "cataclysm:monstrosity",
+    "root_pool": "cataclysm:soul_black_smith/start_pool",
+    "pool": "cataclysm:soul_black_smith/mob/monstrosity"
+  },
+  "drops": [
+    "cataclysm:monstrous_horn"
+  ],
+  "tier": 5
+}

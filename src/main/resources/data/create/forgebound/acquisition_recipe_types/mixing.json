@@ -1,0 +1,20 @@
+{
+  "result": "results",
+  "result_list": true,
+  "coproducts": true,
+  "result_policy": "independent_rolls",
+  "returned_inputs": true,
+  "minimum_tier": 2,
+  "tier_requirements": [
+    { "field": "heat_requirement", "equals": "heated", "tier": 3 },
+    { "field": "heat_requirement", "equals": "superheated", "tier": 4 }
+  ],
+  "inputs": [
+    {
+      "field": "ingredients",
+      "list": true,
+      "kind": "auto"
+    }
+  ],
+  "result_kind": "auto"
+}

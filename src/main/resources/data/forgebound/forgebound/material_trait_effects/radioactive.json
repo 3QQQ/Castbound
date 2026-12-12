@@ -1,0 +1,12 @@
+{
+  "action": "status",
+  "effect": "forgebound:radiation",
+  "duration_ticks": 60,
+  "level_cap": 3,
+  "combat": {
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "radiation_hit_ticks"},
+      "duration_stat_base_only": true
+    }
+  }
+}

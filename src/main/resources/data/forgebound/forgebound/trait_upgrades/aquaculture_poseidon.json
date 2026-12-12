@@ -1,0 +1,10 @@
+{
+  "targets": ["armor"],
+  "traits": {
+    "forgebound:aquaculture_poseidon_vision": 1,
+    "forgebound:aquaculture_poseidon_breathing": 1,
+    "forgebound:aquaculture_poseidon_buoyancy": 1,
+    "forgebound:aquaculture_poseidon_swim": 1
+  },
+  "max_level": 1
+}

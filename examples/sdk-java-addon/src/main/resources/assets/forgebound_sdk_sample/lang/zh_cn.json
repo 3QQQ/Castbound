@@ -1,0 +1,7 @@
+{
+  "forgebound_sdk_sample.traits": "镐头的勘测词条等级为 %s",
+  "material.forgebound_sdk_sample.survey_copper": "勘测铜",
+  "part.forgebound_sdk_sample.survey_pickaxe_head": "勘测镐头",
+  "tool.forgebound_sdk_sample.survey_pickaxe": "勘测镐",
+  "forgebound_sdk_sample.report": "Castbound API %s · 预设 %s · 镐头耐久 %s"
+}

@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_blockade": 1
+  },
+  "targets": [
+    "guard"
+  ],
+  "max_level": 3
+}

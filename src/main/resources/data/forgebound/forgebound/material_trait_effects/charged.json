@@ -1,0 +1,16 @@
+{
+  "action": "held_charge",
+  "level_cap": 3,
+  "reserve": {
+    "held_charge": {
+      "rate_stat": {
+        "model": "forgebound:stock_actions",
+        "stat": "charge_per_second"
+      },
+      "damage_stat": {
+        "model": "forgebound:stock_actions",
+        "stat": "charged_damage_multiplier"
+      }
+    }
+  }
+}

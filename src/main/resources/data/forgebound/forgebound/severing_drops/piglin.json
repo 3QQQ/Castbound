@@ -1,0 +1,11 @@
+{
+  "entity": "minecraft:piglin",
+  "drops": [
+    {
+      "item": "minecraft:piglin_head",
+      "chance_per_level": 0.05,
+      "looting_bonus": 0.01,
+      "unique": true
+    }
+  ]
+}

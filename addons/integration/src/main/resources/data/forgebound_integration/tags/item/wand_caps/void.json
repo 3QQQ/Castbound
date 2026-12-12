@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "thaumcraft:charged_void_wand_cap",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:wand_cap_void",
+      "required": false
+    }
+  ]
+}

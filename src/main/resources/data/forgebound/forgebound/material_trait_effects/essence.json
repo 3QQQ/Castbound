@@ -1,0 +1,17 @@
+{
+  "action": "extra_drops",
+  "when": "gather_or_kill",
+  "amount": 1,
+  "chance": 0,
+  "level_cap": 3,
+  "scope": {
+    "amount_stat": {"model": "forgebound:reward_actions", "stat": "essence_extra"},
+    "chance_stat": {
+      "model": "forgebound:stock_actions",
+      "stat": "essence_drop_chance"
+    },
+    "item_drop": {
+      "first_existing_stack": true
+    }
+  }
+}

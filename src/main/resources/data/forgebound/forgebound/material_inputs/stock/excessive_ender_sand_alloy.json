@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/excessive_ender_sand_alloy",
+  "items": [
+    "excessive_utilities:ender_sand_alloy"
+  ],
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "ceramic",
+    "state": "compatibility_gameplay_material",
+    "parent": "forgebound:stock_profiles/hard_crystal"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "materials": [
+    "forgebound:stock/cinderslime",
+    "forgebound:stock/crystalline_pink_slime",
+    "forgebound:stock/knightslime",
+    "forgebound:stock/pink_slime",
+    "forgebound:stock/queens_slime",
+    "forgebound:stock/slimesteel"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:slimey",
+      "models": [
+        "forgebound:workshop_plating/helmet",
+        "forgebound:workshop_plating/chestplate",
+        "forgebound:workshop_plating/leggings",
+        "forgebound:workshop_plating/boots"
+      ],
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/weeping_vines",
+  "bindings": [{
+    "trait": "forgebound:flamestance",
+    "models": ["forgebound:binding", "forgebound:ranged_bowstring", "forgebound:armor_maille"]
+  }]
+}

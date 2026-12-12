@@ -1,0 +1,9 @@
+{
+  "result": "fluid",
+  "result_kind": "fluid",
+  "inputs": [
+    {
+      "field": "ingredient"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "type": "neoforge:components",
+      "items": "forgebound:data_head",
+      "components": {
+        "forgebound:part_definition": "forgebound:steel_pickaxe_head"
+      }
+    },
+    {
+      "item": "minecraft:charcoal"
+    },
+    {
+      "item": "minecraft:charcoal"
+    }
+  ],
+  "result": {
+    "id": "forgebound_metallurgy:packed_steel_pickaxe_head"
+  }
+}

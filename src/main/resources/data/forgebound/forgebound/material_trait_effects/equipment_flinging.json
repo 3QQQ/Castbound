@@ -1,0 +1,13 @@
+{
+  "action": "flinging",
+  "equipped": {
+    "use_charge": {
+      "ticks": 12,
+      "forward": 1.4,
+      "lift": 0.48,
+      "draw_time_stat": {"model": "forgebound:equipped_actions", "stat": "charge_draw_time"},
+      "force_stat": {"model": "forgebound:equipped_actions", "stat": "charge_force"},
+      "reach_stat": {"model": "forgebound:equipped_actions", "stat": "charge_reach"}
+    }
+  }
+}

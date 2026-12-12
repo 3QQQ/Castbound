@@ -1,0 +1,10 @@
+{
+  "action": "hit_variant",
+  "chance": 1,
+  "variants": [
+    {
+      "impact": "fragment",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/nether_brick",
+  "items": [
+    "minecraft:nether_brick"
+  ],
+  "definition": {
+    "category": "ceramic",
+    "state": "confirmed_game_stock",
+    "properties": {}
+  }
+}

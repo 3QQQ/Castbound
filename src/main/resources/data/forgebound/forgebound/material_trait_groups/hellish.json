@@ -1,0 +1,5 @@
+{
+  "materials": ["forgebound:netherrack"],
+  "excluded_presets": ["forgebound:classic"],
+  "bindings": [{"trait": "forgebound:hellish", "roles": ["head","handle","binding","plate","tough_handle","tough_binding"]}]
+}

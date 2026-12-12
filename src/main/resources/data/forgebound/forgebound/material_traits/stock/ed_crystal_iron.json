@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/ed_crystal_iron",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

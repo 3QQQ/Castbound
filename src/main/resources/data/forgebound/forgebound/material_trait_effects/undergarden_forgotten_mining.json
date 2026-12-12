@@ -1,0 +1,20 @@
+{
+  "action": "context_stats",
+  "amount": 0.5,
+  "equipped": {
+    "stat_conditions": [
+      {
+        "when": "always",
+        "channels": [
+          "mining"
+        ],
+        "amount_stats": {
+          "mining": {"model": "forgebound:context_actions", "stat": "undergarden_forgotten_mining_mining"}
+        },
+        "block_namespaces": [
+          "undergarden"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "category": "alloy",
+  "state": "aisi_304_uncoated_oxidation_coupon",
+  "properties": {
+    "forgebound:oxidation_mass_gain_per_area": {
+      "value": 0.0065,
+      "unit": "kg/m2",
+      "source": "Ma et al., Coatings 11(8), 880 (2021)",
+      "conditions": "Uncoated coupon after cyclic oxidation in air for 100 h at 900 °C. Converted from 0.65 mg/cm2. Uses oxide mass gain, with scale spallation reported separately.",
+      "provenance": {
+        "evidence": "measured",
+        "source_url": "https://www.mdpi.com/2079-6412/11/8/880",
+        "locator": "Section 3 and Figure 3(a), uncoated specimen",
+        "temperature_k": 1173.15
+      }
+    }
+  }
+}

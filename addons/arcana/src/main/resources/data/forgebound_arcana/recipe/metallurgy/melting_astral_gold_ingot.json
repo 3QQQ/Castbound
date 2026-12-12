@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "item": "forgebound_arcana:astral_gold_ingot"
+  },
+  "fluid": {
+    "id": "forgebound_arcana:molten_astral_gold",
+    "amount": 144
+  },
+  "temperature": 900
+}

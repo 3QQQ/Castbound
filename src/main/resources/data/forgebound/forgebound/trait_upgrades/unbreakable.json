@@ -1,0 +1,8 @@
+{
+  "traits": {"forgebound:upgrade_unbreakable": 1},
+  "targets": ["coatable"],
+  "uses_focused_slot": "ability",
+  "requires": {"forgebound:netherite": 1},
+  "requires_any": [{"reinforced": 5}, {"forgebound:reinforced": 5}],
+  "requires_active": true
+}

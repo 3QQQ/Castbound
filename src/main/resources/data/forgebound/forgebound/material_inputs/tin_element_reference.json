@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:tin_element_reference",
+  "items": [
+    "forgebound:tin_ingot"
+  ],
+  "tags": [
+    "c:ingots/tin"
+  ],
+  "model": "forgebound:stock_mass"
+}

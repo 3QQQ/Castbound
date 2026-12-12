@@ -1,0 +1,72 @@
+{
+  "textures": {
+    "particle": "#frame",
+    "frame": "forgebound_engineering:block/machine/redstone_shutter_side"
+  },
+  "elements": [
+    {
+      "faces": {
+        "north": {
+          "texture": "#frame"
+        },
+        "down": {
+          "texture": "#frame"
+        },
+        "south": {
+          "texture": "#frame"
+        },
+        "east": {
+          "texture": "#frame"
+        },
+        "west": {
+          "texture": "#frame"
+        },
+        "up": {
+          "texture": "#frame"
+        }
+      },
+      "to": [
+        2,
+        16,
+        9
+      ],
+      "from": [
+        0,
+        0,
+        7
+      ]
+    },
+    {
+      "faces": {
+        "north": {
+          "texture": "#frame"
+        },
+        "down": {
+          "texture": "#frame"
+        },
+        "south": {
+          "texture": "#frame"
+        },
+        "east": {
+          "texture": "#frame"
+        },
+        "west": {
+          "texture": "#frame"
+        },
+        "up": {
+          "texture": "#frame"
+        }
+      },
+      "to": [
+        16,
+        16,
+        9
+      ],
+      "from": [
+        14,
+        0,
+        7
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "trait": "forgebound_integration:magebloom_mana",
+  "modifiers": [
+    {
+      "attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+      "amount": 30
+    },
+    {
+      "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+      "amount": 1
+    }
+  ]
+}

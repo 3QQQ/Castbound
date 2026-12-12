@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/useless_ingot_tier_6",
+  "items": [
+    "useless_mod:useless_ingot_tier_6"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "properties": {}
+  }
+}

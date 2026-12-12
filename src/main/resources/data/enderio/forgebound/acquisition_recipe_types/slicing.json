@@ -1,0 +1,11 @@
+{
+  "result": "output",
+  "process": 0,
+  "minimum_tier": 3,
+  "inputs": [
+    {
+      "field": "inputs",
+      "list": true
+    }
+  ]
+}

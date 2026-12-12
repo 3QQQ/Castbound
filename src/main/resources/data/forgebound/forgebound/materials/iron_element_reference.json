@@ -1,0 +1,73 @@
+{
+  "category": "element",
+  "state": "elemental_reference",
+  "nominal_mass_fractions": {
+    "Fe": 1
+  },
+  "properties": {
+    "forgebound:classic_handle_multiplier": {
+      "value": 1.3,
+      "unit": "1",
+      "source": "Tinkers' Construct 1.7.10 gameplay registration",
+      "conditions": "Handle durability multiplier from the original material registration",
+      "provenance": {
+        "evidence": "game",
+        "source_url": "https://github.com/SlimeKnights/TinkersConstruct/blob/9ea7a0e60fe180aff591701b12c89da21da99289/src/main/java/tconstruct/tools/TinkerTools.java#L861",
+        "locator": "registerMaterials, MaterialID.Iron"
+      }
+    },
+    "forgebound:density": {
+      "value": 7874,
+      "unit": "kg/m3",
+      "source": "NIST X-Ray Mass Attenuation Coefficients",
+      "conditions": "Reference elemental density converted from g/cm3. The table does not state a specimen temperature.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html",
+        "locator": "Table 1, Fe (Z=26)"
+      }
+    },
+    "forgebound:classic_durability": {
+      "value": 250,
+      "unit": "1",
+      "source": "Tinkers' Construct 1.7.10 tool material registration",
+      "conditions": "Gameplay constant from the original material table",
+      "provenance": {
+        "evidence": "game",
+        "source_url": "https://github.com/SlimeKnights/TinkersConstruct/blob/9ea7a0e60fe180aff591701b12c89da21da99289/src/main/java/tconstruct/tools/TinkerTools.java#L861",
+        "locator": "registerMaterials, MaterialID.Iron"
+      }
+    },
+    "forgebound:classic_mining_speed": {
+      "value": 6,
+      "unit": "1",
+      "source": "Tinkers' Construct 1.7.10 tool material registration",
+      "conditions": "Gameplay constant from the original material table",
+      "provenance": {
+        "evidence": "game",
+        "source_url": "https://github.com/SlimeKnights/TinkersConstruct/blob/9ea7a0e60fe180aff591701b12c89da21da99289/src/main/java/tconstruct/tools/TinkerTools.java#L861",
+        "locator": "registerMaterials, MaterialID.Iron"
+      }
+    },
+    "forgebound:classic_attack": {
+      "value": 2,
+      "unit": "1",
+      "source": "Tinkers' Construct 1.7.10 tool material registration",
+      "conditions": "Gameplay constant from the original material table",
+      "provenance": {
+        "evidence": "game",
+        "source_url": "https://github.com/SlimeKnights/TinkersConstruct/blob/9ea7a0e60fe180aff591701b12c89da21da99289/src/main/java/tconstruct/tools/TinkerTools.java#L861",
+        "locator": "registerMaterials, MaterialID.Iron"
+      }
+    },
+    "forgebound:harvest_level": {
+      "value": 2,
+      "unit": "1",
+      "source": "Forgebound legacy tool calibration",
+      "conditions": "Harvest tier for the current Minecraft block tags, aligned to the established Forgebound classic tool",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

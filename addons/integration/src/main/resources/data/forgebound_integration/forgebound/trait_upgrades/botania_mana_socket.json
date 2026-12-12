@@ -1,0 +1,6 @@
+{
+  "traits": {"forgebound_integration:botania_mana_repair":1},
+  "targets": ["coatable","projectile"],
+  "uses_focused_slot": "ability",
+  "max_level": 1
+}

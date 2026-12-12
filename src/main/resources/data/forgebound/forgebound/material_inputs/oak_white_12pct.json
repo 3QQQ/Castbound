@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:oak_white_12pct",
+  "items": [
+    "minecraft:oak_planks",
+    "minecraft:oak_log"
+  ],
+  "model": "forgebound:wooden_tool_head"
+}

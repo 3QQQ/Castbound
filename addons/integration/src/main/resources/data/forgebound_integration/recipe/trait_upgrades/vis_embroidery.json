@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "forgebound_integration:vis_embroidery"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "forgebound_integration:embroidery_fabrics"
+      }
+    }
+  ],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound_integration:vis_embroidery",
+  "ingredients": [
+    {
+      "tag": "forgebound_integration:embroidery_fabrics"
+    }
+  ]
+}

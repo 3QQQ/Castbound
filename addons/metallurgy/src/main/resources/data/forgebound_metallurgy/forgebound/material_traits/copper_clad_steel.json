@@ -1,0 +1,19 @@
+{
+  "material": "forgebound_metallurgy:copper_clad_steel",
+  "bindings": [
+    {
+      "trait": "forgebound:sealed_surface",
+      "roles": [
+        "head",
+        "plate",
+        "handle"
+      ],
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:corrosion_resist",
+      "roles": ["head", "plate"],
+      "merge": "max"
+    }
+  ]
+}

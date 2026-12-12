@@ -1,0 +1,18 @@
+{
+  "routes": [
+    {
+      "result": "liquid", "result_kind": "fluid", "process": 0, "minimum_tier": 2, "skip_when": "resume_only",
+      "inputs": [{"field": "input"}, {"field": "fluid_input", "kind": "fluid", "optional": true}]
+    },
+    {
+      "result": "primary", "result_probability": "$.item_yields.primary_per_10000", "result_probability_scale": 10000,
+      "process": 0, "minimum_tier": 2, "skip_when": "resume_only",
+      "inputs": [{"field": "input"}, {"field": "fluid_input", "kind": "fluid", "optional": true}]
+    },
+    {
+      "result": "secondary", "result_probability": "$.item_yields.secondary_per_10000", "result_probability_scale": 10000,
+      "process": 0, "minimum_tier": 2, "skip_when": "resume_only",
+      "inputs": [{"field": "input"}, {"field": "fluid_input", "kind": "fluid", "optional": true}]
+    }
+  ]
+}

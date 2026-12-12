@@ -1,0 +1,21 @@
+{
+  "type": "forgebound:alloy",
+  "inputs": [
+    {
+      "id": "forgebound:molten_iron",
+      "amount": 144
+    },
+    {
+      "id": "forgebound:molten_emerald",
+      "amount": 640
+    },
+    {
+      "id": "forgebound:molten_blood",
+      "amount": 80
+    }
+  ],
+  "result": {
+    "id": "forgebound:molten_pig_iron",
+    "amount": 144
+  }
+}

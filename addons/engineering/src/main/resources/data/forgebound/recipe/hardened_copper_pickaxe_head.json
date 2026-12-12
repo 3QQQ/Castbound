@@ -1,0 +1,14 @@
+{
+  "type": "forgebound_engineering:pressing",
+  "input": {
+    "item": "forgebound:copper_pickaxe_head"
+  },
+  "count": 1,
+  "die": {
+    "item": "forgebound:pickaxe_head_cast"
+  },
+  "result": {
+    "id": "forgebound:hardened_copper_pickaxe_head"
+  },
+  "ticks": 40
+}

@@ -1,0 +1,28 @@
+{
+  "type": "forgebound:crossbow",
+  "assembly_heads": [
+    "forgebound:oak_crossbow_limb",
+    "forgebound:copper_crossbow_limb"
+  ],
+  "head_models": [
+    "forgebound:wooden_tool_head",
+    "forgebound:pickaxe_head"
+  ],
+  "mineable": "forgebound:weapon_mineable",
+  "incorrect_for_drops": "minecraft:incorrect_for_stone_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 0,
+  "attack_damage_modifier": 0,
+  "attack_speed_modifier": 0,
+  "handle_models": [
+    "forgebound:wood_crossbow_body",
+    "forgebound:copper_crossbow_body",
+    "forgebound:workshop_crossbow_body"
+  ],
+  "tough_binding_models": [
+    "forgebound:wood_tough_multiplier",
+    "forgebound:copper_tough_multiplier"
+  ],
+  "diamond_upgrade": { "slots": 3, "raise_harvest_level": false },
+  "classic_modifiers": { "slots": 3, "allowed": ["redstone", "knockback", "moss", "emerald", "extra_gold", "extra_apple", "extra_star", "reinforced"] }
+}

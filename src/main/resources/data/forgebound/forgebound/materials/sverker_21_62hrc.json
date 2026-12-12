@@ -1,0 +1,29 @@
+{
+  "category": "alloy",
+  "state": "hardened_tempered_62hrc",
+  "properties": {
+    "forgebound:hardness_rockwell_c": {
+      "value": 62,
+      "unit": "HRC",
+      "source": "Uddeholm Sverker 21 technical data",
+      "conditions": "Specified hardened and tempered state for the manufacturer's physical property table.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.uddeholm.com/app/uploads/sites/241/2024/05/Tech-Uddeholm-Sverker-21-EN.pdf",
+        "locator": "Properties, Physical data, stated Rockwell C state"
+      }
+    },
+    "forgebound:density": {
+      "value": 7700,
+      "unit": "kg/m3",
+      "source": "Uddeholm Sverker 21 technical data",
+      "conditions": "Reported room-temperature density for the hardened and tempered grade.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.uddeholm.com/app/uploads/sites/241/2024/05/Tech-Uddeholm-Sverker-21-EN.pdf",
+        "locator": "Properties, Physical data, density at 20 °C",
+        "temperature_k": 293.15
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "action": "bursting",
+  "chance": 0.35,
+  "reserve": {
+    "fluid_use": {
+      "dose": 250,
+      "dose_stat": {"model": "forgebound:fluid_actions", "stat": "equipment_fluid_dose_mb"},
+      "effects": [
+        { "tag": "c:potion", "outcome": "potion" },
+        {
+          "tag": "minecraft:water",
+          "outcome": "status",
+          "effect": "minecraft:slowness",
+          "duration_ticks": 40
+        },
+        {
+          "tag": "minecraft:lava",
+          "outcome": "ignite",
+          "duration_ticks": 60
+        }
+      ]
+    }
+  }
+}

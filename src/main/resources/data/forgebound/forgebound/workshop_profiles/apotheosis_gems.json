@@ -1,0 +1,30 @@
+{
+  "materials": [
+    "forgebound:stock/apotheosis_gem/core/ballast",
+    "forgebound:stock/apotheosis_gem/core/brawlers",
+    "forgebound:stock/apotheosis_gem/core/breach",
+    "forgebound:stock/apotheosis_gem/core/combatant",
+    "forgebound:stock/apotheosis_gem/core/guardian",
+    "forgebound:stock/apotheosis_gem/core/lightning",
+    "forgebound:stock/apotheosis_gem/core/lunar",
+    "forgebound:stock/apotheosis_gem/core/samurai",
+    "forgebound:stock/apotheosis_gem/core/slipstream",
+    "forgebound:stock/apotheosis_gem/core/solar",
+    "forgebound:stock/apotheosis_gem/core/splendor",
+    "forgebound:stock/apotheosis_gem/core/tyrannical",
+    "forgebound:stock/apotheosis_gem/core/warlord",
+    "forgebound:stock/apotheosis_gem/overworld/earth",
+    "forgebound:stock/apotheosis_gem/overworld/royalty",
+    "forgebound:stock/apotheosis_gem/overworld/verdant_ruin",
+    "forgebound:stock/apotheosis_gem/the_end/endersurge",
+    "forgebound:stock/apotheosis_gem/the_end/mageslayer",
+    "forgebound:stock/apotheosis_gem/the_nether/blood_lord",
+    "forgebound:stock/apotheosis_gem/the_nether/inferno",
+    "forgebound:stock/apotheosis_gem/the_nether/molten_breach",
+    "forgebound:stock/apotheosis_gem/twilight/forest",
+    "forgebound:stock/apotheosis_gem/twilight/queen"
+  ],
+  "model": "forgebound:common_tool_head",
+  "templates": [],
+  "templates_from": "forgebound:crystal_stock"
+}

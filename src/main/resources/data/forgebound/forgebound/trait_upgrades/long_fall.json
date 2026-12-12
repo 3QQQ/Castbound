@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_long_fall": 1
+  },
+  "targets": [
+    "boots"
+  ],
+  "max_level": 1
+}

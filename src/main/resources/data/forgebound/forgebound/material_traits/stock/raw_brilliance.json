@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/raw_brilliance",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

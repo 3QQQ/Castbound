@@ -1,0 +1,13 @@
+{
+  "result": "result",
+  "result_kind": "fluid",
+  "live_recipes": true,
+  "process": 1,
+  "minimum_tier": 3,
+  "inputs": [
+    {"field": "ingredient1", "kind": "fluid"},
+    {"field": "ingredient2", "kind": "fluid"},
+    {"field": "", "fixed_resource": "bigreactors:fluidizercontroller", "fixed_count": 1, "retained": true},
+    {"field": "", "fixed_resource": "bigreactors:fluidizerfluidinjector", "fixed_count": 2, "retained": true}
+  ]
+}

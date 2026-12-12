@@ -1,0 +1,9 @@
+{
+  "targets": [
+    "coatable"
+  ],
+  "refill": {
+    "coating": "barkskin",
+    "amount": 16
+  }
+}

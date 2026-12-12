@@ -1,0 +1,8 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:fortify",
+  "donor_part": true,
+  "ingredients": [
+    {"item": "minecraft:flint"}
+  ]
+}

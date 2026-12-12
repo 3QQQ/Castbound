@@ -1,0 +1,22 @@
+{
+  "routes": [
+    {
+      "result": "fluid",
+      "result_kind": "fluid",
+      "result_count": "$.min",
+      "result_factor": 100,
+      "result_default_count": 150,
+      "minimum_tier": 2,
+      "process": 0,
+      "inputs": [{"field": "ingredient"}]
+    },
+    {
+      "result": "result",
+      "tagged_result": true,
+      "tag_result_selection": "first",
+      "minimum_tier": 2,
+      "process": 0,
+      "inputs": [{"field": "fluid", "kind": "fluid", "count": "$.evaporationAmount", "default_count": 100}]
+    }
+  ]
+}

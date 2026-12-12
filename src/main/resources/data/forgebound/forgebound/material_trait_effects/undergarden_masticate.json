@@ -1,0 +1,18 @@
+{
+  "action": "reflect_damage",
+  "when": "attack",
+  "amount": 1,
+  "scope": {"chance_stat": {"model": "forgebound:retaliation_actions", "stat": "masticate_chance"}},
+  "chance": 0.15,
+  "level_cap": 3,
+  "combat": {
+    "flat_reflection": {
+      "constant_stat": {"model": "forgebound:retaliation_actions", "stat": "masticate_constant"},
+      "random_stat": {"model": "forgebound:retaliation_actions", "stat": "masticate_random"},
+      "wear_stat": {"model": "forgebound:retaliation_actions", "stat": "masticate_wear"},
+      "constant": 2,
+      "random": 3,
+      "wear": 1
+    }
+  }
+}

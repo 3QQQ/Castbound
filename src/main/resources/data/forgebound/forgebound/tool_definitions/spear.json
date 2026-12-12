@@ -1,0 +1,23 @@
+{
+  "type": "forgebound:spear",
+  "assembly_heads": [
+    "forgebound:copper_small_blade"
+  ],
+  "head_models": [
+    "forgebound:pickaxe_head"
+  ],
+  "handle_models": [
+    "forgebound:wooden_handle",
+    "forgebound:handle",
+    "forgebound:classic_handle"
+  ],
+  "mineable": "forgebound:weapon_mineable",
+  "incorrect_for_drops": "minecraft:incorrect_for_stone_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 1,
+  "attack_damage_modifier": 4,
+  "attack_damage_base": 2,
+  "material_attack_speed": true,
+  "attack_speed_modifier": -2.9,
+  "classic_modifiers": { "slots": 3, "allowed": ["knockback", "fiery", "necrotic", "beheading", "smite", "arthropods"] }
+}

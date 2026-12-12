@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_bouncy": 1
+  },
+  "targets": [
+    "boots"
+  ],
+  "max_level": 1
+}

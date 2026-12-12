@@ -1,0 +1,6 @@
+{
+  "parent": "forgebound:block/gravel_ore",
+  "textures": {
+    "metal": "forgebound:block/metallurgy/compressed_aluminum"
+  }
+}

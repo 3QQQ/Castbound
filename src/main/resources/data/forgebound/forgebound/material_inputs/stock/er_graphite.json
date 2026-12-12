@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/er_graphite",
+  "items": [
+    "bigreactors:graphite_ingot"
+  ],
+  "definition": {
+    "category": "mineral",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

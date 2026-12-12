@@ -1,0 +1,4 @@
+{
+  "entity": "minecraft:player",
+  "result": { "fluid": "forgebound:molten_blood", "amount": 5 }
+}

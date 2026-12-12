@@ -1,0 +1,19 @@
+{
+  "materials": [
+    "forgebound:stock/amethyst",
+    "forgebound:stock/anvilcraft_topaz",
+    "forgebound:stock/diamond",
+    "forgebound:stock/emerald",
+    "forgebound:stock/ruby",
+    "forgebound:stock/sapphire",
+    "forgebound:stock/irons_jewelry_topaz"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:sharp",
+      "roles": [
+        "head"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/insanium",
+  "bindings": [
+    {
+      "trait": "forgebound:essence"
+    }
+  ]
+}

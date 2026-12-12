@@ -1,0 +1,23 @@
+{
+  "action": "freeze",
+  "duration_ticks": 60,
+  "level_cap": 5,
+  "scope": {
+    "chance_stat": {
+      "model": "forgebound:stock_actions",
+      "stat": "freezing_hit_chance"
+    }
+  },
+  "combat": {
+    "freezing": {
+      "extra_ticks_per_level": 60
+    },
+    "hit_status": {
+      "duration_stat": {
+        "model": "forgebound:status_actions",
+        "stat": "deep_freeze_ticks"
+      },
+      "duration_stat_base_only": true
+    }
+  }
+}

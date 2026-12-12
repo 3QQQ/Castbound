@@ -1,0 +1,5 @@
+{
+  "targets": ["armor"],
+  "traits": {"forgebound_integration:ars_spell_discount": 1},
+  "slot_cost": 1
+}

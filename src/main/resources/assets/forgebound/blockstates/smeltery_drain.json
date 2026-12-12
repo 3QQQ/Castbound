@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "forgebound:block/smeltery_drain",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "forgebound:block/smeltery_drain",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "forgebound:block/smeltery_drain",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "forgebound:block/smeltery_drain",
+      "y": 270
+    }
+  }
+}

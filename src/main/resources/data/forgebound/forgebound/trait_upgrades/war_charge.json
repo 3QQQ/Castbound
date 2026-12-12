@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_war_charge": 1
+  },
+  "targets": [
+    "crossbow"
+  ]
+}

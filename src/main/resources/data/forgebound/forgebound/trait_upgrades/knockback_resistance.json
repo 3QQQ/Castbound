@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_knockback_resistance": 1
+  },
+  "targets": [
+    "armor"
+  ],
+  "max_level": 1
+}

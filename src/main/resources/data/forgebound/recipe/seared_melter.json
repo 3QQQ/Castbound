@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BGB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "forgebound:seared_brick"
+    },
+    "G": {
+      "type": "neoforge:components",
+      "items": "forgebound:seared_gauge",
+      "components": {},
+      "strict": true
+    }
+  },
+  "result": {
+    "id": "forgebound:seared_melter",
+    "count": 1
+  }
+}

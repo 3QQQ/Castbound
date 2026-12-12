@@ -1,0 +1,18 @@
+{
+  "binding": {
+    "trait": "forgebound:ductile",
+    "roles": [
+      "head",
+      "handle",
+      "plate",
+      "tough_handle"
+    ],
+    "merge": "max"
+  },
+  "property": "forgebound:elongation",
+  "minimum": 0.25,
+  "categories": [
+    "metal",
+    "alloy"
+  ]
+}

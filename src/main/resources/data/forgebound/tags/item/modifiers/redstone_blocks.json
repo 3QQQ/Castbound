@@ -1,0 +1,6 @@
+{
+  "values": [
+    "minecraft:redstone_block",
+    {"id": "minformax:speed_upgrade_tier1", "required": false}
+  ]
+}

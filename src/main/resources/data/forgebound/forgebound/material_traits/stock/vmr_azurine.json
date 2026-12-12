@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/vmr_azurine",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

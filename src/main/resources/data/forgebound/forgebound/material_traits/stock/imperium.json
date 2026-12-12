@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/imperium",
+  "bindings": [
+    {
+      "trait": "forgebound:essence"
+    }
+  ]
+}

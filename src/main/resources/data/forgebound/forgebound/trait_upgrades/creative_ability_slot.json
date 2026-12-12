@@ -1,0 +1,8 @@
+{
+  "targets": [
+    "any"
+  ],
+  "slot_cost": 0,
+  "grants_focused_slot": "ability",
+  "max_level": 64
+}

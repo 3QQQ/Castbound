@@ -1,0 +1,6 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:remove_upgrade",
+  "ingredients": [{"item": "minecraft:wet_sponge"}],
+  "byproduct": {"id": "minecraft:sponge"}
+}

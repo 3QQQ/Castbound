@@ -1,0 +1,12 @@
+{
+  "action": "coating_capacity",
+  "amount": 32,
+  "scope": {"amount_stat": {"model": "forgebound:stock_actions", "stat": "frostshield_capacity"}},
+  "equipped": {
+    "coating": "frostshield",
+    "coating_charge": {
+      "damage_tag": "minecraft:is_freezing",
+      "points_per_damage": 1
+    }
+  }
+}

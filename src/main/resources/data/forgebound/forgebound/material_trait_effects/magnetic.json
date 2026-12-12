@@ -1,0 +1,11 @@
+{
+  "action": "magnetic_pull",
+  "level_cap": 3,
+  "scope": {
+    "magnetic_pull": {
+      "duration_stat": {"model": "forgebound:stock_actions", "stat": "magnetic_duration_ticks"},
+      "radius_stat": {"model": "forgebound:stock_actions", "stat": "magnetic_base_radius"},
+      "strength_stat": {"model": "forgebound:stock_actions", "stat": "magnetic_pull_strength"}
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/cs_gallium_arsenide",
+  "items": [
+    "chemicalscience:ingot_galliumarsenide"
+  ],
+  "definition": {
+    "category": "mineral",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:creeper",
+    "#minecraft:arthropod",
+    {"id": "#c:creepers", "required": false}
+  ]
+}

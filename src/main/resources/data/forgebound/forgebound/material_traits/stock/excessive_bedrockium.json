@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:stock/excessive_bedrockium",
+  "bindings": [
+    {
+      "trait": "forgebound:bedrockium_weight",
+      "level": 2,
+      "merge": "max"
+    }
+  ]
+}

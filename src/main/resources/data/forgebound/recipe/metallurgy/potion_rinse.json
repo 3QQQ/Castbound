@@ -1,0 +1,7 @@
+{
+  "type": "forgebound:casting",
+  "fluid": { "id": "minecraft:water", "amount": 50 },
+  "consume_mold": true,
+  "cooling_ticks": 20,
+  "treatment": "potion_rinse"
+}

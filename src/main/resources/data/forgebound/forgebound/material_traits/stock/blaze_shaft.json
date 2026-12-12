@@ -1,0 +1,15 @@
+{
+  "material": "forgebound:stock/blaze_shaft",
+  "bindings": [
+    {
+      "trait": "forgebound:fire",
+      "level": 2,
+      "roles": [
+        "handle"
+      ],
+      "slots": [
+        1
+      ]
+    }
+  ]
+}

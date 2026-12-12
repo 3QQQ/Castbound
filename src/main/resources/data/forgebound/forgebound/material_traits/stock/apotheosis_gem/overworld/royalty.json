@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/overworld/royalty",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

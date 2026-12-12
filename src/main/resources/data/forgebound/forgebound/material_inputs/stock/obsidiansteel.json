@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/obsidiansteel",
+  "items": [
+    "forbidden_arcanus:obsidiansteel_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "metal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/refractory_metal",
+    "properties": {}
+  }
+}

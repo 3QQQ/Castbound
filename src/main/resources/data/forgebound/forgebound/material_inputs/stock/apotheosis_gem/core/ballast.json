@@ -1,0 +1,17 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/core/ballast",
+  "items": [
+    "apotheosis:gem"
+  ],
+  "component_values": {
+    "apotheosis:gem": "apotheosis:core/ballast"
+  },
+  "texture_source": "apotheosis:textures/items/gems/ballast.png",
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  }
+}

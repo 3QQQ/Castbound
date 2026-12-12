@@ -1,0 +1,10 @@
+{
+  "material": "forgebound:obsidian_chaiten",
+  "bindings": [
+    {
+      "trait": "forgebound:reinforced",
+      "level": 3,
+      "merge": "max"
+    }
+  ]
+}

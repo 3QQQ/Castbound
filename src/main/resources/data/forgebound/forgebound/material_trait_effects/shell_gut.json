@@ -1,0 +1,10 @@
+{
+  "action": "immunity",
+  "equipped": {
+    "immunity_limits": {
+      "minecraft:poison": 1,
+      "minecraft:hunger": 2,
+      "minecraft:nausea": 1
+    }
+  }
+}

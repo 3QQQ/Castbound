@@ -1,0 +1,17 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/overworld/verdant_ruin",
+  "items": [
+    "apotheosis:gem"
+  ],
+  "component_values": {
+    "apotheosis:gem": "apotheosis:overworld/verdant_ruin"
+  },
+  "texture_source": "apotheosis:textures/items/gems/verdant_ruin.png",
+  "model": "forgebound:common_tool_head",
+  "definition": {
+    "category": "crystal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/hard_crystal",
+    "properties": {}
+  }
+}

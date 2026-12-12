@@ -1,0 +1,17 @@
+{
+  "type": "forgebound_engineering:pressing",
+  "input": {
+    "item": "minecraft:copper_ingot"
+  },
+  "count": 3,
+  "die": {
+    "item": "forgebound:tough_binding_cast"
+  },
+  "result": {
+    "id": "forgebound:data_tough_binding",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_tough_binding"
+    }
+  },
+  "ticks": 60
+}

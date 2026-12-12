@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/excessive_magical_wood",
+  "items": [
+    "excessive_utilities:magical_wood"
+  ],
+  "model": "forgebound:wooden_tool_head",
+  "texture_source": "excessive_utilities:textures/block/magical_wood.png",
+  "definition": {
+    "category": "organic",
+    "state": "mod_identity_game_stock",
+    "parent": "forgebound:stock/timber"
+  }
+}

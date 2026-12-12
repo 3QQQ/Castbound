@@ -1,0 +1,13 @@
+{
+  "site": {
+    "structure": "cataclysm:frosted_prison",
+    "template": "cataclysm:aptrgangr",
+    "root_pool": "cataclysm:frosted_prison/start_pool",
+    "pool": "cataclysm:frosted_prison/mob/aptrgangr"
+  },
+  "drops": [
+    "cataclysm:black_steel_ingot",
+    "cataclysm:black_steel_nugget"
+  ],
+  "tier": 3
+}

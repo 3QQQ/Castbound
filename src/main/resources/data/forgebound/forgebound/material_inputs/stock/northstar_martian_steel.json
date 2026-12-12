@@ -1,0 +1,19 @@
+{
+  "material": "forgebound:stock/northstar_martian_steel",
+  "items": [
+    "northstar:martian_steel_ingot",
+    "northstar:martian_steel",
+    "northstar:martian_steel_sheet"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/structural_metal",
+    "properties": {}
+  },
+  "tags": [
+    "c:ingots/martian_steel",
+    "c:plates/martian_steel"
+  ]
+}

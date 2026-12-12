@@ -1,0 +1,22 @@
+{
+  "materials": [
+    "forgebound:stock/rabbit_hide"
+  ],
+  "model": "forgebound:armor_maille",
+  "templates": [
+    {
+      "pattern": "binding",
+      "model": "forgebound:binding",
+      "input_units": 1
+    },
+    {
+      "pattern": "bowstring",
+      "model": "forgebound:ranged_bowstring",
+      "input_units": 1
+    },
+    {
+      "pattern": "maille",
+      "input_units": 1
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "action": "worn_speed",
+  "amount": 0.08,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "entwined_speed"}},
+  "equipped": {"unequip_damage": 2}
+}

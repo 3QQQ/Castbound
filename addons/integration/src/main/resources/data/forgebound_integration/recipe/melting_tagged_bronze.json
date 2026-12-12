@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "type": "neoforge:difference",
+    "base": {
+      "tag": "c:ingots/bronze"
+    },
+    "subtracted": {
+      "item": "forgebound:bronze_ingot"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_bronze",
+    "amount": 144
+  },
+  "temperature": 450
+}

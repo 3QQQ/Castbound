@@ -1,0 +1,5 @@
+{
+  "action": "dampen_knockback",
+  "amount": 0.5,
+  "level_cap": 2
+}

@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "durability": {
+      "base": 45,
+      "min": 45,
+      "max": 6000,
+      "terms": [
+        {
+          "property": "forgebound:classic_durability",
+          "weight": 0.9,
+          "reference": 1,
+          "transform": {
+            "type": "piecewise",
+            "points": [
+              {
+                "input": 0,
+                "output": 0
+              },
+              {
+                "input": 6000,
+                "output": 6000
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

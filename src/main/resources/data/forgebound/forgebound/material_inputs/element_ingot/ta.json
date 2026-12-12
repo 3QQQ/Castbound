@@ -1,0 +1,44 @@
+{
+  "material": "forgebound:element_ingot/ta",
+  "items": [
+    "chemlib:tantalum_ingot",
+    "chemica:tantalum_sheet"
+  ],
+  "tags": [
+    "c:ingots/tantalum"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "parent": "forgebound:stock_profiles/structural_metal",
+    "category": "element",
+    "state": "game_element_ingot",
+    "properties": {
+      "forgebound:electrical_resistivity": {
+        "value": 1.315e-7,
+        "unit": "ohm*m",
+        "source": "Desai, Chu, James and Ho, evaluated electrical resistivity of selected elements",
+        "conditions": "Reference for high-purity bulk tantalum. Used as the nominal gameplay reference for this ingot.",
+        "provenance": {
+          "evidence": "reference",
+          "source_url": "https://doi.org/10.1063/1.555723",
+          "locator": "Table 2, Ta, corrected solid resistivity at 293 K",
+          "temperature_k": 293
+        }
+      },
+      "forgebound:density": {
+        "value": 16650,
+        "unit": "kg/m3",
+        "source": "NIST X-Ray Mass Attenuation Coefficients",
+        "conditions": "Nominal density for the elemental attenuation model, converted from g/cm3. The table does not specify ingot processing or specimen temperature.",
+        "provenance": {
+          "evidence": "reference",
+          "source_url": "https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html",
+          "locator": "Table 1, Ta (Z = 73)"
+        }
+      }
+    },
+    "nominal_mass_fractions": {
+      "Ta": 1
+    }
+  }
+}

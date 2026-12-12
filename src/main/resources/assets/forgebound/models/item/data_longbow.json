@@ -1,0 +1,153 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "modifier_textures": {
+    "knockback": "forgebound:item/longbow/piston_bow_effect"
+  },
+  "textures": {
+    "particle": "forgebound:item/longbow/wood_bow_top"
+  },
+  "head": {
+    "fallback": "forgebound:item/longbow/wood_bow_top",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/longbow/wood_bow_top",
+      "forgebound:c11000_annealed": "forgebound:item/longbow/copper_bow_top",
+      "forgebound:cactus": "forgebound:item/longbow/cactus_bow_top",
+      "forgebound:paper": "forgebound:item/longbow/paper_bow_top",
+      "forgebound:netherrack": "forgebound:item/longbow/netherrack_bow_top"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/longbow/_bowstring"
+  },
+  "accessory": {
+    "fallback": "forgebound:item/longbow/wood_bow_bottom",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/longbow/wood_bow_bottom",
+      "forgebound:c11000_annealed": "forgebound:item/longbow/copper_bow_bottom",
+      "forgebound:cactus": "forgebound:item/longbow/cactus_bow_bottom",
+      "forgebound:paper": "forgebound:item/longbow/paper_bow_bottom",
+      "forgebound:netherrack": "forgebound:item/longbow/netherrack_bow_bottom"
+    }
+  },
+  "extra": {
+    "fallback": "forgebound:item/longbow/wood_bow_grip",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/longbow/wood_bow_grip",
+      "forgebound:c11000_annealed": "forgebound:item/longbow/copper_bow_grip",
+      "forgebound:cactus": "forgebound:item/longbow/cactus_bow_grip",
+      "forgebound:paper": "forgebound:item/longbow/paper_bow_grip",
+      "forgebound:netherrack": "forgebound:item/longbow/netherrack_bow_grip"
+    }
+  },
+  "ranged_frames": [
+    {
+      "head": {
+        "fallback": "forgebound:item/longbow/wood_bow_top_1",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/longbow/wood_bow_top_1",
+          "forgebound:c11000_annealed": "forgebound:item/longbow/copper_bow_top_1",
+          "forgebound:cactus": "forgebound:item/longbow/cactus_bow_top_1",
+          "forgebound:paper": "forgebound:item/longbow/paper_bow_top_1",
+          "forgebound:netherrack": "forgebound:item/longbow/netherrack_bow_top_1"
+        }
+      },
+      "handle": {
+        "fallback": "forgebound:item/longbow/_bowstring_1"
+      },
+      "accessory": {
+        "fallback": "forgebound:item/longbow/wood_bow_bottom_1",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/longbow/wood_bow_bottom_1",
+          "forgebound:c11000_annealed": "forgebound:item/longbow/copper_bow_bottom_1",
+          "forgebound:cactus": "forgebound:item/longbow/cactus_bow_bottom_1",
+          "forgebound:paper": "forgebound:item/longbow/paper_bow_bottom_1",
+          "forgebound:netherrack": "forgebound:item/longbow/netherrack_bow_bottom_1"
+        }
+      },
+      "extra": {
+        "fallback": "forgebound:item/longbow/wood_bow_grip",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/longbow/wood_bow_grip",
+          "forgebound:c11000_annealed": "forgebound:item/longbow/copper_bow_grip",
+          "forgebound:cactus": "forgebound:item/longbow/cactus_bow_grip",
+          "forgebound:paper": "forgebound:item/longbow/paper_bow_grip",
+          "forgebound:netherrack": "forgebound:item/longbow/netherrack_bow_grip"
+        }
+      }
+    },
+    {
+      "head": {
+        "fallback": "forgebound:item/longbow/wood_bow_top_2",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/longbow/wood_bow_top_2",
+          "forgebound:c11000_annealed": "forgebound:item/longbow/copper_bow_top_2",
+          "forgebound:cactus": "forgebound:item/longbow/cactus_bow_top_2",
+          "forgebound:paper": "forgebound:item/longbow/paper_bow_top_2",
+          "forgebound:netherrack": "forgebound:item/longbow/netherrack_bow_top_2"
+        }
+      },
+      "handle": {
+        "fallback": "forgebound:item/longbow/_bowstring_2"
+      },
+      "accessory": {
+        "fallback": "forgebound:item/longbow/wood_bow_bottom_2",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/longbow/wood_bow_bottom_2",
+          "forgebound:c11000_annealed": "forgebound:item/longbow/copper_bow_bottom_2",
+          "forgebound:cactus": "forgebound:item/longbow/cactus_bow_bottom_2",
+          "forgebound:paper": "forgebound:item/longbow/paper_bow_bottom_2",
+          "forgebound:netherrack": "forgebound:item/longbow/netherrack_bow_bottom_2"
+        }
+      },
+      "extra": {
+        "fallback": "forgebound:item/longbow/wood_bow_grip",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/longbow/wood_bow_grip",
+          "forgebound:c11000_annealed": "forgebound:item/longbow/copper_bow_grip",
+          "forgebound:cactus": "forgebound:item/longbow/cactus_bow_grip",
+          "forgebound:paper": "forgebound:item/longbow/paper_bow_grip",
+          "forgebound:netherrack": "forgebound:item/longbow/netherrack_bow_grip"
+        }
+      }
+    },
+    {
+      "head": {
+        "fallback": "forgebound:item/longbow/wood_bow_top_3",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/longbow/wood_bow_top_3",
+          "forgebound:c11000_annealed": "forgebound:item/longbow/copper_bow_top_3",
+          "forgebound:cactus": "forgebound:item/longbow/cactus_bow_top_3",
+          "forgebound:paper": "forgebound:item/longbow/paper_bow_top_3",
+          "forgebound:netherrack": "forgebound:item/longbow/netherrack_bow_top_3"
+        }
+      },
+      "handle": {
+        "fallback": "forgebound:item/longbow/_bowstring_3"
+      },
+      "accessory": {
+        "fallback": "forgebound:item/longbow/wood_bow_bottom_3",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/longbow/wood_bow_bottom_3",
+          "forgebound:c11000_annealed": "forgebound:item/longbow/copper_bow_bottom_3",
+          "forgebound:cactus": "forgebound:item/longbow/cactus_bow_bottom_3",
+          "forgebound:paper": "forgebound:item/longbow/paper_bow_bottom_3",
+          "forgebound:netherrack": "forgebound:item/longbow/netherrack_bow_bottom_3"
+        }
+      },
+      "extra": {
+        "fallback": "forgebound:item/longbow/wood_bow_grip",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/longbow/wood_bow_grip",
+          "forgebound:c11000_annealed": "forgebound:item/longbow/copper_bow_grip",
+          "forgebound:cactus": "forgebound:item/longbow/cactus_bow_grip",
+          "forgebound:paper": "forgebound:item/longbow/paper_bow_grip",
+          "forgebound:netherrack": "forgebound:item/longbow/netherrack_bow_grip"
+        }
+      }
+    }
+  ],
+  "broken_handle": {
+    "fallback": "forgebound:item/longbow/_bowstring_broken"
+  }
+}

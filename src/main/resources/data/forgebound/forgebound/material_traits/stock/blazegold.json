@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/blazegold",
+  "bindings": [
+    {
+      "trait": "forgebound:fire",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

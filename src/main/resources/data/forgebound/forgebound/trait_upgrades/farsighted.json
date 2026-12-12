@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:equipment_farsighted": 1
+  },
+  "targets": [
+    "helmet"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_tool_belt": 1
+  },
+  "targets": [
+    "leggings"
+  ]
+}

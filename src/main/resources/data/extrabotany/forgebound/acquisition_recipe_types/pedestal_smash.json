@@ -1,0 +1,10 @@
+{
+  "result": "output",
+  "live_recipes": true,
+  "minimum_tier": 3,
+  "inputs": [
+    {"field":"input"},
+    {"field":"smash_tools","retained":true},
+    {"field":"","fixed_resource":"extrabotany:pedestal_livingrock","fixed_count":1,"retained":true}
+  ]
+}

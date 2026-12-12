@@ -1,0 +1,5 @@
+{
+  "action": "scope",
+  "amount": 0.35,
+  "scope": {"amount_stat": {"model": "forgebound:ranged_actions", "stat": "upgrade_scope"}}
+}

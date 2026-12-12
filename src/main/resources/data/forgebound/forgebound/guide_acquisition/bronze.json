@@ -1,0 +1,12 @@
+{
+  "items": [
+    "forgebound:bronze_ingot"
+  ],
+  "fluids": [
+    "forgebound:molten_bronze"
+  ],
+  "description": "guide.forgebound.acquire.bronze",
+  "related": [
+    "forgebound:c90300_continuous_cast"
+  ]
+}

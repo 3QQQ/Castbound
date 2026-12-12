@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_lucky_star": 1,
+    "forgebound:upgrade_lucky_star_luck": 1
+  },
+  "targets": [
+    "handheld"
+  ],
+  "max_level": 1
+}

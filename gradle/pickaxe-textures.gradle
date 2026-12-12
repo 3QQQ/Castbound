@@ -1,0 +1,706 @@
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
+
+import javax.imageio.ImageIO
+import java.awt.image.BufferedImage
+import java.nio.file.AtomicMoveNotSupportedException
+import java.nio.file.Files
+import java.nio.file.StandardCopyOption
+import java.time.LocalDateTime
+import java.util.zip.ZipEntry
+import java.util.zip.ZipFile
+import java.util.zip.ZipOutputStream
+
+import static java.nio.charset.StandardCharsets.UTF_8
+
+def root = layout.projectDirectory
+def resources = root.dir('src/main/resources')
+def modelPath = 'assets/forgebound/models/item/modular_pickaxe.json'
+def modelFile = resources.file(modelPath)
+def paletteFile = root.file('gradle/pickaxe-texture-palettes.json')
+def materialsDir = resources.dir('data/forgebound/forgebound/materials')
+def inputZip = layout.buildDirectory.file('texture-packs/forgebound-generator-input-1.20.1.zip')
+def previewZip = layout.buildDirectory.file('texture-packs/forgebound-generated-pickaxe-1.21.1.zip')
+def tinkersJar = providers.gradleProperty('tinkersJar')
+def generatedPack = providers.gradleProperty('generatedPickaxePack')
+def materialPack = providers.gradleProperty('pickaxeMaterialPack')
+        .map { root.asFile.toPath().resolve(it) }
+
+def licenses = [
+    'ATTRIBUTION-TINKERS-CONSTRUCT-1.txt': resources.file('META-INF/licenses/tinkers-construct-1-textures.txt'),
+    'LICENSE-TINKERS-CONSTRUCT-3.txt'    : resources.file('META-INF/licenses/tinkers-construct.txt')
+]
+
+def writeJson = { Map data -> (JsonOutput.prettyPrint(JsonOutput.toJson(data)) + '\n').getBytes(UTF_8) }
+def texturePath = { String id -> "assets/forgebound/textures/${id.substring('forgebound:'.length())}.png".toString() }
+def partsFrom = { Map model, Set<String> coloredMaterials ->
+    ['head', 'handle', 'binding'].collect { role ->
+        def layer = model[role]
+        if (!layer?.fallback?.startsWith('forgebound:') || !layer.materials) {
+            throw new GradleException("Missing Castbound fallback template or materials for pickaxe ${role}")
+        }
+        [role: role, template: layer.fallback, stat: "forgebound:pickaxe_render_${role}",
+         materials: layer.materials.keySet().findAll { coloredMaterials.contains(it) }]
+    }
+}
+
+def readMaterialPalettes = { pack, String filename, Set<String> roles ->
+    def descriptor = pack.resolve(filename)
+    def materials = new JsonSlurper().parse(descriptor.toFile())
+    if (!(materials instanceof Map) || materials.isEmpty()) {
+        throw new GradleException("Expected material definitions in ${descriptor}")
+    }
+    materials.each { id, appearance ->
+        if (!(id ==~ /[a-z0-9_.-]+:[a-z0-9_.-]+(\/[a-z0-9_.-]+)*/)
+                || id.split(/[:\/]/).any { it == '.' || it == '..' }) {
+            throw new GradleException("Invalid material ID ${id} in ${descriptor}")
+        }
+        def (namespace, name) = id.split(':', 2)
+        if (!Files.isRegularFile(pack.resolve("data/${namespace}/forgebound/materials/${name}.json"))) {
+            throw new GradleException("Missing Castbound material data for ${id} in ${pack}")
+        }
+        if (!(appearance instanceof Map) || !(appearance.roles instanceof List) || appearance.roles.isEmpty()
+                || !appearance.roles.every { it in roles }
+                || !(appearance.palette instanceof String || appearance.palette instanceof Map)) {
+            throw new GradleException("Expected supported roles and a palette for ${id} in ${descriptor}")
+        }
+    }
+    return materials
+}
+
+def addMaterialPack = { Map model ->
+    if (!materialPack.isPresent()) return [:]
+    def materials = readMaterialPalettes(materialPack.get(), 'forgebound-pickaxe-textures.json', ['head', 'handle', 'binding'] as Set)
+    materials.each { id, appearance ->
+        appearance.roles.each { role ->
+            def layer = model[role]
+            if (layer.materials.containsKey(id)) {
+                throw new GradleException("Pickaxe ${role} already defines material ${id}")
+            }
+            layer.materials[id] = layer.fallback
+        }
+    }
+    return materials
+}
+
+def resolvePalette = { ZipFile official, String id, definition ->
+    def palette = definition
+    if (palette instanceof String) {
+        def entry = official.getEntry("assets/tconstruct/tinkering/materials/${palette}.json")
+        if (entry == null) throw new GradleException("Official palette ${palette} for ${id} was not found in the Tinkers jar")
+        palette = official.getInputStream(entry).withCloseable {
+            new JsonSlurper().parse(it, 'UTF-8').generator?.transformer?.color_mapping?.palette
+        }
+    }
+    if (!(palette instanceof Map) || palette.size() < 2) {
+        throw new GradleException("Expected at least two grayscale points for ${id}")
+    }
+    return palette.sort()
+}
+
+def packageZip = { File archive, Map<String, byte[]> files ->
+    def path = archive.toPath()
+    Files.createDirectories(path.parent)
+    def temporary = Files.createTempFile(path.parent, archive.name, '.tmp')
+    try {
+        new ZipOutputStream(Files.newOutputStream(temporary)).withCloseable { zip ->
+            files.sort().each { name, bytes ->
+                def entry = new ZipEntry(name)
+                entry.setTimeLocal(LocalDateTime.of(2000, 1, 1, 0, 0))
+                zip.putNextEntry(entry)
+                zip.write(bytes)
+                zip.closeEntry()
+            }
+        }
+        try {
+            Files.move(temporary, path, StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE)
+        } catch (AtomicMoveNotSupportedException ignored) {
+            Files.move(temporary, path, StandardCopyOption.REPLACE_EXISTING)
+        }
+    } finally {
+        Files.deleteIfExists(temporary)
+    }
+    logger.lifecycle("Wrote ${archive}")
+}
+
+def verifyShape = { byte[] template, byte[] generated, byte[] metadata, String name ->
+    def base = ImageIO.read(new ByteArrayInputStream(template))
+    def image = ImageIO.read(new ByteArrayInputStream(generated))
+    if (base == null || image == null) {
+        throw new GradleException("Generated texture has invalid image data: ${name}")
+    }
+    int frameWidth = image.width
+    int frameHeight = image.height
+    if (metadata != null) {
+        def animation = new JsonSlurper().parse(metadata).animation
+        if (animation != null) {
+            if (!(animation instanceof Map)) {
+                throw new GradleException("Invalid animation metadata: ${name}")
+            }
+            def width = animation.get('width')
+            def height = animation.get('height')
+            for (def dimension : [width, height]) {
+                if (dimension != null && (!(dimension instanceof Integer) || dimension <= 0)) {
+                    throw new GradleException("Invalid animation frame dimensions: ${name}")
+                }
+            }
+            if (width == null && height == null) {
+                frameWidth = frameHeight = Math.min(image.width, image.height)
+            } else {
+                frameWidth = width != null ? width : image.width
+                frameHeight = height != null ? height : image.height
+            }
+        }
+    }
+    if (frameWidth != base.width || frameHeight != base.height
+            || image.width % frameWidth != 0 || image.height % frameHeight != 0) {
+        throw new GradleException("Generated texture has invalid frame dimensions: ${name}")
+    }
+    for (int y = 0; y < image.height; y++) {
+        for (int x = 0; x < image.width; x++) {
+            int expected = base.getRGB(x % frameWidth, y % frameHeight) >>> 24
+            if (expected != (image.getRGB(x, y) >>> 24)) {
+                throw new GradleException("Generated texture changes template alpha at (${x}, ${y}): ${name}")
+            }
+        }
+    }
+}
+
+def registerSharedInputs = { Task task ->
+    task.inputs.file(modelFile)
+    task.inputs.dir(resources.dir('assets/forgebound/textures/item/pickaxe'))
+    task.inputs.files(licenses.values())
+    task.inputs.files(materialPack).optional()
+}
+
+tasks.register('preparePickaxeTextureInput') {
+    group = 'forgebound'
+    description = 'Packages the pickaxe templates and material palettes for the official Tinkers Construct generator.'
+    registerSharedInputs(delegate)
+    inputs.file(paletteFile)
+    inputs.dir(materialsDir)
+    inputs.files(tinkersJar.map { root.asFile.toPath().resolve(it) }).optional()
+    outputs.file(inputZip)
+
+    doLast {
+        if (!tinkersJar.isPresent()) {
+            throw new GradleException('Supply -PtinkersJar=<path to TConstruct-1.20.1-3.12.1.231.jar>.')
+        }
+        def json = new JsonSlurper()
+        def model = json.parse(modelFile.asFile)
+        def addon = addMaterialPack(model)
+        def palettes = json.parse(paletteFile.asFile)
+        def parts = partsFrom(model, (palettes.keySet() + addon.keySet()).toSet())
+        Map<String, byte[]> files = licenses.collectEntries { name, file -> [(name): file.asFile.bytes] }
+        files['pack.mcmeta'] = writeJson([pack: [pack_format: 15, description: 'Castbound pickaxe generator input']])
+        files['assets/tconstruct/tinkering/generator_part_textures.json'] = writeJson([
+            replace: true, parts: parts.collect { [path: it.template, stat_type: it.stat] }
+        ])
+        Map<String, List<String>> statsByMaterial = [:].withDefault { [] }
+        parts.each { part ->
+            def path = texturePath(part.template)
+            files[path] = resources.file(path).asFile.bytes
+            part.materials.each { id -> statsByMaterial[id].add(part.stat) }
+        }
+
+        new ZipFile(root.asFile.toPath().resolve(tinkersJar.get()).toFile()).withCloseable { official ->
+            statsByMaterial.each { id, stats ->
+                def (namespace, name) = id.split(':', 2)
+                def supplied = addon[id]
+                if (supplied == null && (namespace != 'forgebound' || !materialsDir.file("${name}.json").asFile.isFile())) {
+                    throw new GradleException("Pickaxe material ${id} is absent from the Castbound material data")
+                }
+                def palette = resolvePalette(official, id, supplied != null ? supplied.palette : palettes[id])
+                files["assets/${namespace}/tinkering/materials/${name}.json".toString()] = writeJson([
+                    texture: id,
+                    generator: [ignore_material_stats: true, supported_stats: stats,
+                        transformer: [type: 'tconstruct:recolor_sprite',
+                                      color_mapping: [type: 'tconstruct:grey_to_color', palette: palette]]]
+                ])
+            }
+        }
+        packageZip(inputZip.get().asFile, files)
+    }
+}
+
+tasks.register('packPickaxeTexturePreview') {
+    group = 'forgebound'
+    description = 'Validates the official generated pickaxe textures and builds a Castbound preview resource pack.'
+    registerSharedInputs(delegate)
+    inputs.file(paletteFile)
+    inputs.files(generatedPack.map { root.asFile.toPath().resolve(it) }).optional()
+    outputs.file(previewZip)
+
+    doLast {
+        if (!generatedPack.isPresent()) {
+            throw new GradleException('Supply -PgeneratedPickaxePack=<path to TinkersConstructGeneratedPartTextures>.')
+        }
+        def source = root.asFile.toPath().resolve(generatedPack.get())
+        def model = new JsonSlurper().parse(modelFile.asFile)
+        def addon = addMaterialPack(model)
+        def palettes = new JsonSlurper().parse(paletteFile.asFile)
+        Map<String, byte[]> files = licenses.collectEntries { name, file -> [(name): file.asFile.bytes] }
+        def count = 0
+        partsFrom(model, (palettes.keySet() + addon.keySet()).toSet()).each { part ->
+            def template = resources.file(texturePath(part.template)).asFile.bytes
+            part.materials.each { id ->
+                def sprite = "${part.template}_${id.replace(':', '_')}".toString()
+                def path = texturePath(sprite)
+                def generated = source.resolve(path)
+                if (!Files.isRegularFile(generated)) {
+                    throw new GradleException("Missing official generated texture: ${generated}")
+                }
+                def bytes = Files.readAllBytes(generated)
+                def metaPath = path + '.mcmeta'
+                def metaFile = source.resolve(metaPath)
+                def metadata = Files.isRegularFile(metaFile) ? Files.readAllBytes(metaFile) : null
+                verifyShape(template, bytes, metadata, sprite)
+                files[path] = bytes
+                if (metadata != null) {
+                    files[metaPath] = metadata
+                }
+                model[part.role].materials[id] = sprite
+                count++
+            }
+        }
+        files['pack.mcmeta'] = writeJson([pack: [pack_format: 34, description: 'Castbound generated pickaxe preview']])
+        files[modelPath] = writeJson(model)
+        files['GENERATION-NOTICE.txt'] = '''The PNGs are derivatives of the three Tinkers' Construct 1.7.10
+pickaxe templates listed in ATTRIBUTION-TINKERS-CONSTRUCT-1.txt.
+The original templates and derivatives are under Creative Commons Attribution 3.0.
+The PNGs were produced using the Tinkers' Construct 3 part texture generator.
+See LICENSE-TINKERS-CONSTRUCT-3.txt for the generator and its palette sources.
+'''.getBytes(UTF_8)
+        packageZip(previewZip.get().asFile, files)
+        logger.lifecycle("Validated ${count} generated textures against the original templates.")
+    }
+}
+
+def equipmentPalettes = [
+    'forgebound:c11000_annealed': 'copper', 'forgebound:c11000_half_hard': 'copper',
+    'forgebound:iron_element_reference': 'iron', 'forgebound:oak_white_12pct': 'wood',
+    'forgebound:bronze': 'bronze', 'forgebound:leather': 'leather', 'forgebound:flint': 'flint',
+    'forgebound:cobalt_element_reference': 'cobalt', 'forgebound:paper': 'paper', 'forgebound:string': 'string',
+    'forgebound:gold_element_reference': 'gold',
+    'forgebound:aluminum_element_reference': 'aluminum', 'forgebound:steel': 'steel',
+    'forgebound:bone': 'bone', 'forgebound:obsidian_chaiten': 'obsidian', 'forgebound:stone': 'stone',
+    'forgebound:manyullyn': 'manyullyn', 'forgebound:pig_iron': 'pig_iron',
+    'forgebound:slime_crystal': 'earthslime', 'forgebound:blue_slime_crystal': 'skyslime'
+]
+def armorMetals = equipmentPalettes.findAll { material, name ->
+    name in ['copper', 'iron', 'gold', 'bronze', 'aluminum', 'steel', 'cobalt', 'manyullyn', 'pig_iron']
+}.keySet()
+def equipmentModels = resources.asFileTree.matching {
+    include 'assets/forgebound/models/item/data_*.json',
+        'assets/forgebound/models/item/modular_pickaxe.json',
+        'assets/forgebound/models/item/defense/*_shield_blocking.json'
+}
+def equipmentMaterialPack = providers.gradleProperty('equipmentMaterialPack')
+        .map { root.asFile.toPath().resolve(it) }
+def equipmentRoles = ['head', 'handle', 'binding', 'accessory', 'extra', 'plating', 'maille'] as Set
+def equipmentInput = layout.buildDirectory.file('texture-packs/forgebound-equipment-input-1.20.1.zip')
+def equipmentPreview = layout.buildDirectory.file('texture-packs/forgebound-generated-equipment-1.21.1.zip')
+def equipmentGenerated = providers.gradleProperty('generatedEquipmentPack')
+def generatedEquipment = layout.buildDirectory.dir('generated/equipment-textures')
+def bundledPaletteFile = root.file('gradle/equipment-texture-palettes.json')
+def bundledEquipment = layout.buildDirectory.file('generated/equipment-assets.zip')
+
+def equipmentCustomPalettes = {
+    equipmentMaterialPack.isPresent()
+            ? readMaterialPalettes(equipmentMaterialPack.get(), 'forgebound-equipment-textures.json', equipmentRoles) : [:]
+}
+
+def equipmentPlan = { Map customPalettes ->
+    def models = [:]
+    def templates = [:].withDefault { [materials: new TreeSet<String>()] }
+    def mirroredModifiers = [:]
+    def armor = [:]
+    def linkedTemplates = new TreeSet<String>()
+    def partTemplates = new TreeSet<String>()
+    def materialsByRole = [:].withDefault { [] }
+    customPalettes.each { material, appearance ->
+        appearance.roles.each { role -> materialsByRole[role].add(material) }
+    }
+    def suffixOwners = [:]
+    def stem = { String source -> "forgebound:generated_equipment/${source.substring('forgebound:'.length())}".toString() }
+    def add = { String source, String material ->
+        if (!source.startsWith('forgebound:')) throw new GradleException("Foreign equipment template ${source}")
+        def sprite = stem(source)
+        def entry = templates[sprite]
+        entry.source = source
+        entry.materials.add(material)
+        def suffix = material.replace(':', '_')
+        def owner = suffixOwners.putIfAbsent(suffix, material)
+        if (owner != null && owner != material) {
+            throw new GradleException("Texture filename for ${material} conflicts with ${owner}")
+        }
+        return "${sprite}_${suffix}".toString()
+    }
+    def visit
+    visit = { Object node, String key, boolean armorIcon, Map additions ->
+        if (node instanceof List) {
+            node.each { visit(it, key, armorIcon, additions) }
+        } else if (node instanceof Map && node.fallback instanceof String) {
+            if (node.fallback.startsWith('forgebound:item/')) linkedTemplates.add(node.fallback)
+            String role = key.replaceFirst('^broken_', '')
+            if (armorIcon && role == 'head') role = 'plating'
+            if (armorIcon && role == 'handle') role = 'maille'
+            def existing = node.materials ?: [:]
+            def requested = new TreeSet()
+            requested.addAll((additions[key] ?: []).findAll { !existing.containsKey(it) })
+            def stock = switch (role) {
+                case 'plating', 'maille' -> armorMetals
+                case 'head' -> equipmentPalettes.keySet().findAll { equipmentPalettes[it] !in ['leather', 'string'] }
+                case 'handle', 'binding', 'accessory', 'extra' -> equipmentPalettes.keySet()
+                default -> []
+            }
+            requested.addAll(stock.findAll { !existing.containsKey(it) })
+            requested.addAll(materialsByRole[role])
+            if (!requested.isEmpty() && node.materials == null) node.materials = [:]
+            requested.each { material -> node.materials[material] = add(node.fallback, material) }
+        } else if (node instanceof Map) {
+            node.each { name, child -> visit(child, name, armorIcon, additions) }
+        }
+    }
+    equipmentModels.files.sort().each { file ->
+        def model = new JsonSlurper().parse(file)
+        if (model.loader in ['forgebound:tool_layers', 'forgebound:pickaxe_layers']) {
+            if (model.remove('mirror_modifier_textures') == true) {
+                model.modifier_textures.replaceAll { effect, String source ->
+                    if (!source.startsWith('forgebound:item/')) {
+                        throw new GradleException("Invalid modifier texture to mirror: ${source}")
+                    }
+                    def target = "${stem(source)}_mirrored".toString()
+                    mirroredModifiers[target] = source
+                    return target
+                }
+            }
+            def additions = file.name == 'data_throwing_knife.json'
+                    ? [head: ['forgebound:c11000_annealed', 'forgebound:iron_element_reference', 'forgebound:bronze'],
+                       handle: ['forgebound:oak_white_12pct']]
+                    : [:]
+            visit(model, '', file.name ==~ /data_plate_(helmet|chestplate|leggings|boots)\.json/, additions)
+            def relative = resources.asFile.toPath().relativize(file.toPath()).collect { it.toString() }.join('/')
+            models[relative] = model
+        } else if (model.loader == 'forgebound:part_icon') {
+            partTemplates.addAll((model.parts.values() + [model.textures?.particle]).findAll {
+                it instanceof String && it.startsWith('forgebound:item/')
+            })
+        }
+    }
+    ['armor', 'leggings'].each { section ->
+        ['plating', 'maille'].each { role ->
+            def key = "${role}_${section}".toString()
+            def source = "forgebound:tinker_armor/plate/${key}_tconstruct_${role == 'plating' ? 'copper' : 'leather'}".toString()
+            def materials = new TreeSet(armorMetals)
+            if (role == 'maille') materials.add('forgebound:leather')
+            materials.addAll(materialsByRole[role])
+            armor[key] = materials.collectEntries { material ->
+                String original = equipmentPalettes[material]
+                def sprite = !customPalettes.containsKey(material) && original in ['copper', 'iron', 'leather']
+                        ? "forgebound:tinker_armor/plate/${key}_tconstruct_${original}".toString() : add(source, material)
+                [(material): "forgebound:textures/${sprite.substring('forgebound:'.length())}.png".toString()]
+            }
+        }
+    }
+    linkedTemplates.addAll(partTemplates)
+    return [models: models, templates: templates, mirroredModifiers: mirroredModifiers, armor: armor, palettes: customPalettes,
+            linkedTemplates: linkedTemplates, partTemplates: partTemplates]
+}
+
+def equipmentTemplate = { String source ->
+    def file = resources.file(texturePath(source)).asFile
+    def original = ImageIO.read(file)
+    if (original == null) throw new GradleException("Invalid equipment template ${file}")
+    def gray = new BufferedImage(original.width, original.height, BufferedImage.TYPE_INT_ARGB)
+    for (int y = 0; y < original.height; y++) {
+        for (int x = 0; x < original.width; x++) {
+            int pixel = original.getRGB(x, y)
+            int value = Math.round(0.2126F * ((pixel >>> 16) & 255) + 0.7152F * ((pixel >>> 8) & 255) + 0.0722F * (pixel & 255))
+            gray.setRGB(x, y, (pixel & -16777216) | (value << 16) | (value << 8) | value)
+        }
+    }
+    def out = new ByteArrayOutputStream()
+    ImageIO.write(gray, 'png', out)
+    return out.toByteArray()
+}
+
+def equipmentInputs = { Task task, boolean custom ->
+    task.inputs.files(equipmentModels)
+    task.inputs.file(bundledPaletteFile)
+    task.inputs.dir(resources.dir('assets/forgebound/textures'))
+    task.inputs.files(licenses.values())
+    task.inputs.property('equipmentPalettes', equipmentPalettes)
+    if (custom) task.inputs.files(equipmentMaterialPack).optional()
+}
+
+tasks.register('prepareEquipmentTextureInput') {
+    group = 'forgebound'
+    description = 'Prepares installed equipment layers and wearable armor for the official Tinkers Construct generator.'
+    equipmentInputs(delegate, true)
+    inputs.files(tinkersJar.map { root.asFile.toPath().resolve(it) }).optional()
+    outputs.file(equipmentInput)
+    doLast {
+        if (!tinkersJar.isPresent()) throw new GradleException('Supply -PtinkersJar=<path to TConstruct-1.20.1-3.12.1.231.jar>.')
+        def plan = equipmentPlan(equipmentCustomPalettes())
+        Map<String, byte[]> files = licenses.collectEntries { name, file -> [(name): file.asFile.bytes] }
+        files['pack.mcmeta'] = writeJson([pack: [pack_format: 15, description: 'Castbound equipment generator input']])
+        def stats = [:].withDefault { [] }
+        int index = 0
+        def parts = plan.templates.keySet().sort().collect { sprite ->
+            def type = "forgebound:equipment_render_${index++}".toString()
+            def template = plan.templates[sprite]
+            files[texturePath(sprite)] = equipmentTemplate(template.source)
+            template.materials.each { stats[it].add(type) }
+            [path: sprite, stat_type: type]
+        }
+        files['assets/tconstruct/tinkering/generator_part_textures.json'] = writeJson([replace: true, parts: parts])
+        new ZipFile(root.asFile.toPath().resolve(tinkersJar.get()).toFile()).withCloseable { official ->
+            stats.each { material, supported ->
+                def palette = resolvePalette(official, material, plan.palettes[material]?.palette ?: equipmentPalettes[material])
+                def (namespace, name) = material.split(':', 2)
+                files["assets/${namespace}/tinkering/materials/${name}.json".toString()] = writeJson([
+                        texture: material, generator: [ignore_material_stats: true, supported_stats: supported,
+                        transformer: [type: 'tconstruct:recolor_sprite',
+                                      color_mapping: [type: 'tconstruct:grey_to_color', palette: palette]]]])
+            }
+        }
+        packageZip(equipmentInput.get().asFile, files)
+        logger.lifecycle("Prepared ${parts.size()} equipment templates for ${stats.size()} materials.")
+    }
+}
+
+// Greyscale interpolation follows SlimeKnights' GreyToColorMapping in v3.12.1.231.
+// Copyright (c) 2022 SlimeKnights, MIT. See META-INF/licenses/tinkers-construct.txt.
+def greyPalette = { Map raw ->
+    def points = new TreeMap<Integer, Integer>()
+    raw.each { grey, value ->
+        int point = Integer.parseInt(grey.toString())
+        def color = value.toString().replaceFirst('^#', '')
+        if (point < 0 || point > 255 || !(color ==~ /(?:[0-9a-fA-F]{6}|[0-9a-fA-F]{8})/)) {
+            throw new GradleException("Invalid grayscale mapping ${grey}: ${value}")
+        }
+        if (color.length() == 6) color = 'FF' + color
+        points[point] = Integer.parseUnsignedInt(color, 16)
+    }
+    points.putIfAbsent(0, (int) 0xFF000000)
+    if (points.size() < 2) throw new GradleException('Expected at least two palette points.')
+    int[] colors = new int[256]
+    for (int grey = 0; grey < colors.length; grey++) {
+        def first = points.floorEntry(grey)
+        def second = points.ceilingEntry(grey)
+        if (second == null || first.key == second.key) {
+            colors[grey] = first.value
+            continue
+        }
+        int distance = grey - first.key
+        int interval = second.key - first.key
+        int color = 0
+        for (int shift = 0; shift < 32; shift += 8) {
+            int a = (first.value >>> shift) & 255
+            int b = (second.value >>> shift) & 255
+            int channel = a + ((b - a) * distance).intdiv(interval)
+            color |= channel << shift
+        }
+        colors[grey] = color
+    }
+    return colors
+}
+
+def renderGrey = { byte[] png, int[] palette ->
+    def input = ImageIO.read(new ByteArrayInputStream(png))
+    if (input == null) throw new GradleException('Invalid equipment PNG.')
+    def output = new BufferedImage(input.width, input.height, BufferedImage.TYPE_INT_ARGB)
+    for (int y = 0; y < input.height; y++) {
+        for (int x = 0; x < input.width; x++) {
+            int pixel = input.getRGB(x, y)
+            int alpha = pixel >>> 24
+            if (alpha == 0) continue
+            int grey = pixel & 255
+            if (((pixel >>> 8) & 255) != grey || ((pixel >>> 16) & 255) != grey) {
+                throw new GradleException("Expected a grayscale equipment sprite at (${x}, ${y}).")
+            }
+            int mapped = palette[grey]
+            int opacity = (alpha * (mapped >>> 24)).intdiv(255)
+            output.setRGB(x, y, (opacity << 24) | (mapped & 0xFFFFFF))
+        }
+    }
+    return output
+}
+
+def renderInputPack = { File archive, Closure accept ->
+    new ZipFile(archive).withCloseable { pack ->
+        def read = { entry -> pack.getInputStream(entry).withCloseable { it.bytes } }
+        def config = new JsonSlurper().parse(read(pack.getEntry('assets/tconstruct/tinkering/generator_part_textures.json')))
+        def sprites = config.parts.groupBy { it.stat_type }
+        pack.entries().each { entry ->
+            if (!(entry.name ==~ /assets\/[^\/]+\/tinkering\/materials\/.+\.json/)) return
+            def material = new JsonSlurper().parse(read(entry))
+            def transformer = material.generator.transformer
+            if (transformer.type != 'tconstruct:recolor_sprite' || transformer.color_mapping.type != 'tconstruct:grey_to_color') {
+                throw new GradleException("Unsupported transformer in ${entry.name}")
+            }
+            int[] palette = greyPalette(transformer.color_mapping.palette)
+            def suffix = material.texture.replace(':', '_')
+            material.generator.supported_stats.each { type ->
+                sprites[type]?.each { sprite ->
+                    def base = pack.getEntry(texturePath(sprite.path))
+                    if (base == null) throw new GradleException("Missing equipment template ${sprite.path}")
+                    def path = texturePath("${sprite.path}_${suffix}".toString())
+                    accept(path, renderGrey(read(base), palette))
+                }
+            }
+        }
+    }
+}
+
+tasks.register('generateEquipmentTextures') {
+    group = 'forgebound'
+    description = 'Runs the upstream grayscale palette algorithm as a headless build task.'
+    dependsOn 'prepareEquipmentTextureInput'
+    inputs.file(equipmentInput)
+    outputs.dir(generatedEquipment)
+    doLast {
+        int count = 0
+        renderInputPack(equipmentInput.get().asFile) { path, image ->
+            File output = generatedEquipment.get().file(path).asFile
+            Files.createDirectories(output.toPath().parent)
+            if (!ImageIO.write(image, 'png', output)) throw new GradleException("No PNG writer for ${path}")
+            count++
+        }
+        logger.lifecycle("Generated ${count} equipment sprites in the background.")
+    }
+}
+
+tasks.register('verifyEquipmentPaletteReference') {
+    group = 'verification'
+    description = 'Compares the headless palette output with PNGs previously written by the upstream game command.'
+    def fixture = providers.gradleProperty('officialPickaxeInput').map { root.asFile.toPath().resolve(it).toFile() }
+    def reference = providers.gradleProperty('officialPickaxeReference')
+    inputs.files(fixture).optional()
+    inputs.files(reference.map { root.asFile.toPath().resolve(it) }).optional()
+    doLast {
+        if (!fixture.isPresent() || !reference.isPresent()) {
+            throw new GradleException('Supply the matching -PofficialPickaxeInput and -PofficialPickaxeReference fixtures.')
+        }
+        def dir = root.asFile.toPath().resolve(reference.get())
+        int count = 0
+        renderInputPack(fixture.get()) { path, actual ->
+            def expected = ImageIO.read(dir.resolve(path).toFile())
+            if (expected == null || expected.width != actual.width || expected.height != actual.height) {
+                throw new GradleException("Reference dimensions differ for ${path}")
+            }
+            for (int y = 0; y < expected.height; y++) {
+                for (int x = 0; x < expected.width; x++) {
+                    if (expected.getRGB(x, y) != actual.getRGB(x, y)) {
+                        throw new GradleException("Reference pixel differs at (${x}, ${y}): ${path}")
+                    }
+                }
+            }
+            count++
+        }
+        if (count == 0) throw new GradleException('No official reference textures were compared.')
+        logger.lifecycle("Matched ${count} official reference textures pixel for pixel.")
+    }
+}
+
+def writeEquipmentPack = { File destination, Map plan, Closure textureFiles ->
+    Map<String, byte[]> files = licenses.collectEntries { name, file -> [(name): file.asFile.bytes] }
+    files['pack.mcmeta'] = writeJson([pack: [pack_format: 34, description: 'Castbound generated equipment']])
+    files['assets/minecraft/atlases/blocks.json'] = writeJson([sources: [
+        [type: 'minecraft:directory', source: 'generated_equipment/item', prefix: 'generated_equipment/item/'],
+        [type: 'forgebound:linked_equipment']
+    ]])
+    files['assets/forgebound/forgebound/equipment_appearance.json'] = writeJson([
+            templates: plan.linkedTemplates, part_templates: plan.partTemplates, stock_palettes: equipmentPalettes,
+            palettes: new JsonSlurper().parse(bundledPaletteFile.asFile)])
+    int count = 0
+    plan.templates.each { sprite, template ->
+        def original = equipmentTemplate(template.source)
+        template.materials.each { material ->
+            def path = texturePath("${sprite}_${material.replace(':', '_')}".toString())
+            def generated = textureFiles(path, original, material)
+            verifyShape(original, generated.png, generated.animation, path)
+            files[path] = generated.png
+            if (generated.animation != null) files[path + '.mcmeta'] = generated.animation
+            count++
+        }
+    }
+    plan.mirroredModifiers.each { target, source ->
+        File original = resources.file(texturePath(source)).asFile
+        def image = ImageIO.read(original)
+        if (image == null) throw new GradleException("Invalid modifier texture ${original}")
+        def mirrored = new BufferedImage(image.width, image.height, BufferedImage.TYPE_INT_ARGB)
+        for (int y = 0; y < image.height; y++) {
+            for (int x = 0; x < image.width; x++) {
+                mirrored.setRGB(image.width - 1 - x, y, image.getRGB(x, y))
+            }
+        }
+        def bytes = new ByteArrayOutputStream()
+        ImageIO.write(mirrored, 'png', bytes)
+        files[texturePath(target)] = bytes.toByteArray()
+        count++
+    }
+    plan.models.each { file, model -> files[file] = writeJson(model) }
+    files['assets/forgebound/forgebound/armor_sprites.json'] = writeJson(plan.armor)
+    files['GENERATION-NOTICE.txt'] = '''Equipment templates and palettes follow the per-file Castbound asset records.
+The grayscale palette algorithm follows Tinkers' Construct v3.12.1.231.
+This package includes derivatives of the Tinkers' Construct 1 and Tinkers' Construct 3 assets
+described in the accompanying attribution and license files.
+'''.getBytes(UTF_8)
+    packageZip(destination, files)
+    logger.lifecycle("Validated ${count} generated textures for ${plan.models.size()} item models and ${plan.armor.size()} wearable layers.")
+}
+
+tasks.register('packEquipmentTexturePreview') {
+    group = 'forgebound'
+    description = 'Validates officially generated equipment layers and packages their item and wearable model mappings.'
+    equipmentInputs(delegate, true)
+    if (!equipmentGenerated.isPresent()) dependsOn 'generateEquipmentTextures'
+    def generatedSource = equipmentGenerated.map { root.asFile.toPath().resolve(it) }
+            .orElse(generatedEquipment.map { it.asFile.toPath() })
+    inputs.files(generatedSource)
+    outputs.file(equipmentPreview)
+    doLast {
+        def source = generatedSource.get()
+        writeEquipmentPack(equipmentPreview.get().asFile, equipmentPlan(equipmentCustomPalettes())) { path, original, material ->
+            def generated = source.resolve(path)
+            if (!Files.isRegularFile(generated)) throw new GradleException("Missing official generated texture ${generated}")
+            def meta = source.resolve(path + '.mcmeta')
+            return [png: Files.readAllBytes(generated), animation: Files.isRegularFile(meta) ? Files.readAllBytes(meta) : null]
+        }
+    }
+}
+
+def generateBundledEquipment = tasks.register('generateBundledEquipmentTextures') {
+    group = 'forgebound'
+    description = 'Generates the stock equipment assets used by the mod and the IDEA client.'
+    equipmentInputs(delegate, false)
+    outputs.file(bundledEquipment)
+    doLast {
+        // Grey-to-color maps from the corresponding material JSON in Tinkers' Construct v3.12.1.231.
+        def defaults = new JsonSlurper().parse(bundledPaletteFile.asFile)
+        def palettes = equipmentPalettes.collectEntries { material, key -> [(material): greyPalette(defaults[key])] }
+        writeEquipmentPack(bundledEquipment.get().asFile, equipmentPlan([:])) { path, original, material ->
+            def bytes = new ByteArrayOutputStream()
+            ImageIO.write(renderGrey(original, palettes[material]), 'png', bytes)
+            return [png: bytes.toByteArray(), animation: null]
+        }
+    }
+}
+
+tasks.named('processResources', ProcessResources) {
+    dependsOn generateBundledEquipment
+    from({ zipTree(bundledEquipment.get().asFile) }) { include 'assets/**' }
+    Set<String> generatedPaths
+    doFirst {
+        new ZipFile(bundledEquipment.get().asFile).withCloseable { archive ->
+            generatedPaths = archive.entries().findAll { it.name.startsWith('assets/') }.collect { it.name }.toSet()
+        }
+    }
+    eachFile { entry ->
+        if (entry.file.toPath().startsWith(resources.asFile.toPath()) && generatedPaths.contains(entry.path)) {
+            entry.exclude()
+        }
+    }
+}

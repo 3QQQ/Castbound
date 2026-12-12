@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/hallowsteel",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

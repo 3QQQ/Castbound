@@ -1,0 +1,9 @@
+{
+  "action": "part_slots",
+  "amount": 5,
+  "equipped": {
+    "maintenance": {
+      "two_part_head_bonus": 5
+    }
+  }
+}

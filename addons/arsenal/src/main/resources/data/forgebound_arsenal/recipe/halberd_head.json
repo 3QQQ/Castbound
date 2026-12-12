@@ -1,0 +1,22 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "type": "neoforge:components",
+    "items": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:copper_large_blade"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_iron",
+    "amount": 576
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound_arsenal:halberd_head"
+    }
+  },
+  "consume_mold": true,
+  "cooling_ticks": 120
+}

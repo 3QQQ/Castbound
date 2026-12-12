@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/slag_deep_alloy",
+  "items": ["slag:deep_alloy"],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "properties": {}
+  }
+}

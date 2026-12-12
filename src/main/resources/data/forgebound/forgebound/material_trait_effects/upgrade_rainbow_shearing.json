@@ -1,0 +1,6 @@
+{
+  "action": "shear_recolor",
+  "combat": {
+    "sheared_wool_palette": "minecraft:wool"
+  }
+}

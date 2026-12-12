@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_frost_walker": 1
+  },
+  "targets": [
+    "boots"
+  ],
+  "max_level": 2
+}

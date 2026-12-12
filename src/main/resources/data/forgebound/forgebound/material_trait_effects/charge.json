@@ -1,0 +1,7 @@
+{
+  "action": "charge_strike",
+  "amount": 0.5,
+  "combat": {
+    "hits": 3
+  }
+}

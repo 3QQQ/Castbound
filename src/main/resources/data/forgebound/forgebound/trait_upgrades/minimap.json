@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:equipment_minimap": 1
+  },
+  "targets": [
+    "helmet"
+  ]
+}

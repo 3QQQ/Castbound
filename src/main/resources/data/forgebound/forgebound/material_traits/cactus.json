@@ -1,0 +1,21 @@
+{
+  "material": "forgebound:cactus",
+  "bindings": [
+    {
+      "trait": "forgebound:jagged",
+      "level": 1
+    },
+    {
+      "trait": "forgebound:cactus_spikes",
+      "models": ["forgebound:workshop_shield_core"]
+    },
+    {
+      "trait": "forgebound:spiny",
+      "models": ["forgebound:workshop_bow_limb", "forgebound:workshop_crossbow_body", "forgebound:ranged_stock_shaft"]
+    },
+    {
+      "trait": "forgebound:spiny_throw",
+      "patterns": ["knife_blade", "shuriken"]
+    }
+  ]
+}

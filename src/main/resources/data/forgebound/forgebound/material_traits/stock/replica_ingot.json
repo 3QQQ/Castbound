@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/replica_ingot",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "materials": [
+    "forgebound:stock/magitech_charged_fluorite",
+    "forgebound:stock/magitech_tourmaline",
+    "forgebound:stock/magitech_high_purity_fluorite"
+  ],
+  "model": "forgebound:common_tool_head",
+  "templates": [],
+  "templates_from": "forgebound:crystal_stock"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:slimy_soles",
+  "ingredients": [
+    {"tag": "forgebound:modifiers/congealed_slime"},
+    {"item": "minecraft:redstone"},
+    {"item": "minecraft:slime_ball"},
+    {"tag": "forgebound:modifiers/congealed_slime"},
+    {"item": "minecraft:redstone"},
+    {"item": "minecraft:slime_ball"}
+  ]
+}

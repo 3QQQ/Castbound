@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/turtle_scute",
+  "bindings": [
+    {
+      "trait": "forgebound:turtles_grace",
+      "models": [
+        "forgebound:armor_maille"
+      ]
+    }
+  ]
+}

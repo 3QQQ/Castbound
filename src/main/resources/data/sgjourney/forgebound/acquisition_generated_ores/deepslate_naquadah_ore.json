@@ -1,0 +1,8 @@
+{
+  "drops": [
+    "sgjourney:raw_naquadah",
+    "sgjourney:pure_naquadah"
+  ],
+  "tool": "minecraft:iron_pickaxe",
+  "tier": 3
+}

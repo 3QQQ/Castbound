@@ -1,0 +1,6 @@
+{
+  "action": "guard",
+  "when": "explosion",
+  "amount": 0.5,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "obsidian"}}
+}

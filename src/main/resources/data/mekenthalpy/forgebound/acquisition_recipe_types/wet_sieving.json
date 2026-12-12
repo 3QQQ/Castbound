@@ -1,0 +1,16 @@
+{
+  "routes": [
+    {
+      "minimum_tier": 3,
+      "result": "fine",
+      "process": 0,
+      "inputs": [{"field": "input"}, {"field": "liquid", "kind": "fluid"}]
+    },
+    {
+      "minimum_tier": 3,
+      "result": "coarse",
+      "process": 0,
+      "inputs": [{"field": "input"}, {"field": "liquid", "kind": "fluid"}]
+    }
+  ]
+}

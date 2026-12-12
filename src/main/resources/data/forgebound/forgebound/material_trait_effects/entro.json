@@ -1,0 +1,7 @@
+{
+  "action": "energy_reserve",
+  "reserve": {
+    "capacity": 1024,
+    "capacity_stat": {"model": "forgebound:stock_actions", "stat": "entro_reserve_fe"}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/divinerpg_molten_shards",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

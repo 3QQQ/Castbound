@@ -1,0 +1,47 @@
+{
+  "materials": [
+    "forgebound:stock/thaumaturge_alchemical_brass",
+    "forgebound:stock/cataclysm_witherite",
+    "forgebound:stock/cataclysm_ancient_metal",
+    "forgebound:stock/excessive_enchanted_metal",
+    "forgebound:stock/excessive_stable_ingot",
+    "forgebound:stock/azure_electrum",
+    "forgebound:stock/battery_alloy",
+    "forgebound:stock/blazegold",
+    "forgebound:stock/conductive_alloy",
+    "forgebound:stock/cursed_gold",
+    "forgebound:stock/eclipsealloy",
+    "forgebound:stock/electrotine_alloy",
+    "forgebound:stock/electrum",
+    "forgebound:stock/enchanted_gold",
+    "forgebound:stock/energetic_alloy",
+    "forgebound:stock/energized_gold",
+    "forgebound:stock/ep_advanced_alloy",
+    "forgebound:stock/ep_redstone_alloy",
+    "forgebound:stock/firmament_alloy",
+    "forgebound:stock/hallowed_gold",
+    "forgebound:stock/hazen_rose_gold",
+    "forgebound:stock/unify_tarnished_gold",
+    "forgebound:stock/heliodor",
+    "forgebound:stock/knightmetal",
+    "forgebound:stock/nautec_atlantic_gold",
+    "forgebound:stock/nc_nichrome",
+    "forgebound:stock/netherite",
+    "forgebound:stock/netherites_diamond",
+    "forgebound:stock/netherites_emerald",
+    "forgebound:stock/netherites_iron",
+    "forgebound:stock/quantum_alloy",
+    "forgebound:stock/redstone_alloy",
+    "forgebound:stock/vibranium",
+    "forgebound:stock/vibrant_alloy",
+    "forgebound:stock/void_metal"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:chrysophilite",
+      "roles": [
+        "head"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "action": "mining",
+  "when": "missing_health",
+  "amount": 1
+}

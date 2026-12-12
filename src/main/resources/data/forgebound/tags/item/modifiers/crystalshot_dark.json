@@ -1,0 +1,13 @@
+{
+  "values": [
+    "forgebound:blue_slime_crystal",
+    {
+      "id": "#forgebound:modifiers/crystalshot_ender",
+      "required": false
+    },
+    {
+      "id": "#forgebound:modifiers/crystalshot_ichor",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "action": "context_stats",
+  "amount": 0.08,
+  "equipped": {
+    "stat_conditions": [
+      {
+        "when": "other_dimension",
+        "channels": [
+          "attack",
+          "attack_speed",
+          "mining",
+          "armor",
+          "ranged",
+          "guard"
+        ],
+        "amount_stats": {
+          "attack": {"model": "forgebound:context_actions", "stat": "otherworld_attack"},
+          "attack_speed": {"model": "forgebound:context_actions", "stat": "otherworld_attack_speed"},
+          "mining": {"model": "forgebound:context_actions", "stat": "otherworld_mining"},
+          "armor": {"model": "forgebound:context_actions", "stat": "otherworld_armor"},
+          "ranged": {"model": "forgebound:context_actions", "stat": "otherworld_ranged"},
+          "guard": {"model": "forgebound:context_actions", "stat": "otherworld_guard"}
+        }
+      }
+    ]
+  }
+}

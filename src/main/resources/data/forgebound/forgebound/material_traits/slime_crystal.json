@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:slime_crystal",
+  "bindings": [
+    {
+      "trait": "forgebound:classic_slimy_green",
+      "level": 1,
+      "merge": "sum",
+      "excluded_presets": ["forgebound:classic"]
+    },
+    {
+      "trait": "forgebound:classic_slimy_green_mining",
+      "merge": "sum",
+      "presets": ["forgebound:classic"]
+    }
+  ]
+}

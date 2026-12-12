@@ -1,0 +1,14 @@
+{
+  "result": "output",
+  "result_kind": "chemical",
+  "inputs": [
+    {
+      "field": "fluid_input",
+      "kind": "fluid"
+    },
+    {
+      "field": "chemical_input",
+      "kind": "chemical"
+    }
+  ]
+}

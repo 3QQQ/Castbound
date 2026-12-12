@@ -1,0 +1,13 @@
+{
+  "materials": [
+    "forgebound:stock/er_ludicrite",
+    "forgebound:stock/insanite",
+    "forgebound:stock/ridiculite",
+    "forgebound:stock/the_ultimate"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:transcendent"
+    }
+  ]
+}

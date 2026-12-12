@@ -1,0 +1,8 @@
+{
+  "drops": [
+    "ltxi:raw_titanium"
+  ],
+  "silk_touch_drops": ["ltxi:titanium_ore"],
+  "tool": "minecraft:iron_pickaxe",
+  "tier": 3
+}

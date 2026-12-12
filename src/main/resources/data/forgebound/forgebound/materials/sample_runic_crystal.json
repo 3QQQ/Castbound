@@ -1,0 +1,74 @@
+{
+  "category": "magic",
+  "state": "charged_design_sample",
+  "properties": {
+    "forgebound:fire_affinity": {
+      "value": 0.75,
+      "unit": "1",
+      "source": "Forgebound runic crystal example",
+      "conditions": "Authored heat charge for this fictional state",
+      "provenance": {"evidence": "game"}
+    },
+    "forgebound:forgeability": {
+      "value": 0.25,
+      "unit": "1",
+      "source": "Forgebound runic crystal example",
+      "conditions": "Authored processing score for the charged crystal",
+      "provenance": {"evidence": "game"}
+    },
+    "forgebound:magic_power": {
+      "value": 3,
+      "unit": "1",
+      "source": "Forgebound runic crystal example",
+      "conditions": "Authored gameplay value",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:soul_affinity": {
+      "value": 0.2,
+      "unit": "1",
+      "source": "Forgebound runic crystal example",
+      "conditions": "Authored gameplay affinity",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:space_affinity": {
+      "value": 0.5,
+      "unit": "1",
+      "source": "Forgebound runic crystal example",
+      "conditions": "Authored gameplay affinity",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:void_affinity": {
+      "value": -0.25,
+      "unit": "1",
+      "source": "Forgebound runic crystal example",
+      "conditions": "Authored gameplay affinity",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:element_affinity": {
+      "value": 0.7,
+      "unit": "1",
+      "source": "Forgebound runic crystal example",
+      "conditions": "Authored gameplay affinity",
+      "provenance": {
+        "evidence": "game"
+      }
+    },
+    "forgebound:chemical_reactivity": {
+      "value": 0.1,
+      "unit": "1",
+      "source": "Forgebound runic crystal example",
+      "conditions": "Authored game index for chemical interaction",
+      "provenance": {
+        "evidence": "game"
+      }
+    }
+  }
+}

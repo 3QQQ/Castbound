@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/energized_gold",
+  "bindings": [
+    {
+      "trait": "forgebound:charged",
+      "merge": "max"
+    }
+  ]
+}

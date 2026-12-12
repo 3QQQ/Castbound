@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/hexforged_astral_crystal",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

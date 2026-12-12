@@ -1,0 +1,248 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "modifier_textures": {
+    "knockback": "forgebound:item/shortbow/piston_bow_effect"
+  },
+  "textures": {
+    "particle": "forgebound:item/shortbow/wood_bow_top"
+  },
+  "head": {
+    "fallback": "forgebound:item/shortbow/wood_bow_top",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/shortbow/wood_bow_top",
+      "forgebound:c11000_annealed": "forgebound:item/shortbow/copper_bow_top",
+      "forgebound:c11000_half_hard": "forgebound:item/shortbow/copper_bow_top",
+      "forgebound:iron_element_reference": "forgebound:item/shortbow/iron_bow_top",
+      "forgebound:cobalt_element_reference": "forgebound:item/shortbow/cobalt_bow_top",
+      "forgebound:obsidian_chaiten": "forgebound:item/shortbow/obsidian_bow_top",
+      "forgebound:bronze": "forgebound:item/shortbow/bronze_bow_top",
+      "forgebound:bone": "forgebound:item/shortbow/bone_bow_top",
+      "forgebound:cactus": "forgebound:item/shortbow/cactus_bow_top",
+      "forgebound:flint": "forgebound:item/shortbow/flint_bow_top",
+      "forgebound:paper": "forgebound:item/shortbow/paper_bow_top",
+      "forgebound:stone": "forgebound:item/shortbow/stone_bow_top",
+      "forgebound:manyullyn": "forgebound:item/shortbow/manyullyn_bow_top",
+      "forgebound:ardite": "forgebound:item/shortbow/ardite_bow_top",
+      "forgebound:alumite": "forgebound:item/shortbow/alumite_bow_top",
+      "forgebound:steel": "forgebound:item/shortbow/steel_bow_top",
+      "forgebound:netherrack": "forgebound:item/shortbow/netherrack_bow_top",
+      "forgebound:pig_iron": "forgebound:item/shortbow/pigiron_bow_top",
+      "forgebound:slime_crystal": "forgebound:item/shortbow/slime_bow_top",
+      "forgebound:blue_slime_crystal": "forgebound:item/shortbow/blueslime_bow_top"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/shortbow/string_bowstring",
+    "materials": {
+      "forgebound:string": "forgebound:item/shortbow/string_bowstring"
+    }
+  },
+  "binding": {
+    "fallback": "forgebound:item/shortbow/wood_bow_bottom",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/shortbow/wood_bow_bottom",
+      "forgebound:c11000_annealed": "forgebound:item/shortbow/copper_bow_bottom",
+      "forgebound:c11000_half_hard": "forgebound:item/shortbow/copper_bow_bottom",
+      "forgebound:iron_element_reference": "forgebound:item/shortbow/iron_bow_bottom",
+      "forgebound:cobalt_element_reference": "forgebound:item/shortbow/cobalt_bow_bottom",
+      "forgebound:obsidian_chaiten": "forgebound:item/shortbow/obsidian_bow_bottom",
+      "forgebound:bronze": "forgebound:item/shortbow/bronze_bow_bottom",
+      "forgebound:bone": "forgebound:item/shortbow/bone_bow_bottom",
+      "forgebound:cactus": "forgebound:item/shortbow/cactus_bow_bottom",
+      "forgebound:flint": "forgebound:item/shortbow/flint_bow_bottom",
+      "forgebound:paper": "forgebound:item/shortbow/paper_bow_bottom",
+      "forgebound:stone": "forgebound:item/shortbow/stone_bow_bottom",
+      "forgebound:manyullyn": "forgebound:item/shortbow/manyullyn_bow_bottom",
+      "forgebound:ardite": "forgebound:item/shortbow/ardite_bow_bottom",
+      "forgebound:alumite": "forgebound:item/shortbow/alumite_bow_bottom",
+      "forgebound:steel": "forgebound:item/shortbow/steel_bow_bottom",
+      "forgebound:netherrack": "forgebound:item/shortbow/netherrack_bow_bottom",
+      "forgebound:pig_iron": "forgebound:item/shortbow/pigiron_bow_bottom",
+      "forgebound:slime_crystal": "forgebound:item/shortbow/slime_bow_bottom",
+      "forgebound:blue_slime_crystal": "forgebound:item/shortbow/blueslime_bow_bottom"
+    }
+  },
+  "ranged_frames": [
+    {
+      "head": {
+        "fallback": "forgebound:item/shortbow/wood_bow_top_1",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/shortbow/wood_bow_top_1",
+          "forgebound:c11000_annealed": "forgebound:item/shortbow/copper_bow_top_1",
+          "forgebound:c11000_half_hard": "forgebound:item/shortbow/copper_bow_top_1",
+          "forgebound:iron_element_reference": "forgebound:item/shortbow/iron_bow_top_1",
+          "forgebound:cobalt_element_reference": "forgebound:item/shortbow/cobalt_bow_top_1",
+          "forgebound:obsidian_chaiten": "forgebound:item/shortbow/obsidian_bow_top_1",
+          "forgebound:bronze": "forgebound:item/shortbow/bronze_bow_top_1",
+          "forgebound:bone": "forgebound:item/shortbow/bone_bow_top_1",
+          "forgebound:cactus": "forgebound:item/shortbow/cactus_bow_top_1",
+          "forgebound:flint": "forgebound:item/shortbow/flint_bow_top_1",
+          "forgebound:paper": "forgebound:item/shortbow/paper_bow_top_1",
+          "forgebound:stone": "forgebound:item/shortbow/stone_bow_top_1",
+          "forgebound:manyullyn": "forgebound:item/shortbow/manyullyn_bow_top_1",
+          "forgebound:ardite": "forgebound:item/shortbow/ardite_bow_top_1",
+          "forgebound:alumite": "forgebound:item/shortbow/alumite_bow_top_1",
+          "forgebound:steel": "forgebound:item/shortbow/steel_bow_top_1",
+          "forgebound:netherrack": "forgebound:item/shortbow/netherrack_bow_top_1",
+          "forgebound:pig_iron": "forgebound:item/shortbow/pigiron_bow_top_1",
+          "forgebound:slime_crystal": "forgebound:item/shortbow/slime_bow_top_1",
+          "forgebound:blue_slime_crystal": "forgebound:item/shortbow/blueslime_bow_top_1"
+        }
+      },
+      "handle": {
+        "fallback": "forgebound:item/shortbow/string_bowstring_1",
+        "materials": {
+          "forgebound:string": "forgebound:item/shortbow/string_bowstring_1"
+        }
+      },
+      "binding": {
+        "fallback": "forgebound:item/shortbow/wood_bow_bottom_1",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/shortbow/wood_bow_bottom_1",
+          "forgebound:c11000_annealed": "forgebound:item/shortbow/copper_bow_bottom_1",
+          "forgebound:c11000_half_hard": "forgebound:item/shortbow/copper_bow_bottom_1",
+          "forgebound:iron_element_reference": "forgebound:item/shortbow/iron_bow_bottom_1",
+          "forgebound:cobalt_element_reference": "forgebound:item/shortbow/cobalt_bow_bottom_1",
+          "forgebound:obsidian_chaiten": "forgebound:item/shortbow/obsidian_bow_bottom_1",
+          "forgebound:bronze": "forgebound:item/shortbow/bronze_bow_bottom_1",
+          "forgebound:bone": "forgebound:item/shortbow/bone_bow_bottom_1",
+          "forgebound:cactus": "forgebound:item/shortbow/cactus_bow_bottom_1",
+          "forgebound:flint": "forgebound:item/shortbow/flint_bow_bottom_1",
+          "forgebound:paper": "forgebound:item/shortbow/paper_bow_bottom_1",
+          "forgebound:stone": "forgebound:item/shortbow/stone_bow_bottom_1",
+          "forgebound:manyullyn": "forgebound:item/shortbow/manyullyn_bow_bottom_1",
+          "forgebound:ardite": "forgebound:item/shortbow/ardite_bow_bottom_1",
+          "forgebound:alumite": "forgebound:item/shortbow/alumite_bow_bottom_1",
+          "forgebound:steel": "forgebound:item/shortbow/steel_bow_bottom_1",
+          "forgebound:netherrack": "forgebound:item/shortbow/netherrack_bow_bottom_1",
+          "forgebound:pig_iron": "forgebound:item/shortbow/pigiron_bow_bottom_1",
+          "forgebound:slime_crystal": "forgebound:item/shortbow/slime_bow_bottom_1",
+          "forgebound:blue_slime_crystal": "forgebound:item/shortbow/blueslime_bow_bottom_1"
+        }
+      }
+    },
+    {
+      "head": {
+        "fallback": "forgebound:item/shortbow/wood_bow_top_2",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/shortbow/wood_bow_top_2",
+          "forgebound:c11000_annealed": "forgebound:item/shortbow/copper_bow_top_2",
+          "forgebound:c11000_half_hard": "forgebound:item/shortbow/copper_bow_top_2",
+          "forgebound:iron_element_reference": "forgebound:item/shortbow/iron_bow_top_2",
+          "forgebound:cobalt_element_reference": "forgebound:item/shortbow/cobalt_bow_top_2",
+          "forgebound:obsidian_chaiten": "forgebound:item/shortbow/obsidian_bow_top_2",
+          "forgebound:bronze": "forgebound:item/shortbow/bronze_bow_top_2",
+          "forgebound:bone": "forgebound:item/shortbow/bone_bow_top_2",
+          "forgebound:cactus": "forgebound:item/shortbow/cactus_bow_top_2",
+          "forgebound:flint": "forgebound:item/shortbow/flint_bow_top_2",
+          "forgebound:paper": "forgebound:item/shortbow/paper_bow_top_2",
+          "forgebound:stone": "forgebound:item/shortbow/stone_bow_top_2",
+          "forgebound:manyullyn": "forgebound:item/shortbow/manyullyn_bow_top_2",
+          "forgebound:ardite": "forgebound:item/shortbow/ardite_bow_top_2",
+          "forgebound:alumite": "forgebound:item/shortbow/alumite_bow_top_2",
+          "forgebound:steel": "forgebound:item/shortbow/steel_bow_top_2",
+          "forgebound:netherrack": "forgebound:item/shortbow/netherrack_bow_top_2",
+          "forgebound:pig_iron": "forgebound:item/shortbow/pigiron_bow_top_2",
+          "forgebound:slime_crystal": "forgebound:item/shortbow/slime_bow_top_2",
+          "forgebound:blue_slime_crystal": "forgebound:item/shortbow/blueslime_bow_top_2"
+        }
+      },
+      "handle": {
+        "fallback": "forgebound:item/shortbow/string_bowstring_2",
+        "materials": {
+          "forgebound:string": "forgebound:item/shortbow/string_bowstring_2"
+        }
+      },
+      "binding": {
+        "fallback": "forgebound:item/shortbow/wood_bow_bottom_2",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/shortbow/wood_bow_bottom_2",
+          "forgebound:c11000_annealed": "forgebound:item/shortbow/copper_bow_bottom_2",
+          "forgebound:c11000_half_hard": "forgebound:item/shortbow/copper_bow_bottom_2",
+          "forgebound:iron_element_reference": "forgebound:item/shortbow/iron_bow_bottom_2",
+          "forgebound:cobalt_element_reference": "forgebound:item/shortbow/cobalt_bow_bottom_2",
+          "forgebound:obsidian_chaiten": "forgebound:item/shortbow/obsidian_bow_bottom_2",
+          "forgebound:bronze": "forgebound:item/shortbow/bronze_bow_bottom_2",
+          "forgebound:bone": "forgebound:item/shortbow/bone_bow_bottom_2",
+          "forgebound:cactus": "forgebound:item/shortbow/cactus_bow_bottom_2",
+          "forgebound:flint": "forgebound:item/shortbow/flint_bow_bottom_2",
+          "forgebound:paper": "forgebound:item/shortbow/paper_bow_bottom_2",
+          "forgebound:stone": "forgebound:item/shortbow/stone_bow_bottom_2",
+          "forgebound:manyullyn": "forgebound:item/shortbow/manyullyn_bow_bottom_2",
+          "forgebound:ardite": "forgebound:item/shortbow/ardite_bow_bottom_2",
+          "forgebound:alumite": "forgebound:item/shortbow/alumite_bow_bottom_2",
+          "forgebound:steel": "forgebound:item/shortbow/steel_bow_bottom_2",
+          "forgebound:netherrack": "forgebound:item/shortbow/netherrack_bow_bottom_2",
+          "forgebound:pig_iron": "forgebound:item/shortbow/pigiron_bow_bottom_2",
+          "forgebound:slime_crystal": "forgebound:item/shortbow/slime_bow_bottom_2",
+          "forgebound:blue_slime_crystal": "forgebound:item/shortbow/blueslime_bow_bottom_2"
+        }
+      }
+    },
+    {
+      "head": {
+        "fallback": "forgebound:item/shortbow/wood_bow_top_3",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/shortbow/wood_bow_top_3",
+          "forgebound:c11000_annealed": "forgebound:item/shortbow/copper_bow_top_3",
+          "forgebound:c11000_half_hard": "forgebound:item/shortbow/copper_bow_top_3",
+          "forgebound:iron_element_reference": "forgebound:item/shortbow/iron_bow_top_3",
+          "forgebound:cobalt_element_reference": "forgebound:item/shortbow/cobalt_bow_top_3",
+          "forgebound:obsidian_chaiten": "forgebound:item/shortbow/obsidian_bow_top_3",
+          "forgebound:bronze": "forgebound:item/shortbow/bronze_bow_top_3",
+          "forgebound:bone": "forgebound:item/shortbow/bone_bow_top_3",
+          "forgebound:cactus": "forgebound:item/shortbow/cactus_bow_top_3",
+          "forgebound:flint": "forgebound:item/shortbow/flint_bow_top_3",
+          "forgebound:paper": "forgebound:item/shortbow/paper_bow_top_3",
+          "forgebound:stone": "forgebound:item/shortbow/stone_bow_top_3",
+          "forgebound:manyullyn": "forgebound:item/shortbow/manyullyn_bow_top_3",
+          "forgebound:ardite": "forgebound:item/shortbow/ardite_bow_top_3",
+          "forgebound:alumite": "forgebound:item/shortbow/alumite_bow_top_3",
+          "forgebound:steel": "forgebound:item/shortbow/steel_bow_top_3",
+          "forgebound:netherrack": "forgebound:item/shortbow/netherrack_bow_top_3",
+          "forgebound:pig_iron": "forgebound:item/shortbow/pigiron_bow_top_3",
+          "forgebound:slime_crystal": "forgebound:item/shortbow/slime_bow_top_3",
+          "forgebound:blue_slime_crystal": "forgebound:item/shortbow/blueslime_bow_top_3"
+        }
+      },
+      "handle": {
+        "fallback": "forgebound:item/shortbow/string_bowstring_3",
+        "materials": {
+          "forgebound:string": "forgebound:item/shortbow/string_bowstring_3"
+        }
+      },
+      "binding": {
+        "fallback": "forgebound:item/shortbow/wood_bow_bottom_3",
+        "materials": {
+          "forgebound:oak_white_12pct": "forgebound:item/shortbow/wood_bow_bottom_3",
+          "forgebound:c11000_annealed": "forgebound:item/shortbow/copper_bow_bottom_3",
+          "forgebound:c11000_half_hard": "forgebound:item/shortbow/copper_bow_bottom_3",
+          "forgebound:iron_element_reference": "forgebound:item/shortbow/iron_bow_bottom_3",
+          "forgebound:cobalt_element_reference": "forgebound:item/shortbow/cobalt_bow_bottom_3",
+          "forgebound:obsidian_chaiten": "forgebound:item/shortbow/obsidian_bow_bottom_3",
+          "forgebound:bronze": "forgebound:item/shortbow/bronze_bow_bottom_3",
+          "forgebound:bone": "forgebound:item/shortbow/bone_bow_bottom_3",
+          "forgebound:cactus": "forgebound:item/shortbow/cactus_bow_bottom_3",
+          "forgebound:flint": "forgebound:item/shortbow/flint_bow_bottom_3",
+          "forgebound:paper": "forgebound:item/shortbow/paper_bow_bottom_3",
+          "forgebound:stone": "forgebound:item/shortbow/stone_bow_bottom_3",
+          "forgebound:manyullyn": "forgebound:item/shortbow/manyullyn_bow_bottom_3",
+          "forgebound:ardite": "forgebound:item/shortbow/ardite_bow_bottom_3",
+          "forgebound:alumite": "forgebound:item/shortbow/alumite_bow_bottom_3",
+          "forgebound:steel": "forgebound:item/shortbow/steel_bow_bottom_3",
+          "forgebound:netherrack": "forgebound:item/shortbow/netherrack_bow_bottom_3",
+          "forgebound:pig_iron": "forgebound:item/shortbow/pigiron_bow_bottom_3",
+          "forgebound:slime_crystal": "forgebound:item/shortbow/slime_bow_bottom_3",
+          "forgebound:blue_slime_crystal": "forgebound:item/shortbow/blueslime_bow_bottom_3"
+        }
+      }
+    }
+  ],
+  "broken_handle": {
+    "fallback": "forgebound:item/shortbow/string_bowstring_broken",
+    "materials": {
+      "forgebound:string": "forgebound:item/shortbow/string_bowstring_broken"
+    }
+  }
+}

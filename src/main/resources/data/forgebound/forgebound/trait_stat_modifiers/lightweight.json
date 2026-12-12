@@ -1,0 +1,10 @@
+{
+  "stats": {
+    "mining_speed": 0.05,
+    "attack_speed": 0.05
+  },
+  "level_cap": 3,
+  "excluded_presets": [
+    "forgebound:classic"
+  ]
+}

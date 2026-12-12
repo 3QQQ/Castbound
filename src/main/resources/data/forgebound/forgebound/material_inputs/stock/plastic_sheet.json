@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/plastic_sheet",
+  "items": [
+    "tfmg:plastic_sheet"
+  ],
+  "model": "forgebound:binding",
+  "texture_source": "tfmg:textures/item/plastic_sheet.png",
+  "definition": {
+    "category": "polymer",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

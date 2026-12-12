@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/ed_crystal_vanadium",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

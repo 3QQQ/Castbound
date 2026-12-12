@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/quartz_enriched_iron",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

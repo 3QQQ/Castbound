@@ -1,0 +1,18 @@
+{
+  "result": "output",
+  "live_recipes": true,
+  "inputs": [
+    {
+      "field": "ingredient"
+    },
+    {
+      "field": "fluid",
+      "kind": "fluid"
+    }
+  ],
+  "minimum_tier": 3,
+  "when": {
+    "field": "mode",
+    "equals": "FILLING"
+  }
+}

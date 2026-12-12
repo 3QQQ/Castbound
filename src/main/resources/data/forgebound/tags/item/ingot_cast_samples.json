@@ -1,0 +1,17 @@
+{
+  "values": [
+    "#c:ingots",
+    "#c:ingots/aluminum",
+    "#c:ingots/aluminum_brass",
+    "#c:ingots/alumite",
+    "#c:ingots/ardite",
+    "#c:ingots/bronze",
+    "#c:ingots/cobalt",
+    "#c:ingots/manyullyn",
+    "#c:ingots/pig_iron",
+    "#c:ingots/tin",
+    "minecraft:brick",
+    "minecraft:nether_brick",
+    "forgebound:seared_brick"
+  ]
+}

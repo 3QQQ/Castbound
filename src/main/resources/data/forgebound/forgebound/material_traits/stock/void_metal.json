@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/void_metal",
+  "bindings": [
+    {
+      "trait": "forgebound:void_regeneration",
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:void_sapping",
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    }
+  ]
+}

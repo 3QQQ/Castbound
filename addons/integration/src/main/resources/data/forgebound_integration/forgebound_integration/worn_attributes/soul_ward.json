@@ -1,0 +1,14 @@
+{
+  "trait": "forgebound_integration:soul_ward",
+  "modifiers": [
+    {
+      "attribute": "malum:soul_ward_capacity",
+      "amount": 3
+    },
+    {
+      "attribute": "malum:soul_ward_recovery_rate",
+      "operation": "add_multiplied_base",
+      "amount": 0.15
+    }
+  ]
+}

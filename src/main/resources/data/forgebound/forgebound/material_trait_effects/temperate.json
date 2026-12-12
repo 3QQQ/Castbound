@@ -1,0 +1,5 @@
+{
+  "action": "mining",
+  "when": "extreme_temperature",
+  "amount": 0.2
+}

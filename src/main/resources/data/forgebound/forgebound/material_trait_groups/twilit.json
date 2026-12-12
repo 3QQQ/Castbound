@@ -1,0 +1,14 @@
+{
+  "materials": [
+    "forgebound:stock/fiery",
+    "forgebound:stock/knightmetal",
+    "forgebound:stock/naga_scale",
+    "forgebound:stock/steeleaf"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:twilit",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "kill_drop",
+  "when": "kill",
+  "amount": 1,
+  "scope": {"amount_stat": {"model": "forgebound:reward_actions", "stat": "nether_star_fragments"}},
+  "chance": 0.12,
+  "combat": {
+    "reward_item": "forgebound:nether_star_fragment"
+  }
+}

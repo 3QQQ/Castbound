@@ -1,0 +1,10 @@
+{
+  "uses_focused_slot": "defense",
+  "traits": {
+    "forgebound:upgrade_guard_wind": 1
+  },
+  "targets": [
+    "shield"
+  ],
+  "max_level": 1
+}

@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "type": "neoforge:difference",
+    "base": {
+      "tag": "c:ingots/tin"
+    },
+    "subtracted": {
+      "item": "forgebound:tin_ingot"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_tin",
+    "amount": 144
+  },
+  "temperature": 350
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:starlight",
+  "ingredients": [
+    {
+      "tag": "forgebound:modifiers/starlight_catalysts"
+    },
+    {
+      "item": "minecraft:glowstone"
+    }
+  ]
+}

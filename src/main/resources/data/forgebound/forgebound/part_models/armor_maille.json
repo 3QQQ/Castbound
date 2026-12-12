@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "durability": {
+      "base": 1,
+      "min": 0,
+      "max": 10000,
+      "terms": []
+    },
+    "durability_add": {
+      "base": 0,
+      "min": 0,
+      "max": 600,
+      "terms": [{"property": "forgebound:classic_durability", "reference": 100, "weight": 4, "missing_ratio": 0}]
+    }
+  }
+}

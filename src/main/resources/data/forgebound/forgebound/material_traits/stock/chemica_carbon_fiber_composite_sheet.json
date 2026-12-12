@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/chemica_carbon_fiber_composite_sheet",
+  "bindings": [
+    {
+      "trait": "forgebound:reinforced",
+      "roles": ["binding"],
+      "level": 1,
+      "merge": "max"
+    }
+  ]
+}

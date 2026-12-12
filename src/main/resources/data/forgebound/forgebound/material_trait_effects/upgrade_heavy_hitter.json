@@ -1,0 +1,5 @@
+{
+  "action": "chance_damage",
+  "chance": 0.2,
+  "amount": 0.5
+}

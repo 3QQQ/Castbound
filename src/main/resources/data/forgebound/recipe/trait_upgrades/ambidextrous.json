@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:ambidextrous",
+  "ingredients": [
+    {"item": "minecraft:leather"},
+    {"tag": "c:gems/diamond"},
+    {"item": "minecraft:leather"},
+    {"item": "minecraft:string"},
+    {"item": "minecraft:string"}
+  ]
+}

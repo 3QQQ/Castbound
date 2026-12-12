@@ -1,0 +1,14 @@
+{
+  "material": "forgebound:stock/embers_dwarven_mithril",
+  "items": [
+    "embers:mithril_ingot",
+    "embers:mithril_plate"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/enchanted_alloy",
+    "properties": {}
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "values": [
+    "forgebound:aluminum_ore",
+    "forgebound:cobalt_ore",
+    "forgebound:ardite_ore",
+    "forgebound:aluminum_block",
+    "forgebound:aluminum_brass_block",
+    "forgebound:alumite_block",
+    "forgebound:cobalt_block",
+    "forgebound:ardite_block",
+    "forgebound:manyullyn_block",
+    "forgebound:smeltery_controller",
+    "forgebound:smeltery_drain",
+    "forgebound:tin_ore",
+    "forgebound:tin_block",
+    "forgebound:bronze_block",
+    "forgebound:seared_bricks",
+    "forgebound:seared_tank",
+    "forgebound:seared_gauge",
+    "forgebound:seared_melter",
+    "forgebound:casting_table",
+    "forgebound:casting_basin",
+    "forgebound:seared_faucet",
+    "forgebound:casting_channel"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "entity": "minecraft:blaze",
+  "drops": [
+    {
+      "item": "minecraft:blaze_rod",
+      "count": 2,
+      "chance_per_level": 0.06,
+      "looting_bonus": 0.01
+    }
+  ]
+}

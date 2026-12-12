@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/ironwood",
+  "items": [
+    "twilightforest:ironwood_ingot"
+  ],
+  "model": "forgebound:common_metal_head"
+}

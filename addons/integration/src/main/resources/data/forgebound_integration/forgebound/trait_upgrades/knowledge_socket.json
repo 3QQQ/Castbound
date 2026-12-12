@@ -1,0 +1,8 @@
+{
+  "traits": {"forgebound_integration:knowledge_socket":1},
+  "targets": ["coatable", "projectile"],
+  "requires": {"forgebound:mending_moss":1},
+  "requires_active": true,
+  "uses_focused_slot": "ability",
+  "max_level": 1
+}

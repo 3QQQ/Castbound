@@ -1,0 +1,8 @@
+{
+  "action": "worn_status",
+  "when": "eyes_in_water",
+  "effect": "minecraft:night_vision",
+  "duration_ticks": 40,
+  "interval_ticks": 20,
+  "scope": {"target": "helmet"}
+}

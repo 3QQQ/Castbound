@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "modifier_textures": {
+    "knockback": "forgebound:item/javelin/piston_javelin_effect",
+    "fiery": "forgebound:item/javelin/blaze_javelin_effect",
+    "necrotic": "forgebound:item/javelin/necrotic_javelin_effect"
+  },
+  "textures": {
+    "particle": "forgebound:item/javelin/wood_javelin_head"
+  },
+  "head": {
+    "fallback": "forgebound:item/javelin/wood_javelin_head",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/javelin/wood_javelin_head",
+      "forgebound:c11000_annealed": "forgebound:item/javelin/copper_javelin_head",
+      "forgebound:flint": "forgebound:item/javelin/flint_javelin_head",
+      "forgebound:pig_iron": "forgebound:item/javelin/pigiron_javelin_head"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/javelin/wood_javelin_handle",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/javelin/wood_javelin_handle",
+      "forgebound:c11000_annealed": "forgebound:item/javelin/copper_javelin_handle"
+    }
+  },
+  "binding": {
+    "fallback": "forgebound:item/javelin/wood_javelin_accessory",
+    "materials": {
+      "forgebound:oak_white_12pct": "forgebound:item/javelin/wood_javelin_accessory",
+      "forgebound:c11000_annealed": "forgebound:item/javelin/copper_javelin_accessory"
+    }
+  }
+}

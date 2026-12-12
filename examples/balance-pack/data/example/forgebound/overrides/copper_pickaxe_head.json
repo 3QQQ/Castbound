@@ -1,0 +1,20 @@
+{
+  "material": "forgebound:c11000_annealed",
+  "part": "forgebound:pickaxe_head",
+  "properties": {
+    "forgebound:tensile_strength": {
+      "value": 300,
+      "unit": "MPa",
+      "source": "Example pack game balance input",
+      "conditions": "Game override for this part",
+      "provenance": {"evidence": "game"}
+    }
+  },
+  "multipliers": {
+    "durability": 1.25,
+    "mining_speed": 1.1
+  },
+  "fixed": {
+    "mining_speed": 6
+  }
+}

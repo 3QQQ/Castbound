@@ -1,0 +1,10 @@
+{
+  "traits": {
+    "forgebound:upgrade_molten_core": 1,
+    "forgebound:upgrade_molten_core_ignite": 1
+  },
+  "targets": [
+    "handheld"
+  ],
+  "max_level": 1
+}

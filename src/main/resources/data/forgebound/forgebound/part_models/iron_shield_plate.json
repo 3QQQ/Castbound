@@ -1,0 +1,10 @@
+{
+  "stats": {
+    "durability": {
+      "base": 270,
+      "min": 0,
+      "max": 10000,
+      "terms": []
+    }
+  }
+}

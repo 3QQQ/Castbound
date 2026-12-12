@@ -1,0 +1,7 @@
+{
+  "action": "self_status",
+  "when": "sneaking",
+  "effect": "minecraft:invisibility",
+  "duration_ticks": 14,
+  "interval_ticks": 10
+}

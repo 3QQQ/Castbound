@@ -1,0 +1,27 @@
+{
+  "type": "forgebound:casting",
+  "mold": [
+    {
+      "type": "neoforge:components",
+      "items": "forgebound:data_tough_binding",
+      "components": {
+        "forgebound:part_definition": "forgebound:oak_tough_binding"
+      }
+    },
+    {
+      "type": "neoforge:components",
+      "items": "forgebound:data_tough_binding",
+      "components": {
+        "forgebound:part_definition": "forgebound_large_demo:oak_tough_binding"
+      }
+    }
+  ],
+  "fluid": {
+    "id": "forgebound:molten_gold",
+    "amount": 288
+  },
+  "result": {
+    "id": "forgebound:tough_binding_cast"
+  },
+  "cooling_ticks": 50
+}

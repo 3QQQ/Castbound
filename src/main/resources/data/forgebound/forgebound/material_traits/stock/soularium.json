@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/soularium",
+  "bindings": [
+    {
+      "trait": "forgebound:soulbound",
+      "merge": "max"
+    }
+  ]
+}

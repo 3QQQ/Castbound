@@ -1,0 +1,5 @@
+{
+  "action": "luck",
+  "amount": 0.1,
+  "scope": {"amount_stat": {"model": "forgebound:reward_actions", "stat": "lucky_star_factor"}}
+}

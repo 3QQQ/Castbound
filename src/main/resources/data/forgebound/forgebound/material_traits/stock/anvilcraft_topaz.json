@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/anvilcraft_topaz",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

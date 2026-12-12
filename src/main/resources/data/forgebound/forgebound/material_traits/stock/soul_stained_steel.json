@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/soul_stained_steel",
+  "bindings": [
+    {
+      "trait": "forgebound:soulbound",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/neoecoae_cryotheum",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

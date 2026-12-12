@@ -1,0 +1,6 @@
+{
+  "action": "reduce_wear",
+  "amount": 0.15,
+  "level_cap": 5,
+  "scope": {"chance_stat": {"model": "forgebound:stock_actions", "stat": "reinforced_per_point_chance"}}
+}

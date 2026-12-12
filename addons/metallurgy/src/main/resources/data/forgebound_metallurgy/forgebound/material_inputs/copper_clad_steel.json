@@ -1,0 +1,7 @@
+{
+  "material": "forgebound_metallurgy:copper_clad_steel",
+  "items": [
+    "forgebound_metallurgy:copper_clad_steel"
+  ],
+  "model": "forgebound:common_metal_head"
+}

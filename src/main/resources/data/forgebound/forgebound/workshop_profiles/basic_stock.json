@@ -1,0 +1,132 @@
+{
+  "materials": [
+    "forgebound:blue_slime_crystal",
+    "forgebound:stock/ender_ingot",
+    "forgebound:stock/redstone_ingot",
+    "forgebound:stock/inferium_ingot",
+    "forgebound:stock/prudentium_ingot",
+    "forgebound:stock/prosperity_ingot",
+    "forgebound:stock/annealed_copper",
+    "forgebound:stock/azure_silver",
+    "forgebound:stock/hallowed_gold",
+    "forgebound:stock/malignant_pewter",
+    "forgebound:stock/neutronium",
+    "forgebound:stock/cursed_gold",
+    "forgebound:stock/enchanted_gold",
+    "forgebound:stock/exposed_copper",
+    "forgebound:stock/weathered_copper",
+    "forgebound:stock/oxidized_copper",
+    "forgebound:stock/energized_copper",
+    "forgebound:stock/energized_gold",
+    "forgebound:stock/lead_platinum",
+    "forgebound:stock/niobium_tin",
+    "forgebound:stock/pyrolitic_carbon",
+    "forgebound:stock/shibuichi",
+    "forgebound:stock/thermoconducting",
+    "forgebound:stock/tin_silver",
+    "forgebound:stock/pink_slime",
+    "forgebound:stock/tempestine",
+    "forgebound:stock/eidolon_pewter",
+    "forgebound:stock/hexforged_aurum",
+    "forgebound:stock/shaka",
+    "forgebound:stock/cs_manganin",
+    "forgebound:stock/amalgam_lump",
+    "forgebound:stock/antinite",
+    "forgebound:element_ingot/ac",
+    "forgebound:element_ingot/pa",
+    "forgebound:element_ingot/po",
+    "forgebound:element_ingot/ra",
+    "forgebound:element_ingot/th",
+    "forgebound:element_ingot/u",
+    "forgebound:stock/er_blutonium",
+    "forgebound:stock/er_cyanite",
+    "forgebound:stock/magentite",
+    "forgebound:stock/ftb_silicon_ingot",
+    "forgebound:stock/graphite_ingot",
+    "forgebound:stock/he_uranium",
+    "forgebound:stock/insanite",
+    "forgebound:stock/le_uranium",
+    "forgebound:stock/nuclearcraft_mercury_ingot",
+    "forgebound:stock/ouranium",
+    "forgebound:stock/ridiculite",
+    "forgebound:stock/uranium",
+    "forgebound:stock/uranium_235",
+    "forgebound:stock/uranium_238",
+    "forgebound:stock/yellorium",
+    "forgebound:element_ingot/b",
+    "forgebound:element_ingot/sb",
+    "forgebound:element_ingot/pu",
+    "forgebound:stock/mariculture_rutile_ingot",
+    "forgebound:stock/stellaris_neptunium_ingot",
+    "forgebound:stock/twilightforest_wrought_iron_bar"
+  ],
+  "model": "forgebound:common_metal_head",
+  "templates": [
+    {
+      "pattern": "pickaxe",
+      "chassis": [
+        "forgebound:iron_pickaxe"
+      ]
+    },
+    {
+      "pattern": "shovel",
+      "chassis": [
+        "forgebound:iron_shovel"
+      ]
+    },
+    {
+      "pattern": "hatchet",
+      "chassis": [
+        "forgebound:iron_hatchet",
+        "forgebound:mattock"
+      ]
+    },
+    {
+      "pattern": "sword_blade",
+      "chassis": [
+        "forgebound:iron_broadsword",
+        "forgebound:iron_longsword",
+        "forgebound:iron_rapier",
+        "forgebound:cutlass"
+      ]
+    },
+    {
+      "pattern": "arrowhead",
+      "chassis": [
+        "forgebound:arrow",
+        "forgebound:javelin"
+      ]
+    },
+    {
+      "pattern": "hoe",
+      "chassis": [
+        "forgebound:iron_hoe"
+      ]
+    },
+    {
+      "pattern": "knife_blade",
+      "chassis": [
+        "forgebound:dagger",
+        "forgebound:throwing_knife"
+      ]
+    },
+    {
+      "pattern": "shuriken",
+      "chassis": [
+        "forgebound:shuriken"
+      ]
+    },
+    {
+      "pattern": "small_blade",
+      "chassis": [
+        "forgebound:spear"
+      ]
+    },
+    {
+      "pattern": "chisel",
+      "chassis": [
+        "forgebound:chisel"
+      ]
+    }
+  ]
+}

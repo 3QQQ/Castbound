@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "forgebound_metallurgy:high_oven",
+    "forgebound_metallurgy:refining_furnace",
+    "forgebound_metallurgy:deep_tank_controller"
+  ]
+}

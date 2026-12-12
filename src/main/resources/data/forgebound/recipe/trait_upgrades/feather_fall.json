@@ -1,0 +1,30 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:feather_fall",
+  "ingredients": [
+    {
+      "tag": "forgebound:modifiers/congealed_slime"
+    },
+    {
+      "item": "minecraft:ender_pearl"
+    },
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "minecraft:feather"
+    }
+  ]
+}

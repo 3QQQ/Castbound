@@ -1,0 +1,8 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "theoneprobe"}
+  ],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:surveying",
+  "ingredients": [{"item": "theoneprobe:probe"}]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "soul_collect",
+  "when": "kill",
+  "amount": 1,
+  "reserve": {
+    "capacity": 10,
+    "repair_batch": 10,
+    "repair_points": 100
+  }
+}

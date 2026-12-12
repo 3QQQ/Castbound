@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_feather_falling": 1
+  },
+  "targets": [
+    "boots"
+  ],
+  "max_level": 3
+}

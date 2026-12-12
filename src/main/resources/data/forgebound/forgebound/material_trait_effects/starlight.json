@@ -1,0 +1,24 @@
+{
+  "action": "mining",
+  "when": "moonlit_block",
+  "amount": 0.15,
+  "level_cap": 3,
+  "scope": {
+    "mining_stat": {
+      "model": "forgebound:stock_actions",
+      "stat": "starlight_mining_bonus"
+    }
+  },
+  "combat": {
+    "target_filter": {
+      "damage_adjustment": {
+        "flat": true,
+        "condition": "night_or_end",
+        "amount_stat": {
+          "model": "forgebound:stock_actions",
+          "stat": "starlight_damage"
+        }
+      }
+    }
+  }
+}

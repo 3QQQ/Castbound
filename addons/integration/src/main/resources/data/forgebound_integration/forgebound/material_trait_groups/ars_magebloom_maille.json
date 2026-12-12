@@ -1,0 +1,19 @@
+{
+  "materials": [
+    "forgebound:stock/magebloom_fiber"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound_integration:magebloom_mana",
+      "patterns": [
+        "maille"
+      ],
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound_integration:mana",
+      "patterns": ["maille"],
+      "merge": "max"
+    }
+  ]
+}

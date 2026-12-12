@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "reinforced",
+  "ingredients": [{
+    "type": "neoforge:components",
+    "items": "forgebound:data_plate",
+    "components": { "forgebound:part_definition": "forgebound:obsidian_large_plate" }
+  }]
+}

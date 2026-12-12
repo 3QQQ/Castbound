@@ -1,0 +1,7 @@
+{
+  "action": "protection",
+  "amount": 0.08,
+  "level_cap": 3,
+  "held_or_worn": true,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_protection"}}
+}

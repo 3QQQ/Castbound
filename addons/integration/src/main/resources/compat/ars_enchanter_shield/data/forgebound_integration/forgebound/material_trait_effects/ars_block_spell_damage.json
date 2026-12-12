@@ -1,0 +1,10 @@
+{
+  "action": "hurt_status",
+  "when": "block",
+  "effect": "ars_nouveau:spell_damage",
+  "duration_ticks": 200,
+  "level_cap": 2,
+  "scope": {
+    "target": "chestplate"
+  }
+}

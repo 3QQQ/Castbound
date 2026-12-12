@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#forgebound:blue_slime_spawns",
+  "spawners": {
+    "type": "forgebound:blue_slime",
+    "weight": 1,
+    "minCount": 4,
+    "maxCount": 20
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "forgebound:manyullyn_block"
+    }
+  ],
+  "result": {
+    "id": "forgebound:manyullyn_ingot",
+    "count": 9
+  }
+}

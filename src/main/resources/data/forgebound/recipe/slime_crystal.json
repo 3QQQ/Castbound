@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "forgebound:slimy_mud"
+  },
+  "result": {
+    "id": "forgebound:slime_crystal"
+  },
+  "experience": 0.25,
+  "cookingtime": 200
+}

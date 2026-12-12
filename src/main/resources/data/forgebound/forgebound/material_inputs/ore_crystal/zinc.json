@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:ore_crystal/zinc",
+  "items": [
+    "alltheores:zinc_crystal"
+  ],
+  "tags": [
+    "c:crystals/zinc"
+  ],
+  "definition": {
+    "category": "crystal",
+    "state": "ore_refining_intermediate"
+  }
+}

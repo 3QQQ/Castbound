@@ -1,0 +1,11 @@
+{
+  "site": {
+    "structure": "cataclysm:burning_arena",
+    "template": "cataclysm:burning_arena2",
+    "marker": "revenant"
+  },
+  "drops": [
+    "cataclysm:burning_ashes"
+  ],
+  "tier": 4
+}

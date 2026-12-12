@@ -1,0 +1,8 @@
+{
+  "material": "forgebound:stock/supremium",
+  "bindings": [
+    {
+      "trait": "forgebound:essence"
+    }
+  ]
+}

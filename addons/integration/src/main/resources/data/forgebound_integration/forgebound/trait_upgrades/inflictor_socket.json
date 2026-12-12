@@ -1,0 +1,6 @@
+{
+  "traits": {"forgebound_integration:inflictor_socket":1},
+  "targets": ["armor"],
+  "uses_focused_slot": "defense",
+  "max_level": 1
+}

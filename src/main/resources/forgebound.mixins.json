@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_21",
+  "package": "dev.forgebound.compat.mixin",
+  "plugin": "dev.forgebound.compat.mixin.OptionalMixinConfig",
+  "mixins": ["LibraryOptionalTagsMixin", "MetalworksOptionalFluidUnitsMixin", "FoundryChunkRevisionMixin", "CombatDamageMixin", "MaterialDurabilityMixin", "HelmetMapTrackingMixin",
+    "MaterialEffectDurationAccess", "MaterialAppliedEffectMixin", "MaterialConsumptionMixin", "ModularWearMixin", "MaterialFurnaceAccess",
+    "MendingMossMixin", "AnvilEquipmentRepairMixin", "WaterWalkMixin", "AirJumpFlightMixin", "CrossbowMiningChargeMixin", "ModularShieldBannerRecipeMixin",
+    "EquipmentProtectionMixin", "LootEnchantmentsMixin", "WornSilkTouchMixin", "AttackStrengthAccess", "OffhandDamageSourceMixin", "NativeBrushAccess",
+    "ShieldCooldownMixin", "RecoverableArrowImpactMixin", "ProjectileImpactResolutionMixin", "HarvestResolutionMixin", "HarvestToolRepairMixin",
+    "InteractionResolutionMixin", "WorkshopResultClickMixin", "EquipmentUseDurationMixin", "AcceptedDamageMixin"],
+  "client": ["ClientPlacementDelayAccess", "MaterialPlacementMixin", "ArmorWingsLayerMixin", "ModularShieldBannerRendererMixin", "OffhandAttackIndicatorMixin"]
+}

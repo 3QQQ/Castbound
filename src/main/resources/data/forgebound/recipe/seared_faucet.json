@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B B",
+    " B "
+  ],
+  "key": {
+    "B": {
+      "item": "forgebound:seared_brick"
+    }
+  },
+  "result": {
+    "id": "forgebound:seared_faucet",
+    "count": 3
+  }
+}

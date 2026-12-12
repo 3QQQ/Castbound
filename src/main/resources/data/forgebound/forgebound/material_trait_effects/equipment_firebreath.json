@@ -1,0 +1,20 @@
+{
+  "action": "firebreath",
+  "combat": {
+    "radius": 5,
+    "targets": 4
+  },
+  "reserve": {
+    "fluid_use": {
+      "dose": 250,
+      "dose_stat": {"model": "forgebound:fluid_actions", "stat": "equipment_fluid_dose_mb"},
+      "effects": [
+        {
+          "tag": "minecraft:lava",
+          "outcome": "ignite",
+          "duration_ticks": 80
+        }
+      ]
+    }
+  }
+}

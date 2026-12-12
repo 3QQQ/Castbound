@@ -1,0 +1,17 @@
+{
+  "material": "forgebound:stock/omni_charged_ender",
+  "bindings": [
+    {
+      "trait": "forgebound:enderference",
+      "level": 1,
+      "roles": [
+        "head"
+      ],
+      "merge": "max"
+    },
+    {
+      "trait": "forgebound:charged",
+      "merge": "max"
+    }
+  ]
+}

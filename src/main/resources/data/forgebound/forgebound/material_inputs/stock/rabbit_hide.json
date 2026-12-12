@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/rabbit_hide",
+  "items": [
+    "minecraft:rabbit_hide"
+  ],
+  "model": "forgebound:ranged_bowstring"
+}

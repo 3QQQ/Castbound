@@ -1,0 +1,11 @@
+{
+  "entity": "minecraft:zombie",
+  "drops": [
+    {
+      "item": "minecraft:zombie_head",
+      "chance_per_level": 0.06,
+      "looting_bonus": 0.01,
+      "unique": true
+    }
+  ]
+}

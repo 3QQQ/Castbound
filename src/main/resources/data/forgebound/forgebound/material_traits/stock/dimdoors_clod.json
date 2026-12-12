@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/dimdoors_clod",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "forgebound:modifiers/quantum_alloys"
+      }
+    }
+  ],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:quantum",
+  "ingredients": [
+    {
+      "tag": "forgebound:modifiers/quantum_alloys"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ]
+}

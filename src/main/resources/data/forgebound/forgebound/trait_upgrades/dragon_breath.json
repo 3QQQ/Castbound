@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_dragon_breath": 1
+  },
+  "targets": [
+    "melee"
+  ],
+  "max_level": 1
+}

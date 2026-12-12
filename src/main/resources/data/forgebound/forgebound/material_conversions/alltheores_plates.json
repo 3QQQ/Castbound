@@ -1,0 +1,124 @@
+{
+  "aliases": [
+    {
+      "material": "forgebound:aluminum_element_reference",
+      "item": "alltheores:aluminum_plate",
+      "recipe": "alltheores:metalpress/aluminum/plate"
+    },
+    {
+      "material": "forgebound:stock/brass",
+      "item": "alltheores:brass_plate",
+      "recipe": "alltheores:metalpress/brass/plate"
+    },
+    {
+      "material": "forgebound:bronze",
+      "item": "alltheores:bronze_plate",
+      "recipe": "alltheores:metalpress/bronze/plate"
+    },
+    {
+      "material": "forgebound:stock/constantan",
+      "item": "alltheores:constantan_plate",
+      "recipe": "alltheores:metalpress/constantan/plate"
+    },
+    {
+      "material": "forgebound:c11000_annealed",
+      "item": "alltheores:copper_plate",
+      "recipe": "alltheores:metalpress/copper/plate"
+    },
+    {
+      "material": "forgebound:stock/diamond",
+      "item": "alltheores:diamond_plate",
+      "recipe": "alltheores:metalpress/diamond/plate"
+    },
+    {
+      "material": "forgebound:stock/electrum",
+      "item": "alltheores:electrum_plate",
+      "recipe": "alltheores:metalpress/electrum/plate"
+    },
+    {
+      "material": "forgebound:stock/common_enderium",
+      "item": "alltheores:enderium_plate",
+      "recipe": "alltheores:metalpress/enderium/plate"
+    },
+    {
+      "material": "forgebound:gold_element_reference",
+      "item": "alltheores:gold_plate",
+      "recipe": "alltheores:metalpress/gold/plate"
+    },
+    {
+      "material": "forgebound:stock/invar",
+      "item": "alltheores:invar_plate",
+      "recipe": "alltheores:metalpress/invar/plate"
+    },
+    {
+      "material": "forgebound:stock/iridium",
+      "item": "alltheores:iridium_plate",
+      "recipe": "alltheores:metalpress/iridium/plate"
+    },
+    {
+      "material": "forgebound:iron_element_reference",
+      "item": "alltheores:iron_plate",
+      "recipe": "alltheores:metalpress/iron/plate"
+    },
+    {
+      "material": "forgebound:stock/lead",
+      "item": "alltheores:lead_plate",
+      "recipe": "alltheores:metalpress/lead/plate"
+    },
+    {
+      "material": "forgebound:stock/lumium",
+      "item": "alltheores:lumium_plate",
+      "recipe": "alltheores:metalpress/lumium/plate"
+    },
+    {
+      "material": "forgebound:stock/netherite",
+      "item": "alltheores:netherite_plate",
+      "recipe": "alltheores:metalpress/netherite/plate"
+    },
+    {
+      "material": "forgebound:stock/nickel",
+      "item": "alltheores:nickel_plate",
+      "recipe": "alltheores:metalpress/nickel/plate"
+    },
+    {
+      "material": "forgebound:stock/osmium",
+      "item": "alltheores:osmium_plate",
+      "recipe": "alltheores:metalpress/osmium/plate"
+    },
+    {
+      "material": "forgebound:stock/platinum",
+      "item": "alltheores:platinum_plate",
+      "recipe": "alltheores:metalpress/platinum/plate"
+    },
+    {
+      "material": "forgebound:stock/signalum",
+      "item": "alltheores:signalum_plate",
+      "recipe": "alltheores:metalpress/signalum/plate"
+    },
+    {
+      "material": "forgebound:stock/silver",
+      "item": "alltheores:silver_plate",
+      "recipe": "alltheores:metalpress/silver/plate"
+    },
+    {
+      "material": "forgebound:steel",
+      "item": "alltheores:steel_plate",
+      "recipe": "alltheores:metalpress/steel/plate"
+    },
+    {
+      "material": "forgebound:tin_element_reference",
+      "item": "alltheores:tin_plate",
+      "recipe": "alltheores:metalpress/tin/plate"
+    },
+    {
+      "material": "forgebound:element_ingot/u",
+      "item": "alltheores:uranium_plate",
+      "recipe": "alltheores:metalpress/uranium/plate"
+    },
+    {
+      "material": "forgebound:stock/zinc",
+      "item": "alltheores:zinc_plate",
+      "recipe": "alltheores:metalpress/zinc/plate"
+    }
+  ]
+}

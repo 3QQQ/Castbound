@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/moldavite",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

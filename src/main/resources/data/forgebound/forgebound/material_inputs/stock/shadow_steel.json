@@ -1,0 +1,13 @@
+{
+  "material": "forgebound:stock/shadow_steel",
+  "items": [
+    "create:shadow_steel"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/enchanted_alloy",
+    "properties": {}
+  }
+}

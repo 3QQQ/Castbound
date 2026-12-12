@@ -1,0 +1,11 @@
+{
+  "result": "output",
+  "result_list": true,
+  "coproducts": true,
+  "live_recipes": true,
+  "minimum_tier": 4,
+  "inputs": [
+    {"field":"ingredients","list":true},
+    {"field":"","fixed_resource":"botania:alfheim_portal","fixed_count":1,"retained":true}
+  ]
+}

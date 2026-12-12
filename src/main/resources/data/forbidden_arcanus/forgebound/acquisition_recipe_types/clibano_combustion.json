@@ -1,0 +1,49 @@
+{
+  "routes": [
+    {
+      "result": "result",
+      "live_recipes": true,
+      "when": {
+        "field": "fire_type",
+        "equals": "fire"
+      },
+      "minimum_tier": 3,
+      "skip_present": [
+        "ingredients.first",
+        "ingredients.second"
+      ],
+      "inputs": [
+        {
+          "field": "ingredients"
+        },
+        {
+          "field": "enhancer",
+          "optional": true,
+          "retained": true
+        }
+      ]
+    },
+    {
+      "result": "result",
+      "live_recipes": true,
+      "when": {
+        "field": "fire_type",
+        "equals": "fire"
+      },
+      "minimum_tier": 4,
+      "inputs": [
+        {
+          "field": "ingredients.first"
+        },
+        {
+          "field": "ingredients.second"
+        },
+        {
+          "field": "enhancer",
+          "optional": true,
+          "retained": true
+        }
+      ]
+    }
+  ]
+}

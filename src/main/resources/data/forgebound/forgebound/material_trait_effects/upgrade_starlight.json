@@ -1,0 +1,28 @@
+{
+  "action": "context_stats",
+  "amount": 0.08,
+  "level_cap": 3,
+  "equipped": {
+    "stat_conditions": [
+      {
+        "when": "night_or_end",
+        "channels": [
+          "attack",
+          "attack_speed",
+          "mining",
+          "ranged",
+          "armor",
+          "guard"
+        ],
+        "amount_stats": {
+          "attack": {"model": "forgebound:context_actions", "stat": "upgrade_starlight_attack"},
+          "attack_speed": {"model": "forgebound:context_actions", "stat": "upgrade_starlight_attack_speed"},
+          "mining": {"model": "forgebound:context_actions", "stat": "upgrade_starlight_mining"},
+          "ranged": {"model": "forgebound:context_actions", "stat": "upgrade_starlight_ranged"},
+          "armor": {"model": "forgebound:context_actions", "stat": "upgrade_starlight_armor"},
+          "guard": {"model": "forgebound:context_actions", "stat": "upgrade_starlight_guard"}
+        }
+      }
+    ]
+  }
+}

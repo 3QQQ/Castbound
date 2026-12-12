@@ -1,0 +1,13 @@
+{
+  "result": "output",
+  "live_recipes": true,
+  "minimum_tier": 3,
+  "inputs": [
+    {
+      "field": "input"
+    },
+    {
+      "field": "start_item"
+    }
+  ]
+}

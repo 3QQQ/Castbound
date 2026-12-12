@@ -1,0 +1,7 @@
+{
+  "sapling": "minecraft:oak_sapling",
+  "soil": "minecraft:dirt",
+  "tree": "minecraft:oak",
+  "supplies_from_advancement": "mercury:salvage",
+  "tier": 1
+}

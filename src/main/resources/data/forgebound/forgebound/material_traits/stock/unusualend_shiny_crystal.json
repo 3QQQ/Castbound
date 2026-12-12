@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/unusualend_shiny_crystal",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

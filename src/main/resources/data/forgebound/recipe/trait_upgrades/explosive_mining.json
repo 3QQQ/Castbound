@@ -1,0 +1,9 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:explosive_mining",
+  "ingredients": [
+    {"item": "minecraft:tnt"},
+    {"item": "minecraft:tnt"},
+    {"item": "minecraft:tnt"}
+  ]
+}

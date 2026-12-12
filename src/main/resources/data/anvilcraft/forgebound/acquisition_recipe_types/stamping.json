@@ -1,0 +1,13 @@
+{
+  "live_recipes": true,
+  "result": "results",
+  "result_list": true,
+  "coproducts": true,
+  "returned_inputs": true,
+  "result_entry_roll": "count",
+  "expected_roll": true,
+  "result_policy": "independent_rolls",
+  "process": 0,
+  "minimum_tier": 2,
+  "inputs": [{"field": "ingredients", "list": true, "holder_field": "items"}]
+}

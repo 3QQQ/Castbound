@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:depth_strider",
+  "ingredients": [
+    {
+      "tag": "forgebound:modifiers/depth_strider_reagents"
+    },
+    {
+      "item": "minecraft:leather"
+    }
+  ]
+}

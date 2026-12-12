@@ -1,0 +1,10 @@
+{
+  "items": [
+    "forgebound:cobalt_ingot"
+  ],
+  "fluids": [
+    "forgebound:molten_cobalt"
+  ],
+  "description": "guide.forgebound.acquire.cobalt_element_reference",
+  "related": []
+}

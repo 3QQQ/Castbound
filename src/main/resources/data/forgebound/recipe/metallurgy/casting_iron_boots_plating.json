@@ -1,0 +1,18 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:boots_plating_cast"
+  },
+  "fluid": {
+    "id": "forgebound:molten_iron",
+    "amount": 288
+  },
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:iron_boots_plating"
+    }
+  },
+  "consume_mold": false,
+  "cooling_ticks": 50
+}

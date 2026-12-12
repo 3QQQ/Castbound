@@ -1,0 +1,8 @@
+{
+  "action": "aquatic_mining",
+  "amount": 1,
+  "level_cap": 1,
+  "scope": {
+    "mining_stat": {"model": "forgebound:stock_actions", "stat": "aqua_mining_recovery"}
+  }
+}

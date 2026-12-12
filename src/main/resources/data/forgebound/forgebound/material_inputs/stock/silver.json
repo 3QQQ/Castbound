@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/silver",
+  "tags": [
+    "c:ingots/silver"
+  ],
+  "model": "forgebound:common_metal_head",
+  "items": [
+    "modern_industrialization:silver_plate",
+    "chemica:silver_sheet",
+    "immersiveengineering:plate_silver"
+  ]
+}

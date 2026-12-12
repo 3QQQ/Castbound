@@ -1,0 +1,19 @@
+{
+  "type": "forgebound:shovel",
+  "assembly_heads": [
+    "forgebound_sdk_data:ceramic_shovel_head"
+  ],
+  "head_models": [
+    "forgebound_sdk_data:ceramic_profile"
+  ],
+  "handle_models": [
+    "forgebound:wooden_handle",
+    "forgebound:handle"
+  ],
+  "mineable": "minecraft:mineable/shovel",
+  "incorrect_for_drops": "minecraft:incorrect_for_stone_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 1,
+  "attack_damage_modifier": 1.5,
+  "attack_speed_modifier": -3
+}

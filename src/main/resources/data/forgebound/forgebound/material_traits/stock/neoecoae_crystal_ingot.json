@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/neoecoae_crystal_ingot",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

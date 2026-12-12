@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/sky_slime_vine",
+  "items": [
+    "tconstruct:sky_slime_vine"
+  ],
+  "model": "forgebound:ranged_bowstring"
+}

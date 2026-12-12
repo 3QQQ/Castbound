@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/silent_pearl",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

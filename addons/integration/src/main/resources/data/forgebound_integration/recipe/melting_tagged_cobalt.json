@@ -1,0 +1,17 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "type": "neoforge:difference",
+    "base": {
+      "tag": "c:ingots/cobalt"
+    },
+    "subtracted": {
+      "item": "forgebound:cobalt_ingot"
+    }
+  },
+  "fluid": {
+    "id": "forgebound:molten_cobalt",
+    "amount": 144
+  },
+  "temperature": 600
+}

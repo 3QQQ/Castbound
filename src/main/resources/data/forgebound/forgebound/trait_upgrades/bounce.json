@@ -1,0 +1,5 @@
+{
+  "traits": {"forgebound:upgrade_bounce": 1},
+  "targets": ["longbow"],
+  "max_level": 3
+}

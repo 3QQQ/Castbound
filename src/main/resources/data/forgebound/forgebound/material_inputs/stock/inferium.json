@@ -1,0 +1,7 @@
+{
+  "material": "forgebound:stock/inferium",
+  "items": [
+    "mysticalagriculture:inferium_essence"
+  ],
+  "model": "forgebound:essence_focus"
+}

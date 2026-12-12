@@ -1,0 +1,15 @@
+{
+  "item.forgebound_expedition.survey_compass": "测绘罗盘",
+  "item.forgebound_expedition.travel_glider": "远行滑翔翼",
+  "item.forgebound_expedition.climbing_boots": "攀岩靴",
+  "item.forgebound_expedition.explorer_hood": "探险兜帽",
+  "item.forgebound_expedition.trail_ration": "远行口粮",
+  "forgebound_expedition.waypoint.saved": "已标记 %s",
+  "forgebound_expedition.waypoint.empty": "潜行时使用可标记当前位置。",
+  "forgebound_expedition.waypoint.distance": "%s · 水平距离 %s 格",
+  "forgebound_expedition.waypoint.coordinates": "%s（%s，%s，%s）",
+  "forgebound_expedition.glider_hint": "装备在胸部，下落中按跳跃开始滑翔",
+  "forgebound_expedition.boots_hint": "面对实墙持续前进并潜行即可攀爬",
+  "forgebound_expedition.hood_hint": "潜水时获得水下呼吸并减轻冻伤",
+  "forgebound_expedition.ration_hint": "食用后获得 30 秒速度效果"
+}

@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/uranium_235",
+  "items": [
+    "modern_industrialization:uranium_235_ingot"
+  ],
+  "definition": {
+    "parent": "forgebound:stock_profiles/structural_metal",
+    "category": "metal",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

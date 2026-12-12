@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/psycheonic_metal",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

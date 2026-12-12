@@ -1,0 +1,15 @@
+{
+  "materials": [
+    "forgebound:stock/allthemodium",
+    "forgebound:stock/unobtainium",
+    "forgebound:stock/unobtainium_allthemodium_alloy",
+    "forgebound:stock/unobtainium_vibranium_alloy",
+    "forgebound:stock/vibranium",
+    "forgebound:stock/vibranium_allthemodium_alloy"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:ultimate"
+    }
+  ]
+}

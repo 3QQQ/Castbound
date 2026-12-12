@@ -1,0 +1,43 @@
+{
+  "category": "alloy",
+  "state": "annealed_os015",
+  "nominal_mass_fractions": {
+    "Cu": 0.7,
+    "Zn": 0.3
+  },
+  "properties": {
+    "forgebound:density": {
+      "value": 8530,
+      "unit": "kg/m3",
+      "source": "CDA A4039 Table 1, https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+      "conditions": "C26000; grade density, converted from g/cm3",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 1, C26000 grade density"
+      }
+    },
+    "forgebound:tensile_strength": {
+      "value": 365,
+      "unit": "MPa",
+      "source": "CDA A4039 Table 4, https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+      "conditions": "C26000 OS015; typical ultimate tensile strength, published MPa value",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 4, C26000 OS015, tensile strength"
+      }
+    },
+    "forgebound:elongation": {
+      "value": 0.54,
+      "unit": "1",
+      "source": "CDA A4039 Table 4, https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+      "conditions": "C26000 OS015; typical elongation over 2 in, percent converted to fraction",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://live.copper.org/publications/pub_list/pdf/A4039-ArchitecturalApplications.pdf",
+        "locator": "Table 4, C26000 OS015, elongation"
+      }
+    }
+  }
+}

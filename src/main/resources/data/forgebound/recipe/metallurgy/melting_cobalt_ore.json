@@ -1,0 +1,11 @@
+{
+  "type": "forgebound:melting",
+  "ingredient": {
+    "tag": "c:ores/cobalt"
+  },
+  "fluid": {
+    "id": "forgebound:molten_cobalt",
+    "amount": 288
+  },
+  "temperature": 650
+}

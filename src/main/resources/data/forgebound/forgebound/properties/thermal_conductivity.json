@@ -1,0 +1,6 @@
+{
+  "unit": "W/(m*K)",
+  "min": 0,
+  "max": 100000,
+  "group": "physical"
+}

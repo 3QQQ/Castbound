@@ -1,0 +1,133 @@
+{
+  "category": "alloy",
+  "state": "t6_parent_metal",
+  "properties": {
+    "forgebound:hardness_brinell": {
+      "value": 95,
+      "unit": "HB",
+      "source": "Kaiser Aluminum Alloy 6061 sheet, coil and plate technical data",
+      "conditions": "Typical Brinell result for T6/T651 sheet, coil and plate. Nominal 500 kgf load and 10 mm ball.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://online.kaiseraluminum.com/depot/PublicProductInformation/Document/1015/Kaiser_Aluminum_6061_Sheet_Coil_and_Plate.pdf",
+        "locator": "p. 1, typical mechanical properties, T6/T651"
+      }
+    },
+    "forgebound:solidus_temperature": {
+      "value": 855.15,
+      "unit": "K",
+      "source": "Kaiser Aluminum Alloy 6061 sheet, coil and plate technical data",
+      "conditions": "Lower endpoint of the reported 582 to 652 °C melting interval. Converted to kelvin.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://online.kaiseraluminum.com/depot/PublicProductInformation/Document/1015/Kaiser_Aluminum_6061_Sheet_Coil_and_Plate.pdf",
+        "locator": "p. 2, typical physical properties, melting range"
+      }
+    },
+    "forgebound:liquidus_temperature": {
+      "value": 925.15,
+      "unit": "K",
+      "source": "Kaiser Aluminum Alloy 6061 sheet, coil and plate technical data",
+      "conditions": "Upper endpoint of the reported 582 to 652 °C melting interval. Converted to kelvin.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://online.kaiseraluminum.com/depot/PublicProductInformation/Document/1015/Kaiser_Aluminum_6061_Sheet_Coil_and_Plate.pdf",
+        "locator": "p. 2, typical physical properties, melting range"
+      }
+    },
+    "forgebound:thermal_expansion": {
+      "value": 0.0000236,
+      "unit": "1/K",
+      "source": "Kaiser Aluminum Alloy 6061 sheet, coil and plate technical data",
+      "conditions": "Mean linear coefficient over 20 to 100 °C. Converted from microstrain per kelvin.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://online.kaiseraluminum.com/depot/PublicProductInformation/Document/1015/Kaiser_Aluminum_6061_Sheet_Coil_and_Plate.pdf",
+        "locator": "p. 2, typical physical properties, linear expansion"
+      }
+    },
+    "forgebound:density": {
+      "value": 2700,
+      "unit": "kg/m3",
+      "source": "NASA 19830015335",
+      "conditions": "Reported 6061-T6 specimen density. The table provides no distinct density-test temperature.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://ntrs.nasa.gov/api/citations/19830015335/downloads/19830015335.pdf?attachment=true",
+        "locator": "Table I, specimen properties"
+      }
+    },
+    "forgebound:tensile_strength": {
+      "value": 320,
+      "unit": "MPa",
+      "source": "NASA NTRS 19810016583 / Eberhardt, Cunnington and Johns",
+      "conditions": "Typical ultimate tensile strength of unwelded T6 parent metal.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://ntrs.nasa.gov/citations/19810016583",
+        "locator": "Table II-9, 6061-T6 parent metal",
+        "temperature_k": 293
+      }
+    },
+    "forgebound:yield_strength": {
+      "value": 290,
+      "unit": "MPa",
+      "source": "NASA NTRS 19810016583 / Eberhardt, Cunnington and Johns",
+      "conditions": "Typical tensile yield strength of unwelded T6 parent metal.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://ntrs.nasa.gov/citations/19810016583",
+        "locator": "Table II-9, 6061-T6 parent metal",
+        "temperature_k": 293
+      }
+    },
+    "forgebound:elastic_modulus": {
+      "value": 69,
+      "unit": "GPa",
+      "source": "NASA NTRS 19810016583 / Eberhardt, Cunnington and Johns",
+      "conditions": "Typical modulus of unwelded T6 parent metal.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://ntrs.nasa.gov/citations/19810016583",
+        "locator": "Table II-9, 6061-T6 parent metal",
+        "temperature_k": 293
+      }
+    },
+    "forgebound:elongation": {
+      "value": 0.12,
+      "unit": "1",
+      "source": "NASA NTRS 19810016583 / Eberhardt, Cunnington and Johns",
+      "conditions": "Typical parent-metal elongation. Converted from percent.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://ntrs.nasa.gov/citations/19810016583",
+        "locator": "Table II-9, 6061-T6 parent metal",
+        "temperature_k": 293
+      }
+    },
+    "forgebound:thermal_conductivity": {
+      "value": 154.3,
+      "unit": "W/(m*K)",
+      "source": "NIST Cryogenic Material Properties / 6061-T6",
+      "conditions": "Evaluated at 293 K with the published log-polynomial fit. Source fit error relative to data: 0.5%.",
+      "provenance": {
+        "evidence": "fit",
+        "source_url": "https://trc.nist.gov/cryogenics/materials/6061%20Aluminum/6061_T6Aluminum_rev.htm",
+        "locator": "Thermal conductivity coefficients",
+        "temperature_k": 293
+      }
+    },
+    "forgebound:specific_heat": {
+      "value": 943,
+      "unit": "J/(kg*K)",
+      "source": "NIST Cryogenic Material Properties / 6061-T6",
+      "conditions": "Evaluated at 293 K with the published log-polynomial fit. Source fit error relative to data: 5%.",
+      "provenance": {
+        "evidence": "fit",
+        "source_url": "https://trc.nist.gov/cryogenics/materials/6061%20Aluminum/6061_T6Aluminum_rev.htm",
+        "locator": "Specific heat coefficients",
+        "temperature_k": 293
+      }
+    }
+  }
+}

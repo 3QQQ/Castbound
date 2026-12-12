@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/coal",
+  "items": [
+    "minecraft:coal"
+  ],
+  "definition": {
+    "category": "mineral",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

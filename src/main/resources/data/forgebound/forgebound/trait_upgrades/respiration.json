@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "forgebound:upgrade_respiration": 1
+  },
+  "targets": [
+    "helmet"
+  ],
+  "max_level": 3
+}

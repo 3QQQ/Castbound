@@ -1,0 +1,12 @@
+{
+  "material": "forgebound:stock/excessive_evil_infused_iron",
+  "items": [
+    "excessive_utilities:evil_infused_iron_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "compatibility_gameplay_material",
+    "parent": "forgebound:stock_profiles/enchanted_alloy"
+  }
+}

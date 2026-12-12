@@ -1,0 +1,13 @@
+{
+  "result": "output",
+  "result_kind": "fluid",
+  "process": 0,
+  "minimum_tier": 3,
+  "tagged_result": true,
+  "tag_result_selection": "first_source",
+  "inputs": [
+    {
+      "field": "input"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "type": "forgebound:cutlass",
+  "assembly_heads": [
+    "forgebound:alumite_sword_blade",
+    "forgebound:ardite_sword_blade",
+    "forgebound:blueslime_sword_blade",
+    "forgebound:bone_sword_blade",
+    "forgebound:bronze_sword_blade",
+    "forgebound:cactus_sword_blade",
+    "forgebound:cobalt_sword_blade",
+    "forgebound:copper_sword_blade",
+    "forgebound:fiery_sword_blade",
+    "forgebound:flint_sword_blade",
+    "forgebound:iron_sword_blade",
+    "forgebound:manyullyn_sword_blade",
+    "forgebound:netherrack_sword_blade",
+    "forgebound:oak_sword_blade",
+    "forgebound:obsidian_sword_blade",
+    "forgebound:paper_sword_blade",
+    "forgebound:pigiron_sword_blade",
+    "forgebound:refined_glowstone_sword_blade",
+    "forgebound:slime_sword_blade",
+    "forgebound:steel_sword_blade",
+    "forgebound:stone_sword_blade"
+  ],
+  "head_models": [
+    "forgebound:common_metal_head",
+    "forgebound:common_tool_head",
+    "forgebound:pickaxe_head",
+    "forgebound:wooden_tool_head"
+  ],
+  "handle_models": [
+    "forgebound:wooden_handle",
+    "forgebound:handle",
+    "forgebound:classic_handle",
+    "forgebound:ranged_stock_shaft"
+  ],
+  "mineable": "forgebound:weapon_mineable",
+  "incorrect_for_drops": "minecraft:incorrect_for_stone_tool",
+  "default_mining_speed": 1,
+  "wear_per_block": 0,
+  "attack_damage_modifier": 0,
+  "material_attack_speed": true,
+  "attack_speed_modifier": -2.45,
+  "attack_damage_base": 4,
+  "binding_models": [
+    "forgebound:full_guard"
+  ],
+  "diamond_upgrade": { "slots": 3, "raise_harvest_level": false },
+  "classic_modifiers": {
+    "slots": 3,
+    "allowed": ["quartz", "moss", "luck", "magnetic", "flux", "emerald", "reinforced", "extra_gold", "extra_apple", "extra_star", "silky", "knockback", "fiery", "necrotic", "beheading", "smite", "arthropods"]
+  }
+}

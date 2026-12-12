@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/apotheosis_gem/twilight/queen",
+  "bindings": [
+    {
+      "trait": "forgebound:frost",
+      "merge": "max",
+      "roles": [
+        "head"
+      ]
+    },
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

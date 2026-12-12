@@ -1,0 +1,5 @@
+{
+  "targets": ["handheld"],
+  "fortify_part": true,
+  "slot_cost": 0
+}

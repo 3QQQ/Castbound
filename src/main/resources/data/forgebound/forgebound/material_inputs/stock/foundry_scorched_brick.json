@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/foundry_scorched_brick",
+  "items": [
+    "tconstruct:scorched_brick"
+  ],
+  "definition": {
+    "category": "ceramic",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

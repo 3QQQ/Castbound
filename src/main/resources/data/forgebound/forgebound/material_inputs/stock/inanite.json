@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/inanite",
+  "items": [
+    "bigreactors:inanite_ingot"
+  ],
+  "definition": {
+    "category": "fictional",
+    "state": "industrial_feedstock_identity",
+    "properties": {}
+  }
+}

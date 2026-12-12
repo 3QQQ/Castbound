@@ -1,0 +1,10 @@
+{
+  "stats": {
+    "attack_damage": 0.1,
+    "held_movement": -0.08
+  },
+  "level_cap": 3,
+  "excluded_presets": [
+    "forgebound:classic"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "result": "results",
+  "result_list": true,
+  "process": 0,
+  "minimum_tier": 2,
+  "inputs": [
+    {
+      "field": "ingredient"
+    }
+  ],
+  "sequence": {
+    "steps": "sequence",
+    "loops": "loops",
+    "stages": {
+      "create:deploying": {
+        "minimum_tier": 3,
+        "inputs": [{ "field": "ingredients.1", "retain_when": "keep_held_item" }]
+      },
+      "create:filling": {
+        "minimum_tier": 2,
+        "inputs": [{ "field": "ingredients.1", "kind": "fluid" }]
+      },
+      "create:cutting": { "minimum_tier": 2 },
+      "createmetallurgy:grinding": { "minimum_tier": 2 },
+      "create:pressing": { "minimum_tier": 2 }
+    }
+  }
+}

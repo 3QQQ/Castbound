@@ -1,0 +1,5 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:resurrected",
+  "ingredients": [{"item": "minecraft:end_crystal"}]
+}

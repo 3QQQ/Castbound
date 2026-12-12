@@ -1,0 +1,21 @@
+{
+  "materials": [
+    "forgebound:bronze",
+    "forgebound:manyullyn",
+    "forgebound:steel"
+  ],
+  "bindings": [
+    {
+      "trait": "forgebound:ductile",
+      "roles": [
+        "head",
+        "handle",
+        "plate",
+        "tough_handle"
+      ]
+    }
+  ],
+  "excluded_presets": [
+    "forgebound:classic"
+  ]
+}

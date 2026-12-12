@@ -1,0 +1,16 @@
+{
+  "result": "results",
+  "result_list": true,
+  "coproducts": true,
+  "result_kind": "fluid",
+  "returned_inputs": true,
+  "live_recipes": true,
+  "minimum_tier": 3,
+  "process": 1,
+  "inputs": [
+    {"field": "ingredients", "list": true, "kind": "fluid"},
+    {"field": "", "fixed_resource": "tfmg:steel_distillation_controller", "fixed_count": 1, "retained": true},
+    {"field": "results", "fixed_resource": "tfmg:steel_distillation_output", "list_size": true, "retained": true},
+    {"field": "results", "fixed_resource": "tfmg:steel_fluid_tank", "list_size": true, "fixed_count": 8, "retained": true}
+  ]
+}

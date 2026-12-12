@@ -1,0 +1,12 @@
+{
+  "action": "status",
+  "when": "melee_damage",
+  "effect": "minecraft:weakness",
+  "duration_ticks": 80,
+  "combat": {
+    "hit_status": {
+      "duration_stat": {"model": "forgebound:status_actions", "stat": "void_sapping_ticks"},
+      "duration_stat_base_only": true
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "item.forgebound_arcana.astral_gold_ingot": "星辉金锭",
+  "item.forgebound_arcana.soul_seal": "魂印",
+  "item.forgebound_arcana.resonance_rune": "共鸣符文",
+  "item.forgebound_arcana.mana_dust": "魔力粉",
+  "item.forgebound_arcana.molten_astral_gold_bucket": "熔融星辉金桶",
+  "fluid_type.forgebound_arcana.molten_astral_gold": "熔融星辉金",
+  "block.forgebound_arcana.molten_astral_gold": "熔融星辉金",
+  "block.forgebound_arcana.soul_forge": "灵魂锻炉",
+  "material.forgebound_arcana.astral_gold": "星辉金",
+  "part.forgebound_arcana.soulforged_pickaxe_head": "魂锻镐头",
+  "tool.forgebound_arcana.soulforged_pickaxe": "魂锻镐",
+  "forgebound_arcana.mana": "符文魔力 %s / %s",
+  "forgebound_arcana.requires_levels": "灵魂锻造需要 2 级经验。",
+  "forgebound_arcana.acquisition": "在冶炼炉合金化熔融金和绿宝石并浇铸成锭。主手星辉金锭、副手魂印使用灵魂锻炉，消耗 2 级经验。",
+  "forgebound_arcana.rune_use": "在灵魂锻炉上用共鸣符文为装备刻印，魔力尘可补充符文魔力。",
+  "tag.item.forgebound_arcana.repair_materials.astral_gold": "星辉金修复材料"
+}

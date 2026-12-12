@@ -1,0 +1,13 @@
+{
+  "materials": [
+    "forgebound:stock/leaf_fletching",
+    "forgebound:paper",
+    "forgebound:stock/rookfish_air_sac"
+  ],
+  "model": "forgebound:ranged_leaf_fletching",
+  "templates": [
+    {
+      "pattern": "fletching"
+    }
+  ]
+}

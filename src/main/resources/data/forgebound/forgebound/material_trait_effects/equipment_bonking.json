@@ -1,0 +1,12 @@
+{
+  "action": "bonking",
+  "amount": 4,
+  "equipped": {
+    "use_charge": {
+      "ticks": 16,
+      "reach": 4,
+      "draw_time_stat": {"model": "forgebound:equipped_actions", "stat": "charge_draw_time"},
+      "reach_stat": {"model": "forgebound:equipped_actions", "stat": "charge_reach"}
+    }
+  }
+}

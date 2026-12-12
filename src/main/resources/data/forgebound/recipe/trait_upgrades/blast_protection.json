@@ -1,0 +1,12 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:blast_protection",
+  "ingredients": [
+    {
+      "tag": "forgebound:modifiers/blast_protection_catalysts"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "action": "hit_variant",
+  "chance": 0.12,
+  "variants": [
+    {
+      "impact": "lightning",
+      "amount": 3
+    }
+  ]
+}

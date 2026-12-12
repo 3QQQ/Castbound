@@ -1,0 +1,15 @@
+{
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound:blunted",
+  "ingredients": [
+    {
+      "item": "minecraft:honeycomb"
+    },
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "minecraft:honeycomb"
+    }
+  ]
+}

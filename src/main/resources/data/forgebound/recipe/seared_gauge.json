@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BGB",
+    "GGG",
+    "BGB"
+  ],
+  "key": {
+    "B": {
+      "item": "forgebound:seared_brick"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    }
+  },
+  "result": {
+    "id": "forgebound:seared_gauge",
+    "count": 1
+  }
+}

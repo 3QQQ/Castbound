@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stone",
+  "bindings": [
+    {
+      "trait": "forgebound:stonebound",
+      "level": 1
+    }
+  ]
+}

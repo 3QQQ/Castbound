@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/createatomic_refined_uranium",
+  "items": [
+    "createatomic:refined_uranium_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "metal",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "properties": {}
+  },
+  "tags": [
+    "c:ingots/refined_uranium"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "action": "moss_xp",
+  "amount": 2,
+  "interval_ticks": 100,
+  "level_cap": 3,
+  "scope": {
+    "amount_stat": {"model": "forgebound:recovery_actions", "stat": "moss_repair_points"},
+    "interval_stat": {"model": "forgebound:recovery_actions", "stat": "moss_repair_interval_ticks"}
+  },
+  "reserve": {
+    "capacity": 64,
+    "capacity_stat": {"model": "forgebound:recovery_actions", "stat": "moss_xp_capacity"}
+  }
+}

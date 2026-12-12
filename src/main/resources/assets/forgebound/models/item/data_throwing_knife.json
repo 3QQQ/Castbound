@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forgebound:tool_layers",
+  "modifier_textures": {
+    "knockback": "forgebound:item/throwingknife/piston_knife_effect",
+    "fiery": "forgebound:item/throwingknife/blaze_knife_effect",
+    "necrotic": "forgebound:item/throwingknife/necrotic_knife_effect"
+  },
+  "textures": {
+    "particle": "forgebound:item/throwingknife/_knife_blade"
+  },
+  "head": {
+    "fallback": "forgebound:item/throwingknife/_knife_blade",
+    "materials": {
+      "forgebound:cactus": "forgebound:item/throwingknife/cactus_knife_blade",
+      "forgebound:paper": "forgebound:item/throwingknife/paper_knife_blade",
+      "forgebound:netherrack": "forgebound:item/throwingknife/netherrack_knife_blade"
+    }
+  },
+  "handle": {
+    "fallback": "forgebound:item/throwingknife/_knife_handle",
+    "materials": {
+      "forgebound:cactus": "forgebound:item/throwingknife/cactus_knife_handle",
+      "forgebound:paper": "forgebound:item/throwingknife/paper_knife_handle",
+      "forgebound:netherrack": "forgebound:item/throwingknife/netherrack_knife_handle"
+    }
+  }
+}

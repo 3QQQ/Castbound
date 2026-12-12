@@ -1,0 +1,8 @@
+{
+  "traits": {
+    "forgebound:upgrade_boundless": 1
+  },
+  "targets": [
+    "shield"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/nero_void_crystal",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

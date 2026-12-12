@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:casting",
+  "mold": {
+    "item": "forgebound:pickaxe_head_cast"
+  },
+  "fluid": {
+    "id": "forgebound:molten_copper",
+    "amount": 144
+  },
+  "result": {
+    "id": "forgebound:copper_pickaxe_head"
+  },
+  "cooling_ticks": 50
+}

@@ -1,0 +1,6 @@
+{
+  "action": "area_width",
+  "amount": 1,
+  "level_cap": 2,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "mining_area_width"}}
+}

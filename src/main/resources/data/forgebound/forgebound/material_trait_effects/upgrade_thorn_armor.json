@@ -1,0 +1,6 @@
+{
+  "action": "reflect_damage",
+  "when": "attack",
+  "amount": 0.2,
+  "scope": {"amount_stat": {"model": "forgebound:defense_actions", "stat": "upgrade_thorn_armor"}}
+}

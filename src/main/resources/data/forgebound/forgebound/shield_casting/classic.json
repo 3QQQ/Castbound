@@ -1,0 +1,42 @@
+{
+  "plates": [
+    {
+      "fluid": "forgebound:molten_copper",
+      "material": "forgebound:c11000_annealed",
+      "part": "forgebound:copper_shield_plate"
+    },
+    {
+      "fluid": "forgebound:molten_iron",
+      "material": "forgebound:iron_element_reference",
+      "part": "forgebound:iron_shield_plate"
+    },
+    {
+      "fluid": "forgebound:molten_bronze",
+      "material": "forgebound:bronze"
+    },
+    {
+      "fluid": "forgebound:molten_cobalt",
+      "material": "forgebound:cobalt_element_reference"
+    },
+    {
+      "fluid": "forgebound:molten_ardite",
+      "material": "forgebound:ardite"
+    },
+    {
+      "fluid": "forgebound:molten_alumite",
+      "material": "forgebound:alumite"
+    },
+    {
+      "fluid": "forgebound:molten_manyullyn",
+      "material": "forgebound:manyullyn"
+    },
+    {
+      "fluid": "forgebound:molten_pig_iron",
+      "material": "forgebound:pig_iron"
+    },
+    {
+      "fluid": "forgebound:molten_gold",
+      "material": "forgebound:gold_element_reference"
+    }
+  ]
+}

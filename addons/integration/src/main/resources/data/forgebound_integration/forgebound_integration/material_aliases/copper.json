@@ -1,0 +1,10 @@
+{
+  "item_tag": "c:ingots/copper",
+  "material": "forgebound:copper_element_reference",
+  "part_materials": [
+    "forgebound:c11000_annealed",
+    "forgebound:c11000_half_hard",
+    "forgebound:c11000_quarter_hard"
+  ],
+  "trait": "conductive"
+}

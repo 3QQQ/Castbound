@@ -1,0 +1,6 @@
+{
+  "drops": ["malum:raw_brilliance"],
+  "tool": "minecraft:stone_pickaxe",
+  "fallback_tools": ["minecraft:iron_pickaxe"],
+  "tier": 2
+}

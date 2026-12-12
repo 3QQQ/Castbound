@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/magitech_charged_fluorite",
+  "bindings": [
+    {
+      "trait": "forgebound:arcane",
+      "merge": "max"
+    }
+  ]
+}

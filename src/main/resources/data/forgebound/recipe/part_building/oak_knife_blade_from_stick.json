@@ -1,0 +1,14 @@
+{
+  "type": "forgebound:part_building",
+  "pattern": "knife_blade",
+  "material": {
+    "item": "minecraft:stick"
+  },
+  "input_units": 1,
+  "result": {
+    "id": "forgebound:data_head",
+    "components": {
+      "forgebound:part_definition": "forgebound:oak_knife_blade"
+    }
+  }
+}

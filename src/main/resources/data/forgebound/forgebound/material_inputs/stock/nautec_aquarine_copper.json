@@ -1,0 +1,16 @@
+{
+  "material": "forgebound:stock/nautec_aquarine_copper",
+  "items": [
+    "nautec:aquarine_copper_ingot"
+  ],
+  "model": "forgebound:common_metal_head",
+  "definition": {
+    "category": "alloy",
+    "state": "confirmed_game_stock",
+    "parent": "forgebound:stock_profiles/worked_alloy",
+    "properties": {}
+  },
+  "tags": [
+    "c:ingots/aquarine_copper"
+  ]
+}

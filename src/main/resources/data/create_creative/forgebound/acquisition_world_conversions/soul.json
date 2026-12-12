@@ -1,0 +1,7 @@
+{
+  "living_source": "minecraft:cow",
+  "minimum": 0,
+  "expected": 0.030303030303030304,
+  "tier": 1,
+  "condition": "native_living_death/one_roll_in_33"
+}

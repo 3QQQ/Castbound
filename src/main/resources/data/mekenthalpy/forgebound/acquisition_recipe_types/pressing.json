@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "minimum_tier": 3,
+      "result": "primary",
+      "process": 0,
+      "inputs": [
+        {"field": "input", "optional": true},
+        {"field": "mold", "optional": true, "retained": true},
+        {"field": "reagent", "optional": true},
+        {"field": "fluid_input", "kind": "fluid", "optional": true}
+      ],
+      "skip_when": "resume_only"
+    },
+    {
+      "minimum_tier": 3,
+      "result": "liquid",
+      "result_kind": "fluid",
+      "process": 0,
+      "inputs": [
+        {"field": "input"},
+        {"field": "mold", "optional": true, "retained": true},
+        {"field": "fluid_input", "kind": "fluid", "optional": true}
+      ],
+      "skip_when": "resume_only"
+    }
+  ]
+}

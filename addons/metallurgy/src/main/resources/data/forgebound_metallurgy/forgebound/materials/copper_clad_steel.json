@@ -1,0 +1,5 @@
+{
+  "category": "composite",
+  "state": "copper_clad_steel",
+  "parent": "forgebound_metallurgy:tempered_steel"
+}

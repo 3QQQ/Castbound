@@ -1,0 +1,11 @@
+{
+  "material": "forgebound:stock/electrum",
+  "tags": [
+    "c:ingots/electrum"
+  ],
+  "model": "forgebound:common_metal_head",
+  "items": [
+    "modern_industrialization:electrum_plate",
+    "immersiveengineering:plate_electrum"
+  ]
+}

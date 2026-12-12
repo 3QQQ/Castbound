@@ -1,0 +1,5 @@
+{
+  "action": "swim_speed",
+  "amount": 0.5,
+  "scope": {"amount_stat": {"model": "forgebound:equipped_actions", "stat": "poseidon_swim"}, "target": "boots"}
+}

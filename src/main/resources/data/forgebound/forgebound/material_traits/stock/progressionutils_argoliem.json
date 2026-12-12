@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/progressionutils_argoliem",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

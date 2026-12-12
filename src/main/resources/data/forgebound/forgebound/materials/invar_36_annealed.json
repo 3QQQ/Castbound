@@ -1,0 +1,57 @@
+{
+  "category": "alloy",
+  "state": "annealed_bars_and_strip",
+  "nominal_mass_fractions": {
+    "Fe": 0.6343,
+    "Ni": 0.36,
+    "Mn": 0.0035,
+    "Si": 0.002,
+    "C": 0.0002
+  },
+  "properties": {
+    "forgebound:density": {
+      "value": 8055,
+      "unit": "kg/m3",
+      "source": "Carpenter Technology Invar 36 Datasheet",
+      "conditions": "Grade reference converted from 0.2910 lb/in3.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/Invar%2036.pdf",
+        "locator": "Physical properties, density"
+      }
+    },
+    "forgebound:tensile_strength": {
+      "value": 448,
+      "unit": "MPa",
+      "source": "Carpenter Technology Invar 36 Datasheet",
+      "conditions": "Typical value for annealed bars and strip.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/Invar%2036.pdf",
+        "locator": "Typical mechanical properties, annealed bars and strip"
+      }
+    },
+    "forgebound:yield_strength": {
+      "value": 276,
+      "unit": "MPa",
+      "source": "Carpenter Technology Invar 36 Datasheet",
+      "conditions": "Typical value for annealed bars and strip.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/Invar%2036.pdf",
+        "locator": "Typical mechanical properties, annealed bars and strip"
+      }
+    },
+    "forgebound:elongation": {
+      "value": 0.35,
+      "unit": "1",
+      "source": "Carpenter Technology Invar 36 Datasheet",
+      "conditions": "Typical elongation over 50.8 mm for annealed bars and strip.",
+      "provenance": {
+        "evidence": "reference",
+        "source_url": "https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/Invar%2036.pdf",
+        "locator": "Typical mechanical properties, annealed bars and strip"
+      }
+    }
+  }
+}

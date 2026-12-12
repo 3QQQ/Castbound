@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/skythern",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

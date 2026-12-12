@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "forgebound_integration:thaumic_revealing"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "forgebound_integration:revealing_goggles"
+      }
+    }
+  ],
+  "type": "forgebound:classic_modifier",
+  "modifier": "forgebound_integration:thaumic_vision",
+  "ingredients": [
+    {
+      "tag": "forgebound_integration:revealing_goggles"
+    }
+  ]
+}

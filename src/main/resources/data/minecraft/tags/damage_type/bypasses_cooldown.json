@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "forgebound:material_fire",
+    "forgebound:material_frost",
+    "forgebound:material_electric",
+    "forgebound:material_fragment",
+    "forgebound:material_meteor"
+  ]
+}

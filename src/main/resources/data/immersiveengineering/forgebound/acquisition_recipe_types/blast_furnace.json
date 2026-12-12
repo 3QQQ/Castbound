@@ -1,0 +1,16 @@
+{
+  "routes": [
+    {
+      "result": "result",
+      "tagged_result": true,
+      "tag_result_selection": "immersive_engineering",
+      "inputs": [{ "field": "input" }]
+    },
+    {
+      "result": "slag",
+      "tagged_result": true,
+      "tag_result_selection": "immersive_engineering",
+      "inputs": [{ "field": "input" }]
+    }
+  ]
+}

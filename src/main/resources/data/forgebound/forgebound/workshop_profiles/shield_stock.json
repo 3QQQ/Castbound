@@ -1,0 +1,24 @@
+{
+  "materials": [
+    "forgebound:bone",
+    "forgebound:cactus",
+    "forgebound:paper",
+    "forgebound:slime_crystal",
+    "forgebound:stock/ironwood",
+    "forgebound:stock/timber",
+    "forgebound:stock/chorus_wood",
+    "forgebound:stock/treated_wood",
+    "forgebound:stock/bamboo",
+    "forgebound:stock/packed_ice"
+  ],
+  "materials_from": "forgebound:shared_metal_stock",
+  "model": "forgebound:workshop_shield_core",
+  "templates": [
+    {
+      "pattern": "shield_core",
+      "chassis": [
+        "forgebound:travelers_shield"
+      ]
+    }
+  ]
+}

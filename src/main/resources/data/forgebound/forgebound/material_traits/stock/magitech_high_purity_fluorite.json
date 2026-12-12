@@ -1,0 +1,9 @@
+{
+  "material": "forgebound:stock/magitech_high_purity_fluorite",
+  "bindings": [
+    {
+      "trait": "forgebound:crystal",
+      "merge": "max"
+    }
+  ]
+}

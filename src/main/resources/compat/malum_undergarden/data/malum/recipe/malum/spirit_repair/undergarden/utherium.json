@@ -1,0 +1,20 @@
+{
+  "type": "malum:spirit_repair",
+  "validItems": [
+    "undergarden:utherium_axe",
+    "undergarden:utherium_boots",
+    "undergarden:utherium_chestplate",
+    "undergarden:utherium_helmet",
+    "undergarden:utherium_hoe",
+    "undergarden:utherium_leggings",
+    "undergarden:utherium_pickaxe",
+    "undergarden:utherium_shovel",
+    "undergarden:utherium_sword"
+  ],
+  "durabilityPercentage": 0.5,
+  "repairMaterial": { "item": "undergarden:utherium_crystal", "count": 2 },
+  "spirits": [
+    { "type": "malum:arcane", "count": 12 },
+    { "type": "malum:infernal", "count": 12 }
+  ]
+}
