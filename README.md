@@ -1,22 +1,28 @@
 <p align="center"><img src="src/main/resources/castbound.png" width="160" alt="Castbound"></p>
 
-# Castbound / 铸魂
+# Castbound | 铸魂
 
-Build a wooden pickaxe, make a gold cast from a spare head, then pour a copper replacement. Keep the handle, binding, upgrades and wear when you swap the head.
+[English](#english) · [中文介绍](#中文介绍) · [Download / 下载](https://github.com/3QQQ/Castbound/releases/latest) · [Install / 安装](docs/INSTALL.md) · [中文玩法指南](docs/WORKSHOP.md) · [Report a problem / 反馈问题](https://github.com/3QQQ/Castbound/issues)
 
 **Minecraft Java 1.21.1 · NeoForge 21.1.264 or later in the 21.1 series · Java 21**
 
-[Download the release](https://github.com/3QQQ/Castbound/releases/latest) · [Install or upgrade](docs/INSTALL.md) · [中文玩法指南](docs/WORKSHOP.md) · [Report a problem](https://github.com/3QQQ/Castbound/issues)
+## English
 
-Castbound is an independent mod inspired by classic Tinkers’ Construct. It runs without Tinkers’ Construct or Mantle. The core provides patterns, part building, modular equipment, repairs, modifiers, a foundry, casting and in-game manuals. Pack authors can change material inputs, formulas, progression and recipes with data packs.
+**Give the materials in your modpack a place in your gear.**
 
-## First workshop
+Castbound is a standalone mod for Minecraft 1.21.1 on NeoForge. It brings back the modular equipment and multiblock smeltery you may remember from Tinkers’ Construct 1 on Minecraft 1.7.10.
 
-1. Alternate two planks and two sticks in a square to craft blank patterns. Craft a second batch.
-2. Use a blank pattern over a plank, a log and a crafting table in separate recipes to make your three stations.
-3. Cut a pickaxe head pattern, a tool rod pattern and a binding pattern. Taking each pattern unlocks its design.
-4. Select a design in the Part Builder. Use an oak plank for the head and a stick each for the rod and binding. Assemble the three parts at the Assembly Bench.
-5. Craft the first manual with paper and a blank pattern. Craft the book by itself to switch volumes.
+Choose what each part of your tools, weapons, armor and shields is made of. Start with wood, experiment with alloys and mix in materials from other mods. Each part contributes its own stats and traits.
+
+### Remember your first Tinkers’ pickaxe?
+
+**A bronze head, an oak handle and a paper binding.**
+
+The head determines what you can mine and how fast you can mine it. The handle scales durability. The paper binding gives you an extra modifier slot.
+
+Add redstone for speed, lapis lazuli for luck or a diamond for durability and mining power. When you find a better material, replace just the part you want to change. Your upgrades stay with the tool.
+
+The pickaxe you make on day one can still be in your hotbar at the end of the pack.
 
 | [Part Builder · 部件加工台](docs/screenshots/02-part-builder.png) | [Assembly Bench · 装备装配台](docs/screenshots/04-tool-station.png) |
 | --- | --- |
@@ -24,30 +30,149 @@ Castbound is an independent mod inspired by classic Tinkers’ Construct. It run
 
 [Stencil Table](docs/screenshots/01-stencil.png) · [Pattern Chest](docs/screenshots/03-pattern-chest.png) · [Tool Forge](docs/screenshots/05-tool-forge.png) · [Crafting Station](docs/screenshots/06-crafting-station.png) · [Repair and Modify](docs/screenshots/07-upgrade.png)
 
-## 中文入门
+### In the workshop
 
-在装备装配台做出第一把木镐后，可另取一个木镐头制模。浇入金液做出铸模，再浇铜液得到铜镐头。换下旧镐头后，手柄、绑定件、强化和磨损都会保留。
+- **Modular gear** — Mix parts to change the look, stats and traits of each piece of equipment.
+- **Tools and weapons** — Build picks, shovels, axes, hammers, lumber axes and scythes, as well as melee weapons, bows, crossbows and throwing weapons.
+- **Armor and shields** — Choose materials for individual pieces of protective gear.
+- **Repairs and modifiers** — Repair broken gear, replace parts and add or remove modifiers.
+- **Smelting and casting** — Build a multiblock smeltery, melt metals, mix alloys and pour molten metal into reusable casts.
+- **In-game manuals** — Look up materials, equipment, traits, recipes and where to find ingredients.
 
-用空白模板和纸合成铸魂手册第一册。把手册单独放进合成格即可换册。手册、JEI 和 EMI 按当前世界生效的配方显示原料。普通合成在工艺工作台进行，强化与拆除在装备装配台或工具锻造台的「修复与强化」页进行。
+### The science of materials
 
-[第一把木镐](docs/WORKSHOP.md#第一把木镐) · [基础冶金](docs/WORKSHOP.md#基础冶金) · [材料计算与预设](docs/material-data.md) · [版本记录](CHANGELOG.md)
+Castbound’s material engine includes a periodic table of 118 elements. It takes material composition, physical properties, processing, the part’s role and in-game availability into account when calculating stats and assigning traits and special effects.
 
-## Optional add-ons / 可选附属
+The same metal can serve a different purpose in a pickaxe head, a handle or an armor plate.
 
-Each add-on requires the matching core version. Install the same selection on both client and server.
+For production chains it recognizes, the engine looks at your pack’s active recipes, inputs, yields and acquisition requirements. That lets a material’s value as equipment reflect the work it takes to obtain it in your pack.
+
+### Built for modpacks
+
+If your pack already has hundreds of metals, minerals, gems and magical materials, why make gear from just a handful of them?
+
+Castbound recognizes supported materials from other mods and connects them to part crafting, assembly, repairs and traits. Examples include Mekanism’s osmium and refined obsidian, as well as metals and crystals from magic mods.
+
+Pack authors can define materials, stats, traits, equipment and recipes through data packs. Custom rules take priority over the defaults.
+
+### Eight optional add-ons
 
 | Add-on | What it adds |
 | --- | --- |
-| Progression · 成长 | Equipment experience, training and specialization |
-| Metallurgy · 冶金 | Refining, steel production, thermal treatment and deep tanks |
-| Arsenal · 兵装 | Advanced equipment variants, heavy armor and tower shields |
-| Integration · 联结 | Cross-mod materials, energy cells and equipment interactions |
-| Engineering · 机械 | Fluid pumping, continuous casting and die pressing |
-| Arcana · 奥术 | Astral gold, runes and soul forging |
-| Expedition · 远行 | Climbing, gliding and exploration equipment |
-| Agriculture · 农艺 | Harvesting and replanting tools with configurable crop rules |
+| **Progression** | Equipment experience, levels, specializations and extra modifier slots |
+| **Metallurgy** | Steelmaking, metal refining, heat and surface treatments, and deep tanks |
+| **Arsenal** | Additional weapons, heavy armor, tower shields and equipment specializations |
+| **Integration** | Cross-mod material support, powered equipment and energy storage |
+| **Engineering** | Mechanical presses, fluid transfer, continuous casting and automation |
+| **Arcana** | Magical materials, soul forging, runes and mana |
+| **Expedition** | Climbing, gliding, surveying and exploration gear |
+| **Agriculture** | Farming tools, area harvesting and automatic replanting |
+
+The core includes the full workshop, smeltery and equipment system. Every add-on needs the matching core. Install any combination you like.
+
+### Requirements
+
+- Minecraft Java Edition 1.21.1
+- NeoForge 21.1.264 or a newer 21.1 build
+- Java 21
+- Optional JEI and EMI support for recipe lookup and station autofill
+- No installation of Tinkers’ Construct or Mantle required
+
+[Core JAR](https://github.com/3QQQ/Castbound/releases/download/v0.1.0/castbound-0.1.0.jar) · [Core and all eight add-ons](https://github.com/3QQQ/Castbound/releases/download/v0.1.0/castbound-1.21.1-0.1.0.zip)
+
+On CurseForge the main download is the core. To add a module, open Files, select Castbound 0.1.0 and look under Additional Files. Download the add-ons separately and place their JARs beside the core in the mods folder. Install the same files on the client and server.
+
+### Your first workshop
+
+1. Alternate two planks and two sticks in a square to craft blank patterns. Craft a second batch.
+2. Use a blank pattern over a plank, a log and a crafting table in separate recipes to make your three stations.
+3. Cut a pickaxe head pattern, a tool rod pattern and a binding pattern. Taking each pattern unlocks its design.
+4. Select a design in the Part Builder. Use an oak plank for the head and a stick each for the rod and binding. Assemble the three parts at the Assembly Bench.
+5. Craft the first manual with paper and a blank pattern. Craft the book by itself to switch volumes.
+
+**Castbound brings the classic Tinkers’ Construct 1 experience and the materials in your modpack together in one workshop.**
+
+## 中文介绍
+
+**让整合包里的每一种材料，都有机会成为你手中的装备。**
+
+铸魂是一款基于 Minecraft 1.7.10 时代《匠魂 1》经典玩法独立开发的模块化装备与冶金模组，适用于 Minecraft 1.21.1 NeoForge。
+
+在这里，你可以自由选择装备各个部件的材料，打造属于自己的工具、武器、护甲和盾牌。从最初的木质工具，到由多种合金与特殊材料组成的高级装备，每一种材料都有自己的属性与特性。
+
+### 还记得你的第一把匠魂镐吗？
+
+**青铜镐头、橡木手柄、纸质绑定件。**
+
+镐头决定采掘能力，手柄影响耐久，纸质绑定件则能提供额外的强化槽。
+
+加入红石提高挖掘速度，使用青金石增加幸运，镶入钻石改善耐久与采掘能力。获得更好的材料后，还可以直接更换部件，保留已有的强化。
+
+一件装备可以伴随你从开荒走向毕业。
+
+### 经典的工匠玩法
+
+- **模块化装备** — 自由搭配不同材质的部件，组合装备属性、外观与材料词条。
+- **工具与武器** — 从镐、铲、斧到大锤、伐木斧、镰刀，以及各种近战武器、弓弩和投掷装备。
+- **护甲与盾牌** — 自由组合防御装备的部件与材料。
+- **维修与强化** — 修复损坏的装备，更换部件，添加或拆除强化。
+- **冶炼与浇铸** — 建造多方块冶炼炉，熔化金属、调配合金、制作铸模并浇铸部件。
+- **工匠手册** — 通过游戏内的多册手册了解材料、装备、词条、配方及获取方式。
+
+### 材料，拥有自己的科学
+
+铸魂拥有一套独立开发的材料计算引擎。
+
+引擎内置包含 118 种元素的周期表，结合材料成分、物理性质、加工状态、部件用途以及游戏内获取难度，计算装备的各项属性，并为材料匹配相应的词条与特殊效果。
+
+同一种材料制成镐头、手柄或者装甲板时，可以发挥不同的作用。
+
+对于能够识别的生产链，引擎还会分析整合包实际生效的配方、原料消耗、加工产量和获取条件，让材料的装备价值与整合包自身的科技进度相适应。
+
+### 为大型整合包而生
+
+整合包里已经有了数百种金属、矿物、宝石和魔法材料，为什么只能用其中几种制作装备？
+
+铸魂可以自动识别其他模组中已适配的材料，将其接入现有的部件加工、装备装配、维修与词条系统。
+
+无论是工业模组中的锇、精制黑曜石，还是魔法模组中的特殊金属与晶体，都可以通过相应的材料规则参与装备制作。
+
+整合包作者也可以通过数据包自定义材料、属性、词条、装备和生产配方。自定义配置始终优先于默认规则。
+
+### 八个可选附属
+
+| 附属 | 扩展内容 |
+| --- | --- |
+| **成长 · Progression** | 装备经验、等级成长、技能专精与额外强化槽 |
+| **冶金 · Metallurgy** | 高炉炼钢、金属精炼、热处理、表面处理与深层储罐 |
+| **兵装 · Arsenal** | 扩展武器、重型护甲、塔盾与装备专精 |
+| **联结 · Integration** | 跨模组材料联动、通量装备与能量系统 |
+| **机械 · Engineering** | 机械锻压、流体输送、连续铸造与自动化生产 |
+| **奥术 · Arcana** | 魔法材料、灵魂锻造、符文与魔力系统 |
+| **远行 · Expedition** | 攀岩、滑翔、测绘与探索装备 |
+| **农艺 · Agriculture** | 农业工具、范围收获与自动补种 |
+
+所有附属均可按需独立安装，本体已经包含完整的基础工匠玩法。
 
 [成长、冶金、兵装、联结](docs/phase7-addons.md) · [机械、奥术、远行、农艺](docs/phase9-addons.md)
+
+### 安装要求
+
+- Minecraft Java Edition 1.21.1
+- NeoForge 21.1.264 或更新的 21.1 系列版本
+- Java 21
+- 支持 JEI、EMI 配方查询与工位快速填充
+- 无需安装 Tinkers' Construct 或 Mantle
+
+[下载本体](https://github.com/3QQQ/Castbound/releases/download/v0.1.0/castbound-0.1.0.jar) · [本体及全部附属](https://github.com/3QQQ/Castbound/releases/download/v0.1.0/castbound-1.21.1-0.1.0.zip)
+
+CurseForge 主下载只含本体。在网页的 Files 中打开 Castbound 0.1.0，从 Additional Files 手动下载所需附属。将附属 JAR 与本体一起放进 mods 文件夹，客户端和服务端安装相同的文件。
+
+用空白模板和纸合成第一册手册。在模板台制作一次模板即可解锁图案，之后在部件加工台选择图案、放入材料，就能再次制作对应部件。
+
+[第一把木镐](docs/WORKSHOP.md#第一把木镐) · [基础冶金](docs/WORKSHOP.md#基础冶金) · [材料计算与预设](docs/material-data.md) · [版本记录](CHANGELOG.md)
+
+**铸魂希望延续匠魂 1 的经典体验，同时让来自不同模组的材料真正融入同一套工匠体系。**
 
 ## Build
 
