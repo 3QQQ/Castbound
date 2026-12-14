@@ -1,3 +1,29 @@
+# Castbound 0.1.1
+
+**Upgrade all installed add-ons before replacing the 0.1.0 core.** The 0.1.1 add-ons accept Castbound 0.1.0 or 0.1.1. The older 0.1.0 add-ons require the old core. Keep one JAR per module and the same selection on both sides. Old saves keep their item and block IDs.
+
+- **Core** — Connect a comparator to a casting table or basin. Only cooled products generate a signal. Taking the last item clears it.
+- **Progression** — Sneak and use the training manual to check XP remaining, practice and the next focus without resetting progress.
+- **Metallurgy** — Read finished stock in a high oven or refining furnace with a comparator. Fuel and unfinished batches do not count.
+- **Arsenal** — Sneak and use a Field Manual to preview a specialization and its effect. Checking trained gear costs no additional manual.
+- **Integration** — Sneak to preview a material trait or charge a cell with up to four redstone per use. Each dose needs room for 250 FE.
+- **Engineering** — Comparators read output slots on presses, collectors and continuous casting machines. A metering pump reports its fluid buffer.
+- **Arcana** — Use a Soul Forge with Mana Dust in your main hand and inscribed gear in your off hand to load several doses. Reverse hands for one dose. Only whole doses fit.
+- **Expedition** — The Survey Compass gives eight-way bearings, vertical distance and an arrival notice within the marked dimension.
+- **Agriculture** — After four successful harvests, sneak with a field hoe for a three-block row along your facing. The sickle keeps its 3×3 area. Both report successful harvests.
+
+## 升级须知
+
+**旧附属只接受 0.1.0 本体。请先更新已装附属，再换本体，或一次替换全套。** 新版八个附属可分别配合本体 0.1.0 或 0.1.1。客户端和服务端的组合保持一致，每个模块只留一个 JAR，旧档不用改注册 ID。
+
+- **本体** — 比较器可以读取浇铸台和浇铸盆的成品。冷却完成才有信号，收走成品后归零。
+- **成长、兵装** — 持对应手册潜行右键，可先查升级差额和专精熟练度，或预览训练效果。预览不切换专精，也不消耗手册。
+- **冶金、机械** — 比较器可读取高炉、精炼炉、锻压机、浇铸收集器和连续铸造控制器的成品槽。定量泵报告暂存液量。
+- **联结** — 材料识别仪潜行右键可预览特性。通量电池潜行充电每次最多用四份红石，容量不足时不浪费红石。
+- **奥术** — 在灵魂锻炉旁，主手持魔力粉、副手持已刻印的装备可批量充能。交换双手仍能每次只用一份。
+- **远行** — 测绘罗盘显示八方位、高差和抵达提示。跨维度只显示标记坐标。
+- **农艺** — 田锄成功收获四次后，潜行右键沿朝向收一行三格。收割镰仍可收割 3×3，两种工具都能显示实际收获数。
+
 # Castbound 0.1.0
 
 First public release for Minecraft Java 1.21.1 and NeoForge 21.1.x.

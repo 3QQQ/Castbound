@@ -4,5 +4,9 @@
   "tool.forgebound_agriculture.field_hoe": "田锄",
   "tool.forgebound_agriculture.harvest_sickle": "收割镰",
   "forgebound_agriculture.harvest": "对成熟作物使用，收获并消耗一份种苗补种。",
-  "forgebound_agriculture.practice": "收割熟练度 %s / %s · 满熟练度后潜行收割 3×3 范围"
+  "forgebound_agriculture.practice": "收割熟练度 %s / %s · 满熟练度后潜行收割%s",
+  "forgebound_agriculture.row": "朝向上的 1×3 一行",
+  "forgebound_agriculture.square": "3×3 范围",
+  "forgebound_agriculture.unlocked": "已解锁 · 潜行收割%s",
+  "forgebound_agriculture.collected": "本次收获 %s 株"
 }

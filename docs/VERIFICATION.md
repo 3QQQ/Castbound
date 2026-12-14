@@ -1,3 +1,18 @@
+# Castbound 0.1.1 verification
+
+Dedicated-server tests used the packaged NeoForge 21.1.264 JARs for Minecraft 1.21.1 and Java 21. They covered the core by itself, the core plus each add-on, all eight together, and all eight new add-ons on the published 0.1.0 core. In each run only the selected modules were present. See [test setup](dedicated-checks.md).
+
+| Test | Result |
+| --- | --- |
+| Casting and heating | Copper casts and basins stayed at zero while cooling, gave a signal when finished and returned to zero after extraction. Both furnaces read 0, 1, 8, 15 and 0 as output stacks changed. |
+| Engineering | The press retained its die after extraction, and the restored collector, continuous caster and half-full pump reported their expected outputs. |
+| Progression and Arsenal | Checking an untrained or level-one tool left the gear intact. Previewing a discipline did not consume the manual. Applying training spent one and checking again left a second manual intact. |
+| Integration and Arcana | Verified single and batch charging, insufficient space, trait preview without recording and the full rune mana limit. |
+| Expedition and Agriculture | Checked all eight bearings, elevation and arrival. After four harvests the field hoe followed both row axes and left an immature plant untouched. |
+| Migration | A world saved with 0.1.0 and all eight old modules was opened with 0.1.1, saved and opened again. Five equipment samples retained their parts, wear and upgrades. A refining and pressing batch settled once each. |
+
+These checks cover the affected server logic. They do not establish manual client gameplay, every third-party combination or CurseForge moderation status.
+
 # Castbound 0.1.0 verification
 
 These checks use disposable copies of worlds on Minecraft Java 1.21.1 with Java 21. The [server check module](dedicated-checks.md) is separate from the playable files.

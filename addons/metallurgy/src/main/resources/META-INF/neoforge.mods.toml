@@ -8,11 +8,13 @@ version = "${modVersion}"
 authors = "Forgebound Contributors"
 displayURL = "https://github.com/3QQQ/Castbound"
 displayName = "Castbound ${addonName}"
+logoFile = "${addonId}.png"
+description = "${summary}"
 
 [[dependencies.${addonId}]]
 modId = "forgebound"
 type = "required"
-versionRange = "[${modVersion}]"
+versionRange = "[${addonMinCore},${modVersion}]"
 ordering = "AFTER"
 side = "BOTH"
 

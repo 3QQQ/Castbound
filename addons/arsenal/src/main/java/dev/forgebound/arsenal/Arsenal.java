@@ -41,6 +41,7 @@ import java.util.function.Supplier;
 @EventBusSubscriber(modid = Arsenal.ID)
 public final class Arsenal {
     public static final String ID = "forgebound_arsenal";
+    private static final int OFFENSE_PERCENT = 12, ARMOR_PERCENT = 10;
     private static final String HEAVY_BOLT = ID + ":heavy_bolt";
     private static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(ID);
     private static final DeferredRegister.DataComponents COMPONENTS = DeferredRegister.createDataComponents(Registries.DATA_COMPONENT_TYPE, ID);
@@ -89,11 +90,11 @@ public final class Arsenal {
         }
         if (attack != null && !attack.ranged() && attack.attacker() instanceof net.minecraft.server.level.ServerPlayer
                 && working(attack.gear(), Discipline.DUELIST)) {
-            event.setAmount(event.getAmount() * 1.12F);
+            event.setAmount(event.getAmount() * (1F + OFFENSE_PERCENT / 100F));
         }
         if (!event.getSource().is(DamageTypeTags.BYPASSES_ARMOR)
                 && EquipmentActions.armor(event.getEntity()).anyMatch(armor -> working(armor, Discipline.BULWARK))) {
-            event.setAmount(event.getAmount() * 0.9F);
+            event.setAmount(event.getAmount() * (1F - ARMOR_PERCENT / 100F));
         }
     }
 
@@ -103,7 +104,7 @@ public final class Arsenal {
             event.projectile().getPersistentData().putBoolean(HEAVY_BOLT, true);
         }
         if (working(event.gear(), Discipline.MARKSMAN)) {
-            event.projectile().setBaseDamage(event.projectile().getBaseDamage() * 1.12);
+            event.projectile().setBaseDamage(event.projectile().getBaseDamage() * (1.0 + OFFENSE_PERCENT / 100.0));
         }
     }
 
@@ -117,14 +118,28 @@ public final class Arsenal {
         target.knockback(force, defender.getX() - target.getX(), defender.getZ() - target.getZ());
     }
 
+    private static Component benefit(ItemStack gear, Discipline discipline) {
+        return switch (discipline) {
+            case DUELIST -> text("bonus.melee", OFFENSE_PERCENT);
+            case MARKSMAN -> text("bonus.ranged", OFFENSE_PERCENT);
+            case BULWARK -> EquipmentContent.gearKind(gear).isShield()
+                    ? text("bonus.shield") : text("bonus.armor", ARMOR_PERCENT);
+        };
+    }
+
     private static List<Component> information(ItemStack stack) {
+        if (stack.getItem() instanceof FieldManual) return reference(id("field_manual"));
         var lines = new java.util.ArrayList<>(reference(EquipmentContent.gearDefinition(stack)));
         var discipline = stack.get(TRAINING.get());
-        if (discipline != null) lines.add(text("specialization", text("discipline." + discipline.getSerializedName())));
+        if (discipline != null && EquipmentContent.gearKind(stack) != null) {
+            lines.add(text("specialization", text("discipline." + discipline.getSerializedName())));
+            lines.add(benefit(stack, discipline));
+        }
         return lines;
     }
 
     private static List<Component> reference(ResourceLocation gear) {
+        if (id("field_manual").equals(gear)) return List.of(text("manual_use"));
         if (id("halberd").equals(gear)) return List.of(text("halberd_reach"));
         if (id("heavy_crossbow").equals(gear)) return List.of(text("heavy_crossbow_piercing"));
         if (id("tower_shield").equals(gear)) return List.of(text("tower_brace"));
@@ -138,13 +153,23 @@ public final class Arsenal {
         public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
             var manual = player.getItemInHand(hand);
             var gear = player.getItemInHand(hand == InteractionHand.MAIN_HAND ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND);
-            if (!EquipmentContent.isWorkingGear(gear) || gear.has(TRAINING.get())) return InteractionResultHolder.fail(manual);
-            var kind = EquipmentContent.gearKind(gear);
+            var kind = EquipmentContent.isWorkingGear(gear) ? EquipmentContent.gearKind(gear) : null;
+            var existing = gear.get(TRAINING.get());
             Discipline discipline;
-            if (kind.isPlateArmor() || kind.isShield()) discipline = Discipline.BULWARK;
-            else if (kind.isRanged() && kind != ToolKind.ARROW && kind != ToolKind.BOLT) discipline = Discipline.MARKSMAN;
-            else if (kind.isMeleeWeapon()) discipline = Discipline.DUELIST;
-            else return InteractionResultHolder.fail(manual);
+            if (kind != null && existing != null) discipline = existing;
+            else if (kind != null && (kind.isPlateArmor() || id("tower_shield").equals(EquipmentContent.gearDefinition(gear))))
+                discipline = Discipline.BULWARK;
+            else if (kind != null && kind.isRanged() && kind != ToolKind.ARROW && kind != ToolKind.BOLT) discipline = Discipline.MARKSMAN;
+            else if (kind != null && kind.isMeleeWeapon()) discipline = Discipline.DUELIST;
+            else {
+                if (!level.isClientSide) player.displayClientMessage(text("unsupported"), true);
+                return InteractionResultHolder.fail(manual);
+            }
+            if (player.isShiftKeyDown() || existing != null) {
+                if (!level.isClientSide) player.displayClientMessage(text(existing == null ? "preview" : "trained",
+                        text("discipline." + discipline.getSerializedName()), benefit(gear, discipline)), true);
+                return InteractionResultHolder.sidedSuccess(manual, level.isClientSide);
+            }
             if (!level.isClientSide) {
                 gear.set(TRAINING.get(), discipline);
                 manual.consume(1, player);

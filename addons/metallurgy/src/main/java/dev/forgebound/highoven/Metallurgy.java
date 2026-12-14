@@ -3,7 +3,9 @@ package dev.forgebound.highoven;
 import dev.forgebound.api.v1.ForgeboundApi;
 import dev.forgebound.metallurgy.DeepTankBlock;
 import dev.forgebound.metallurgy.DeepTankBlockEntity;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.inventory.MenuType;
@@ -58,6 +60,8 @@ public final class Metallurgy {
     public Metallurgy(IEventBus bus) {
         ForgeboundApi.requireCompatible(1, 1);
         ForgeboundApi.registerWorkshopContent(ID, 20);
+        ForgeboundApi.registerEquipmentInformation(id("comparator"),
+                stack -> signalHint(BuiltInRegistries.ITEM.getKey(stack.getItem())), Metallurgy::signalHint);
         ITEMS.register("high_oven", () -> new BlockItem(OVEN.get(), new Item.Properties()));
         ITEMS.register("refining_furnace", () -> new BlockItem(REFINING_FURNACE.get(), new Item.Properties()));
         ITEMS.register("deep_tank_controller", () -> new BlockItem(DEEP_TANK.get(), new Item.Properties()));
@@ -76,6 +80,14 @@ public final class Metallurgy {
     }
 
     private static BlockEntityType<DeepTankBlockEntity> deepTankEntity() { return DEEP_TANK_ENTITY.get(); }
+
+    private static List<Component> signalHint(ResourceLocation item) {
+        if (item == null || !ID.equals(item.getNamespace())) return List.of();
+        return switch (item.getPath()) {
+            case "refining_furnace", "high_oven" -> List.of(Component.translatable(ID + ".output_signal"));
+            default -> List.of();
+        };
+    }
 
     static ResourceLocation id(String name) { return ResourceLocation.fromNamespaceAndPath(ID, name); }
 }

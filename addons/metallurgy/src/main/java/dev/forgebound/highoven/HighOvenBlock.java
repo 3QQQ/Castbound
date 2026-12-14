@@ -30,6 +30,15 @@ final class HighOvenBlock extends HorizontalMachineBlock {
     @Override public RenderShape getRenderShape(BlockState state) { return RenderShape.MODEL; }
     @Override public BlockEntity newBlockEntity(BlockPos pos, BlockState state) { return new HighOvenEntity(pos, state); }
 
+    @Override protected boolean hasAnalogOutputSignal(BlockState state) { return true; }
+
+    @Override protected int getAnalogOutputSignal(BlockState state, Level level, BlockPos pos) {
+        if (!(level.getBlockEntity(pos) instanceof HighOvenEntity oven)) return 0;
+        var output = oven.getItem(2);
+        return output.isEmpty() ? 0 : net.minecraft.world.inventory.AbstractContainerMenu
+                .getRedstoneSignalFromContainer(new net.minecraft.world.SimpleContainer(output));
+    }
+
     @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         super.createBlockStateDefinition(builder);
         builder.add(BlockStateProperties.LIT);

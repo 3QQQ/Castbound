@@ -99,6 +99,13 @@ final class MachineEntity extends BlockEntity implements ProcessReadout.Source, 
 
     IItemHandler itemPort() { return kind == MachineBlock.Kind.PUMP ? null : port; }
 
+    int outputSignal() {
+        if (kind == MachineBlock.Kind.PUMP) return 15 * buffer.getFluidAmount() / buffer.getCapacity();
+        var output = inventory.getStackInSlot(1);
+        return output.isEmpty() ? 0 : net.minecraft.world.inventory.AbstractContainerMenu
+                .getRedstoneSignalFromContainer(new net.minecraft.world.SimpleContainer(output));
+    }
+
     static void tick(Level world, BlockPos position, BlockState state, MachineEntity machine) {
         if (!(world instanceof ServerLevel level) || !level.hasNeighborSignal(position)) return;
         if (machine.kind == MachineBlock.Kind.PRESS) {

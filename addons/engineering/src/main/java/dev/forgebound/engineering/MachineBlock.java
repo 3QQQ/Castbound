@@ -47,6 +47,12 @@ final class MachineBlock extends HorizontalMachineBlock {
     @Override protected RenderShape getRenderShape(BlockState state) { return RenderShape.MODEL; }
     @Override public BlockEntity newBlockEntity(BlockPos pos, BlockState state) { return new MachineEntity(pos, state); }
 
+    @Override protected boolean hasAnalogOutputSignal(BlockState state) { return true; }
+
+    @Override protected int getAnalogOutputSignal(BlockState state, Level level, BlockPos pos) {
+        return level.getBlockEntity(pos) instanceof MachineEntity machine ? machine.outputSignal() : 0;
+    }
+
     @Override protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos,
                                                        Player player, InteractionHand hand, BlockHitResult hit) {
         if (kind != Kind.PRESS || !(level.getBlockEntity(pos) instanceof MachineEntity machine)) {
@@ -70,6 +76,7 @@ final class MachineBlock extends HorizontalMachineBlock {
             machine.dropInventory();
         }
         super.onRemove(state, level, pos, replacement, moved);
+        if (!state.is(replacement.getBlock())) level.updateNeighbourForOutputSignal(pos, this);
     }
 
     @Override protected List<ItemStack> getDrops(BlockState state, LootParams.Builder builder) {

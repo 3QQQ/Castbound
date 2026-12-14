@@ -93,6 +93,12 @@ final class CastingBlockEntity extends MetalBlockEntity implements ProcessReadou
         return output.isEmpty();
     }
     @Override boolean hasContents() { return !poured.isEmpty() || !mold.isEmpty() || !output.isEmpty(); }
+
+    // Only a cooled product may start the next step of an automated line.
+    int outputSignal() {
+        return output.isEmpty() ? 0 : net.minecraft.world.inventory.AbstractContainerMenu
+                .getRedstoneSignalFromContainer(new net.minecraft.world.SimpleContainer(output));
+    }
     FluidStack poured() { return poured; }
     float fillProgress() { return required == 0 ? 0 : (float) poured.getAmount() / required; }
 

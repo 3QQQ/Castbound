@@ -6,6 +6,13 @@
   "forgebound_progression.focus.miner": "Mining",
   "forgebound_progression.focus.combat": "Combat",
   "forgebound_progression.focus.defense": "Defense",
-  "forgebound_progression.manual_use": "Hold level-one gear in the opposite hand and use the manual to select a focus.",
-  "forgebound_progression.next_level": "Next level at %s total XP"
+  "forgebound_progression.manual_use": "Sneak and use to inspect gear in the other hand. Use normally from level 1 to switch focus.",
+  "forgebound_progression.next_level": "Next level at %s total XP",
+  "forgebound_progression.inspect": "Level %s · %s · %s",
+  "forgebound_progression.remaining": "%s XP to next level",
+  "forgebound_progression.cap": "Max level",
+  "forgebound_progression.locked": " · Focus unlocks at level 1",
+  "forgebound_progression.practice": " · Practice %s/%s",
+  "forgebound_progression.switch_to": " · Next focus: %s",
+  "forgebound_progression.mastered": "%s focus is now active"
 }

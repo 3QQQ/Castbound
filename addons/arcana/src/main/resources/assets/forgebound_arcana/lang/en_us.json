@@ -13,6 +13,9 @@
   "forgebound_arcana.mana": "Rune mana %s / %s",
   "forgebound_arcana.requires_levels": "Soul forging requires 2 experience levels.",
   "forgebound_arcana.acquisition": "Alloy molten gold and emerald in a smeltery. Cast an ingot, then use it on a Soul Forge with a Soul Seal in your off hand and 2 levels.",
-  "forgebound_arcana.rune_use": "Inscribe gear with a Resonance Rune at a Soul Forge. Mana Dust replenishes rune mana.",
-  "tag.item.forgebound_arcana.repair_materials.astral_gold": "Astral Gold Repair Materials"
+  "forgebound_arcana.rune_use": "Inscribe gear at the Soul Forge. Hold Mana Dust in the main hand to refill multiple doses.",
+  "tag.item.forgebound_arcana.repair_materials.astral_gold": "Astral Gold Repair Materials",
+  "forgebound_arcana.dust_use": "Use the Soul Forge with Mana Dust in the main hand for a batch, or in the off hand for one dose (+%s).",
+  "forgebound_arcana.mana_limit": "Mana %s/%s · No room for another %s. No dust used.",
+  "forgebound_arcana.recharged": "%s doses · Mana %s / %s"
 }

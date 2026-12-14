@@ -157,8 +157,8 @@ public final class Integration {
                                     .map(material -> new Stamp(material, alias.trait))).findFirst();
                     if (match.isPresent()) {
                         var stamp = match.orElseThrow();
-                        target.set(STAMP.get(), stamp);
-                        player.displayClientMessage(text("recognized_trait",
+                        if (!player.isShiftKeyDown()) target.set(STAMP.get(), stamp);
+                        player.displayClientMessage(text(player.isShiftKeyDown() ? "trait_preview" : "recognized_trait",
                                 text("trait." + stamp.trait.getSerializedName()), materialName(stamp.material)), true);
                     } else player.displayClientMessage(text("unknown_trait"), true);
                 } else {
@@ -196,10 +196,16 @@ public final class Integration {
             var other = player.getItemInHand(opposite(hand));
             var storage = new CellStorage(cell);
             if (other.is(Items.REDSTONE)) {
-                if (storage.receiveEnergy(MANUAL_FE, true) != MANUAL_FE) return InteractionResultHolder.fail(cell);
+                int requested = player.isShiftKeyDown() ? Math.min(other.getCount(), RATE / MANUAL_FE) : 1;
+                int doses = storage.receiveEnergy(requested * MANUAL_FE, true) / MANUAL_FE;
+                if (doses == 0) {
+                    if (!level.isClientSide) player.displayClientMessage(text("no_room", MANUAL_FE), true);
+                    return InteractionResultHolder.fail(cell);
+                }
                 if (!level.isClientSide) {
-                    storage.receiveEnergy(MANUAL_FE, false);
-                    other.consume(1, player);
+                    int stored = storage.receiveEnergy(doses * MANUAL_FE, false);
+                    other.consume(doses, player);
+                    player.displayClientMessage(text("charged", stored, storage.getEnergyStored(), CAPACITY), true);
                 }
             } else {
                 var destination = other.getCapability(Capabilities.EnergyStorage.ITEM);
@@ -207,7 +213,8 @@ public final class Integration {
                 int available = storage.extractEnergy(RATE, true);
                 int accepted = Math.clamp(destination.receiveEnergy(available, true), 0, available);
                 if (!level.isClientSide && accepted > 0) {
-                    storage.extractEnergy(Math.clamp(destination.receiveEnergy(accepted, false), 0, accepted), false);
+                    int moved = storage.extractEnergy(Math.clamp(destination.receiveEnergy(accepted, false), 0, accepted), false);
+                    player.displayClientMessage(text("transferred", moved, storage.getEnergyStored(), CAPACITY), true);
                 }
             }
             return InteractionResultHolder.sidedSuccess(cell, level.isClientSide);

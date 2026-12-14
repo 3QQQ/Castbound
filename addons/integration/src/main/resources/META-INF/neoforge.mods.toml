@@ -8,6 +8,8 @@ version = "${modVersion}"
 authors = "Forgebound Contributors"
 displayURL = "https://github.com/3QQQ/Castbound"
 displayName = "Castbound ${addonName}"
+logoFile = "${addonId}.png"
+description = "${summary}"
 
 [[mixins]]
 config = "forgebound_integration.mixins.json"
@@ -15,7 +17,7 @@ config = "forgebound_integration.mixins.json"
 [[dependencies.${addonId}]]
 modId = "forgebound"
 type = "required"
-versionRange = "[${modVersion}]"
+versionRange = "[${addonMinCore},${modVersion}]"
 ordering = "AFTER"
 side = "BOTH"
 

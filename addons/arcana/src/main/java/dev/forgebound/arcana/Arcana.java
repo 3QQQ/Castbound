@@ -106,6 +106,7 @@ public final class Arcana {
     }
 
     private static List<Component> information(ItemStack stack) {
+        if (stack.is(DUST.get()) || stack.is(FORGE.get().asItem())) return List.of(text("dust_use", SoulForge.MANA_PER_DUST));
         var current = stack.get(MANA.get());
         var gear = stack.is(RUNE.get()) ? id("resonance_rune") : EquipmentContent.gearDefinition(stack);
         if (current == null) return reference(gear);
@@ -115,6 +116,7 @@ public final class Arcana {
     }
 
     private static List<Component> reference(ResourceLocation gear) {
+        if (id("mana_dust").equals(gear) || id("soul_forge").equals(gear)) return List.of(text("dust_use", SoulForge.MANA_PER_DUST));
         return id("soulforged_pickaxe").equals(gear) || id("resonance_rune").equals(gear)
                 ? List.of(text("rune_use")) : List.of();
     }

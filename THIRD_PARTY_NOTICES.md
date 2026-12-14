@@ -1,6 +1,6 @@
 # Third-party notices
 
-The [Castbound texture inventory](https://github.com/3QQQ/Castbound/blob/v0.1.0/docs/ASSETS.csv)
+The [Castbound texture inventory](https://github.com/3QQQ/Castbound/blob/main/docs/ASSETS.csv)
 lists the source files, hashes, upstream credits, and adaptations for this release.
 Artwork retains its respective licenses. The Castbound project license covers
 original work by Forgebound Contributors.

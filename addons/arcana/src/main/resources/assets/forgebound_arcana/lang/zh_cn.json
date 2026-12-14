@@ -13,6 +13,9 @@
   "forgebound_arcana.mana": "符文魔力 %s / %s",
   "forgebound_arcana.requires_levels": "灵魂锻造需要 2 级经验。",
   "forgebound_arcana.acquisition": "在冶炼炉合金化熔融金和绿宝石并浇铸成锭。主手星辉金锭、副手魂印使用灵魂锻炉，消耗 2 级经验。",
-  "forgebound_arcana.rune_use": "在灵魂锻炉上用共鸣符文为装备刻印，魔力尘可补充符文魔力。",
-  "tag.item.forgebound_arcana.repair_materials.astral_gold": "星辉金修复材料"
+  "forgebound_arcana.rune_use": "在灵魂锻炉上为装备刻印符文。主手持魔力粉可批量充能。",
+  "tag.item.forgebound_arcana.repair_materials.astral_gold": "星辉金修复材料",
+  "forgebound_arcana.dust_use": "在灵魂锻炉上主手持魔力粉批量充能，副手持粉时单次补充 %s 点。",
+  "forgebound_arcana.mana_limit": "魔力 %s/%s · 剩余容量不足 %s 点，未消耗魔力粉。",
+  "forgebound_arcana.recharged": "充入 %s 份 · 魔力 %s / %s"
 }

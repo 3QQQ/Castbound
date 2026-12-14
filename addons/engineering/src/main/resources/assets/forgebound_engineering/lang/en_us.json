@@ -6,5 +6,7 @@
   "forgebound_engineering.buffer": "Pump buffer: %s mB",
   "forgebound_engineering.press_details": "%s × %s · %s ticks of redstone power",
   "forgebound_engineering.press_die": "Reusable die %s",
-  "block.forgebound_engineering.continuous_casting": "Continuous Casting Controller"
+  "block.forgebound_engineering.continuous_casting": "Continuous Casting Controller",
+  "forgebound_engineering.output_signal": "A comparator reads only finished items in the output slot.",
+  "forgebound_engineering.pump_signal": "A comparator reads the fluid left in the pump buffer."
 }

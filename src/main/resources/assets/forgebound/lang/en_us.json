@@ -3332,7 +3332,7 @@
   "guide.forgebound.book.smelting.topic.melter.title": "Set up the melter",
   "guide.forgebound.book.smelting.topic.melter.body": "Craft the melter with an empty seared gauge. Place a lava-filled seared tank below it and attach a faucet above a casting table.",
   "guide.forgebound.book.smelting.topic.casting_table.title": "Choose a table or basin",
-  "guide.forgebound.book.smelting.topic.casting_table.body": "Place a casting table beneath the faucet. Put an ingot or a nugget on it and pour one ingot of aluminum brass or two of gold. Lift the cast and reclaim the sample. An ingot of metal fills the nugget cast nine times. Use a basin for a whole block.",
+  "guide.forgebound.book.smelting.topic.casting_table.body": "Put an ingot or nugget on the table. Pour one ingot of aluminum brass or two of gold to make a cast. Reclaim the sample. One ingot yields nine nuggets. Use a basin for blocks. A comparator reads finished items only after cooling.",
   "guide.forgebound.book.smelting.topic.controller.title": "Make a controller",
   "guide.forgebound.book.smelting.topic.controller.body": "The controller shows inputs and liquid layers once the structure is formed. Install it with a fuel tank and an outward-facing drain.",
   "guide.forgebound.book.smelting.topic.building.title": "Build a three-by-three smeltery",

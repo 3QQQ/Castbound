@@ -66,7 +66,7 @@ public final class Agriculture {
         BlockPos center = event.getPos();
         if (!CropHarvest.isRipe(level,center)) return;
         int practice = stack.getOrDefault(PRACTICE.get(), 0);
-        int radius = practice >= FIELD_RADIUS_UNLOCK && player.isShiftKeyDown() && SICKLE.equals(tool) ? 1 : 0;
+        boolean area = practice >= FIELD_RADIUS_UNLOCK && player.isShiftKeyDown();
         var result = CropHarvest.harvest(level,player,stack,center);
         if (result == InteractionResult.PASS) return;
         if (result != InteractionResult.SUCCESS) {
@@ -74,9 +74,23 @@ public final class Agriculture {
             event.setCanceled(true);
             return;
         }
-        int harvested = 1 + ToolInteractionEffects.harvestNeighbors(player,stack,event,
-                BlockPos.betweenClosed(center.offset(-radius,0,-radius),center.offset(radius,0,radius)));
-        if (!stack.isEmpty()) stack.set(PRACTICE.get(), Math.min(FIELD_RADIUS_UNLOCK, practice + harvested));
+        int harvested = 1;
+        if (area) {
+            // Keep the hoe along the row the player is facing. Every extra crop uses
+            // the core's own reach, permission, seed reservation and wear checks.
+            var direction = player.getDirection();
+            Iterable<BlockPos> cells = SICKLE.equals(tool)
+                    ? BlockPos.betweenClosed(center.offset(-1,0,-1), center.offset(1,0,1))
+                    : List.of(center.relative(direction.getOpposite()), center.relative(direction));
+            harvested += ToolInteractionEffects.harvestNeighbors(player, stack, event, cells);
+        }
+        int next = Math.min(FIELD_RADIUS_UNLOCK, practice + harvested);
+        if (!stack.isEmpty() && practice != next) {
+            stack.set(PRACTICE.get(), next);
+            if (next == FIELD_RADIUS_UNLOCK)
+                player.displayClientMessage(Component.translatable(ID + ".unlocked", areaName(tool)), true);
+        }
+        if (area) player.displayClientMessage(Component.translatable(ID + ".collected", harvested), true);
         event.setCancellationResult(InteractionResult.SUCCESS);
         event.setCanceled(true);
     }
@@ -84,10 +98,14 @@ public final class Agriculture {
     private static List<Component> information(ItemStack stack) {
         var gear = EquipmentContent.gearDefinition(stack);
         var lines = new java.util.ArrayList<>(reference(gear));
-        if (SICKLE.equals(gear)) {
-            lines.add(Component.translatable(ID + ".practice", stack.getOrDefault(PRACTICE.get(), 0), FIELD_RADIUS_UNLOCK));
+        if (SICKLE.equals(gear) || HOE.equals(gear)) {
+            lines.add(Component.translatable(ID + ".practice", stack.getOrDefault(PRACTICE.get(), 0), FIELD_RADIUS_UNLOCK, areaName(gear)));
         }
         return lines;
+    }
+
+    private static Component areaName(ResourceLocation gear) {
+        return Component.translatable(ID + (HOE.equals(gear) ? ".row" : ".square"));
     }
 
     private static List<Component> reference(ResourceLocation gear) {

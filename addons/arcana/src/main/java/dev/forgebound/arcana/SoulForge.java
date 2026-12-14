@@ -15,6 +15,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
 
 final class SoulForge extends Block {
+    static final int MANA_PER_DUST = 12;
     private static final MapCodec<SoulForge> CODEC = simpleCodec(SoulForge::new);
 
     SoulForge(Properties properties) { super(properties); }
@@ -29,6 +30,13 @@ final class SoulForge extends Block {
             if (player instanceof ServerPlayer server && !forge(server, material, catalyst)) return ItemInteractionResult.FAIL;
             return ItemInteractionResult.sidedSuccess(level.isClientSide);
         }
+        // Gear in the main hand spends one dose, dust in the main hand loads a batch.
+        boolean bulk = material.is(Arcana.DUST.get());
+        if (bulk) {
+            var dust = material;
+            material = catalyst;
+            catalyst = dust;
+        }
         if (!EquipmentContent.isWorkingGear(material)) return ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
         var kind = EquipmentContent.gearKind(material);
         if (kind.isRanged() || kind.isPlateArmor() || kind.isShield()) return ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
@@ -37,11 +45,19 @@ final class SoulForge extends Block {
             if (!level.isClientSide) {
                 catalyst.consume(1, player);
                 material.set(Arcana.MANA.get(), 0);
+                player.displayClientMessage(Arcana.text("mana", 0, Arcana.MAX_MANA), true);
             }
-        } else if (catalyst.is(Arcana.DUST.get()) && mana != null && mana <= Arcana.MAX_MANA - 12) {
+        } else if (catalyst.is(Arcana.DUST.get()) && mana != null) {
+            int doses = Math.min(bulk ? catalyst.getCount() : 1, (Arcana.MAX_MANA - mana) / MANA_PER_DUST);
+            if (doses < 1) {
+                if (!level.isClientSide) player.displayClientMessage(Arcana.text("mana_limit", mana, Arcana.MAX_MANA, MANA_PER_DUST), true);
+                return ItemInteractionResult.FAIL;
+            }
             if (!level.isClientSide) {
-                catalyst.consume(1, player);
-                material.set(Arcana.MANA.get(), mana + 12);
+                int updated = mana + doses * MANA_PER_DUST;
+                catalyst.consume(doses, player);
+                material.set(Arcana.MANA.get(), updated);
+                player.displayClientMessage(Arcana.text("recharged", doses, updated, Arcana.MAX_MANA), true);
             }
         } else return ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
         return ItemInteractionResult.sidedSuccess(level.isClientSide);

@@ -11,5 +11,19 @@
   "forgebound_expedition.glider_hint": "装备在胸部，下落中按跳跃开始滑翔",
   "forgebound_expedition.boots_hint": "面对实墙持续前进并潜行即可攀爬",
   "forgebound_expedition.hood_hint": "潜水时获得水下呼吸并减轻冻伤",
-  "forgebound_expedition.ration_hint": "食用后获得 30 秒速度效果"
+  "forgebound_expedition.ration_hint": "食用后获得 30 秒速度效果",
+  "forgebound_expedition.waypoint.route": "%s · %s · 水平距离 %s 格 · %s",
+  "forgebound_expedition.waypoint.arrived": "已抵达 %s",
+  "forgebound_expedition.waypoint.level": "同高度",
+  "forgebound_expedition.waypoint.up": "向上 %s 格",
+  "forgebound_expedition.waypoint.down": "向下 %s 格",
+  "forgebound_expedition.waypoint.vertical": "同一垂线",
+  "forgebound_expedition.waypoint.north": "北",
+  "forgebound_expedition.waypoint.north_east": "东北",
+  "forgebound_expedition.waypoint.east": "东",
+  "forgebound_expedition.waypoint.south_east": "东南",
+  "forgebound_expedition.waypoint.south": "南",
+  "forgebound_expedition.waypoint.south_west": "西南",
+  "forgebound_expedition.waypoint.west": "西",
+  "forgebound_expedition.waypoint.north_west": "西北"
 }

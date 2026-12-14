@@ -11,5 +11,19 @@
   "forgebound_expedition.glider_hint": "Chest slot · Use jump while falling to glide",
   "forgebound_expedition.boots_hint": "Hold sneak and move into a solid wall to climb",
   "forgebound_expedition.hood_hint": "Water Breathing while submerged and reduced freezing damage",
-  "forgebound_expedition.ration_hint": "Grants Speed for 30 seconds"
+  "forgebound_expedition.ration_hint": "Grants Speed for 30 seconds",
+  "forgebound_expedition.waypoint.route": "%s · %s · %s blocks horizontally · %s",
+  "forgebound_expedition.waypoint.arrived": "At waypoint %s",
+  "forgebound_expedition.waypoint.level": "Same height",
+  "forgebound_expedition.waypoint.up": "%s blocks up",
+  "forgebound_expedition.waypoint.down": "%s blocks down",
+  "forgebound_expedition.waypoint.vertical": "Directly above or below",
+  "forgebound_expedition.waypoint.north": "North",
+  "forgebound_expedition.waypoint.north_east": "Northeast",
+  "forgebound_expedition.waypoint.east": "East",
+  "forgebound_expedition.waypoint.south_east": "Southeast",
+  "forgebound_expedition.waypoint.south": "South",
+  "forgebound_expedition.waypoint.south_west": "Southwest",
+  "forgebound_expedition.waypoint.west": "West",
+  "forgebound_expedition.waypoint.north_west": "Northwest"
 }

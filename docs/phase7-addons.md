@@ -1,8 +1,10 @@
 # Phase 7 首批附属
 
-四个附属分别安装在本体旁，客户端和服务端使用同一组合。每个附属的唯一 Castbound 硬依赖是同版本的本体。构建时使用独立源码与资源集，`build/libs/` 中生成本体及八个可选附属 JAR。本页介绍其中的成长、冶金、兵装和联结，文件名分别以 `castbound-progression`、`castbound-metallurgy`、`castbound-arsenal` 和 `castbound-integration` 开头。[NeoForge ModDevGradle 多模组说明](https://github.com/neoforged/ModDevGradle/blob/main/README.md)
+四个附属分别安装在本体旁，客户端和服务端使用同一组合。每个附属只依赖本体，0.1.1 附属可配合 0.1.0 或 0.1.1 本体。构建时使用独立源码与资源集，`build/libs/` 中生成本体及八个可选附属 JAR。本页介绍其中的成长、冶金、兵装和联结，文件名分别以 `castbound-progression`、`castbound-metallurgy`、`castbound-arsenal` 和 `castbound-integration` 开头。[NeoForge ModDevGradle 多模组说明](https://github.com/neoforged/ModDevGradle/blob/main/README.md)
 
 ## 成长
+
+0.1.1 版手持训练手册潜行右键，可查看另一只手装备的等级、距升级还需的经验、当前专精熟练度和下一专精，不更改已选专精。满熟练度时有提示。
 
 有效采掘、近战命中、发射、穿戴护甲受到攻击和成功格挡为所用装备积累经验。经验、专精熟练度及已领成长奖励随装备保存，换件后继续使用对应装备的记录。
 
@@ -17,6 +19,8 @@ Classic 的成长附属从 1 级起步，上限 6 级，第 2、4、6 级各得�
 数据包可用 `data/<预设命名空间>/forgebound/progression_curves/<预设路径>.json` 覆盖 `equipment_curve`、`experience_growth`、`experience_scale`、`initial_level`、`max_level` 及 `modifier_levels`。服务器原有非默认首级经验和增量设置优先使用线性曲线，`usePresetGrowth=false` 可明确选用原 TOML 曲线。非默认等级上限、奖励间隔和固定战斗经验继续生效。[Iguana 的分器型经验计算](https://github.com/SlimeKnights/IguanaTweaksTConstruct/blob/06b6de90c4ffb49418d43ae9e049e5f49cbfe37b/src/main/java/iguanaman/iguanatweakstconstruct/leveling/LevelingLogic.java) · [一代附属默认配置](https://github.com/SlimeKnights/IguanaTweaksTConstruct/blob/06b6de90c4ffb49418d43ae9e049e5f49cbfe37b/src/main/java/iguanaman/iguanatweakstconstruct/reference/Config.java)
 
 ## 冶金
+
+0.1.1 版可以在高炉或精炼炉旁放比较器。只有成品槽计入信号强度，空槽为 0，满槽为 15，炉料和燃料不计入。
 
 高炉与精炼炉的出料槽被占满时保留当前进度，清空后仍需满足相应温度和燃料要求。换入另一种炉料或改变已保存的加工条件会重新计时。机械锻压机共用此批次校验。无法读回的在制记录会从头计时，保留实际库存。
 
@@ -49,6 +53,8 @@ Classic 的成长附属从 1 级起步，上限 6 级，第 2、4、6 级各得�
 
 ## 兵装
 
+手持兵装专精手册潜行右键预览专精及效果，普通右键完成训练。已训练的装备再次查看不消耗手册。防御训练适用于板甲和塔盾。
+
 | 装备 | 功能 |
 | --- | --- |
 | 守卫长戟 | 沿用四件式长柄装配，原生攻击距离属性增加 1.25 格 |
@@ -61,6 +67,8 @@ Classic 的成长附属从 1 级起步，上限 6 级，第 2、4、6 级各得�
 使用兵装专精手册训练另一手的装备，按装备类别授予近战、远程或防御专精，一件装备用一本。近战及远程专精分别增加实际攻击或投射物伤害，防御专精在穿戴重装时提供额外保护，也可增强塔盾推退。兵装沿用本体部件接口和图层。[Tinkers' Defense](https://github.com/KryptonCaptain/Tinkers-Defense/tree/a7ea7c80bff70096191fd772a0416aec15d41a69) · [Construct's Armory](https://github.com/illusivesoulworks/constructsarmory/tree/3622f5329853f30ca017c43de6b3f78219792497)
 
 ## 联结
+
+识别仪潜行右键只预览特性，普通右键才登记。通量电池配合另一只手的红石，普通右键消耗一份，潜行右键最多消耗四份。每份需要至少 250 FE 空间。
 
 材料识别仪提交另一手的物品，依据数据包的通用物品标签解析到已登记的 DME 材料。多个标签冲突时提示检查映射。识别仪也能给装备登记符合已装部件的材料特性。导电部件在有通量时提高挖掘速度，硬质部件提高适用近战装备伤害。更换触发特性的部件会使该登记失效。
 

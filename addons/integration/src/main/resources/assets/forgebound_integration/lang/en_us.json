@@ -38,8 +38,8 @@
   "forgebound_integration.trait.conductive": "Conductive · +10% digging speed while powered",
   "forgebound_integration.trait.hardened": "Hardened · +0.5 melee attack damage",
   "forgebound_integration.charge": "Charge %s / %s FE",
-  "forgebound_integration.cell_use": "Use with redstone in the other hand to charge, or with FE gear to transfer power. Install Flux at the station.",
-  "forgebound_integration.analyzer_use": "Use with material in the other hand to identify tags, or with gear to register part traits.",
+  "forgebound_integration.cell_use": "Use with redstone to charge. Sneak to use up to four at once. Use with FE gear to transfer energy.",
+  "forgebound_integration.analyzer_use": "Hold a material in the other hand to identify it. For gear, sneak to preview a trait or use normally to record it.",
   "tool.forgebound_integration.flux_pickaxe": "Flux Pickaxe",
   "part.forgebound_integration.flux_pickaxe_head": "Flux Pickaxe Head",
   "recipe.forgebound.modifier.forgebound_integration:thaumic_senses": "Thaumic Senses",
@@ -118,5 +118,9 @@
   "tag.item.forgebound_integration.wand_caps.base": "Basic Wand Caps",
   "tag.item.forgebound_integration.wand_caps.standard": "Standard Wand Caps",
   "tag.item.forgebound_integration.wand_caps.thaumium": "Thaumium Wand Caps",
-  "tag.item.forgebound_integration.wand_caps.void": "Voidmetal Wand Caps"
+  "tag.item.forgebound_integration.wand_caps.void": "Voidmetal Wand Caps",
+  "forgebound_integration.charged": "+%s FE · %s / %s FE",
+  "forgebound_integration.transferred": "Sent %s FE · %s / %s FE left",
+  "forgebound_integration.no_room": "Less than %s FE free. No redstone used.",
+  "forgebound_integration.trait_preview": "Preview · %s (%s)"
 }

@@ -20,5 +20,13 @@
   "part.forgebound_arsenal.reinforced_boots_plating": "Heavy Plate Boots Plating",
   "tool.forgebound_arsenal.heavy_boots": "Heavy Plate Boots",
   "part.forgebound_arsenal.tower_shield_core": "Tower Shield Core",
-  "tool.forgebound_arsenal.tower_shield": "Tower Shield"
+  "tool.forgebound_arsenal.tower_shield": "Tower Shield",
+  "forgebound_arsenal.manual_use": "Sneak and use to preview training for gear in the other hand. Normal use spends this manual.",
+  "forgebound_arsenal.unsupported": "Hold an eligible weapon, plate armor or tower shield in the other hand.",
+  "forgebound_arsenal.preview": "Preview · %s · %s",
+  "forgebound_arsenal.trained": "Already trained · %s · %s",
+  "forgebound_arsenal.bonus.melee": "Melee damage +%s%%",
+  "forgebound_arsenal.bonus.ranged": "Projectile damage +%s%%",
+  "forgebound_arsenal.bonus.armor": "Armor-affected damage −%s%% (does not stack)",
+  "forgebound_arsenal.bonus.shield": "Stronger pushback while crouching with a tower shield"
 }

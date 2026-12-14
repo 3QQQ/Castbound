@@ -68,7 +68,7 @@ Pack authors can define materials, stats, traits, equipment and recipes through 
 | **Expedition** | Climbing, gliding, surveying and exploration gear |
 | **Agriculture** | Farming tools, area harvesting and automatic replanting |
 
-The core includes the full workshop, smeltery and equipment system. Every add-on needs the matching core. Install any combination you like.
+The core includes the full workshop, smeltery and equipment system. Each add-on requires Castbound. Install any combination you like.
 
 ### Requirements
 
@@ -78,9 +78,9 @@ The core includes the full workshop, smeltery and equipment system. Every add-on
 - Optional JEI and EMI support for recipe lookup and station autofill
 - No installation of Tinkers’ Construct or Mantle required
 
-[Core JAR](https://github.com/3QQQ/Castbound/releases/download/v0.1.0/castbound-0.1.0.jar) · [Core and all eight add-ons](https://github.com/3QQQ/Castbound/releases/download/v0.1.0/castbound-1.21.1-0.1.0.zip)
+[Core JAR](https://github.com/3QQQ/Castbound/releases/download/v0.1.1/castbound-0.1.1.jar) · [Core and all eight add-ons](https://github.com/3QQQ/Castbound/releases/download/v0.1.1/castbound-1.21.1-0.1.1.zip)
 
-On CurseForge the main download is the core. To add a module, open Files, select Castbound 0.1.0 and look under Additional Files. Download the add-ons separately and place their JARs beside the core in the mods folder. Install the same files on the client and server.
+Each 0.1.1 add-on has its own CurseForge project. Search for the English name above with the Castbound prefix. The original 0.1.0 downloads remain under Additional Files on the 0.1.0 core page. **Update any installed add-ons first, or replace the whole set together.** Add-ons 0.1.1 work with core 0.1.0 and 0.1.1. Old add-ons require core 0.1.0. Keep one copy per module and use the same set on both sides.
 
 ### Your first workshop
 
@@ -164,9 +164,9 @@ On CurseForge the main download is the core. To add a module, open Files, select
 - 支持 JEI、EMI 配方查询与工位快速填充
 - 无需安装 Tinkers' Construct 或 Mantle
 
-[下载本体](https://github.com/3QQQ/Castbound/releases/download/v0.1.0/castbound-0.1.0.jar) · [本体及全部附属](https://github.com/3QQQ/Castbound/releases/download/v0.1.0/castbound-1.21.1-0.1.0.zip)
+[下载本体](https://github.com/3QQQ/Castbound/releases/download/v0.1.1/castbound-0.1.1.jar) · [本体及全部附属](https://github.com/3QQQ/Castbound/releases/download/v0.1.1/castbound-1.21.1-0.1.1.zip)
 
-CurseForge 主下载只含本体。在网页的 Files 中打开 Castbound 0.1.0，从 Additional Files 手动下载所需附属。将附属 JAR 与本体一起放进 mods 文件夹，客户端和服务端安装相同的文件。
+从 0.1.1 起，每个附属在 CurseForge 有独立项目。搜索 Castbound 和上表中的英文附属名即可找到对应页面。0.1.0 旧版仍保留在旧本体文件的 Additional Files 下。**先更新已装附属，或同时替换本体和附属。** 新附属支持本体 0.1.0 和 0.1.1，旧附属只支持 0.1.0。客户端和服务端保持一致，同一模块只留一个文件。
 
 用空白模板和纸合成第一册手册。在模板台制作一次模板即可解锁图案，之后在部件加工台选择图案、放入材料，就能再次制作对应部件。
 

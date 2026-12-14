@@ -59,6 +59,7 @@ public final class Progression {
     private static final ModConfigSpec CONFIG;
     private static final Supplier<DataComponentType<java.util.UUID>> LAUNCHER_ID = COMPONENTS.registerComponentType("launcher_id",
             builder -> builder.persistent(net.minecraft.core.UUIDUtil.CODEC).networkSynchronized(net.minecraft.core.UUIDUtil.STREAM_CODEC));
+    private static final int MASTERY = 4;
     private static final String SHOT_LAUNCHER = ID + ":launcher_id";
     private static final ModConfigSpec.BooleanValue USE_PRESET;
     private static final MaterialReload.Extension<GrowthCurve> CURVE = MaterialReload.registerData(
@@ -232,6 +233,8 @@ public final class Progression {
         stack.set(TRAINING.get(), new Training(xp, trained, awarded, current.focus, level, after.next()));
         if (level > before.level()) player.displayClientMessage(Component.translatable(ID + ".level_up",
                 stack.getHoverName(), level), true);
+        else if (current.practice < MASTERY && trained >= MASTERY)
+            player.displayClientMessage(Component.translatable(ID + ".mastered", focusName(current.focus)), true);
     }
 
     private static boolean suited(ItemStack tool, BlockState target) {
@@ -339,7 +342,37 @@ public final class Progression {
 
     private static boolean focused(ItemStack stack, Focus focus) {
         var state = get(stack);
-        return EquipmentContent.isWorkingGear(stack) && state.focus == focus && state.practice >= 4;
+        return EquipmentContent.isWorkingGear(stack) && state.focus == focus && state.practice >= MASTERY;
+    }
+
+    private static Component focusName(Focus focus) {
+        return Component.translatable(ID + ".focus." + focus.getSerializedName());
+    }
+
+    private static Focus nextFocus(ItemStack stack, Training state) {
+        var kind = EquipmentContent.gearKind(stack);
+        if (kind.isPlateArmor() || kind.isShield()) return Focus.DEFENSE;
+        return switch (state.focus) {
+            case NONE -> Focus.MINER;
+            case MINER -> Focus.COMBAT;
+            default -> Focus.NONE;
+        };
+    }
+
+    /** Inspect the effective curve without writing even a projected level to the stack. */
+    private static Component inspect(ServerLevel level, ItemStack stack) {
+        var state = projected(level, stack, get(stack));
+        int rank = displayedRank(state);
+        var progress = state.next > 0
+                ? Component.translatable(ID + ".remaining", Math.max(0, state.next - state.experience))
+                : Component.translatable(ID + ".cap");
+        var detail = Component.translatable(ID + ".inspect", rank, progress, focusName(state.focus));
+        if (rank == 0) return detail.append(Component.translatable(ID + ".locked"));
+        if (state.focus != Focus.NONE)
+            detail.append(Component.translatable(ID + ".practice", Math.min(MASTERY, state.practice), MASTERY));
+        var next = nextFocus(stack, state);
+        if (next != state.focus) detail.append(Component.translatable(ID + ".switch_to", focusName(next)));
+        return detail;
     }
 
     private static List<Component> information(ItemStack stack) {
@@ -348,7 +381,7 @@ public final class Progression {
         var value=reportedTraining(stack);
         var training=value==null? Training.EMPTY : value;
         var line = Component.translatable(ID + ".training", displayedRank(training), training.experience(), training.practice(),
-                Component.translatable(ID + ".focus." + training.focus().getSerializedName()));
+                focusName(training.focus()));
         return training.next > 0 ? List.of(line, Component.translatable(ID + ".next_level", training.next)) : List.of(line);
     }
 
@@ -366,17 +399,25 @@ public final class Progression {
         public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
             var manual = player.getItemInHand(hand);
             var stack = player.getItemInHand(hand == InteractionHand.MAIN_HAND ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND);
-            if (level instanceof ServerLevel server) project(server, stack);
-            if (!EquipmentContent.isWorkingGear(stack) || displayedRank(get(stack)) == 0)
+            if (!EquipmentContent.isWorkingGear(stack)) {
+                if (!level.isClientSide) player.displayClientMessage(Component.translatable(ID + ".manual_use"), true);
                 return InteractionResultHolder.fail(manual);
-            if (!level.isClientSide) {
+            }
+            if (player.isShiftKeyDown()) {
+                if (level instanceof ServerLevel server) player.displayClientMessage(inspect(server, stack), true);
+                return InteractionResultHolder.sidedSuccess(manual, level.isClientSide);
+            }
+            if (level instanceof ServerLevel server) {
+                project(server, stack);
                 var state = get(stack);
-                var kind = EquipmentContent.gearKind(stack);
-                Focus next = kind.isPlateArmor() || kind.isShield() ? Focus.DEFENSE
-                        : state.focus == Focus.NONE ? Focus.MINER : state.focus == Focus.MINER ? Focus.COMBAT : Focus.NONE;
+                if (displayedRank(state) == 0) {
+                    player.displayClientMessage(inspect(server, stack), true);
+                    return InteractionResultHolder.fail(manual);
+                }
+                Focus next = nextFocus(stack, state);
                 if (next != state.focus)
                     stack.set(TRAINING.get(), new Training(state.experience, 0, state.awarded, next, state.level, state.next));
-                player.displayClientMessage(Component.translatable(ID + ".focus." + next.getSerializedName()), true);
+                player.displayClientMessage(focusName(next), true);
             }
             return InteractionResultHolder.sidedSuccess(manual, level.isClientSide);
         }

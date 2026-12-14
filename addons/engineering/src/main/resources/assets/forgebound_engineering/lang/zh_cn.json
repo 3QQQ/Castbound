@@ -6,5 +6,7 @@
   "forgebound_engineering.buffer": "泵内缓冲 %s mB",
   "forgebound_engineering.press_details": "%s × %s · 持续供红石信号 %s 刻",
   "forgebound_engineering.press_die": "可重复使用的模具 %s",
-  "block.forgebound_engineering.continuous_casting": "连续铸造控制器"
+  "block.forgebound_engineering.continuous_casting": "连续铸造控制器",
+  "forgebound_engineering.output_signal": "比较器只读取成品槽，满槽输出 15 级信号。",
+  "forgebound_engineering.pump_signal": "比较器读取泵内暂存的液量。"
 }

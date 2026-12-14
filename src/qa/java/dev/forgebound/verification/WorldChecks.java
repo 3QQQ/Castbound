@@ -54,6 +54,7 @@ final class WorldChecks {
     final BlockPos bench, forge, storage, press, furnace;
     final Path dir;
     final Map<String,Object> result;
+    Component lastMessage;
 
     WorldChecks(MinecraftServer server, Path dir, Map<String,Object> result) throws Exception {
         this.dir = dir;
@@ -67,7 +68,12 @@ final class WorldChecks {
         furnace = press.south(2);
         level.getChunkAt(bench);
         var profile = new GameProfile(UUID.fromString("6c67cf47-b9a0-43e5-b77b-6425c71b1609"),"ForgeQA");
-        player = new ServerPlayer(server,level,profile,ClientInformation.createDefault());
+        player = new ServerPlayer(server,level,profile,ClientInformation.createDefault()) {
+            @Override public void displayClientMessage(Component component, boolean overlay) {
+                lastMessage = component;
+                super.displayClientMessage(component, overlay);
+            }
+        };
         player.connection = new FakePlayer(level,profile).connection;
         var channel = Connection.class.getDeclaredField("channel");
         channel.setAccessible(true);
@@ -85,8 +91,9 @@ final class WorldChecks {
                 .filter(name -> !name.isBlank()).map(name -> "forgebound_" + name).sorted().toList();
         check(installed.equals(expected), "Unexpected installed add-ons " + installed);
         String version = ModList.get().getModContainerById("forgebound").orElseThrow().getModInfo().getVersion().toString();
+        String addonVersion = System.getProperty("forgebound.qa.addonVersion", version);
         for (String name : installed) {
-            check(version.equals(ModList.get().getModContainerById(name).orElseThrow().getModInfo().getVersion().toString()),
+            check(addonVersion.equals(ModList.get().getModContainerById(name).orElseThrow().getModInfo().getVersion().toString()),
                     "Mismatched version for " + name);
         }
         place(bench, "forgebound:assembly_bench");
@@ -101,6 +108,7 @@ final class WorldChecks {
                     "Unexpected machine catalog for " + name);
         }
         result.put("core", version);
+        if (!installed.isEmpty()) result.put("addon_version", addonVersion);
         result.put("installed", installed);
         result.put("pickaxe", EquipmentContent.gearPartIds(enhanced).toString());
         result.put("modifiers", ForgeboundApi.modifiers(level, enhanced).toString());

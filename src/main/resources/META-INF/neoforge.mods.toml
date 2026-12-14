@@ -9,7 +9,7 @@ displayName = "Castbound / 铸魂"
 authors = "Forgebound Contributors"
 logoFile = "castbound.png"
 displayURL = "https://github.com/3QQQ/Castbound"
-description = "Build equipment from interchangeable parts. Melt metals, cast alloys and tune material properties with data packs."
+description = "A standalone workshop and smeltery in the style of Tinkers' Construct 1. Mix materials, cast parts and upgrade tools, weapons, armor and shields. All eight add-ons are optional."
 
 [[mixins]]
 config = "forgebound.mixins.json"

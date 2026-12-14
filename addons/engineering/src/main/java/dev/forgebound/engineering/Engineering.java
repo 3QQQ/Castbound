@@ -1,7 +1,9 @@
 package dev.forgebound.engineering;
 
 import dev.forgebound.api.v1.ForgeboundApi;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
@@ -17,6 +19,7 @@ import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
+import java.util.List;
 import java.util.function.Supplier;
 
 @Mod(Engineering.ID)
@@ -41,6 +44,8 @@ public final class Engineering {
     public Engineering(IEventBus bus) {
         ForgeboundApi.requireCompatible(1, 1);
         ForgeboundApi.registerWorkshopContent(ID, 50);
+        ForgeboundApi.registerEquipmentInformation(id("comparator"),
+                stack -> signalHint(BuiltInRegistries.ITEM.getKey(stack.getItem())), Engineering::signalHint);
         ITEMS.register("redstone_shutter", () -> new BlockItem(GATE.get(), new Item.Properties()));
         BLOCKS.register(bus);
         ITEMS.register(bus);
@@ -58,6 +63,16 @@ public final class Engineering {
 
     private static void capabilities(RegisterCapabilitiesEvent event) {
         event.registerBlockEntity(Capabilities.ItemHandler.BLOCK, ENTITY.get(), (machine, side) -> machine.itemPort());
+    }
+
+    private static List<Component> signalHint(ResourceLocation item) {
+        if (item == null || !ID.equals(item.getNamespace())) return List.of();
+        return switch (item.getPath()) {
+            case "metering_pump" -> List.of(Component.translatable(ID + ".pump_signal"));
+            case "mechanical_press", "continuous_casting", "casting_collector" ->
+                    List.of(Component.translatable(ID + ".output_signal"));
+            default -> List.of();
+        };
     }
 
     static ResourceLocation id(String path) { return ResourceLocation.fromNamespaceAndPath(ID, path); }

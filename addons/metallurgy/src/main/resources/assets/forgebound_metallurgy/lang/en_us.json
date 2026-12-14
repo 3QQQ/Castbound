@@ -48,5 +48,6 @@
   "fluid_type.forgebound_metallurgy.molten_cobalt_superalloy": "Molten Cobalt Superalloy",
   "block.forgebound_metallurgy.molten_cobalt_superalloy": "Molten Cobalt Superalloy",
   "item.forgebound_metallurgy.molten_cobalt_superalloy_bucket": "Molten Cobalt Superalloy Bucket",
-  "tag.fluid.forgebound_metallurgy.molten_cobalt_superalloy": "Molten Cobalt Superalloy"
+  "tag.fluid.forgebound_metallurgy.molten_cobalt_superalloy": "Molten Cobalt Superalloy",
+  "forgebound_metallurgy.output_signal": "A comparator reads only finished items in the output slot."
 }

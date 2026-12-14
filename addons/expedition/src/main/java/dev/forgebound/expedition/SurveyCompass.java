@@ -1,6 +1,7 @@
 package dev.forgebound.expedition;
 
 import java.util.List;
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.GlobalPos;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.InteractionHand;
@@ -32,9 +33,7 @@ final class SurveyCompass extends Item {
                 } else if (!point.dimension().equals(level.dimension())) {
                     message = coordinates(point);
                 } else {
-                    var current = player.blockPosition();
-                    long distance = Math.round(Math.hypot(point.pos().getX() - current.getX(), point.pos().getZ() - current.getZ()));
-                    message = Component.translatable(Expedition.ID + ".waypoint.distance", coordinates(point), distance);
+                    message = directions(point, player.blockPosition());
                 }
                 player.displayClientMessage(message, true);
             }
@@ -46,6 +45,24 @@ final class SurveyCompass extends Item {
     public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
         var point = stack.get(Expedition.WAYPOINT.get());
         tooltip.add(point == null ? Component.translatable(Expedition.ID + ".waypoint.empty") : coordinates(point));
+    }
+
+    private static final List<String> BEARINGS = List.of("north", "north_east", "east", "south_east",
+            "south", "south_west", "west", "north_west");
+
+    static Component directions(GlobalPos point, BlockPos current) {
+        var target = point.pos();
+        long dx = (long) target.getX() - current.getX();
+        long dz = (long) target.getZ() - current.getZ();
+        long dy = (long) target.getY() - current.getY();
+        String prefix = Expedition.ID + ".waypoint.";
+        if (dx == 0 && dz == 0 && dy == 0) return Component.translatable(prefix + "arrived", coordinates(point));
+        int octant = Math.floorMod(Math.round(Math.atan2(dx, -dz) * 4 / Math.PI), BEARINGS.size());
+        String direction = dx == 0 && dz == 0 ? "vertical" : BEARINGS.get(octant);
+        var altitude = dy == 0 ? Component.translatable(prefix + "level")
+                : Component.translatable(prefix + (dy > 0 ? "up" : "down"), Math.abs(dy));
+        return Component.translatable(prefix + "route", coordinates(point), Component.translatable(prefix + direction),
+                Math.round(Math.hypot(dx, dz)), altitude);
     }
 
     private static Component coordinates(GlobalPos point) {

@@ -48,5 +48,6 @@
   "fluid_type.forgebound_metallurgy.molten_cobalt_superalloy": "熔融钴基高温合金",
   "block.forgebound_metallurgy.molten_cobalt_superalloy": "熔融钴基高温合金",
   "item.forgebound_metallurgy.molten_cobalt_superalloy_bucket": "熔融钴基高温合金桶",
-  "tag.fluid.forgebound_metallurgy.molten_cobalt_superalloy": "熔融钴基高温合金"
+  "tag.fluid.forgebound_metallurgy.molten_cobalt_superalloy": "熔融钴基高温合金",
+  "forgebound_metallurgy.output_signal": "比较器只读取成品槽，满槽输出 15 级信号。"
 }

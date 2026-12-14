@@ -42,6 +42,11 @@ public final class ReleaseChecks {
             result.put("api", ForgeboundApi.version().toString());
             switch (stage) {
                 case "installation" -> new WorldChecks(server,dir,result).installation();
+                case "extensions" -> {
+                    var world = new WorldChecks(server, dir, result);
+                    world.installation();
+                    new ExtensionChecks(world).run();
+                }
                 case "nuggets" -> {
                     if (nuggets == null) nuggets = new NuggetChecks(new WorldChecks(server,dir,result));
                     if (!nuggets.advance()) return;

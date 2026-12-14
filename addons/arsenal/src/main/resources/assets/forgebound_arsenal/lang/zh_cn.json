@@ -20,5 +20,13 @@
   "part.forgebound_arsenal.reinforced_boots_plating": "重装靴子甲片",
   "tool.forgebound_arsenal.heavy_boots": "重装靴子",
   "part.forgebound_arsenal.tower_shield_core": "塔盾盾芯",
-  "tool.forgebound_arsenal.tower_shield": "塔盾"
+  "tool.forgebound_arsenal.tower_shield": "塔盾",
+  "forgebound_arsenal.manual_use": "潜行右键预览另一只手的装备专精，普通右键消耗手册完成训练。",
+  "forgebound_arsenal.unsupported": "请在另一只手装备适用的武器、板甲或塔盾。",
+  "forgebound_arsenal.preview": "预览 · %s · %s",
+  "forgebound_arsenal.trained": "已训练 · %s · %s",
+  "forgebound_arsenal.bonus.melee": "近战伤害 +%s%%",
+  "forgebound_arsenal.bonus.ranged": "投射物伤害 +%s%%",
+  "forgebound_arsenal.bonus.armor": "可由护甲减免的伤害 −%s%%（不叠加）",
+  "forgebound_arsenal.bonus.shield": "塔盾潜行格挡时增强推退效果"
 }

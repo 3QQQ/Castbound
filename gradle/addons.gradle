@@ -11,6 +11,17 @@ def officialAddons = [
 
 ext.forgeboundAddonSourceSets = officialAddons.keySet()
 
+def summaries = [
+    progression: 'Train equipment, inspect XP and practice, and specialize gear without losing your upgrades.',
+    metallurgy: 'Refine metal, make steel, control heat treatment and store layered liquids in deep tanks.',
+    arsenal: 'Build halberds, heavy crossbows, plate armor and tower shields. Preview equipment specializations.',
+    integration: 'Identify modded materials, check part traits and supply powered equipment with Forge Energy.',
+    engineering: 'Automate casting lines, pump molten metal, press parts and measure finished stock with comparators.',
+    arcana: 'Forge astral gold gear and recharge runes for night vision and healing.',
+    expedition: 'Navigate by compass bearings and height, climb cliffs, glide and explore underwater.',
+    agriculture: 'Train field tools to harvest rows or patches of ripe crops and replant each one.'
+]
+
 officialAddons.each { name, displayName ->
     def addon = sourceSets.create(name) {
         java.setSrcDirs(["addons/${name}/src/main/java"])
@@ -22,11 +33,14 @@ officialAddons.each { name, displayName ->
 
     tasks.named(addon.processResourcesTaskName, ProcessResources) {
         inputs.property 'modVersion', providers.gradleProperty('mod_version')
+        inputs.property 'addonMinCore', providers.gradleProperty('addon_min_core')
+        inputs.property 'summary', summaries[name]
         inputs.property 'addonId', "forgebound_${name}"
         inputs.property 'addonName', displayName
         filesMatching('META-INF/neoforge.mods.toml') {
             expand(modVersion: providers.gradleProperty('mod_version').get(),
-                addonId: "forgebound_${name}", addonName: displayName)
+                addonId: "forgebound_${name}", addonName: displayName,
+                addonMinCore: providers.gradleProperty('addon_min_core').get(), summary: summaries[name])
         }
     }
 

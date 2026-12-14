@@ -64,7 +64,8 @@ final class MetalStationBlock extends HorizontalMachineBlock {
     }
 
     @Override protected boolean hasAnalogOutputSignal(BlockState state) {
-        return kind == Kind.TANK || kind == Kind.CONTROLLER || kind == Kind.DRAIN;
+        return kind == Kind.TANK || kind == Kind.CONTROLLER || kind == Kind.DRAIN
+                || kind == Kind.TABLE || kind == Kind.BASIN;
     }
 
     @Override protected int getAnalogOutputSignal(BlockState state, Level level, BlockPos pos) {
@@ -72,6 +73,7 @@ final class MetalStationBlock extends HorizontalMachineBlock {
             case MetalTankBlockEntity tank -> MetalBlockEntity.liquidSignal(tank.tank.getFluidAmount(), tank.tank.getCapacity());
             case SmelteryBlockEntity smeltery -> smeltery.inputSignal();
             case SmelteryDrainBlockEntity drain -> drain.comparatorSignal();
+            case CastingBlockEntity casting -> casting.outputSignal();
             case null, default -> 0;
         };
     }
@@ -158,6 +160,8 @@ final class MetalStationBlock extends HorizontalMachineBlock {
     protected void onRemove(BlockState state, Level level, BlockPos pos, BlockState replacement, boolean moved) {
         if (kind == Kind.CONTROLLER) FoundryController.disconnectRemovedController(level, pos, state, replacement);
         super.onRemove(state, level, pos, replacement, moved);
+        if ((kind == Kind.TABLE || kind == Kind.BASIN) && !state.is(replacement.getBlock()))
+            level.updateNeighbourForOutputSignal(pos, this);
     }
 
     @Override

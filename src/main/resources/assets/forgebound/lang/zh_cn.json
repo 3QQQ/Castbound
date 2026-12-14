@@ -3452,7 +3452,7 @@
   "guide.forgebound.book.smelting.topic.melter.title": "搭小型熔炉",
   "guide.forgebound.book.smelting.topic.melter.body": "用空焦黑量槽合成小型熔炉。炉下放装有岩浆的焦黑储罐，炉侧安装浇注口，浇注口下方放浇铸台。",
   "guide.forgebound.book.smelting.topic.casting_table.title": "选浇铸台还是浇铸盆",
-  "guide.forgebound.book.smelting.topic.casting_table.body": "在浇注口下放一张浇铸台。把锭或粒放上去，浇一锭铝黄铜或两锭金，冷却后拿起模具，样件还在台上。再放回模具浇金属。一锭的液量能浇九粒。要浇整块就换用浇铸盆。",
+  "guide.forgebound.book.smelting.topic.casting_table.body": "把锭或粒放在浇铸台上，浇一锭铝黄铜或两锭金。冷却后取下铸模，收回样件。一锭金属能浇九粒，浇整块就用浇铸盆。给台或盆接上比较器，成品冷却后才会发出信号。",
   "guide.forgebound.book.smelting.topic.controller.title": "制作冶炼炉控制器",
   "guide.forgebound.book.smelting.topic.controller.body": "控制器只在炉体结构成型后提供输入槽和液层界面。装好控制器、燃料储罐和面向炉外的排液口。",
   "guide.forgebound.book.smelting.topic.building.title": "搭建三乘三冶炼炉",
