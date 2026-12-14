@@ -59,14 +59,14 @@ Pack authors can define materials, stats, traits, equipment and recipes through 
 
 | Add-on | What it adds |
 | --- | --- |
-| **Progression** | Equipment experience, levels, specializations and extra modifier slots |
-| **Metallurgy** | Steelmaking, metal refining, heat and surface treatments, and deep tanks |
-| **Arsenal** | Additional weapons, heavy armor, tower shields and equipment specializations |
-| **Integration** | Cross-mod material support, powered equipment and energy storage |
-| **Engineering** | Mechanical presses, fluid transfer, continuous casting and automation |
-| **Arcana** | Magical materials, soul forging, runes and mana |
-| **Expedition** | Climbing, gliding, surveying and exploration gear |
-| **Agriculture** | Farming tools, area harvesting and automatic replanting |
+| [**Progression**](https://www.curseforge.com/minecraft/mc-mods/castbound-progression) | Equipment experience, levels, specializations and extra modifier slots |
+| [**Metallurgy**](https://www.curseforge.com/minecraft/mc-mods/castbound-metallurgy) | Steelmaking, metal refining, heat and surface treatments, and deep tanks |
+| [**Arsenal**](https://www.curseforge.com/minecraft/mc-mods/castbound-arsenal) | Additional weapons, heavy armor, tower shields and equipment specializations |
+| [**Integration**](https://www.curseforge.com/minecraft/mc-mods/castbound-integration) | Cross-mod material support, powered equipment and energy storage |
+| [**Engineering**](https://www.curseforge.com/minecraft/mc-mods/castbound-engineering) | Mechanical presses, fluid transfer, continuous casting and automation |
+| [**Arcana**](https://www.curseforge.com/minecraft/mc-mods/castbound-arcana) | Magical materials, soul forging, runes and mana |
+| [**Expedition**](https://www.curseforge.com/minecraft/mc-mods/castbound-expedition) | Climbing, gliding, surveying and exploration gear |
+| [**Agriculture**](https://www.curseforge.com/minecraft/mc-mods/castbound-agriculture) | Farming tools, area harvesting and automatic replanting |
 
 The core includes the full workshop, smeltery and equipment system. Each add-on requires Castbound. Install any combination you like.
 
@@ -80,7 +80,7 @@ The core includes the full workshop, smeltery and equipment system. Each add-on 
 
 [Core JAR](https://github.com/3QQQ/Castbound/releases/download/v0.1.1/castbound-0.1.1.jar) · [Core and all eight add-ons](https://github.com/3QQQ/Castbound/releases/download/v0.1.1/castbound-1.21.1-0.1.1.zip)
 
-Each 0.1.1 add-on has its own CurseForge project. Search for the English name above with the Castbound prefix. The original 0.1.0 downloads remain under Additional Files on the 0.1.0 core page. **Update any installed add-ons first, or replace the whole set together.** Add-ons 0.1.1 work with core 0.1.0 and 0.1.1. Old add-ons require core 0.1.0. Keep one copy per module and use the same set on both sides.
+Each 0.1.1 add-on has its own CurseForge project. Use the linked names above. Each page becomes available when CurseForge approves it. The original 0.1.0 downloads remain under Additional Files on the 0.1.0 core page. **Update any installed add-ons first, or replace the whole set together.** Add-ons 0.1.1 work with core 0.1.0 and 0.1.1. Old add-ons require core 0.1.0. Keep one copy per module and use the same set on both sides.
 
 ### Your first workshop
 
@@ -143,14 +143,14 @@ Each 0.1.1 add-on has its own CurseForge project. Search for the English name ab
 
 | 附属 | 扩展内容 |
 | --- | --- |
-| **成长 · Progression** | 装备经验、等级成长、技能专精与额外强化槽 |
-| **冶金 · Metallurgy** | 高炉炼钢、金属精炼、热处理、表面处理与深层储罐 |
-| **兵装 · Arsenal** | 扩展武器、重型护甲、塔盾与装备专精 |
-| **联结 · Integration** | 跨模组材料联动、通量装备与能量系统 |
-| **机械 · Engineering** | 机械锻压、流体输送、连续铸造与自动化生产 |
-| **奥术 · Arcana** | 魔法材料、灵魂锻造、符文与魔力系统 |
-| **远行 · Expedition** | 攀岩、滑翔、测绘与探索装备 |
-| **农艺 · Agriculture** | 农业工具、范围收获与自动补种 |
+| [**成长 · Progression**](https://www.curseforge.com/minecraft/mc-mods/castbound-progression) | 装备经验、等级成长、技能专精与额外强化槽 |
+| [**冶金 · Metallurgy**](https://www.curseforge.com/minecraft/mc-mods/castbound-metallurgy) | 高炉炼钢、金属精炼、热处理、表面处理与深层储罐 |
+| [**兵装 · Arsenal**](https://www.curseforge.com/minecraft/mc-mods/castbound-arsenal) | 扩展武器、重型护甲、塔盾与装备专精 |
+| [**联结 · Integration**](https://www.curseforge.com/minecraft/mc-mods/castbound-integration) | 跨模组材料联动、通量装备与能量系统 |
+| [**机械 · Engineering**](https://www.curseforge.com/minecraft/mc-mods/castbound-engineering) | 机械锻压、流体输送、连续铸造与自动化生产 |
+| [**奥术 · Arcana**](https://www.curseforge.com/minecraft/mc-mods/castbound-arcana) | 魔法材料、灵魂锻造、符文与魔力系统 |
+| [**远行 · Expedition**](https://www.curseforge.com/minecraft/mc-mods/castbound-expedition) | 攀岩、滑翔、测绘与探索装备 |
+| [**农艺 · Agriculture**](https://www.curseforge.com/minecraft/mc-mods/castbound-agriculture) | 农业工具、范围收获与自动补种 |
 
 所有附属均可按需独立安装，本体已经包含完整的基础工匠玩法。
 
@@ -166,7 +166,7 @@ Each 0.1.1 add-on has its own CurseForge project. Search for the English name ab
 
 [下载本体](https://github.com/3QQQ/Castbound/releases/download/v0.1.1/castbound-0.1.1.jar) · [本体及全部附属](https://github.com/3QQQ/Castbound/releases/download/v0.1.1/castbound-1.21.1-0.1.1.zip)
 
-从 0.1.1 起，每个附属在 CurseForge 有独立项目。搜索 Castbound 和上表中的英文附属名即可找到对应页面。0.1.0 旧版仍保留在旧本体文件的 Additional Files 下。**先更新已装附属，或同时替换本体和附属。** 新附属支持本体 0.1.0 和 0.1.1，旧附属只支持 0.1.0。客户端和服务端保持一致，同一模块只留一个文件。
+从 0.1.1 起，每个附属在 CurseForge 有独立项目。点击上表的附属名可前往对应页面，各项目通过审核后开放。0.1.0 旧版仍保留在旧本体文件的 Additional Files 下。**先更新已装附属，或同时替换本体和附属。** 新附属支持本体 0.1.0 和 0.1.1，旧附属只支持 0.1.0。客户端和服务端保持一致，同一模块只留一个文件。
 
 用空白模板和纸合成第一册手册。在模板台制作一次模板即可解锁图案，之后在部件加工台选择图案、放入材料，就能再次制作对应部件。
 
