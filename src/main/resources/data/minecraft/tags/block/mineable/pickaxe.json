@@ -21,6 +21,12 @@
     "forgebound:casting_table",
     "forgebound:casting_basin",
     "forgebound:seared_faucet",
-    "forgebound:casting_channel"
+    "forgebound:casting_channel",
+    "forgebound_engineering:redstone_shutter",
+    "forgebound_engineering:metering_pump",
+    "forgebound_engineering:casting_collector",
+    "forgebound_engineering:mechanical_press",
+    "forgebound_engineering:continuous_casting",
+    "forgebound_arcana:soul_forge"
   ]
 }

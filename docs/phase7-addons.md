@@ -1,6 +1,6 @@
-# Phase 7 首批附属
+# 成长、冶金、兵装与联结
 
-四个附属分别安装在本体旁，客户端和服务端使用同一组合。每个附属只依赖本体，0.1.1 附属可配合 0.1.0 或 0.1.1 本体。构建时使用独立源码与资源集，`build/libs/` 中生成本体及八个可选附属 JAR。本页介绍其中的成长、冶金、兵装和联结，文件名分别以 `castbound-progression`、`castbound-metallurgy`、`castbound-arsenal` 和 `castbound-integration` 开头。[NeoForge ModDevGradle 多模组说明](https://github.com/neoforged/ModDevGradle/blob/main/README.md)
+自 0.1.2 起，兵装和联结随本体加载。成长和冶金可以分别选装，也可同时安装。运行 `gradlew.bat build` 后，`build/libs/` 中的本体、`castbound-progression` 和 `castbound-metallurgy` 即为完整组合。客户端与服务端使用同一组合，旧档请先查阅[升级指南](INSTALL.md)。
 
 ## 成长
 
@@ -62,7 +62,7 @@ Classic 的成长附属从 1 级起步，上限 6 级，第 2、4、6 级各得�
 | 重装板甲 | 四个部位各有加厚甲片，沿用现有内衬、装备槽和维修流程 |
 | 塔盾 | 576 mB 铁液浇在塔盾盾芯上，潜行格挡近战时推退攻击者 |
 
-长戟头、重弩臂、四种重装甲片沿用对应普通部件作嵌件，按原配方的铁量覆铸。旅行者木盾芯用盾芯模板及一根橡木原木加工，覆铸 576 mB 铁液得到塔盾芯，再覆铸 576 mB 铁液成盾。普通橡木盾芯仍可直接覆铸 432 mB 铁液制作板盾。通量镐头的电路安装属于联结附属，使用已铸铜头、红石和铁锭。
+长戟头、重弩臂、四种重装甲片沿用对应普通部件作嵌件，按原配方的铁量覆铸。旅行者木盾芯用盾芯模板及一根橡木原木加工，覆铸 576 mB 铁液得到塔盾芯，再覆铸 576 mB 铁液成盾。普通橡木盾芯仍可直接覆铸 432 mB 铁液制作板盾。通量镐头的电路安装由本体联结功能提供，使用已铸铜头、红石和铁锭。
 
 使用兵装专精手册训练另一手的装备，按装备类别授予近战、远程或防御专精，一件装备用一本。近战及远程专精分别增加实际攻击或投射物伤害，防御专精在穿戴重装时提供额外保护，也可增强塔盾推退。兵装沿用本体部件接口和图层。[Tinkers' Defense](https://github.com/KryptonCaptain/Tinkers-Defense/tree/a7ea7c80bff70096191fd772a0416aec15d41a69) · [Construct's Armory](https://github.com/illusivesoulworks/constructsarmory/tree/3622f5329853f30ca017c43de6b3f78219792497)
 
@@ -76,7 +76,7 @@ Classic 的成长附属从 1 级起步，上限 6 级，第 2、4、6 级各得�
 
 联结附带锡、青铜、铝和钴的通用标签熔融配方，并排除相同的本体锭配方输入。材料别名由 `data/<namespace>/forgebound_integration/material_aliases/*.json` 定义，字段包括 `item_tag`、`material`、`part_materials` 和 `trait`。这些通用标签和能力供安装的模组接入。[PlusTiC](https://github.com/TeamDman/PlusTiC/tree/107f2b7196961b87b7a4db559ff0c703b68067a9) · [Silent Gear](https://github.com/SilentChaos512/Silent-Gear/tree/aa936c3ec4d54ccec0fad178488b60fae0243543)
 
-## 验收
+## 合并前的独立附属验收记录
 
 同一批构建产物分别放入五个隔离专服的 `mods/` 目录。四种单附属组合分别通过成长采掘、冶金炉温与产物、兵装装配与发射、联结材料识别及通量消耗。在全装组合中，高炉钢锭进入现有钢部件配方并可由识别仪查询。成长逻辑在飞镖触发升级后仍可拾回对应弹药，保留经验与新增强化槽。外部材料的配方入口用隔离测试标签模拟提供者。
 

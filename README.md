@@ -55,20 +55,25 @@ Castbound recognizes supported materials from other mods and connects them to pa
 
 Pack authors can define materials, stats, traits, equipment and recipes through data packs. Custom rules take priority over the defaults.
 
-### Eight optional add-ons
+### Included in the core since 0.1.2
+
+| Workshop feature | What you can do |
+| --- | --- |
+| **Arsenal** | Additional weapons, heavy armor, tower shields and equipment specializations |
+| **Integration** | Cross-mod material support, powered equipment and energy storage |
+| **Engineering** | Mechanical presses, fluid transfer, continuous casting and automation |
+| **Arcana** | Magical materials, soul forging, runes and mana |
+| **Expedition** | Climbing, gliding, surveying and exploration gear |
+| **Agriculture** | Farming tools, area harvesting and automatic replanting |
+
+### Two optional add-ons
 
 | Add-on | What it adds |
 | --- | --- |
 | [**Progression**](https://www.curseforge.com/minecraft/mc-mods/castbound-progression) | Equipment experience, levels, specializations and extra modifier slots |
 | [**Metallurgy**](https://www.curseforge.com/minecraft/mc-mods/castbound-metallurgy) | Steelmaking, metal refining, heat and surface treatments, and deep tanks |
-| [**Arsenal**](https://www.curseforge.com/minecraft/mc-mods/castbound-arsenal) | Additional weapons, heavy armor, tower shields and equipment specializations |
-| [**Integration**](https://www.curseforge.com/minecraft/mc-mods/castbound-integration) | Cross-mod material support, powered equipment and energy storage |
-| [**Engineering**](https://www.curseforge.com/minecraft/mc-mods/castbound-engineering) | Mechanical presses, fluid transfer, continuous casting and automation |
-| [**Arcana**](https://www.curseforge.com/minecraft/mc-mods/castbound-arcana) | Magical materials, soul forging, runes and mana |
-| [**Expedition**](https://www.curseforge.com/minecraft/mc-mods/castbound-expedition) | Climbing, gliding, surveying and exploration gear |
-| [**Agriculture**](https://www.curseforge.com/minecraft/mc-mods/castbound-agriculture) | Farming tools, area harvesting and automatic replanting |
 
-The core includes the full workshop, smeltery and equipment system. Each add-on requires Castbound. Install any combination you like.
+Each add-on requires Castbound. You can install either one or both.
 
 ### Requirements
 
@@ -78,9 +83,9 @@ The core includes the full workshop, smeltery and equipment system. Each add-on 
 - Optional JEI and EMI support for recipe lookup and station autofill
 - No installation of Tinkers’ Construct or Mantle required
 
-[Core JAR](https://github.com/3QQQ/Castbound/releases/download/v0.1.1/castbound-0.1.1.jar) · [Core and all eight add-ons](https://github.com/3QQQ/Castbound/releases/download/v0.1.1/castbound-1.21.1-0.1.1.zip)
+[Downloads by version](https://github.com/3QQQ/Castbound/releases) · [Installation and migration](docs/INSTALL.md)
 
-Each 0.1.1 add-on has its own CurseForge project. Use the linked names above. Each page becomes available when CurseForge approves it. The original 0.1.0 downloads remain under Additional Files on the 0.1.0 core page. **Update any installed add-ons first, or replace the whole set together.** Add-ons 0.1.1 work with core 0.1.0 and 0.1.1. Old add-ons require core 0.1.0. Keep one copy per module and use the same set on both sides.
+**Upgrading to 0.1.2** — Back up your world. Remove the six old standalone JARs listed above under core features. Replace the core and any installed Progression or Metallurgy JARs together on both client and server. A complete installation now has three JARs.
 
 ### Your first workshop
 
@@ -139,22 +144,25 @@ Each 0.1.1 add-on has its own CurseForge project. Use the linked names above. Ea
 
 整合包作者也可以通过数据包自定义材料、属性、词条、装备和生产配方。自定义配置始终优先于默认规则。
 
-### 八个可选附属
+### 0.1.2 起随本体提供的功能
+
+| 功能 | 玩法 |
+| --- | --- |
+| **兵装 · Arsenal** | 扩展武器、重型护甲、塔盾与装备专精 |
+| **联结 · Integration** | 跨模组材料联动、通量装备与能量系统 |
+| **机械 · Engineering** | 机械锻压、流体输送、连续铸造与自动化生产 |
+| **奥术 · Arcana** | 魔法材料、灵魂锻造、符文与魔力系统 |
+| **远行 · Expedition** | 攀岩、滑翔、测绘与探索装备 |
+| **农艺 · Agriculture** | 农业工具、范围收获与自动补种 |
+
+### 两个可选附属
 
 | 附属 | 扩展内容 |
 | --- | --- |
 | [**成长 · Progression**](https://www.curseforge.com/minecraft/mc-mods/castbound-progression) | 装备经验、等级成长、技能专精与额外强化槽 |
 | [**冶金 · Metallurgy**](https://www.curseforge.com/minecraft/mc-mods/castbound-metallurgy) | 高炉炼钢、金属精炼、热处理、表面处理与深层储罐 |
-| [**兵装 · Arsenal**](https://www.curseforge.com/minecraft/mc-mods/castbound-arsenal) | 扩展武器、重型护甲、塔盾与装备专精 |
-| [**联结 · Integration**](https://www.curseforge.com/minecraft/mc-mods/castbound-integration) | 跨模组材料联动、通量装备与能量系统 |
-| [**机械 · Engineering**](https://www.curseforge.com/minecraft/mc-mods/castbound-engineering) | 机械锻压、流体输送、连续铸造与自动化生产 |
-| [**奥术 · Arcana**](https://www.curseforge.com/minecraft/mc-mods/castbound-arcana) | 魔法材料、灵魂锻造、符文与魔力系统 |
-| [**远行 · Expedition**](https://www.curseforge.com/minecraft/mc-mods/castbound-expedition) | 攀岩、滑翔、测绘与探索装备 |
-| [**农艺 · Agriculture**](https://www.curseforge.com/minecraft/mc-mods/castbound-agriculture) | 农业工具、范围收获与自动补种 |
 
-所有附属均可按需独立安装，本体已经包含完整的基础工匠玩法。
-
-[成长、冶金、兵装、联结](docs/phase7-addons.md) · [机械、奥术、远行、农艺](docs/phase9-addons.md)
+成长和冶金各自依赖铸魂本体，可以单独选装，也可同时安装。
 
 ### 安装要求
 
@@ -164,9 +172,9 @@ Each 0.1.1 add-on has its own CurseForge project. Use the linked names above. Ea
 - 支持 JEI、EMI 配方查询与工位快速填充
 - 无需安装 Tinkers' Construct 或 Mantle
 
-[下载本体](https://github.com/3QQQ/Castbound/releases/download/v0.1.1/castbound-0.1.1.jar) · [本体及全部附属](https://github.com/3QQQ/Castbound/releases/download/v0.1.1/castbound-1.21.1-0.1.1.zip)
+[各版本下载](https://github.com/3QQQ/Castbound/releases) · [安装和旧档升级](docs/INSTALL.md)
 
-从 0.1.1 起，每个附属在 CurseForge 有独立项目。点击上表的附属名可前往对应页面，各项目通过审核后开放。0.1.0 旧版仍保留在旧本体文件的 Additional Files 下。**先更新已装附属，或同时替换本体和附属。** 新附属支持本体 0.1.0 和 0.1.1，旧附属只支持 0.1.0。客户端和服务端保持一致，同一模块只留一个文件。
+**升级到 0.1.2 前先备份存档。** 移出兵装、联结、机械、奥术、远行、农艺的旧独立文件。客户端和服务端同时更换本体及已安装的成长、冶金。全套共三个 JAR。
 
 用空白模板和纸合成第一册手册。在模板台制作一次模板即可解锁图案，之后在部件加工台选择图案、放入材料，就能再次制作对应部件。
 
@@ -182,7 +190,7 @@ Use JDK 21. The first build downloads the NeoForge toolchain and dependencies. O
 ./gradlew build runtimeBundle sdkBundle sourceBundle
 ```
 
-Individual runtime JARs are in `build/libs/`. The runtime ZIP, developer SDK and source ZIP are in `build/distributions/`. Run `./gradlew runClient` or the **Castbound Client** configuration in IntelliJ IDEA for the development client with all eight add-ons. The separate `qaJar` task is for [disposable server checks](docs/dedicated-checks.md) only.
+Individual runtime JARs are in `build/libs/`. The runtime ZIP, developer SDK and source ZIP are in `build/distributions/`. Run `./gradlew runClient` or the **Castbound Client** configuration in IntelliJ IDEA for the development client with both optional add-ons. The first development install moves the six obsolete unversioned JARs to `run/retired-dev-addons/` after checking their filenames and mod IDs. The separate `qaJar` task is for [disposable server checks](docs/dedicated-checks.md) only.
 
 ## Compatibility and development
 

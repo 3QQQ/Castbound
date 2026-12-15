@@ -20,7 +20,6 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.CropBlock;
 import net.minecraft.world.level.block.FarmBlock;
 import net.minecraft.world.phys.BlockHitResult;
-import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.fluids.FluidStack;
 import net.neoforged.neoforge.fluids.capability.templates.FluidTank;
@@ -67,8 +66,15 @@ final class ExtensionChecks {
         if (loaded("agriculture")) farm();
     }
 
+    /** Use the installed version's normal actions to write all six former component types. */
+    List<ItemStack> legacySamples() {
+        var trained = discipline();
+        var linked = cell();
+        return List.of(trained, linked.get(0), linked.get(1), rune(), compass(), farm());
+    }
+
     private static boolean loaded(String name) {
-        return ModList.get().isLoaded("forgebound_" + name);
+        return ForgeboundApi.workshopNamespaces().contains("forgebound_" + name);
     }
 
     private void equip(ItemStack main, ItemStack other, boolean sneak) {
@@ -129,7 +135,7 @@ final class ExtensionChecks {
         w.result.put("progression", Map.of("level", progress.level(), "xp", progress.experience(), "focus", progress.focus()));
     }
 
-    private void discipline() {
+    private ItemStack discipline() {
         player.setShiftKeyDown(false);
         var blade = w.build(ToolKind.BROADSWORD, "copper_sword_blade", "oak_pickaxe_handle", "copper_wide_guard");
         var manual = item("forgebound_arsenal:field_manual");
@@ -149,6 +155,7 @@ final class ExtensionChecks {
         message("arsenal.trained");
         check(!replacement.isEmpty() && ItemStack.matches(blade, trained), "Duplicate training");
         w.result.put("arsenal", "preview, train once, inspect trained weapon");
+        return trained;
     }
 
     private IItemHandler items(BlockPos pos, Direction face) {
@@ -239,7 +246,7 @@ final class ExtensionChecks {
         w.result.put("engineering", "press, collector, caster, pump");
     }
 
-    private void cell() {
+    private List<ItemStack> cell() {
         var battery = item("forgebound_integration:flux_cell");
         var redstone = new ItemStack(Items.REDSTONE, 12);
         equip(battery, redstone, false);
@@ -267,9 +274,10 @@ final class ExtensionChecks {
         use();
         check(!ItemStack.matches(before, gear), "No trait applied");
         w.result.put("integration", "250 / 1000 FE, capacity guard, trait preview");
+        return List.of(battery.copy(), gear.copy());
     }
 
-    private void rune() {
+    private ItemStack rune() {
         var tool = pick();
         w.place(point, "forgebound_arcana:soul_forge");
         w.move(point);
@@ -289,9 +297,10 @@ final class ExtensionChecks {
                 new BlockHitResult(point.getCenter(), Direction.UP, point, false));
         check(powder.getCount() == 2 && ItemStack.matches(full, tool), "Wasted dust or overfilled");
         w.result.put("arcana", "one dust, four dust, no overflow");
+        return full;
     }
 
-    private void compass() {
+    private ItemStack compass() {
         var compass = item("forgebound_expedition:survey_compass");
         w.move(point);
         equip(compass, ItemStack.EMPTY, true);
@@ -311,9 +320,10 @@ final class ExtensionChecks {
         }
         check(ItemStack.matches(stored, compass), "Waypoint changed while reading");
         w.result.put("expedition", "eight bearings, vertical alignment, elevation, arrival");
+        return stored;
     }
 
-    private void farm() {
+    private ItemStack farm() {
         player.setShiftKeyDown(false);
         var catalog = ForgeboundApi.catalog(level);
         var head = catalog.partStack(ResourceLocation.parse("forgebound_agriculture:field_hoe_head")).orElseThrow();
@@ -340,6 +350,7 @@ final class ExtensionChecks {
         check(((Number)message("agriculture.collected")[0]).intValue()==2 && age(point.east())==2 && age(point.west())==0,
                 "Harvested unripe neighbor");
         w.result.put("agriculture", "four harvests, both row directions, immature crop preserved");
+        return hoe.copy();
     }
 
     private void plant(BlockPos p, int age) {

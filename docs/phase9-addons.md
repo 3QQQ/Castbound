@@ -1,6 +1,6 @@
-# Phase 9 后续附属
+# 机械、奥术、远行与农艺
 
-面向 Minecraft 1.21.1、NeoForge 21.1.264 和 Java 21。运行 `gradlew.bat build`，在 `build/libs/` 取得本体和八个可选附属 JAR。保留同一批构建的本体，按需把 `castbound-engineering`、`castbound-arcana`、`castbound-expedition`、`castbound-agriculture` 装入客户端及专服的 `mods`。四个附属可分别运行，也可一起安装。
+自 0.1.2 起，这四组玩法都随本体加载。客户端和服务端只需安装本体即可使用。旧世界升级时请移出相应的四个独立 JAR，保留原有配置、物品和方块 ID。详见[安装与升级](INSTALL.md)。
 
 ## 机械
 
@@ -47,6 +47,6 @@
 
 自带小麦、胡萝卜、马铃薯、甜菜根和下界疣。安装农夫乐事后可收割卷心菜和洋葱。其他具有单方块整数生长阶段的作物可用数据包登记在 `data/<命名空间>/forgebound_agriculture/crops/<规则名>.json`，配置 `block` 和 `seed`。可选字段 `age_property` 默认为 `age`，`mature_age` 默认为该属性的最大值，`replanted_age` 默认为 0，`optional` 可让规则在作物所属模组缺席时跳过。[农夫乐事作物注册](https://github.com/vectorwing/FarmersDelight/blob/1.21/src/main/java/vectorwing/farmersdelight/common/registry/ModBlocks.java)
 
-## 验收
+## 合并前的独立附属验收记录
 
 同批发布 JAR 在专服中完成四种单附属安装和四附属全装，使用自动测试玩家执行核心玩法。全装时额外用机械流体泵把星辉金液输送至本体浇铸台，由收集器取出星辉金锭。农艺与农夫乐事 1.3.4 同装后验证了卷心菜和洋葱的收割、掉落与补种。全装客户端启动并核对了物品模型、部件图层资源和星辉金液贴图。

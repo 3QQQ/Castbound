@@ -1,25 +1,27 @@
-# Castbound 0.1.1
+# Castbound 0.1.2
 
 Minecraft Java 1.21.1 · NeoForge 21.1.264–21.1.x · Java 21
 
-## Installation
-
-**Existing 0.1.0 worlds** — Replace each installed 0.1.0 add-on first, or update the whole set together. Version 0.1.1 of each add-on supports core 0.1.0 and 0.1.1. Old add-ons only load with core 0.1.0. Do not leave both copies in the mods folder. The registry IDs are unchanged.
-
-1. Close Minecraft and stop the server. Back up the world and configuration before upgrading.
-2. Extract the runtime ZIP. Copy `mods/castbound-0.1.1.jar` into the instance's `mods` folder. For the full set copy the eight other JARs from that folder as well. The ZIP itself, SDK, source and testing JARs do not go into `mods`.
-3. Keep the same versions and add-ons on the client and server. No version of Tinkers’ Construct is required. JEI and EMI are optional. Install the dependencies specified by your recipe viewer. JEI 19.76.1.478, for example, also requires Mezz Config.
-4. When upgrading a Forgebound development build, replace the old core and add-ons. The internal mod ID remains `forgebound`. Keep your data packs, server configuration and saved worlds. Avoid loading two mods that use the same ID.
-5. Start the game and check **Castbound** in the Mods screen. Paper and a blank pattern make the first manual.
+| File / 文件 | Use / 用途 |
+| --- | --- |
+| `castbound-0.1.2.jar` | Required core / 必装本体，包含兵装、联结、机械、奥术、远行、农艺 |
+| `castbound-progression-0.1.2.jar` | Optional / 成长，装备经验、等级与专精 |
+| `castbound-metallurgy-0.1.2.jar` | Optional / 冶金，高炉、精炼、热处理与深层储罐 |
 
 ## 安装与升级
 
-**从 0.1.0 升级时，先替换已装附属，或一次更换全套。** 旧附属只支持本体 0.1.0。新附属支持本体 0.1.0 和 0.1.1。每个模块只保留一个版本，既有注册 ID 不变。
+1. 关闭客户端和服务端，先备份存档、配置和原有模组。升级旧世界时先在副本中确认。
+2. **从 0.1.0、0.1.1 或开发版升级**时，将旧本体和铸魂旧附属移出 `mods`。兵装、联结、机械、奥术、远行和农艺已经在本体中，移出的六个旧文件不要装回。对应名称为 `arsenal`、`integration`、`engineering`、`arcana`、`expedition`、`agriculture`，开发版前缀可能为 `forgebound-`。
+3. 解压运行包，按上表把所需的 JAR 放入实例的 `mods`。**旧档用过成长或冶金时，一并换上对应的 0.1.2 文件**，旧文件不支持新版核心。全装共三个 JAR。客户端与服务端保持一致。源码、SDK、运行包 ZIP 和测试 JAR 均不要直接放入 `mods`。
+4. 无需安装匠魂或 Mantle。JEI、EMI 按需安装，并配齐各自的依赖。在模组列表查找 Castbound，创造栏查找「铸魂」。纸和空白模板可合成第一本手册。
+5. 本体 ID 仍是 `forgebound`。保留原存档、数据包和配置。物品、方块、配方和数据组件沿用原命名空间。旧脚本若检测独立模组是否加载，请改为检查本体和具体条目。例如机械锻压机仍叫 `forgebound_engineering:mechanical_press`，但 `forgebound_engineering` 不再是独立模组。不要批量替换物品 ID。
 
-1. 使用 Java 21、Minecraft Java 1.21.1 和 NeoForge 21.1.264 或更新的 21.1 系列版本。先备份存档与配置。
-2. 解压运行包，将 `mods` 下的 `castbound-0.1.1.jar` 放入实例的 `mods`。全装再放入另外八个同版附属。不要把整个压缩包、源码、SDK 或测试 JAR 放入游戏。
-3. 客户端与服务端使用相同的本体、附属和版本。JEI 与 EMI 按需安装，并配齐所选版本要求的依赖。例如 JEI 19.76.1.478 还需要 Mezz Config。无需安装匠魂或 Mantle。
-4. 从开发版更新时，替换原来的 Forgebound 本体及附属文件。保留存档、数据包、`forgebound` 配置和注册 ID。避免新旧 JAR 同装。旧世界用过的附属应一同更新，以免对应方块缺失。
-5. 在模组列表中查找 Castbound，在创造栏中查找「铸魂」。用空白模板和纸合成首册手册。
+## Installation and upgrades
+
+1. Close the client and server. Back up the world, configuration and mods. Test the upgrade on a copy first.
+2. **Upgrading from 0.1.0, 0.1.1 or a development build** — Move the old core and all old Castbound add-ons out of `mods`. Arsenal, Integration, Engineering, Arcana, Expedition and Agriculture are now part of the core. Leave those six old JARs out. Older development builds used a `forgebound-` prefix.
+3. Extract the runtime archive and copy the required JARs from the table into `mods` on both sides. **If your world used Progression or Metallurgy, upgrade each one to 0.1.2 with the core.** Their older JARs will prevent startup. A full installation contains three files. Keep the ZIP, SDK, sources and QA JAR out of `mods`.
+4. Castbound runs without Tinkers’ Construct or Mantle. JEI and EMI are optional and require their own dependencies. Check for Castbound in the Mods screen. Paper and a blank pattern make the first manual.
+5. Keep your worlds, configuration and data packs. The core ID is still `forgebound`. Items, blocks, recipes and saved components retain their original namespaces. Scripts checking for the six former mod IDs should check the core and the relevant registry entry instead. For example, the press is still `forgebound_engineering:mechanical_press`, even though `forgebound_engineering` is no longer a separate mod.
 
 [Project and issues](https://github.com/3QQQ/Castbound)

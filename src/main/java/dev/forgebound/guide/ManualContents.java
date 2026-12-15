@@ -132,8 +132,19 @@ final class ManualContents {
             topic("instructions_in_world", "material_sample", material("c11000_annealed"), part("copper_pickaxe_head")),
             topic("advanced_metallurgy", "forgebound_metallurgy:high_oven forgebound_metallurgy:refining_furnace forgebound_metallurgy:deep_tank_controller",
                     recipe("forgebound_metallurgy:high_oven"), recipe("forgebound_metallurgy:refining_furnace"), recipe("forgebound_metallurgy:deep_tank_controller")),
-            topic("automation", "forgebound_engineering:metering_pump forgebound_engineering:casting_collector forgebound_engineering:mechanical_press",
-                    recipe("forgebound_engineering:metering_pump"), recipe("forgebound_engineering:casting_collector"), recipe("forgebound_engineering:mechanical_press")),
+            topic("automation", "forgebound_engineering:metering_pump forgebound_engineering:casting_collector forgebound_engineering:mechanical_press forgebound_engineering:continuous_casting",
+                    recipe("forgebound_engineering:metering_pump"), recipe("forgebound_engineering:casting_collector"), recipe("forgebound_engineering:mechanical_press"),
+                    recipe("forgebound_engineering:continuous_casting")),
+            topic("specialization", "forgebound_arsenal:field_manual",
+                    recipe("forgebound_arsenal:field_manual"), recipe("forgebound_arsenal:assembly/halberd"), recipe("forgebound_arsenal:casting_tower_shield")),
+            topic("flux", "forgebound_integration:material_analyzer forgebound_integration:flux_cell minecraft:redstone",
+                    recipe("forgebound_integration:material_analyzer"), recipe("forgebound_integration:flux_cell"), recipe("forgebound_integration:assembly/flux_pickaxe")),
+            topic("runes", "forgebound_arcana:soul_forge forgebound_arcana:resonance_rune forgebound_arcana:mana_dust",
+                    recipe("forgebound_arcana:soul_forge"), recipe("forgebound_arcana:resonance_rune"), recipe("forgebound_arcana:mana_dust")),
+            topic("survey", "forgebound_expedition:survey_compass forgebound_expedition:climbing_boots forgebound_expedition:travel_glider",
+                    recipe("forgebound_expedition:survey_compass"), recipe("forgebound_expedition:climbing_boots"), recipe("forgebound_expedition:travel_glider")),
+            topic("harvesting", "minecraft:iron_hoe minecraft:carrot minecraft:wheat",
+                    recipe("forgebound_agriculture:assembly/field_hoe"), recipe("forgebound_agriculture:assembly/harvest_sickle"), recipe("forgebound_agriculture:field_hoe_head")),
             card("start_again", "encyclopedia", recipe("weaponry_manual")));
 
     private static final Set<GuideData.Key> CARDS = Arrays.stream(GuideData.Volume.values())

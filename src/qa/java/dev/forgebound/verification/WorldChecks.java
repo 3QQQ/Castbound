@@ -91,6 +91,16 @@ final class WorldChecks {
                 .filter(name -> !name.isBlank()).map(name -> "forgebound_" + name).sorted().toList();
         check(installed.equals(expected), "Unexpected installed add-ons " + installed);
         String version = ModList.get().getModContainerById("forgebound").orElseThrow().getModInfo().getVersion().toString();
+        var namespaces = ForgeboundApi.workshopNamespaces();
+        if (Boolean.getBoolean("forgebound.qa.merged")) {
+            check(namespaces.contains("forgebound") && namespaces.containsAll(installed), "Incomplete workshop registry");
+            for (var name : List.of("arsenal", "integration", "engineering", "arcana", "expedition", "agriculture")) {
+                String ns = "forgebound_" + name;
+                check(!installed.contains(ns) && namespaces.contains(ns), "Expected built-in content for " + ns);
+            }
+            check(namespaces.size() == 7 + installed.size(), "Unexpected workshop provider " + namespaces);
+            result.put("workshop_namespaces", namespaces);
+        }
         String addonVersion = System.getProperty("forgebound.qa.addonVersion", version);
         for (String name : installed) {
             check(addonVersion.equals(ModList.get().getModContainerById(name).orElseThrow().getModInfo().getVersion().toString()),
@@ -104,7 +114,7 @@ final class WorldChecks {
                 "Stock assembly or upgrade failed");
         var machines = ForgeboundApi.machineProcesses(level);
         for (String name : List.of("forgebound_engineering", "forgebound_metallurgy")) {
-            check(machines.stream().anyMatch(p -> name.equals(p.recipe().getNamespace())) == installed.contains(name),
+            check(machines.stream().anyMatch(p -> name.equals(p.recipe().getNamespace())) == namespaces.contains(name),
                     "Unexpected machine catalog for " + name);
         }
         result.put("core", version);
@@ -150,9 +160,44 @@ final class WorldChecks {
         oven.setItem(1,new ItemStack(Items.COAL_BLOCK));
         for (int n=0; n<150 && saved(furnace).getInt("work")<11; n++) tick(furnace,1);
         check(saved(furnace).getInt("work")==11 && oven.getItem(2).isEmpty(), "Missing heating batch");
+        if (Boolean.getBoolean("forgebound.qa.mergeMigration")) {
+            var samples = new ExtensionChecks(this).legacySamples();
+            for (int i = 0; i < samples.size(); i++) {
+                archive.setItem(8 + i, samples.get(i));
+                NbtIo.writeCompressed((CompoundTag) samples.get(i).save(level.registryAccess()), dir.resolve("merged-" + i + ".nbt"));
+            }
+            verifyMerged(archive);
+        }
         result.put("press_progress",13);
         result.put("furnace_work",11);
         result.put("apotheosis",ModList.get().isLoaded("apotheosis"));
+    }
+
+    private void verifyMerged(Container archive) throws Exception {
+        if (!Boolean.getBoolean("forgebound.qa.mergeMigration")) return;
+        var keys = List.of("forgebound_arsenal:discipline", "forgebound_integration:charge",
+                "forgebound_integration:material_trait", "forgebound_arcana:rune_mana",
+                "forgebound_expedition:waypoint", "forgebound_agriculture:crop_practice");
+        for (int i = 0; i < keys.size(); i++) {
+            var key = keys.get(i);
+            var original = NbtIo.readCompressed(dir.resolve("merged-" + i + ".nbt"), NbtAccounter.unlimitedHeap());
+            var actual = archive.getItem(8 + i);
+            check(!actual.isEmpty(), "Missing legacy stack for " + key);
+            var restored = (CompoundTag) actual.save(level.registryAccess());
+            check(original.getCompound("components").contains(key)
+                    && original.getCompound("components").get(key).equals(restored.getCompound("components").get(key)),
+                    "Lost legacy component " + key);
+            // Opening the barrel stamps older tools with the current stat schema.
+            // Compare every persisted field and permit only this newly added marker.
+            String revision = "forgebound:attack_speed_revision";
+            if (!original.getCompound("components").contains(revision)
+                    && restored.getCompound("components").getInt(revision) > 0) {
+                restored.getCompound("components").remove(revision);
+                result.put("stat_revision_added", key);
+            }
+            check(original.equals(restored), "Changed persisted stack for " + key + " " + original + " -> " + restored);
+        }
+        result.put("legacy_components", keys);
     }
 
     private void store(Container archive,int slot,ItemStack gear,int wear) throws Exception {
@@ -192,6 +237,7 @@ final class WorldChecks {
 
     void restore() throws Exception {
         var archive=openArchive();
+        verifyMerged(archive);
         var preserved=new LinkedHashMap<String,Object>();
         for(int i=0;i<5;i++) {
             var stack=archive.getItem(i);
@@ -263,6 +309,7 @@ final class WorldChecks {
 
     void confirm() throws Exception {
         var archive=openArchive();
+        verifyMerged(archive);
         for(int i=0;i<5;i++) compare(read("after",i),archive.getItem(i),true);
         if (ModList.get().isLoaded("apotheosis")) AffixChecks.verify(archive.getItem(0));
         var port=machine();

@@ -189,7 +189,11 @@ public final class CastboundAddonIcons {
         for(int i=0;i<NAMES.length;i++){
             String name=NAMES[i];
             var img=new CastboundAddonIcons().render(i);
-            ImageIO.write(img,"png",new File("addons/"+name+"/src/main/resources/forgebound_"+name+".png"));
+            var root = switch (name) {
+                case "progression", "metallurgy" -> "addons/" + name + "/";
+                default -> "";
+            };
+            ImageIO.write(img,"png",new File(root+"src/main/resources/forgebound_"+name+".png"));
             sheet.drawImage(img,i%4*200,i/4*200,200,200,null);
         }
         sheet.dispose();

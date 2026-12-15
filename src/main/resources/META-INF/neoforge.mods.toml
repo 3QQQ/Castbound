@@ -9,10 +9,13 @@ displayName = "Castbound / 铸魂"
 authors = "Forgebound Contributors"
 logoFile = "castbound.png"
 displayURL = "https://github.com/3QQQ/Castbound"
-description = "A standalone workshop and smeltery in the style of Tinkers' Construct 1. Mix materials, cast parts and upgrade tools, weapons, armor and shields. All eight add-ons are optional."
+description = "A standalone workshop and smeltery in the style of Tinkers' Construct 1. Mix materials, cast parts and upgrade tools, weapons, armor and shields. Includes the arsenal, cross-mod integration, machines, runes, exploration gear and farming tools. Progression and Metallurgy are optional."
 
 [[mixins]]
 config = "forgebound.mixins.json"
+
+[[mixins]]
+config = "forgebound_integration.mixins.json"
 
 [[dependencies.forgebound]]
 modId = "neoforge"
@@ -27,3 +30,52 @@ type = "required"
 versionRange = "[1.21.1]"
 ordering = "NONE"
 side = "BOTH"
+
+# Prevent two copies of the same content from loading on an upgraded instance.
+[[dependencies.forgebound]]
+modId = "forgebound_arsenal"
+type = "incompatible"
+versionRange = "[0,)"
+ordering = "NONE"
+side = "BOTH"
+reason = "Castbound now includes Arsenal. Remove the old standalone Arsenal JAR."
+
+[[dependencies.forgebound]]
+modId = "forgebound_integration"
+type = "incompatible"
+versionRange = "[0,)"
+ordering = "NONE"
+side = "BOTH"
+reason = "Castbound now includes Integration. Remove the old standalone Integration JAR."
+
+[[dependencies.forgebound]]
+modId = "forgebound_engineering"
+type = "incompatible"
+versionRange = "[0,)"
+ordering = "NONE"
+side = "BOTH"
+reason = "Castbound now includes Engineering. Remove the old standalone Engineering JAR."
+
+[[dependencies.forgebound]]
+modId = "forgebound_arcana"
+type = "incompatible"
+versionRange = "[0,)"
+ordering = "NONE"
+side = "BOTH"
+reason = "Castbound now includes Arcana. Remove the old standalone Arcana JAR."
+
+[[dependencies.forgebound]]
+modId = "forgebound_expedition"
+type = "incompatible"
+versionRange = "[0,)"
+ordering = "NONE"
+side = "BOTH"
+reason = "Castbound now includes Expedition. Remove the old standalone Expedition JAR."
+
+[[dependencies.forgebound]]
+modId = "forgebound_agriculture"
+type = "incompatible"
+versionRange = "[0,)"
+ordering = "NONE"
+side = "BOTH"
+reason = "Castbound now includes Agriculture. Remove the old standalone Agriculture JAR."

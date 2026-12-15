@@ -42,6 +42,7 @@ public final class ReleaseChecks {
             result.put("api", ForgeboundApi.version().toString());
             switch (stage) {
                 case "installation" -> new WorldChecks(server,dir,result).installation();
+                case "merged_catalog" -> CatalogChecks.verifyMerged(server, result);
                 case "extensions" -> {
                     var world = new WorldChecks(server, dir, result);
                     world.installation();

@@ -1,6 +1,12 @@
 package dev.forgebound;
 
 import com.mojang.logging.LogUtils;
+import dev.forgebound.agriculture.Agriculture;
+import dev.forgebound.arcana.Arcana;
+import dev.forgebound.arsenal.Arsenal;
+import dev.forgebound.engineering.Engineering;
+import dev.forgebound.expedition.Expedition;
+import dev.forgebound.integration.Integration;
 import dev.forgebound.api.v1.CoreApi;
 import dev.forgebound.api.v1.ForgeboundApi;
 import dev.forgebound.compat.BuiltInCompatibilityPacks;
@@ -39,6 +45,13 @@ public final class Forgebound {
         modBus.addListener(BrowserSync::register);
         if (ModList.get().isLoaded("theoneprobe")) modBus.addListener(ForgeboundProbePlugin::enqueue);
         CoreApi.initialize();
+        // Keep the historical resource namespaces while sharing a single mod container.
+        Arsenal.register(modBus);
+        Integration.register(modBus);
+        Engineering.register(modBus);
+        Arcana.register(modBus);
+        Expedition.register(modBus);
+        Agriculture.register(modBus);
         modBus.addListener(MaterialSync::register);
         // Acquisition reads optional mods' effective shelf stats, fish species and biome rules.
         NeoForge.EVENT_BUS.addListener(net.neoforged.bus.api.EventPriority.LOWEST, MaterialReload::register);

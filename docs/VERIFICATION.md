@@ -1,3 +1,18 @@
+# Castbound 0.1.2 verification
+
+The desktop client was not started for this update. The following checks ran on isolated Minecraft 1.21.1 dedicated servers with Java 21. See [test setup](dedicated-checks.md).
+
+| Scenario | Observed result |
+| --- | --- |
+| NeoForge 21.1.264, core alone, each optional add-on separately, and both | All six built-in features loaded in each run. The stock machine catalog had 40 processes without Metallurgy and 50 with it. |
+| Existing 0.1.0 or 0.1.1 core with both 0.1.2 optional add-ons | Progression and Metallurgy loaded on both earlier cores. |
+| Mixed versions | NeoForge blocked the six retired 0.1.1 add-ons at pre-loading. It also blocked old 0.1.1 Progression and Metallurgy on core 0.1.2. |
+| Nine 0.1.1 files replaced by three 0.1.2 files | Verified five pieces of equipment, a part swap, repair and a second upgrade. The press and refinery finished each batch once. Checked saved state again after a second restart. |
+| Saved specialization, charge, trait, rune mana, waypoint and farming practice | All six persisted on the original items. Opening the container added the current stat revision marker to a legacy hoe. |
+| Core and a separate NeoForge 21.1.265 pack sample | All 19 links across the six workshop notes resolved in each server index. Checked the merged mining and battery tags. The Ars Nouveau shield recipe appeared only in the sample with Ars Nouveau 5.13.5. |
+
+本轮在专服核对旧存档的九包转三包、选装组合、六类数据组件及在制批次。另用 121 个外部模组文件、新生魔艺和水星样本脚本验证服务端配方与手册目录。该样本需要 NeoForge 21.1.265。未覆盖客户端排版、其他第三方脚本对旧模组加载状态的判断或整包生存流程。以下为历史版本的记录。
+
 # Castbound 0.1.1 verification
 
 Dedicated-server tests used the packaged NeoForge 21.1.264 JARs for Minecraft 1.21.1 and Java 21. They covered the core by itself, the core plus each add-on, all eight together, and all eight new add-ons on the published 0.1.0 core. In each run only the selected modules were present. See [test setup](dedicated-checks.md).

@@ -1,10 +1,10 @@
 # 美术资源及许可证记录
 
-[0.1.1 资源清单](ASSETS.csv)列出 2,576 份随源码提供的贴图及动画参数，以及构建时从模板生成的 1,381 张装备贴图。每行保留 SHA-256、署名、许可、上游路径或项目内模板和处理方式。对多处使用相同文件的情形，按字节相同的参考文件列出一个来源。生成图的来源指向上游模板在本仓库的位置。实际许可原文随 JAR 一起分发，详见[第三方说明](../THIRD_PARTY_NOTICES.md)。
+[0.1.2 资源清单](ASSETS.csv)列出 2,576 份随源码提供的贴图及动画参数，以及构建时从模板生成的 1,381 张装备贴图。每行保留 SHA-256、署名、许可、上游路径或项目内模板和处理方式。对多处使用相同文件的情形，按字节相同的参考文件列出一个来源。生成图的来源指向上游模板在本仓库的位置。实际许可原文随 JAR 一起分发，详见[第三方说明](../THIRD_PARTY_NOTICES.md)。
 
-The [0.1.1 inventory](ASSETS.csv) includes source artwork, animation metadata and generated equipment textures. For identical files the source column identifies one matching reference. Generated rows point back to their templates. See the [credits and license notices](../THIRD_PARTY_NOTICES.md) for the upstream projects and license texts.
+The [0.1.2 inventory](ASSETS.csv) includes source artwork, animation metadata and generated equipment textures. For identical files the source column identifies one matching reference. Generated rows point back to their templates. See the [credits and license notices](../THIRD_PARTY_NOTICES.md) for the upstream projects and license texts.
 
-八个附属使用独立图标，像素图案由 [CastboundAddonIcons.java](../tools/CastboundAddonIcons.java) 生成，随项目按 MIT 许可分发。
+成长、冶金的独立图标和随本体保留的六个旧模块图标均由 [CastboundAddonIcons.java](../tools/CastboundAddonIcons.java) 生成，随项目按 MIT 许可分发。
 
 下文保留各批次的核对记录与参考链接。候选资源并非全部随正式包分发。
 

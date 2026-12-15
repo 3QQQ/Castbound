@@ -12,6 +12,11 @@ import dev.forgebound.material.MaterialReload;
 import io.netty.buffer.Unpooled;
 import net.minecraft.network.RegistryFriendlyByteBuf;
 import net.minecraft.network.codec.StreamCodec;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.TagKey;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.ItemStack;
@@ -235,6 +240,49 @@ final class CatalogChecks {
         var method=BrowserSync.class.getDeclaredMethod("bundle",MinecraftServer.class,UUID.class);
         method.setAccessible(true);
         return (List<?>)get(method.invoke(null,server,revision),"chunks");
+    }
+
+    /** Resolve each integrated notebook link through the actual server catalog. */
+    static void verifyMerged(MinecraftServer server, Map<String,Object> report) throws Exception {
+        var blocks = List.of("forgebound:seared_faucet", "forgebound_engineering:metering_pump",
+                "forgebound_engineering:casting_collector", "forgebound_engineering:mechanical_press",
+                "forgebound_engineering:continuous_casting", "forgebound_engineering:redstone_shutter",
+                "forgebound_arcana:soul_forge");
+        for (var block : blocks) check(BuiltInRegistries.BLOCK.get(ResourceLocation.parse(block))
+                .defaultBlockState().is(BlockTags.MINEABLE_WITH_PICKAXE), "Missing pickaxe tag for " + block);
+        check(WorldChecks.item("forgebound_integration:flux_cell").is(TagKey.create(Registries.ITEM,
+                ResourceLocation.parse("forgebound:modifiers/flux_batteries"))), "Missing flux cell tag");
+        report.put("pickaxe_tag", blocks);
+        report.put("flux_battery", true);
+
+        var catalog = guide(server);
+        var entries = (List<?>)get(get(catalog, "index"), "entries");
+        var keys = new HashSet<>();
+        for (var entry : entries) keys.add(get(entry, "key"));
+        var volume = Class.forName("dev.forgebound.guide.GuideData$Volume").getDeclaredField("NOTES");
+        volume.setAccessible(true);
+        var topics = Class.forName("dev.forgebound.guide.ManualContents").getDeclaredMethod("topics", volume.getType());
+        topics.setAccessible(true);
+        var included = Set.of("automation", "specialization", "flux", "runes", "survey", "harvesting");
+        var links = new TreeMap<String,Integer>();
+        var missing = new ArrayList<>();
+        for (var topic : (List<?>)topics.invoke(null, volume.get(null))) {
+            String name = (String)get(topic, "id");
+            if (!included.contains(name)) continue;
+            for (var icon : (List<?>)get(topic, "icons"))
+                check(BuiltInRegistries.ITEM.containsKey((ResourceLocation)icon), "Unknown notebook item " + icon);
+            var refs = (List<?>)get(topic, "references");
+            for (var ref : refs) if (!keys.contains(ref)) missing.add(ref);
+            links.put(name, refs.size());
+        }
+        check(missing.isEmpty(), "Missing notebook links " + missing);
+        check(links.keySet().equals(included) && !links.containsValue(0), "Missing notebook pages " + links);
+        report.put("guide_entries", entries.size());
+        report.put("notebook_links", links);
+        var ars = net.neoforged.fml.ModList.get().isLoaded("ars_nouveau");
+        var shield = ResourceLocation.parse("forgebound_integration:trait_upgrades/ars_enchanter_shield");
+        check(server.getRecipeManager().byKey(shield).isPresent() == ars, "Incorrect Ars Nouveau pack activation");
+        report.put("ars_shield_recipe", ars);
     }
 
     private static Object guide(MinecraftServer server)throws Exception {

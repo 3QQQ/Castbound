@@ -63,7 +63,7 @@ public record PartRecipe(ToolPattern pattern, Ingredient material, int inputUnit
 
     public static boolean allowsCastStock(ResourceManager resources, ResourceLocation recipeId) {
         // An explicit pack recipe can deliberately give a cast part another forming route.
-        return resources.getResource(RECIPE_FILES.idToFile(recipeId)).stream()
+        return !recipeId.getNamespace().equals(Forgebound.MOD_ID) || resources.getResource(RECIPE_FILES.idToFile(recipeId)).stream()
                 .noneMatch(resource -> resource.sourcePackId().equals("mod/" + Forgebound.MOD_ID));
     }
 

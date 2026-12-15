@@ -315,14 +315,15 @@ public final class MaterialReload implements PreparableReloadListener {
         var partFiles = FileToIdConverter.json("forgebound/tool_parts");
         var builtInPlates = new java.util.LinkedHashSet<ResourceLocation>();
         new TreeMap<>(parts).forEach((id, part) -> {
-            if (part.role() == ToolPartDefinition.Role.PLATE && manager.getResourceStack(partFiles.idToFile(id)).stream()
+            if (id.getNamespace().equals(Forgebound.MOD_ID) && part.role() == ToolPartDefinition.Role.PLATE
+                    && manager.getResourceStack(partFiles.idToFile(id)).stream()
                     .anyMatch(resource -> resource.sourcePackId().equals(modPack))) {
                 builtInPlates.add(part.model());
             }
         });
         var profiles = workshopProfiles(manager);
         var defaults = WorkshopDefaults.generate(catalog, profiles, tools, parts, BuiltInRegistries.ITEM::containsKey,
-                id -> toolEntries.get(id).pack().equals(modPack), builtInPlates);
+                id -> coreTemplate(id, toolEntries.get(id).pack()), builtInPlates);
         var boltProfiles = new TreeMap<ResourceLocation, BoltCastingDefaults.Profile>();
         loadDirectory(manager, "bolt_casting", BoltCastingDefaults.Profile.CODEC, Map.of())
                 .forEach((id, entry) -> boltProfiles.put(id, entry.data()));
@@ -529,6 +530,12 @@ public final class MaterialReload implements PreparableReloadListener {
         return toolDefinitions(loadDirectory(manager, "tool_definitions", ToolDefinition.CODEC, Map.of()), Map.of(), Map.of());
     }
 
+    // The core JAR now owns several resource namespaces. Only original templates
+    // receive global defaults. Keep the other definitions' authored stats and slots.
+    private static boolean coreTemplate(ResourceLocation id, String source) {
+        return id.getNamespace().equals(Forgebound.MOD_ID) && source.equals("mod/" + Forgebound.MOD_ID);
+    }
+
     private static Map<ResourceLocation, ToolDefinition> toolDefinitions(Map<ResourceLocation, Entry<ToolDefinition>> entries,
                                                                         Map<ResourceLocation, Integer> timing,
                                                                         Map<ResourceLocation, dev.forgebound.equipment.ClassicAttack> damage) {
@@ -536,7 +543,7 @@ public final class MaterialReload implements PreparableReloadListener {
         entries.forEach((id, entry) -> {
             var definition = entry.data();
             // A pack-authored tool definition owns its attack speed. Generated tools inherit the selected template.
-            if (entry.pack().equals("mod/" + Forgebound.MOD_ID))
+            if (coreTemplate(id, entry.pack()))
                 definition = definition.withPresetCombat(timing.get(definition.kind().typeId()), damage.get(definition.kind().typeId()));
             tools.put(id, definition);
         });

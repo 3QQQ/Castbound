@@ -1,3 +1,16 @@
+# Castbound 0.1.2
+
+**Upgrade the core and any installed Progression and Metallurgy add-ons together.** Back up the world and remove the previous Castbound JARs on both client and server before installing this set.
+
+- Arsenal, Integration, Engineering, Arcana, Expedition and Agriculture now ship in the core. A full install uses three JARs. Installing the six old standalone files alongside this core will prevent startup.
+- Existing equipment, blocks, recipes and saved components keep their IDs. For pack scripts, check the relevant registry entry instead of looking for the former six mods.
+- The workshop notes link to each of the six features, with examples for training, charging, runes, surveying and harvesting.
+- Progression and Metallurgy 0.1.2 support core 0.1.0 through 0.1.2. [Upgrade guide](docs/INSTALL.md)
+
+**请先备份存档，移出旧文件，客户端与服务端同步更新。** 兵装、联结、机械、奥术、远行、农艺已随本体提供，切勿再装六个旧独立包。已使用的成长、冶金也须换成 0.1.2。全套由九个文件减至三个。
+
+物品、方块、配方和存档数据沿用原 ID。整合包脚本请按实际注册条目判断功能是否存在。《工匠札记》补充专精、通量、符文、测绘和收割用法，并可查阅连续铸造配方。
+
 # Castbound 0.1.1
 
 **Upgrade all installed add-ons before replacing the 0.1.0 core.** The 0.1.1 add-ons accept Castbound 0.1.0 or 0.1.1. The older 0.1.0 add-ons require the old core. Keep one JAR per module and the same selection on both sides. Old saves keep their item and block IDs.

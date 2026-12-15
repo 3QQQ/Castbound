@@ -2,6 +2,10 @@
 
 Castbound API v1 面向 Minecraft 1.21.1、NeoForge 21.1.264 和 Java 21。SDK 公开面以 `forgebound-api-1.5.0.jar` 内的 `dev.forgebound.api.v1` 公共类型为准。本体提供同一 API 的运行时实现。主版本内保留已发布的类型及方法语义，新增能力走次版本，不兼容修改走新的主版本及包名。
 
+## 0.1.2 的模组与注册 ID
+
+兵装、联结、机械、奥术、远行和农艺由 `forgebound` 注册，仍使用 `forgebound_arsenal`、`forgebound_integration`、`forgebound_engineering`、`forgebound_arcana`、`forgebound_expedition`、`forgebound_agriculture` 命名空间。Java 附属可查 `ForgeboundApi.workshopNamespaces()`，或查询目标注册表。脚本和数据包若曾按这六个独立模组 ID 判断是否加载，请改用目标物品或方块存在性条件。要求新版才可用的依赖可声明 `forgebound` 版本下限为 0.1.2。旧数据包的文件路径和覆盖键都保留。成长和冶金仍是独立模组。
+
 ## 独立 Java 附属
 
 解压 SDK 后，`repository/` 提供本版的 Maven 依赖，`examples/java-addon/` 是带 Gradle Wrapper 的独立工程。在工程目录运行 `gradlew.bat build` 或 `./gradlew build`。生产 JAR 位于该工程的 `build/libs/`。依赖声明使用 `compileOnly "dev.forgebound:forgebound-api:1.5.0"`。如果仓库移到了别处，可传 `-PforgeboundSdkRepo=<本地仓库路径>`。
@@ -215,7 +219,7 @@ Java 附属以相同 ID 注册 `EquipmentListener`，在 `tryPayForRepair` 中�
 
 经典工位前置规则也可设置 `requires_active`。例如在装备定义的 `classic_modifiers.rules.redstone` 下写入 `{"requires":{"forgebound:mending_moss":2},"requires_active":true}`，红石需要当前生效的二级修补苔藓。工位、JEI／EMI 放料和拆除共用此校验。省略该字段时按已装等级核对，已付经典强化的属性继续按其存档进度计算。
 
-安装联结附属后，数据包可用 `forgebound_integration/worn_attributes` 将已穿戴的护甲词条接到外部模组的原生属性。条目以 `trait` 为覆盖键，`modifiers` 定义每级贡献的 `attribute`、`amount` 和 `operation`。运行时累加当前穿戴装备的有效词条等级，由属性所属模组执行后续玩法。
+数据包可用 `forgebound_integration/worn_attributes` 将已穿戴的护甲词条接到外部模组的原生属性。条目以 `trait` 为覆盖键，`modifiers` 定义每级贡献的 `attribute`、`amount` 和 `operation`。运行时累加当前穿戴装备的有效词条等级，由属性所属模组执行后续玩法。
 
 用 `slots` 可以限制计入的穿戴槽位。选项包括 `head`、`chest`、`legs` 和 `feet`。省略时四个槽位都参与计算。
 
@@ -484,7 +488,7 @@ Productive Metalworks 的熔炼通过 `heat_supply` 指定液体数据映射 `fu
 
 装有 KubeJS 的整合包也可向同一数据格式生成配方。SDK 的 `tools/kubejs/server_scripts/` 附有可选脚本。启用前面的陶瓷数据包后，把脚本复制到服务端的 `kubejs/server_scripts/`。脚本注册 `kubejs:forgebound_white_ceramic_head`。用铲模板和一块白色陶瓦可在部件加工台制作陶瓷铲头。该流程已在 Minecraft 1.21.1、NeoForge 21.1.264 和 KubeJS 2101.7.2-build.381 的专服验证。纯数据包示例使用普通陶瓦。[KubeJS 事件及配方文档](https://kubejs.com/wiki/)
 
-JEI 和 EMI 客户端会显示服务端启用的部件加工、冶炼与合金、铸造配方。安装冶金或机械附属后也会显示高炉热处理或机械锻压。修改数据包或脚本后，使用 `/reload` 可刷新查看器。自定义部件配方优先于相同模板和原料的生成式配方。回炉条目展示模板的最大返还量，实际返还量以部件保存的浇铸用量为准。
+JEI 和 EMI 客户端会显示服务端启用的部件加工、冶炼与合金、铸造配方。机械锻压随本体显示，安装冶金后还会显示高炉热处理。修改数据包或脚本后，使用 `/reload` 可刷新查看器。自定义部件配方优先于相同模板和原料的生成式配方。回炉条目展示模板的最大返还量，实际返还量以部件保存的浇铸用量为准。
 
 使用 JEI 打开工艺工作台时，可以用合成分类的 `+` 按钮将配方放入九宫格。材料可从玩家物品栏及工作台连接的箱子取得。部件加工、装备强化和有物品投料槽的冶金配方可在各自工位放料。强化先将装备放入「修复与强化」页的中央格。浇铸通过模具和流体入口供料。
 

@@ -1,25 +1,15 @@
+import java.nio.file.Files
+
 def officialAddons = [
     progression: '成长 / Progression',
-    metallurgy: '冶金 / Metallurgy',
-    arsenal: '兵装 / Arsenal',
-    integration: '联结 / Integration',
-    engineering: '机械 / Engineering',
-    arcana: '奥术 / Arcana',
-    expedition: '远行 / Expedition',
-    agriculture: '农艺 / Agriculture'
+    metallurgy: '冶金 / Metallurgy'
 ]
 
 ext.forgeboundAddonSourceSets = officialAddons.keySet()
 
 def summaries = [
     progression: 'Train equipment, inspect XP and practice, and specialize gear without losing your upgrades.',
-    metallurgy: 'Refine metal, make steel, control heat treatment and store layered liquids in deep tanks.',
-    arsenal: 'Build halberds, heavy crossbows, plate armor and tower shields. Preview equipment specializations.',
-    integration: 'Identify modded materials, check part traits and supply powered equipment with Forge Energy.',
-    engineering: 'Automate casting lines, pump molten metal, press parts and measure finished stock with comparators.',
-    arcana: 'Forge astral gold gear and recharge runes for night vision and healing.',
-    expedition: 'Navigate by compass bearings and height, climb cliffs, glide and explore underwater.',
-    agriculture: 'Train field tools to harvest rows or patches of ripe crops and replant each one.'
+    metallurgy: 'Refine metal, make steel, control heat treatment and store layered liquids in deep tanks.'
 ]
 
 officialAddons.each { name, displayName ->
@@ -57,7 +47,39 @@ officialAddons.each { name, displayName ->
 }
 
 def addonJars = officialAddons.keySet().collect { name -> tasks.named("${name}Jar", Jar) }
+// Older IDEA runs installed unversioned development files. Only retire our own
+// exact filenames with matching metadata. Leave normal instances untouched.
+def retireDevelopmentAddons = tasks.register('retireDevelopmentAddons') {
+    def client = layout.projectDirectory.dir('run/client/mods')
+    def backup = layout.projectDirectory.dir('run/retired-dev-addons')
+    doLast {
+        def root = client.asFile
+        if (!root.isDirectory()) return
+        if (root.canonicalFile != root.absoluteFile || backup.asFile.canonicalFile != backup.asFile.absoluteFile) {
+            throw new GradleException('Check linked development directories before upgrading Castbound.')
+        }
+        ['arsenal', 'integration', 'engineering', 'arcana', 'expedition', 'agriculture'].each { name ->
+            def file = client.file("forgebound-${name}.jar").asFile
+            if (!file.isFile()) return
+            if (file.canonicalFile != file.absoluteFile) throw new GradleException("Check the linked file ${file}")
+            new java.util.zip.ZipFile(file).withCloseable { zip ->
+                def entry = zip.getEntry('META-INF/neoforge.mods.toml')
+                def metadata = entry ? zip.getInputStream(entry).getText('UTF-8') : ''
+                if (!metadata.contains("modId = \"forgebound_${name}\"")) {
+                    throw new GradleException("Check the unexpected development file ${file}")
+                }
+            }
+            def folder = backup.asFile
+            folder.mkdirs()
+            def target = new File(folder, file.name)
+            if (target.exists()) target = new File(folder, "${file.name}.${UUID.randomUUID()}")
+            Files.move(file.toPath(), target.toPath())
+            logger.lifecycle("Moved retired development add-on to ${target}")
+        }
+    }
+}
 def installClientAddons = tasks.register('installClientAddons', Copy) {
+    dependsOn retireDevelopmentAddons
     group = 'forgebound'
     description = 'Installs the official addons into the IDEA and Gradle development client.'
     into layout.projectDirectory.dir('run/client/mods')
@@ -92,7 +114,7 @@ def runtimeChecksums = tasks.register('runtimeChecksums') {
 
 tasks.register('runtimeBundle', Zip) {
     group = 'distribution'
-    description = 'Packages the matching Castbound core and eight independent add-ons.'
+    description = 'Packages the Castbound core with the optional Progression and Metallurgy add-ons.'
     dependsOn runtimeChecksums
     archiveBaseName = 'castbound-1.21.1'
     destinationDirectory = layout.buildDirectory.dir('distributions')
