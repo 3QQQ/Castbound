@@ -4,7 +4,7 @@ license = "MIT"
 
 [[mods]]
 modId = "${addonId}"
-version = "${modVersion}"
+version = "${addonVersion}"
 authors = "Forgebound Contributors"
 displayURL = "https://github.com/3QQQ/Castbound"
 displayName = "Castbound ${addonName}"
@@ -14,7 +14,7 @@ description = "${summary}"
 [[dependencies.${addonId}]]
 modId = "forgebound"
 type = "required"
-versionRange = "[${addonMinCore},${modVersion}]"
+versionRange = "[${addonMinCore},)"
 ordering = "AFTER"
 side = "BOTH"
 

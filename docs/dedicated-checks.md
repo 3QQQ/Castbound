@@ -19,8 +19,8 @@ java '-Dforgebound.qa=service' '@libraries/net/neoforged/neoforge/21.1.265/win_a
 
 | 阶段 | 环境和范围 |
 | --- | --- |
-| `installation` | 独立空服只装本体和测试模块时不传附属参数。单装或组合时用 `-Dforgebound.qa.addons=progression,metallurgy` 等列出实际安装的附属。0.1.2 本体加 `-Dforgebound.qa.merged=true` 检查六个内置命名空间和独立模组列表。检查附属列表、同版依赖、木镐装配、强化和机器目录。 |
-| `extensions` | 使用与 `installation` 相同的附属列表。按已装模块检查浇铸成品、两本手册预览、充能消耗、比较器、罗盘和农艺。若本体为旧版本、附属为 0.1.2，另加 `-Dforgebound.qa.addonVersion=0.1.2`。 |
+| `installation` | 独立空服只装本体和测试模块时不传附属参数。单装或组合时用 `-Dforgebound.qa.addons=progression,metallurgy` 等列出实际安装的附属。0.1.2 本体加 `-Dforgebound.qa.merged=true` 检查六个内置命名空间和独立模组列表。检查附属列表、依赖兼容性、木镐装配、强化和机器目录。 |
+| `extensions` | 使用与 `installation` 相同的附属列表。按已装模块检查浇铸成品、两本手册预览、充能消耗、比较器、罗盘和农艺。用 `-Dforgebound.qa.addonVersion=0.1.2` 核对这一批的附属版本。不同版本可分别指定 `-Dforgebound.qa.forgebound_progression.version` 和 `-Dforgebound.qa.forgebound_metallurgy.version`，不与本体版本绑定。 |
 | `merged_catalog` | 对照实际服务端目录，逐一核对内置六组手册的图标和配方链接、采掘与通量电池标签。另可配合 Ars Nouveau 5.13.5 检查附魔师之盾配方启用条件。 |
 | `nuggets` | 使用默认配方，安装 JEI、EMI 及其依赖。检查首次启动时金粒、铁粒熔化与浇铸、制作粒铸模，再覆盖铁粒产量、排除金粒并撤回，核对实际选择和液量单位。 |
 | `soak` | 全装附属。让四座冶炼炉和四条深层储罐连续铸造线运行 12,000 个游戏刻。中途断电、堵塞、保存并重新读回机器数据，检查金属总量与产量。请留出约十分钟。 |

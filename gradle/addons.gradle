@@ -8,11 +8,12 @@ def officialAddons = [
 ext.forgeboundAddonSourceSets = officialAddons.keySet()
 
 def summaries = [
-    progression: 'Train equipment, inspect XP and practice, and specialize gear without losing your upgrades.',
-    metallurgy: 'Refine metal, make steel, control heat treatment and store layered liquids in deep tanks.'
+    progression: 'Gain experience with Castbound gear, earn modifier slots and choose a focus. Keep your training when replacing parts. Requires Castbound.',
+    metallurgy: 'Refine iron, make steel, heat-treat parts and store molten metals in deep tanks. Requires Castbound.'
 ]
 
 officialAddons.each { name, displayName ->
+    def addonVersion = providers.gradleProperty("${name}_version")
     def addon = sourceSets.create(name) {
         java.setSrcDirs(["addons/${name}/src/main/java"])
         resources.setSrcDirs(["addons/${name}/src/main/resources"])
@@ -22,13 +23,13 @@ officialAddons.each { name, displayName ->
     neoForge.addModdingDependenciesTo addon
 
     tasks.named(addon.processResourcesTaskName, ProcessResources) {
-        inputs.property 'modVersion', providers.gradleProperty('mod_version')
+        inputs.property 'addonVersion', addonVersion
         inputs.property 'addonMinCore', providers.gradleProperty('addon_min_core')
         inputs.property 'summary', summaries[name]
         inputs.property 'addonId', "forgebound_${name}"
         inputs.property 'addonName', displayName
         filesMatching('META-INF/neoforge.mods.toml') {
-            expand(modVersion: providers.gradleProperty('mod_version').get(),
+            expand(addonVersion: addonVersion.get(),
                 addonId: "forgebound_${name}", addonName: displayName,
                 addonMinCore: providers.gradleProperty('addon_min_core').get(), summary: summaries[name])
         }
@@ -38,7 +39,7 @@ officialAddons.each { name, displayName ->
         group = 'build'
         description = "Packages the independent Castbound ${name} add-on."
         archiveBaseName = "castbound-${name}"
-        archiveVersion = providers.gradleProperty('mod_version')
+        archiveVersion = addonVersion
         from addon.output
         from(files('LICENSE', 'THIRD_PARTY_NOTICES.md')) { into 'META-INF' }
         from('src/main/resources/META-INF/licenses') { into 'META-INF/licenses' }

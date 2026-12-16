@@ -101,10 +101,13 @@ final class WorldChecks {
             check(namespaces.size() == 7 + installed.size(), "Unexpected workshop provider " + namespaces);
             result.put("workshop_namespaces", namespaces);
         }
-        String addonVersion = System.getProperty("forgebound.qa.addonVersion", version);
+        var addonVersions = new LinkedHashMap<String,String>();
         for (String name : installed) {
-            check(addonVersion.equals(ModList.get().getModContainerById(name).orElseThrow().getModInfo().getVersion().toString()),
-                    "Mismatched version for " + name);
+            String actual = ModList.get().getModContainerById(name).orElseThrow().getModInfo().getVersion().toString();
+            String expectedVersion = System.getProperty("forgebound.qa." + name + ".version",
+                    System.getProperty("forgebound.qa.addonVersion"));
+            check(expectedVersion == null || expectedVersion.equals(actual), "Unexpected version for " + name + ": " + actual);
+            addonVersions.put(name, actual);
         }
         place(bench, "forgebound:assembly_bench");
         var pick = build(ToolKind.PICKAXE, "oak_pickaxe_head", "oak_pickaxe_handle", "wooden_tool_binding");
@@ -118,7 +121,11 @@ final class WorldChecks {
                     "Unexpected machine catalog for " + name);
         }
         result.put("core", version);
-        if (!installed.isEmpty()) result.put("addon_version", addonVersion);
+        if (!installed.isEmpty()) {
+            result.put("addon_versions", addonVersions);
+            if (addonVersions.values().stream().distinct().count() == 1)
+                result.put("addon_version", addonVersions.values().iterator().next());
+        }
         result.put("installed", installed);
         result.put("pickaxe", EquipmentContent.gearPartIds(enhanced).toString());
         result.put("modifiers", ForgeboundApi.modifiers(level, enhanced).toString());

@@ -6,6 +6,7 @@ The desktop client was not started for this update. The following checks ran on 
 | --- | --- |
 | NeoForge 21.1.264, core alone, each optional add-on separately, and both | All six built-in features loaded in each run. The stock machine catalog had 40 processes without Metallurgy and 50 with it. |
 | Existing 0.1.0 or 0.1.1 core with both 0.1.2 optional add-ons | Progression and Metallurgy loaded on both earlier cores. |
+| Newer core version number | With the core version alone set to `0.1.3-compatcheck`, both add-ons kept their 0.1.2 versions. The server loaded all 50 stock machine processes and passed the extension checks. This tests version constraints only. Future API changes still need compatibility checks. |
 | Mixed versions | NeoForge blocked the six retired 0.1.1 add-ons at pre-loading. It also blocked old 0.1.1 Progression and Metallurgy on core 0.1.2. |
 | Nine 0.1.1 files replaced by three 0.1.2 files | Verified five pieces of equipment, a part swap, repair and a second upgrade. The press and refinery finished each batch once. Checked saved state again after a second restart. |
 | Saved specialization, charge, trait, rune mana, waypoint and farming practice | All six persisted on the original items. Opening the container added the current stat revision marker to a legacy hoe. |

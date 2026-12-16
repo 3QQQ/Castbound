@@ -73,7 +73,7 @@ Pack authors can define materials, stats, traits, equipment and recipes through 
 | [**Progression**](https://www.curseforge.com/minecraft/mc-mods/castbound-progression) | Equipment experience, levels, specializations and extra modifier slots |
 | [**Metallurgy**](https://www.curseforge.com/minecraft/mc-mods/castbound-metallurgy) | Steelmaking, metal refining, heat and surface treatments, and deep tanks |
 
-Each add-on requires Castbound. You can install either one or both.
+Progression and Metallurgy can be installed separately or together. Starting with add-on 0.1.2, each requires Castbound 0.1.0 or later on Minecraft 1.21.1, with no upper limit on the core version. A compatible core update can keep the same add-on JARs.
 
 ### Requirements
 
@@ -85,7 +85,7 @@ Each add-on requires Castbound. You can install either one or both.
 
 [Downloads by version](https://github.com/3QQQ/Castbound/releases) · [Installation and migration](docs/INSTALL.md)
 
-**Upgrading to 0.1.2** — Back up your world. Remove the six old standalone JARs listed above under core features. Replace the core and any installed Progression or Metallurgy JARs together on both client and server. A complete installation now has three JARs.
+**Upgrading to 0.1.2** — Back up your world. Remove the six old standalone JARs listed above under core features. If you used Progression or Metallurgy 0.1.0 or 0.1.1, replace those older add-ons with 0.1.2 before or alongside the core on both client and server. A complete installation now has three JARs.
 
 ### Your first workshop
 
@@ -162,7 +162,7 @@ Each add-on requires Castbound. You can install either one or both.
 | [**成长 · Progression**](https://www.curseforge.com/minecraft/mc-mods/castbound-progression) | 装备经验、等级成长、技能专精与额外强化槽 |
 | [**冶金 · Metallurgy**](https://www.curseforge.com/minecraft/mc-mods/castbound-metallurgy) | 高炉炼钢、金属精炼、热处理、表面处理与深层储罐 |
 
-成长和冶金各自依赖铸魂本体，可以单独选装，也可同时安装。
+成长和冶金可以单独选装，也可同时安装。从附属 0.1.2 起，两者都依赖铸魂本体 0.1.0 或更高版本，不设本体版本上限。以后在 Minecraft 1.21.1 上更新兼容的本体时，可继续使用原来的附属文件。
 
 ### 安装要求
 
@@ -174,7 +174,7 @@ Each add-on requires Castbound. You can install either one or both.
 
 [各版本下载](https://github.com/3QQQ/Castbound/releases) · [安装和旧档升级](docs/INSTALL.md)
 
-**升级到 0.1.2 前先备份存档。** 移出兵装、联结、机械、奥术、远行、农艺的旧独立文件。客户端和服务端同时更换本体及已安装的成长、冶金。全套共三个 JAR。
+**升级到 0.1.2 前先备份存档。** 移出兵装、联结、机械、奥术、远行、农艺的旧独立文件。若已安装 0.1.0 或 0.1.1 的成长、冶金，请在更新本体前或同时将这两个旧附属换成 0.1.2，客户端与服务端保持一致。全套共三个 JAR。
 
 用空白模板和纸合成第一册手册。在模板台制作一次模板即可解锁图案，之后在部件加工台选择图案、放入材料，就能再次制作对应部件。
 
@@ -190,7 +190,7 @@ Use JDK 21. The first build downloads the NeoForge toolchain and dependencies. O
 ./gradlew build runtimeBundle sdkBundle sourceBundle
 ```
 
-Individual runtime JARs are in `build/libs/`. The runtime ZIP, developer SDK and source ZIP are in `build/distributions/`. Run `./gradlew runClient` or the **Castbound Client** configuration in IntelliJ IDEA for the development client with both optional add-ons. The first development install moves the six obsolete unversioned JARs to `run/retired-dev-addons/` after checking their filenames and mod IDs. The separate `qaJar` task is for [disposable server checks](docs/dedicated-checks.md) only.
+The core, Progression and Metallurgy use separate version properties in `gradle.properties`. Bump only the artifacts that change. Individual runtime JARs are in `build/libs/`. The runtime ZIP, developer SDK and source ZIP are in `build/distributions/`. Run `./gradlew runClient` or the **Castbound Client** configuration in IntelliJ IDEA for the development client with both optional add-ons. The first development install moves the six obsolete unversioned JARs to `run/retired-dev-addons/` after checking their filenames and mod IDs. The separate `qaJar` task is for [disposable server checks](docs/dedicated-checks.md) only.
 
 ## Compatibility and development
 
