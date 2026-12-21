@@ -21,7 +21,38 @@ java '-Dforgebound.qa=service' '@libraries/net/neoforged/neoforge/21.1.265/win_a
 | --- | --- |
 | `installation` | 独立空服只装本体和测试模块时不传附属参数。单装或组合时用 `-Dforgebound.qa.addons=progression,metallurgy` 等列出实际安装的附属。0.1.2 本体加 `-Dforgebound.qa.merged=true` 检查六个内置命名空间和独立模组列表。检查附属列表、依赖兼容性、木镐装配、强化和机器目录。 |
 | `extensions` | 使用与 `installation` 相同的附属列表。按已装模块检查浇铸成品、两本手册预览、充能消耗、比较器、罗盘和农艺。用 `-Dforgebound.qa.addonVersion=0.1.2` 核对这一批的附属版本。不同版本可分别指定 `-Dforgebound.qa.forgebound_progression.version` 和 `-Dforgebound.qa.forgebound_metallurgy.version`，不与本体版本绑定。 |
+| `focus_seed` | 用本体和成长 0.1.2、Hybrid 默认配置，采掘得到 3 级铜镐，再选择采掘并练习 4 次。关服后为下面每组各复制一份此测试世界。 |
+| `focus` | 使用成长 0.1.3 和本体 0.1.2，验证旧记录、预览、切换费用和采掘、近战、射击、护甲、盾牌各档收益。 |
+| `focus_custom` | 在旧档副本使用 `[focus]`，最低 8 点、倍率 3、单次上限 2、改选 3 级。挖速、战斗、护甲、盾牌满档依次为 20、12、8、16（百分数）。 |
+| `focus_curve` | 将成长附属的 `classic.json` 作为测试数据包中的 `data/forgebound/forgebound/progression_curves/hybrid.json`，验证铜镐、大锤的门槛，以及近战高伤害的熟练度上限。 |
+| `focus_switch` | 使用旧档副本，改选费用依次设为 2、4、6、8、10 级，保留比例 75%。核对各阶预览、余额不足、来回改选和装备数据。 |
+| `focus_save`、`focus_restore` | 最低 33 点、倍率 0，保留默认五档费用与 50% 熟练度。先验来回改选、非整除分段、超额旧点数和创造预览，再实际改选、保存。用同一副本重启检查改选结果。 |
 | `merged_catalog` | 对照实际服务端目录，逐一核对内置六组手册的图标和配方链接、采掘与通量电池标签。另可配合 Ars Nouveau 5.13.5 检查附魔师之盾配方启用条件。 |
+| `paths`、`paths_restore` | 复制 focus_seed 的旧档，验证免费迁入、替换目标、重复确认、改选、范围筛选，再用同一世界重启。 |
+| `paths_tiers`、`paths_service` | 使用默认配置，分别验证五档费用、维修强化及换头与范围计分。 |
+| `arts_melee`、`arts_restore` | 复制旧训练世界，在副本测试分阵、突进、撤步、拒进、对刺、推挡。使用同一个副本重启，读取木桶中的西洋剑和对刺专精。 |
+| `arts_ranged`、`arts_defense` | 测试命中后快射只加速一次、测距、追投、转火、盾牌截矢，以及四个穿戴部位的条件效果。 |
+| `arts_area`、`arts_crops` | 检查开沟朝向、留矿过滤、副手样品保护、选收样品记忆和过期回退。 |
+| `arts_catalog` | 从服务端有效装配目录、创造栏样品和旅行装备取得成品，在副本中赋予训练状态，验证选项、弹药及农具限制、预览不改写物品和网络编解码。 |
+| `arts_travel`、`arts_travel_restore` | 选择四件旅行装备的八个分支，检查移动计分、停步、地下照明、水平收势和存档读取。 |
+| `arts_travel_water` | 使用真实水域、上岸及游泳状态，验证实际付费的水上行走强化才会显示联动。 |
+| `arts_newwork` | 核对平整标高、护田、剥皮、定样预览及矿物过滤。 |
+| `arts_loadout` | 实际库存中的弩箭材料优选、副手优先、弩箭压制和匕首投掷衔接。 |
+| `arts_balance_cost`、`arts_balance_curve` | 遍历实际成品样品，分别按线性和装备成长曲线验收全部 53 条路线的初选、五档报价、精通改选和点数保留，记录成本矩阵。 |
+| `arts_balance_combat`、`arts_balance_guard` | 石英、红石、兵装训练、处决、反击、扎根、快射，检测专精总倍率预算与实际分伤付款。 |
+| `arts_balance_material` | 全部 203 个关联的零等级、有效等级、多条件首选，真实石缚矿镐的本工具连续挖速。 |
+| `arts_balance_custom`、`arts_balance_batch` | 自定义精通门槛、费用曲线、结转比例、倍率预算，单刻多击归并与处决后标记。 |
+
+| `arts_matrix_work`、`arts_matrix_melee`、`arts_matrix_defense`、`arts_matrix_curve` | R5 实际材料四档与混搭，53 条专精实际行为及训练点数。 |
+| `arts_matrix_stacked`、`arts_matrix_links`、`arts_matrix_mixedarmor`、`arts_matrix_sweep`、`arts_matrix_ceiling` | R5 高阶强化、神化、兵装、真实材料词条及混搭防具，致死分阵复测与极端培养门槛。 |
+| `arts_affinity_core`、`arts_affinity_pack`、`arts_affinity_retry` | R6 实际合法成品、付费强化和弹药词条的全阶段效果，真实多词条共存样品与原材料倍率、守护、旅行机制上限。 |
+| `arts_affinity_r7`、`arts_affinity_r7_override`、`arts_affinity_r7_sources` | 仅核对 R6 缺失的真实来源、部件角色、新付费强化、有完整命中条件的成品、自定义覆盖与实际注册的获取配方和掉落表。 |
+
+R4 专精专项使用当时的默认门槛。复核较早的 paths、focus 或 arts 样品时，原样品的熟练度按旧候选版的 32 点最低门槛计算。复用这些脚本时，在隔离世界的 [focus] 段添加 specializationMinimum = 32、specializationKnee = 0、materialTierStep = 0、specializationCeiling = 0，原有更高最低门槛和自定义配置照常计算。
+| `paths_old`（R2 本体搭 R3 成长） | 使用本地 R2 包的本体和新版成长，核对缺少扩展事件的兼容路径。 |
+| `paths_combat`、`paths_guard`、`paths_range` | 兵装与选修叠加、同队分伤、冷却、近战、空射和贯穿。 |
+| `paths_farm`、`paths_work`、`paths_craft` | 普通工序、暗处照明、复植、田锄与收割镰。 |
+| `paths_old`、`paths_core`、`paths_override` | 分别用旧档加 0.1.2 本体和新成长、仅新版核心、覆盖镐路线为 gather 并将其联动表设为 forgebound:reinforced 的旧档副本。 |
 | `nuggets` | 使用默认配方，安装 JEI、EMI 及其依赖。检查首次启动时金粒、铁粒熔化与浇铸、制作粒铸模，再覆盖铁粒产量、排除金粒并撤回，核对实际选择和液量单位。 |
 | `soak` | 全装附属。让四座冶炼炉和四条深层储罐连续铸造线运行 12,000 个游戏刻。中途断电、堵塞、保存并重新读回机器数据，检查金属总量与产量。请留出约十分钟。 |
 | `service` | 同装 JEI 与 EMI。用新地图副本检查模板锁定、重复加工、装配、熔金制模、熔铜铸头、换件维修、羽落八件材料分组和拆除。使用 JEI 的服务端匹配与付款、EMI 的填充包。图形端按钮、文字和布局另行实测。 |

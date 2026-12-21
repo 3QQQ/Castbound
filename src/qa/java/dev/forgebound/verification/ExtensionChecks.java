@@ -73,6 +73,12 @@ final class ExtensionChecks {
         return List.of(trained, linked.get(0), linked.get(1), rune(), compass(), farm());
     }
 
+    void integratedTraining() {
+        w.place(w.forge, "forgebound:tool_forge");
+        discipline();
+        farm();
+    }
+
     private static boolean loaded(String name) {
         return ForgeboundApi.workshopNamespaces().contains("forgebound_" + name);
     }
@@ -108,7 +114,7 @@ final class ExtensionChecks {
         return w.build(ToolKind.PICKAXE, "copper_pickaxe_head", "oak_pickaxe_handle", "wooden_tool_binding");
     }
 
-    private void training() {
+    private void training() throws Exception {
         var pick = pick();
         var manual = item("forgebound_progression:training_manual");
         equip(manual, pick, true);
@@ -125,6 +131,7 @@ final class ExtensionChecks {
         }
         equip(manual, pick, false);
         use();
+        check(PathChecks.confirmIfOffered(w,"tunnel"),"Select tunnel");
         var trained = pick.copy();
         player.setShiftKeyDown(true);
         use();

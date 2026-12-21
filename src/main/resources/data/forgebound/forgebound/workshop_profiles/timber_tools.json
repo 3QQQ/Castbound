@@ -8,6 +8,14 @@
   "model": "forgebound:wooden_tool_head",
   "templates": [
     {
+      "pattern": "tough_rod",
+      "model": "forgebound:wood_tough_multiplier"
+    },
+    {
+      "pattern": "tough_binding",
+      "model": "forgebound:wood_tough_multiplier"
+    },
+    {
       "pattern": "pickaxe",
       "chassis": [
         "forgebound:iron_pickaxe"

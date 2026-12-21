@@ -59,6 +59,16 @@ public final class WorkshopDefaults {
                                      Map<ResourceLocation, ToolPartDefinition> authoredParts,
                                      Predicate<ResourceLocation> registeredItem, Predicate<ResourceLocation> builtInTool,
                                      Set<ResourceLocation> builtInPlateModels) {
+        return generate(catalog, profiles, authoredTools, authoredParts, registeredItem, builtInTool,
+                builtInTool, builtInPlateModels);
+    }
+
+    public static Generated generate(MaterialCatalog catalog, Map<ResourceLocation, Profile> profiles,
+                                     Map<ResourceLocation, ToolDefinition> authoredTools,
+                                     Map<ResourceLocation, ToolPartDefinition> authoredParts,
+                                     Predicate<ResourceLocation> registeredItem, Predicate<ResourceLocation> builtInTool,
+                                     Predicate<ResourceLocation> accessoryTemplate,
+                                     Set<ResourceLocation> builtInPlateModels) {
         var parts = new TreeMap<>(authoredParts);
         var tools = new TreeMap<>(authoredTools);
         var plans = new TreeMap<ResourceLocation, Plan>();
@@ -148,7 +158,7 @@ public final class WorkshopDefaults {
                 originalPairs.computeIfAbsent(definition.kind(), ignored -> new ArrayList<>()).add(definition);
             }
         });
-        tools.replaceAll((id, definition) -> builtInTool.test(id) ? definition.withWorkshopAccessories(support, arrowShafts) : definition);
+        tools.replaceAll((id, definition) -> accessoryTemplate.test(id) ? definition.withWorkshopAccessories(support, arrowShafts) : definition);
         shapes.forEach((id, shape) -> {
             if (shape.heads().isEmpty()) return;
             var kind = shape.base().kind();

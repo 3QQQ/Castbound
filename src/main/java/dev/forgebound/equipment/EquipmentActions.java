@@ -124,7 +124,8 @@ public final class EquipmentActions {
                 case DURABILITY_PROTECTION -> !kind.hasReserve();
                 case PRECISE_SHOT, SCOPE, CRYSTALSHOT, BAREBOW -> kind == ToolKind.SHORTBOW || kind == ToolKind.LONGBOW;
                 case ERRATIC_SHOT -> kind == ToolKind.SHORTBOW || kind == ToolKind.LONGBOW || kind.hasReserve();
-                case PROJECTILE_STATS -> kind.hasReserve() || kind.isLauncher() && action.equipped().projectile().orElseThrow().fuseTicks() == 0;
+                case PROJECTILE_STATS -> kind.hasReserve() || (kind.isLauncher() || kind == ToolKind.DAGGER)
+                        && action.equipped().projectile().orElseThrow().fuseTicks() == 0;
                 case PROJECTILE_BOUNCE -> kind.isLauncher() || kind.hasReserve() || kind == ToolKind.DAGGER;
                 case REDIRECTED -> kind.isLauncher();
                 case COATING_CAPACITY -> !kind.hasReserve();

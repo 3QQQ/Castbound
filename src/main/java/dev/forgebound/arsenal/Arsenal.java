@@ -73,6 +73,15 @@ public final class Arsenal {
         return EquipmentContent.isWorkingGear(stack) && stack.get(TRAINING.get()) == discipline;
     }
 
+    /** Existing training contribution, for add-ons sharing the specialization budget. */
+    public static double offenseBonus(ItemStack stack,boolean ranged) {
+        return working(stack,ranged?Discipline.MARKSMAN:Discipline.DUELIST)?OFFENSE_PERCENT/100.0:0;
+    }
+
+    public static double defenseBonus(net.minecraft.world.entity.LivingEntity wearer) {
+        return EquipmentActions.armor(wearer).anyMatch(armor->working(armor,Discipline.BULWARK))?ARMOR_PERCENT/100.0:0;
+    }
+
     @SubscribeEvent
     public static void reach(ItemAttributeModifierEvent event) {
         var stack = event.getItemStack();

@@ -391,7 +391,21 @@ final class RangedUse {
     }
 
     private static Ammunition standardAmmunition(Player player,ItemStack weapon,boolean crossbow,boolean useInventory) {
-        if (crossbow) return new Ammunition(inventoryAmmo(player,true));
+        if (crossbow) {
+            if (player instanceof ServerPlayer server) {
+                var offhand=player.getOffhandItem();
+                if(EquipmentContent.gearKind(offhand)==ToolKind.BOLT && available(offhand))
+                    return new Ammunition(offhand);
+                var plan=net.neoforged.neoforge.common.NeoForge.EVENT_BUS.post(new WorkshopWork.Ammo(server,weapon));
+                var inventory=player.getInventory();
+                for(int slot=0;slot<36;slot++){
+                    var bolt=inventory.getItem(slot);
+                    if(EquipmentContent.gearKind(bolt)==ToolKind.BOLT && available(bolt) && plan.preferred(bolt))
+                        return new Ammunition(bolt);
+                }
+            }
+            return new Ammunition(inventoryAmmo(player,true));
+        }
         var stored = GearStorage.trickArrow(weapon);
         if (stored != null) return new Ammunition(stored);
         if (useInventory) {
@@ -607,7 +621,7 @@ final class RangedUse {
                                            InteractionHand hand, Vec3 direction, float speed, float spread, float charge) {
         EquipmentTraitStats.refresh(level,gear);
         if (!EquipmentActions.meleeTool(gear)) return false;
-        var effects = RangedTraitEffects.get(launcher);
+        var effects = RangedTraitEffects.get(launcher.isEmpty() && EquipmentContent.gearKind(gear) == ToolKind.DAGGER ? gear : launcher);
         var source = launcher.isEmpty() ? gear : launcher;
         double acceleration = contextualVelocity(player,source,launcher.isEmpty() ? ItemStack.EMPTY : gear,effects.velocity());
         float launchSpeed = (float)Math.min(32,speed*(1+acceleration));
@@ -650,6 +664,8 @@ final class RangedUse {
             carriedDrain.arm(player,carried,projectile,true);
             if (carriedDrain.paid()) projectile.syncCarriedItem();
         }
+        if (launcher.isEmpty() && EquipmentContent.gearKind(projectile.carriedItem()) == ToolKind.DAGGER)
+            hurtShooter(level,player,effects.shooterDamage());
         if (!launcher.isEmpty())
             level.playSound(null,player.blockPosition(),SoundEvents.ARROW_SHOOT,SoundSource.PLAYERS,1,1);
         return true;

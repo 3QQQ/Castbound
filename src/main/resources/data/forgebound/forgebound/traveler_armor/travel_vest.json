@@ -7,6 +7,8 @@
     "trait_upgrades": [
       "forgebound:traveler_dodge",
       "forgebound:traveler_stealth",
+      "forgebound:turtle_shell",
+      "forgebound:aquaculture_poseidon",
       "forgebound_integration:vis_embroidery",
       "forgebound_integration:runic_shielding",
       "forgebound_integration:ars_mana_boost",

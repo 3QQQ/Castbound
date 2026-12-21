@@ -323,7 +323,9 @@ public final class MaterialReload implements PreparableReloadListener {
         });
         var profiles = workshopProfiles(manager);
         var defaults = WorkshopDefaults.generate(catalog, profiles, tools, parts, BuiltInRegistries.ITEM::containsKey,
-                id -> coreTemplate(id, toolEntries.get(id).pack()), builtInPlates);
+                id -> coreTemplate(id, toolEntries.get(id).pack()),
+                id -> coreTemplate(id, toolEntries.get(id).pack()) || agricultureAccessoryTemplate(id,toolEntries.get(id).pack()),
+                builtInPlates);
         var boltProfiles = new TreeMap<ResourceLocation, BoltCastingDefaults.Profile>();
         loadDirectory(manager, "bolt_casting", BoltCastingDefaults.Profile.CODEC, Map.of())
                 .forEach((id, entry) -> boltProfiles.put(id, entry.data()));
@@ -534,6 +536,11 @@ public final class MaterialReload implements PreparableReloadListener {
     // receive global defaults. Keep the other definitions' authored stats and slots.
     private static boolean coreTemplate(ResourceLocation id, String source) {
         return id.getNamespace().equals(Forgebound.MOD_ID) && source.equals("mod/" + Forgebound.MOD_ID);
+    }
+
+    private static boolean agricultureAccessoryTemplate(ResourceLocation id,String source) {
+        return source.equals("mod/" + Forgebound.MOD_ID) && id.getNamespace().equals("forgebound_agriculture")
+                && (id.getPath().equals("field_hoe") || id.getPath().equals("harvest_sickle"));
     }
 
     private static Map<ResourceLocation, ToolDefinition> toolDefinitions(Map<ResourceLocation, Entry<ToolDefinition>> entries,

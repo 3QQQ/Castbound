@@ -1,3 +1,17 @@
+# Castbound 0.1.3 verification
+
+Minecraft Java 1.21.1 dedicated servers with NeoForge 21.1.264 and 21.1.265 were used for the specialization update. The records include actual assembled gear, accepted gameplay event fixtures and paid modifier recipes.
+
+| Scenario | Observed result |
+| --- | --- |
+| Materials and equipment growth | 543 route/material/environment combinations across all 53 paths, including mixed parts, the classic equipment growth curve and a saved Mercury sample. |
+| Stage effects and overlapping affinities | 509 newly checked stage combinations, 30 additional condition checks, and actual material-linked effects with the configured caps. |
+| Material acquisition and fitting | All 50 previously unresolved default associations reconciled. Fourteen retained associations and thirteen newly corrected equivalents have actual effect samples; thirty-six unsuitable default associations were corrected. Current table has 180 associations. |
+| Special effects and custom data | Actual dagger throwing, bamboo-shaft quickdraw, paid guard sharing, travel upgrades, native mining speed compared with the specialization multiplier, fixed farm heads with common handles, and custom route/gear/bolt overrides passed. |
+| Acquisition evidence | 18 active recipes and four active loot tables checked on servers with the relevant providers installed, including the recipe producing stable ingots. |
+
+See [material and equipment matrix](specialization-material-matrix.md), [stage effects](specialization-affinity-matrix.md) and [acquisition and compatibility](specialization-acquisition-matrix.md). These results cover server-side behavior and event fixtures; graphical client play, actual multiplayer sessions and long-term survival progression still require playtesting.
+
 # Castbound 0.1.2 verification
 
 The desktop client was not started for this update. The following checks ran on isolated Minecraft 1.21.1 dedicated servers with Java 21. See [test setup](dedicated-checks.md).

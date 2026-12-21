@@ -34,6 +34,11 @@ record GrowthCurve(boolean equipmentCurve, int initialLevel, int cap, double gro
     record Rank(int level, int next, int rewards) {
     }
 
+    long stepCost(double basis, int first, int increment, int step) {
+        double cost = equipmentCurve ? basis * Math.pow(growth, step) : first + (long) increment * step;
+        return Math.max(1, Math.round(cost * scale));
+    }
+
     Rank rank(int experience, double basis, int first, int increment, int configuredCap, int interval) {
         int level = initialLevel;
         int maximum = configuredCap != 12 ? configuredCap : cap;
@@ -41,8 +46,7 @@ record GrowthCurve(boolean equipmentCurve, int initialLevel, int cap, double gro
         int next = 0;
         while (level < maximum) {
             int step = level - initialLevel;
-            double cost = equipmentCurve ? basis * Math.pow(growth, step) : first + (long) increment * step;
-            long needed = Math.max(1, Math.round(cost * scale));
+            long needed = stepCost(basis, first, increment, step);
             if (needed > Integer.MAX_VALUE - total) {
                 next = Integer.MAX_VALUE;
                 break;

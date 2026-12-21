@@ -1,6 +1,8 @@
 package dev.forgebound.agriculture;
 
 import java.util.List;
+import dev.forgebound.equipment.WorkshopWork;
+import net.neoforged.neoforge.common.NeoForge;
 import dev.forgebound.api.v1.ForgeboundApi;
 import dev.forgebound.equipment.EquipmentContent;
 import dev.forgebound.equipment.CropHarvest;
@@ -67,6 +69,7 @@ public final class Agriculture {
         if (!CropHarvest.isRipe(level,center)) return;
         int practice = stack.getOrDefault(PRACTICE.get(), 0);
         boolean area = practice >= FIELD_RADIUS_UNLOCK && player.isShiftKeyDown();
+        var plan = NeoForge.EVENT_BUS.post(new WorkshopWork.Field(player, stack, center, trained(stack), area));
         var result = CropHarvest.harvest(level,player,stack,center);
         if (result == InteractionResult.PASS) return;
         if (result != InteractionResult.SUCCESS) {
@@ -78,11 +81,11 @@ public final class Agriculture {
         if (area) {
             // Keep the hoe along the row the player is facing. Every extra crop uses
             // the core's own reach, permission, seed reservation and wear checks.
-            var direction = player.getDirection();
+            var direction = plan.direction();
             Iterable<BlockPos> cells = SICKLE.equals(tool)
                     ? BlockPos.betweenClosed(center.offset(-1,0,-1), center.offset(1,0,1))
                     : List.of(center.relative(direction.getOpposite()), center.relative(direction));
-            harvested += ToolInteractionEffects.harvestNeighbors(player, stack, event, cells);
+            harvested += ToolInteractionEffects.harvestNeighbors(player, stack, event, cells, plan::allows);
         }
         int next = Math.min(FIELD_RADIUS_UNLOCK, practice + harvested);
         if (!stack.isEmpty() && practice != next) {
@@ -90,9 +93,14 @@ public final class Agriculture {
             if (next == FIELD_RADIUS_UNLOCK)
                 player.displayClientMessage(Component.translatable(ID + ".unlocked", areaName(tool)), true);
         }
+        plan.complete(harvested);
         if (area) player.displayClientMessage(Component.translatable(ID + ".collected", harvested), true);
         event.setCancellationResult(InteractionResult.SUCCESS);
         event.setCanceled(true);
+    }
+
+    public static boolean trained(ItemStack stack) {
+        return stack.getOrDefault(PRACTICE.get(), 0) >= FIELD_RADIUS_UNLOCK;
     }
 
     private static List<Component> information(ItemStack stack) {

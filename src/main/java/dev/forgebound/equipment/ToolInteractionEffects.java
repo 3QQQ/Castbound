@@ -166,14 +166,17 @@ public final class ToolInteractionEffects {
     private static InteractionResult transformArea(UseOnContext context, InteractionResult result, Direction.Axis normal,
                                                     Predicate<UseOnContext> matches, Function<UseOnContext,InteractionResult> transform) {
         if (!result.consumesAction() || !(context.getLevel() instanceof ServerLevel level)
-                || !(context.getPlayer() instanceof ServerPlayer player) || player.isShiftKeyDown()) return result;
+                || !(context.getPlayer() instanceof ServerPlayer player)) return result;
         var stack = context.getItemInHand();
         var hand = context.getHand();
         var origin = context.getClickedPos();
+        WorkshopWork.Finish.post(player,stack,origin,WorkshopWork.Finish.Task.SURFACE);
+        if (player.isShiftKeyDown()) return result;
         var hit = new BlockHitResult(context.getClickLocation(),context.getClickedFace(),origin,context.isInside());
+        var plan = NeoForge.EVENT_BUS.post(new WorkshopWork.Area(player,stack,origin,level.getBlockState(origin)));
         for (var offset : ToolAreaMining.interactionPlane(stack,origin,normal,player.getDirection().getAxis())) {
             if (!sameWorkingTool(player,hand,stack)) break;
-            if (offset.equals(origin) || !canUseOn(level,player,stack,offset,hit.getDirection())) continue;
+            if (offset.equals(origin) || !plan.allows(offset) || !canUseOn(level,player,stack,offset,hit.getDirection())) continue;
             var target = offsetHit(hit,offset.immutable());
             var use = new UseOnContext(player,hand,target);
             if (matches.test(use) && allowExtraUse(player,hand,stack,target,false)) transform.apply(use);
@@ -250,6 +253,7 @@ public final class ToolInteractionEffects {
 
     static InteractionResult shear(ModularToolItem tool, ItemStack stack, Player player, LivingEntity target, InteractionHand hand) {
         if (!shearOne(tool,stack,player,target)) return InteractionResult.PASS;
+        WorkshopWork.Finish.post(player,stack,target.blockPosition(),WorkshopWork.Finish.Task.SHEAR);
         if (!target.level().isClientSide && has(stack,ToolInteraction.SHEAR_AREA)) {
             var neighbors = target.level().getEntitiesOfClass(LivingEntity.class,target.getBoundingBox().inflate(2),
                     other -> other != target && other != player && other instanceof IShearable);
@@ -345,6 +349,11 @@ public final class ToolInteractionEffects {
     }
 
     public static int harvestNeighbors(ServerPlayer player,ItemStack tool,PlayerInteractEvent.RightClickBlock event,Iterable<BlockPos> neighbors) {
+        return harvestNeighbors(player,tool,event,neighbors,pos -> true);
+    }
+
+    public static int harvestNeighbors(ServerPlayer player,ItemStack tool,PlayerInteractEvent.RightClickBlock event,
+                                       Iterable<BlockPos> neighbors,java.util.function.Predicate<BlockPos> allowed) {
         var level = player.serverLevel();
         var hand = event.getHand();
         var hit = event.getHitVec();
@@ -352,7 +361,7 @@ public final class ToolInteractionEffects {
         for (var candidate : neighbors) {
             if (!sameWorkingTool(player,hand,tool)) break;
             if (candidate.equals(event.getPos()) || !canUseOn(level,player,tool,candidate,hit.getDirection())
-                    || !CropHarvest.isRipe(level,candidate)) continue;
+                    || !CropHarvest.isRipe(level,candidate) || !allowed.test(candidate)) continue;
             var pos = candidate.immutable();
             if (allowExtraUse(player,hand,tool,offsetHit(hit,pos),true) && CropHarvest.harvest(level,player,tool,pos).consumesAction()) cut++;
         }

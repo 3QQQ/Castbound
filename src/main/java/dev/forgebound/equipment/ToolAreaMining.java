@@ -136,17 +136,22 @@ final class ToolAreaMining {
             default -> List.of();
         };
         float minimumProgress = tree != null || kind == ToolKind.SCYTHE ? 0 : centerProgress / 10.0F;
+        var plan = new WorkshopWork.Area(player, tool, center, state);
+        net.neoforged.neoforge.common.NeoForge.EVENT_BUS.post(plan);
+        int broken = 0;
         MINING.set(true);
         try {
             for (BlockPos candidate : positions) {
                 if (!canContinue(player, tool)) return;
-                if (!candidate.equals(center)) mineOne(tool, player, candidate, kind, minimumProgress, null);
+                if (!candidate.equals(center) && plan.allows(candidate)
+                        && mineOne(tool, player, candidate, kind, minimumProgress, null)) broken++;
             }
-            if (mining.followFace() && face != null && canContinue(player, tool)) {
-                mineOne(tool, player, center.relative(face.getOpposite()), kind, centerProgress / 10.0F, state.getBlock());
+            if (mining.followFace() && face != null && canContinue(player, tool) && plan.allows(center.relative(face.getOpposite()))) {
+                if (mineOne(tool, player, center.relative(face.getOpposite()), kind, centerProgress / 10.0F, state.getBlock())) broken++;
             }
         } finally {
             MINING.remove();
+            plan.complete(broken);
         }
     }
 
@@ -163,16 +168,17 @@ final class ToolAreaMining {
                 ? hit.getDirection() : null;
     }
 
-    private static void mineOne(ItemStack tool, ServerPlayer player, BlockPos pos, ToolKind kind,
+    private static boolean mineOne(ItemStack tool, ServerPlayer player, BlockPos pos, ToolKind kind,
                                 float minimumProgress, @Nullable Block sameBlock) {
         var level = player.serverLevel();
-        if (!ToolTreeHarvest.loaded(level, pos) || !level.mayInteract(player, pos)) return;
+        if (!ToolTreeHarvest.loaded(level, pos) || !level.mayInteract(player, pos)) return false;
         var target = level.getBlockState(pos);
         if (!target.isAir() && (sameBlock == null || target.is(sameBlock)) && target.getDestroySpeed(level, pos) >= 0
                 && areaTarget(tool, target, kind) && target.canHarvestBlock(level, pos, player)
                 && (minimumProgress == 0 || progress(tool,player,pos,target) >= minimumProgress)) {
-            player.gameMode.destroyBlock(pos.immutable());
+            return player.gameMode.destroyBlock(pos.immutable());
         }
+        return false;
     }
 
     private static boolean areaTarget(ItemStack stack, BlockState state, ToolKind kind) {

@@ -41,8 +41,18 @@ public final class ReleaseChecks {
             result.put("stage", stage);
             result.put("api", ForgeboundApi.version().toString());
             switch (stage) {
+                case "focus_seed", "focus", "focus_custom", "focus_curve", "focus_save", "focus_restore", "focus_switch" ->
+                        new FocusChecks(new WorldChecks(server,dir,result)).run(stage);
                 case "installation" -> new WorldChecks(server,dir,result).installation();
+                case "paths","paths_restore","paths_farm","paths_combat","paths_old","paths_override","paths_core",
+                        "paths_work","paths_guard","paths_range","paths_craft","paths_tiers","paths_service",
+                        "arts_melee","arts_ranged","arts_defense","arts_area","arts_restore","arts_catalog","arts_crops",
+                        "arts_travel","arts_newwork","arts_loadout","arts_travel_restore","arts_travel_water",
+                        "arts_balance_cost","arts_balance_curve","arts_balance_combat","arts_balance_material","arts_balance_guard","arts_balance_custom",
+                        "arts_balance_batch","arts_matrix_work","arts_matrix_melee","arts_matrix_defense","arts_matrix_curve","arts_matrix_stacked","arts_matrix_links","arts_matrix_mixedarmor","arts_matrix_sweep","arts_matrix_ceiling","arts_affinity_core","arts_affinity_pack","arts_affinity_retry","arts_affinity_r7","arts_affinity_r7_override" ->
+                        new PathChecks(new WorldChecks(server,dir,result)).run(stage);
                 case "merged_catalog" -> CatalogChecks.verifyMerged(server, result);
+                case "arts_affinity_r7_sources" -> AffinityAcquisitionChecks.verifySources(server,result);
                 case "extensions" -> {
                     var world = new WorldChecks(server, dir, result);
                     world.installation();

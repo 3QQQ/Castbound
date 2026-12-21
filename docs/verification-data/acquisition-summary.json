@@ -1,0 +1,37 @@
+{
+  "oldUnresolved": 50,
+  "connectedOld": 14,
+  "correctedOld": 36,
+  "added": 13,
+  "newActual": 27,
+  "routes": 53,
+  "associations": 180,
+  "unique": 103,
+  "allNewVerified": true,
+  "sourceRecipes": [
+    "advanced_ae:quantum_alloy",
+    "anvilcraft:time_warp/frost_metal_ingot_0",
+    "anvilcraft:time_warp/frost_metal_ingot_3",
+    "aquaculture:neptunium_ingot_from_nuggets",
+    "bigreactors:reprocessor/blutonium_to_ludicrite",
+    "chemica:mixing/heat_resistant_tough_alloy",
+    "excessive_utilities:division/semi_unstable_nugget",
+    "excessive_utilities:mobius_ingot_from_semi_unstable_nuggets",
+    "forgebound:trait_upgrades/aquaculture_poseidon",
+    "forgebound:trait_upgrades/feather_fall",
+    "forgebound:trait_upgrades/freezing",
+    "forgebound:trait_upgrades/headlight",
+    "forgebound:trait_upgrades/quantum",
+    "forgebound:trait_upgrades/slimy_soles",
+    "forgebound:trait_upgrades/starlight",
+    "forgebound:trait_upgrades/turtle_shell",
+    "immersiveengineering:crafting/treated_wood_horizontal",
+    "thaumaturge:crucible/void_ingot"
+  ],
+  "sourceLoot": [
+    "aquaculture:box/neptunes_bounty",
+    "aquaculture:gameplay/fishing/neptunium",
+    "divinerpg:entities/frost",
+    "divinerpg:entities/glacide"
+  ]
+}

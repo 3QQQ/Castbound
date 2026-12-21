@@ -6,6 +6,8 @@
     ],
     "trait_upgrades": [
       "forgebound:traveler_night_vision",
+      "forgebound:headlight",
+      "forgebound:starlight",
       "forgebound_integration:thaumic_senses",
       "forgebound_integration:thaumic_vision",
       "forgebound_integration:thaumic_vision_from_senses",

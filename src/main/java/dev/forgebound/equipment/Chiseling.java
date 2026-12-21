@@ -53,6 +53,8 @@ public final class Chiseling {
         if (before.hasBlockEntity()) return;
         var block = MaterialReload.chiselResult(level.getServer().getResourceManager(), before.getBlock());
         if (block == null || !block.defaultBlockState().canSurvive(level, pos)) return;
+        if (player instanceof net.minecraft.server.level.ServerPlayer server &&
+                !net.neoforged.neoforge.common.NeoForge.EVENT_BUS.post(new WorkshopWork.Carve(server,tool,pos,before,block)).allowed()) return;
         var snapshot = BlockSnapshot.create(level.dimension(), level, pos);
         if (!level.setBlock(pos, block.defaultBlockState(), Block.UPDATE_ALL)) return;
         if (EventHooks.onBlockPlace(player, snapshot, hit.getDirection())) {
@@ -61,5 +63,6 @@ public final class Chiseling {
         }
         level.levelEvent(2001, pos, Block.getId(before));
         item.applyWear(tool, player, 1);
+        WorkshopWork.Finish.post(player,tool,pos,WorkshopWork.Finish.Task.CARVE);
     }
 }

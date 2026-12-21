@@ -70,10 +70,12 @@ Pack authors can define materials, stats, traits, equipment and recipes through 
 
 | Add-on | What it adds |
 | --- | --- |
-| [**Progression**](https://www.curseforge.com/minecraft/mc-mods/castbound-progression) | Equipment experience, levels, specializations and extra modifier slots |
+| [**Progression**](https://www.curseforge.com/minecraft/mc-mods/castbound-progression) | Equipment experience, levels, extra modifier slots and 53 selectable specialization paths |
 | [**Metallurgy**](https://www.curseforge.com/minecraft/mc-mods/castbound-metallurgy) | Steelmaking, metal refining, heat and surface treatments, and deep tanks |
 
 Progression and Metallurgy can be installed separately or together. Starting with add-on 0.1.2, each requires Castbound 0.1.0 or later on Minecraft 1.21.1, with no upper limit on the core version. A compatible core update can keep the same add-on JARs.
+
+Progression 0.1.3 introduces a four-stage specialization system. Choose a path with the training manual and practice through relevant equipment actions. Materials can unlock conditional benefits, higher acquisition tiers raise the training floor, and changing a learned path costs player levels and retains part of its practice. For the complete set of workshop, ranged, defense and travel actions, use core 0.1.3 with Progression 0.1.3.
 
 ### Requirements
 
@@ -85,7 +87,7 @@ Progression and Metallurgy can be installed separately or together. Starting wit
 
 [Downloads by version](https://github.com/3QQQ/Castbound/releases) · [Installation and migration](docs/INSTALL.md)
 
-**Upgrading to 0.1.2** — Back up your world. Remove the six old standalone JARs listed above under core features. If you used Progression or Metallurgy 0.1.0 or 0.1.1, replace those older add-ons with 0.1.2 before or alongside the core on both client and server. A complete installation now has three JARs.
+**Upgrading to 0.1.3** — Back up your world. Remove the six retired standalone JARs listed above under core features. Install core 0.1.3 and update Progression to 0.1.3 if selected. Metallurgy 0.1.2 remains compatible and can be kept. Use the same files on the client and server.
 
 ### Your first workshop
 
@@ -159,10 +161,12 @@ Progression and Metallurgy can be installed separately or together. Starting wit
 
 | 附属 | 扩展内容 |
 | --- | --- |
-| [**成长 · Progression**](https://www.curseforge.com/minecraft/mc-mods/castbound-progression) | 装备经验、等级成长、技能专精与额外强化槽 |
+| [**成长 · Progression**](https://www.curseforge.com/minecraft/mc-mods/castbound-progression) | 装备经验、等级成长、额外强化槽与 53 条可选专精路线 |
 | [**冶金 · Metallurgy**](https://www.curseforge.com/minecraft/mc-mods/castbound-metallurgy) | 高炉炼钢、金属精炼、热处理、表面处理与深层储罐 |
 
 成长和冶金可以单独选装，也可同时安装。从附属 0.1.2 起，两者都依赖铸魂本体 0.1.0 或更高版本，不设本体版本上限。以后在 Minecraft 1.21.1 上更新兼容的本体时，可继续使用原来的附属文件。
+
+成长 0.1.3 加入四阶段专精系统。使用训练手册选修路线，通过对应装备动作积累熟练度。材料词条提供特定条件下的额外效果，高档材料提高培养门槛。改选会消耗玩家经验等级并保留部分熟练度。完整的工坊、远程、防御和旅行专精功能请搭配本体 0.1.3 使用。[专精训练手册](docs/specializations.md)
 
 ### 安装要求
 
@@ -174,7 +178,7 @@ Progression and Metallurgy can be installed separately or together. Starting wit
 
 [各版本下载](https://github.com/3QQQ/Castbound/releases) · [安装和旧档升级](docs/INSTALL.md)
 
-**升级到 0.1.2 前先备份存档。** 移出兵装、联结、机械、奥术、远行、农艺的旧独立文件。若已安装 0.1.0 或 0.1.1 的成长、冶金，请在更新本体前或同时将这两个旧附属换成 0.1.2，客户端与服务端保持一致。全套共三个 JAR。
+**升级到 0.1.3 前先备份存档。** 移出兵装、联结、机械、奥术、远行、农艺的旧独立文件。更新本体至 0.1.3，按需安装成长 0.1.3；已有冶金 0.1.2 可继续使用。客户端与服务端保持一致。
 
 用空白模板和纸合成第一册手册。在模板台制作一次模板即可解锁图案，之后在部件加工台选择图案、放入材料，就能再次制作对应部件。
 

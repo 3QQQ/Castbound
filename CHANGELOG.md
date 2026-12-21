@@ -1,3 +1,31 @@
+# Castbound 0.1.3
+
+Core 0.1.3 and Progression 0.1.3 are updated. Metallurgy 0.1.2 remains compatible. Back up the world before changing versions and use the same modules on both sides.
+
+## Progression
+
+- Choose from 53 specialization paths for eligible tools, melee and ranged weapons, shields, armor, farming and travel equipment. The training manual shows four stages, their effects, material affinities and the price of changing paths.
+- The default elected mastery target starts at 128 practice. The equipped materials' acquisition tiers raise the floor by 25% per effective tier. The equipment growth curve can raise the target further, with square-root compression above 512 and a configurable ceiling of 4096.
+- Four stages unlock at 25%, 50%, 75% and 100% of the target. The maximum practice per matching action defaults to four points. Changing an elected path costs 3, 5, 10, 20 or 30 player levels depending on the highest attained stage; by default half of the practice is retained, rounded up.
+- Configure mastery costs, stage rewards, switch prices, practice retention and combined training bonuses in the server configuration. Data packs can replace route options and affinity lists. Existing equipment XP, earned modifier slots, parts, wear and upgrades are carried forward, and the first elected path inherits previously earned practice.
+- The specialization layer includes conditional work, combat and movement actions. Growth and Arsenal share configurable offensive and defensive budgets. Core material traits and existing upgrades keep their own effects.
+
+## Core
+
+- Farm tools use the common compatible accessory catalog while preserving their dedicated heads. Treated wood supports tough handles and bindings. Compatible high-tier alloys can also make shield cores.
+- Throwing a cactus dagger applies its actual projectile properties and self-damage. Quickdraw and loadout use the affinity snapshot of the gear and ammunition that were fired.
+- Leather shield faces receive their actual leather trait. Guard sharing respects the intended paid cooldown and damage limit; landing uses the feather-falling upgrade for boots.
+- Reviewed material and upgrade eligibility across 180 configured specialization associations. Fixed travel-equipment slot conflicts and use existing paid upgrades for appropriate travel paths, including optional Aquaculture integration. Custom data packs retain their authority.
+
+## 铸魂 0.1.3
+
+- 成长加入 53 条可选路线和四阶段专精，涵盖采掘、近战、远程、防御、农艺与旅行装备。训练手册提供选修、阶段效果、材料联动和改选预览。
+- 默认精通最低 128 点。培养门槛随实际部件造价档位及装备成长曲线调整，默认压缩拐点 512、上限 4096。单次有效动作最多获得 4 点熟练度。
+- 改选默认根据最高达到的阶段花费 3、5、10、20 或 30 级玩家经验，按 50% 向上取整保留熟练度。装备原有经验、部件、强化槽、强化和磨损照常保存。
+- 支持服务端配置与数据包自定义。成长及兵装共用攻防专精倍率预算，材料与强化沿用实际装备效果。
+- 修复农艺部件匹配、木质坚韧部件、高阶盾芯、仙人掌匕首投掷、弹药词条联动、皮革盾面、守护冷却和旅行装备强化槽位问题。当前 180 项默认关联均有累计实际样品验收记录。
+- 本体与成长更新为 0.1.3，冶金 0.1.2 可继续使用。详情见[安装指南](docs/INSTALL.md)、[专精训练指南](docs/specializations.md)及[后台验收记录](docs/VERIFICATION.md)。
+
 # Castbound 0.1.2
 
 **Upgrade the core and any installed Progression and Metallurgy add-ons together.** Back up the world and remove the previous Castbound JARs on both client and server before installing this set.

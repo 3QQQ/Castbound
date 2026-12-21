@@ -9,7 +9,11 @@
     "forgebound:stock/chorus_wood",
     "forgebound:stock/treated_wood",
     "forgebound:stock/bamboo",
-    "forgebound:stock/packed_ice"
+    "forgebound:stock/packed_ice",
+    "forgebound:stock/er_ludicrite",
+    "forgebound:stock/insanite",
+    "forgebound:stock/ridiculite",
+    "forgebound:stock/the_ultimate"
   ],
   "materials_from": "forgebound:shared_metal_stock",
   "model": "forgebound:workshop_shield_core",

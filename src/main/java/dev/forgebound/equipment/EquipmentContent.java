@@ -665,6 +665,12 @@ public final class EquipmentContent {
         return stats == null ? java.util.OptionalDouble.empty() : java.util.OptionalDouble.of(stats.velocity());
     }
 
+    /** Actual draw requirement after material and installed enhancement effects. */
+    public static int rangedDrawTicks(ItemStack stack,net.minecraft.world.entity.LivingEntity user) {
+        var stats=RangedStats.effective(stack);
+        return stats==null?0:stats.drawTicks(stack,user);
+    }
+
     private static boolean hasMeleeAttackSpeed(ToolKind kind) {
         return kind != null && !kind.isRanged() && !kind.isShield() && !kind.isPlateArmor();
     }
